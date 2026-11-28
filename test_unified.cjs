@@ -1596,6 +1596,13 @@ const hardSeaFloor=U.merge([
  {id:414,entry:sourceByRef.get('P01470'),meanings:[{text:'hard and level ground',label:'',section:'noun'}]}
  ],S.normalize(sourceByRef.get('KRU14926').h));
 assert.equal(hardSeaFloor.length,1,'the Mekhilta hard-ground definition should consolidate');
+
+const heatAndAnger=U.merge([
+ {id:1125,entry:{h:'חֵמָה',r:'T01125'},meanings:[{text:'heat; anger, excitement',label:''}]},
+ {id:18406,entry:{h:'חֵמָה',r:'KRU18406',source:'krupnik'},meanings:[{text:'anger',label:''}]}
+],'חמה');
+assert(heatAndAnger.some(group=>group.sources.some(source=>source.entry.r==='T01125')&&group.sources.some(source=>source.entry.r==='KRU18406')&&group.text.includes('anger')),'the anger sense should match independently across a semicolon boundary');
+assert(heatAndAnger.some(group=>group.text==='heat'&&group.sources.length===1&&group.sources[0].entry.r==='T01125'),'the separate heat sense must not be absorbed into anger');
 assert.equal(hardSeaFloor[0].sources.length,2,'both source records for the hard sea floor should remain');
 
 const animalLyingDown=U.merge([
