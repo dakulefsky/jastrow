@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict'),S=require('./plugin/search.js'),U=require('./plugin/unified-view.js'),fs=require('node:fs'),vm=require('node:vm');
 const c={window:{}};vm.createContext(c);for(const n of ['index','attested-forms','ranking','krupnik-index','phrases'])vm.runInContext(fs.readFileSync(__dirname+'/plugin/data/'+n+'.js','utf8'),c);
 const index=c.window.JASTROW_INDEX;
-assert.equal(U.reviewedSourceGlossPairCount,1494,'every reviewed source gloss pair must be loaded; malformed adjacent array entries must not be silently dropped');
+assert.equal(U.reviewedSourceGlossPairCount,1496,'every reviewed source gloss pair must be loaded; malformed adjacent array entries must not be silently dropped');
 
 const dataDir=__dirname+'/plugin/data';
 c.window.JASTROW_CHUNKS={};
@@ -734,7 +734,7 @@ const bubblingForth=U.merge([
 assert.equal(bubblingForth.length,1,'the same bubble/burst-forth verbal sense should consolidate');
 assert.equal(bubblingForth[0].sources.length,2,'both sources citing the same verbal usage should remain available');
 
-assert.equal(U.reviewedSourceGlossPairs.size,1494,'all source-specific whole-gloss mappings must be loaded');
+assert.equal(U.reviewedSourceGlossPairs.size,1496,'all source-specific whole-gloss mappings must be loaded');
 
 const houseAndPlace=U.merge([
  {id:2301,entry:{h:'בֵּי',r:'KRU02534',source:'krupnik'},meanings:[
@@ -1861,6 +1861,15 @@ assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU18006','T00299','interlace
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU16365','R00278','a preparation of small fish','small fish preserved in brine')),'the Nedarim VI:4 preserved-fish sense must be source-reviewed');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU04655','C01408','chalk','chalk, white earth')),'the Shabbat 50a chalk source must be linked to Jastrow C01408');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU17713','C01408','chalk','chalk, white earth')),'the Yerushalmi Beitzah chalk source must be linked to Jastrow C01408');
+assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU05683','A00544','rim','border of a vessel, rim')),'the Kelim XXV:6 vessel-rim sense must be linked to Jastrow A00544');
+assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU05683','E00194','rim','border, rim')),'the E00194 cross-reference to the same vessel-rim sense must be linked');
+for(const [jRef,lookup,jText] of [['A00544','אוגן','border of a vessel, rim'],['E00194','הוגן','border, rim']]){
+ const rimGroups=U.merge([
+  {id:7011,entry:sourceByRef.get('KRU05683'),meanings:[{text:'rim',label:''}]},
+  {id:7012,entry:sourceByRef.get(jRef),meanings:[{text:jText,label:''}]}
+ ],lookup);
+ assert(rimGroups.some(group=>group.sources.some(source=>source.entry.r==='KRU05683')&&group.sources.some(source=>source.entry.r===jRef)),'the reviewed vessel-rim sense must merge for '+jRef);
+}
 for(const [krRef,lookup] of [['KRU04655','גרתקון'],['KRU17713','קרטיקון']]){
  const chalkGroups=U.merge([
   {id:7001,entry:sourceByRef.get(krRef),meanings:[{text:'chalk',label:''}]},
