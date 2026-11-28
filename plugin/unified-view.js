@@ -2490,6 +2490,7 @@
   ["KRU08302","I00819","a sort of wasps","wasps"],
   ["KRU00763","A01207","sinning","one in the habit of sinning"],
   ["KRU07803","I00167","loaf of bread","loaf"],
+  ["KRU05399","D00656","document","official document"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
