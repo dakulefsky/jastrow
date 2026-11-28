@@ -1913,6 +1913,7 @@
  // proposing known false positives or unresolved cases.
  const sourceGlossDecisionKey=(a,b,x,y)=>[a,b].sort().join('|')+'::'+[clean(x),clean(y)].sort().join(' | ');
  const rejectedSourceGlossPairs=new Map([
+  ["KRU02796","B00776","to weep, to lament","to cause to weep, make cry","Rejected: Jastrow's Pi. sense 1 is causative ('to cause to weep, make cry'); Krupnik's base-form sense is intransitive ('to weep, to lament'). Jastrow separately records the intransitive Pi. mourning sense, so the causative phrase must not be attached to Krupnik's base verb."],
   ["KRU06547","G00654","dealer in leather bags","maker of and dealer in leather bags","Different occupational scope: Jastrow includes making as well as dealing; Krupnik only says dealer."],
   ["KRU10278","L00533","there is","there is (was) not","The negative particle changes the meaning."],
   ["KRU03526","C00053","The Most High","high, exalted, elevated","Divine title versus ordinary adjective; shared 'high' is not semantic equivalence."],
