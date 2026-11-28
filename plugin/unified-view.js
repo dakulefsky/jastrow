@@ -2340,7 +2340,11 @@
   // Jastrow explicitly identifies Africa here with the Roman province of Northern Africa.
   ["KRU01833","A02823","Northern Africa","Africa"],
   // Both dictionaries cite Megillah 24b for a native/inhabitant of Beshan.
-  ["KRU02713","B00747","inhabitant of Beshan","inhabitant"]
+  ["KRU02713","B00747","inhabitant of Beshan","inhabitant"],
+  // Same Hallah II:2 ship-touching-ground passage in both source dictionaries.
+  ["KRU04675","C01425","to touch","to touch a substance"],
+  // Both sources cite Yevamot I:2a and Yerushalmi Shabbat VII:9d for legal permission.
+  ["KRU05853","E00495","permission","legal permission"]
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
