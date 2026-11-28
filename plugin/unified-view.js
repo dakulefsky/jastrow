@@ -1891,6 +1891,10 @@
   ,["KRU13480","O00666","silk-weavers trade","silk-weaver’s trade"]
   ,["KRU13990","O01573","to make stink","to make offensive"]
   ,["KRU14047","O01700","an unnamed Tannai","an unnamed authority"]
+  // 86th semantic-review tranche: source-confirmed same-sense matches.
+  ['KRU05038','D00483','storing up','storing of grain, piling up'],
+  ['KRU05179','D00666','tenancy','a binding relation, the relation of a serf or peasant, a sort of tenancy'],
+  ['KRU05187','D00666','tenancy','a binding relation, the relation of a serf or peasant, a sort of tenancy'],
  ].filter(pair=>Array.isArray(pair)&&pair.length===4).map(pair=>{const [a,b,x,y]=pair;return [a,b].sort().join('|')+'::'+[clean(x),clean(y)].sort().join(' | ');}));
  // Alternative-level matches are narrower than whole-gloss matches:
  // one shared sense can consolidate without absorbing neighboring meanings.
