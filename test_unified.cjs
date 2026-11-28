@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,319,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,323,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -1646,6 +1646,37 @@ const jesusOfNazareth=U.merge([
  {id:8888,entry:{h:'יֵשׁוּ',r:'KRU08888',source:'krupnik'},meanings:[{text:'Jesus of Nazareth',label:''}]}
 ],'ישו');
 assert(jesusOfNazareth.some(group=>group.sources.some(source=>source.entry.r==='J00680')&&group.sources.some(source=>source.entry.r==='KRU08888')),'the explicit Jesus-of-Nazareth definitions should consolidate');
+
+const branchAndSpoon=U.merge([
+ {id:981,entry:{h:'כּוּרָה',r:'K00981'},meanings:[
+  {text:'handful, bundle, cluster',label:'1)'},
+  {text:'branch, stalk',label:'2)'},
+  {text:'bundles, bunches',label:'3)'},
+  {text:'top branch',label:'4)'},
+  {text:'pan, spoon',label:'5)'}
+ ]},
+ {id:9646,entry:{h:'כּוּרָה',r:'KRU09646',source:'krupnik'},meanings:[
+  {text:'bundle, sheaf',label:'1)'},
+  {text:'bunch, cluster',label:'2)'},
+  {text:'branch',label:'3)'},
+  {text:'spoon trowel',label:'4)'}
+ ]}
+],'כורה');
+assert(branchAndSpoon.filter(group=>group.sources.some(source=>source.entry.r==='K00981')&&group.sources.some(source=>source.entry.r==='KRU09646')&&group.text.toLowerCase().includes('branch')).length===1,'the palm-branch sense should pair independently');
+assert(branchAndSpoon.some(group=>group.sources.some(source=>source.entry.r==='K00981')&&group.sources.some(source=>source.entry.r==='KRU09646')&&group.text.toLowerCase().includes('spoon')),'the Pesachim 28a spoon sense should pair independently');
+
+const palmBranch=U.merge([
+ {id:271,entry:{h:'לוּלָב',r:'L00271'},meanings:[{text:'palm-branch, palm-tree',label:''}]},
+ {id:10109,entry:{h:'לוּלָב',r:'KRU10109',source:'krupnik'},meanings:[{text:'branch of the palm-tree',label:''}]}
+],'לולב');
+assert(palmBranch.some(group=>group.sources.some(source=>source.entry.r==='L00271')&&group.sources.some(source=>source.entry.r==='KRU10109')),'the Sukkah 32a palm-branch definitions should consolidate');
+
+const midrasContact=U.merge([
+ {id:334,entry:{h:'מִדְרָס',r:'M00334'},meanings:[{text:'treading, place trodden upon',label:''}]},
+ {id:10697,entry:{h:'מִדְרָס',r:'KRU10697',source:'krupnik'},meanings:[{text:'contact by treading, leaning against etc.',label:''}]}
+],'מדרס');
+assert(midrasContact.some(group=>group.sources.some(source=>source.entry.r==='M00334')&&group.sources.some(source=>source.entry.r==='KRU10697')),'the Hagigah II:7 technical treading-contact sense should consolidate');
+
 
 const blindness=U.merge([
  {id:464,entry:{h:'כְּחַל',r:'K00464'},meanings:[{text:'to blind the eyes',label:'2)'}]},
