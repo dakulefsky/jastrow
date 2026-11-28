@@ -1897,6 +1897,10 @@
   ["KRU18006","T00299","interlaced branches","the interlaced branches of two neighboring trees."],
   // Nedarim VI:4: both glosses identify the same preserved small-fish preparation.
   ["KRU16365","R00278","a preparation of small fish","small fish preserved in brine"],
+  // C01408 explicitly cites both Shabbat 50a and Yerushalmi Beitzah IV:62c;
+  // the two Krupnik records document the same chalk used to clean silverware.
+  ["KRU04655","C01408","chalk","chalk, white earth"],
+  ["KRU17713","C01408","chalk","chalk, white earth"],
  ].filter(pair=>Array.isArray(pair)&&pair.length===4).map(pair=>{const [a,b,x,y]=pair;return [a,b].sort().join('|')+'::'+[clean(x),clean(y)].sort().join(' | ');}));
  // Alternative-level matches are narrower than whole-gloss matches:
  // one shared sense can consolidate without absorbing neighboring meanings.
