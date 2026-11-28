@@ -9742,13 +9742,13 @@
     ]
   },
   "latestValidation": {
-    "commit": "c9d4ac39a56e83d3c236b04e7926621948cd2ab2",
+    "commit": "401de0f709f7a27371f4e80b9dd7454d48fd309d",
     "date": "2026-11-28",
     "counts": {
       "sourceScopedWholeGlossMappings": 1492,
-      "sourceScopedAlternativeMappings": 292,
+      "sourceScopedAlternativeMappings": 293,
       "curatedSynonymFamilies": 23,
-      "readerVerifiedJastrowPhrases": 1784,
+      "readerVerifiedJastrowPhrases": 1785,
       "remainingCandidateRows": 4062,
       "runtimeRuleHandledExactAlternatives": 2441,
       "ambiguityFlaggedExactCandidates": 512,
@@ -9759,7 +9759,7 @@
     "checks": {
       "unifiedMeaningTests": "passed",
       "communityDictionary": "passed",
-      "phraseExtractorAudit": "passed: all 1,784 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
+      "phraseExtractorAudit": "passed: all 1,785 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
       "hebrewConsolidation": "passed",
       "candidateInventory": "passed",
       "englishOfflineBavliBuild": "passed",
@@ -9768,6 +9768,6 @@
       "hebrewChromiumAndOfflineBehavior": "passed",
       "releaseWorkflow": "passed validation and both offline builds; store publishing, store-card updates, and installable release steps skipped because this is an open pull request"
     },
-    "regressionCoverage": "Added source-grounded consolidation tests for grain storage (D00483/KRU05038), both individually matched tenancy headword variants (D00666/KRU05179 and D00666/KRU05187), and the partial liquid-measure match (A02088/KRU01367). Tests ensure the small-cup meaning remains separate and that incompatible headword forms are not bridged transitively."
+    "regressionCoverage": "Added source-grounded consolidation tests for grain storage (D00483/KRU05038), both individually matched tenancy headword variants (D00666/KRU05179 and D00666/KRU05187), the partial liquid-measure match (A02088/KRU01367), and the partial Pi. privilege-transfer match (G00455/KRU06436). Tests ensure the small-cup and acquire/hold-a-privilege meanings remain separate and incompatible headword forms are not bridged transitively."
   }
 }
