@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,322,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,323,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -1863,6 +1863,13 @@ assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU04655','C01408','chalk','c
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU17713','C01408','chalk','chalk, white earth')),'the Yerushalmi Beitzah chalk source must be linked to Jastrow C01408');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU05683','A00544','rim','border of a vessel, rim')),'the Kelim XXV:6 vessel-rim sense must be linked to Jastrow A00544');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU05683','E00194','rim','border, rim')),'the E00194 cross-reference to the same vessel-rim sense must be linked');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17632','S01839','a ceremony of severing family connections with a man who married beneath his social rank','severing family connections')),'the Kethubot 28b Ketzatzah ceremony must be linked at alternative level');
+const ketzatzah=U.merge([
+ {id:7013,entry:sourceByRef.get('S01839'),meanings:[{text:'cutting off, severing family connections; ḳ’tsatsah, a ceremony attending the sale of an heirloom to an outsider, and the marriage of a man beneath his social rank',label:'2)'}]},
+ {id:7014,entry:sourceByRef.get('KRU17632'),meanings:[{text:'a ceremony of severing family connections with a man who married beneath his social rank',label:'2)'}]}
+],'קצצה');
+assert(ketzatzah.some(group=>group.sources.some(source=>source.entry.r==='S01839')&&group.sources.some(source=>source.entry.r==='KRU17632')),'the ceremony sense should consolidate without merging by headword alone');
+
 for(const [jRef,lookup,jText] of [['A00544','אוגן','border of a vessel, rim'],['E00194','הוגן','border, rim']]){
  const rimGroups=U.merge([
   {id:7011,entry:sourceByRef.get('KRU05683'),meanings:[{text:'rim',label:''}]},
