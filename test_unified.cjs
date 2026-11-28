@@ -3315,3 +3315,9 @@ assert.equal(privilegeTransferGroup.sources.length,2,'both privilege-transfer so
 assert(privilegeTransfer.some(group=>group.sources.length===1&&group.sources.some(source=>source.entry.r==='G00455')&&group.text.includes('to obtain a privilege for')),'the separate acquire/hold-a-privilege sense must remain independent');
 
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU02796','B00776','to weep, to lament','to cause to weep, make cry')),'causative to cause to weep must remain distinct from the intransitive to weep');
+
+const causativeWeeping=U.merge([
+ {id:7801,entry:sourceByRef.get('B00776'),meanings:[{text:'to cause to weep, make cry',label:'Pi. בִּכָּה',section:'1)'}]},
+ {id:7802,entry:sourceByRef.get('KRU02796'),meanings:[{text:'to weep, to lament',label:''}]}
+],'בכי');
+assert.equal(causativeWeeping.length,2,'the Pi. causative to make someone weep must remain distinct from the base intransitive verb to weep');
