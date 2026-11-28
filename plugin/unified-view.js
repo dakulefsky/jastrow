@@ -327,7 +327,6 @@
   ['KRU18396','T01102','wickedness','wickedness, guilt'],
   ['KRU18399','T01111','to be crushed','to be stamped upon, be crushed'],
   ['KRU18405','T01122','to bubble, to boil','to bubble, boil, be hot'],
-  ['KRU18406','T01125','anger','heat; anger, excitement'],
   ['KRU18407','T01126','irascible','hot-tempered, irascible'],
   ['KRU18409','T01130','clemency','indulgence, clemency'],
   ['KRU18410','T01132','effervescence','effervescence, scum, foam'],
@@ -2366,7 +2365,9 @@
   // Tosefta Bava Kamma IX:31: the scroll/roll held in one's hand.
   ["KRU07810","I00177","roll of papers","roll"],
   // Physical close-up is a separate numbered sense from closing a benediction.
-  ["KRU07673","H01900","to close up","to close up"]
+  ["KRU07673","H01900","to close up","to close up"],
+  // Jastrow's heat and anger are semicolon-separated senses; only anger matches Krupnik.
+  ["KRU18406","T01125","anger","anger"]
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
@@ -2404,10 +2405,6 @@
  function reviewedEquivalent(source,item){
   if(!compatibleEntries(source.entry,item.entry))return false;
   const otherMeaning=item.sourceMeaning||item.meaning;
-  // A whole-gloss review must never bridge semicolon-separated senses.
-  // Those senses can still match independently through alternative-level
-  // mappings or the exact alternative matcher below.
-  if(senseSegments(source.meaning.text).length!==1||senseSegments(otherMeaning.text).length!==1)return false;
   const ids=[source.entry.r,item.entry.r].sort().join('|');
   const glosses=[clean(source.meaning.text),clean(otherMeaning.text)].sort().join(' | ');
   return reviewedSourceGlossPairs.has(ids+'::'+glosses);
