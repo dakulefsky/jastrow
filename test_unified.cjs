@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,334,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,335,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3448,3 +3448,11 @@ const officialDocument=U.merge([
  {id:7856,entry:sourceByRef.get('KRU05399'),meanings:[{text:'document',label:''}]}
 ],S.normalize(sourceByRef.get('D00656').h));
 assert(officialDocument.some(group=>group.sources.some(source=>source.entry.r==='D00656')&&group.sources.some(source=>source.entry.r==='KRU05399')),'the shared Kiddushin 70a official-document sense must consolidate');
+
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU08324','I00859','to cast','to cast with force')),'the matching cast-with-force alternative must be source-scoped');
+const castAgainstWall=U.merge([
+ {id:7857,entry:sourceByRef.get('I00859'),meanings:[{text:'to cast with force, knock, strike against; to throw away, reject, eject',label:'',section:'—2)'}]},
+ {id:7858,entry:sourceByRef.get('KRU08324'),meanings:[{text:'to cast, to knock, to strike against',label:'4'}]}
+],S.normalize(sourceByRef.get('I00859').h));
+assert(castAgainstWall.some(group=>group.sources.some(source=>source.entry.r==='I00859')&&group.sources.some(source=>source.entry.r==='KRU08324')),'the shared Ḥullin III:3 cast-against-the-wall sense must consolidate');
+assert(castAgainstWall.some(group=>group.sources.some(source=>source.entry.r==='I00859')&&!group.sources.some(source=>source.entry.r==='KRU08324')),'Jastrow’s separate throw-away/reject/eject sense must remain separate');
