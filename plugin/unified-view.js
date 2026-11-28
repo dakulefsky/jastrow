@@ -2452,8 +2452,6 @@
   ["KRU02608","B00561","spoil","spoil."],
 
   ["KRU03575","C00112","a Giblean) balcony","Giblean"],
-  ["KRU03954","C00536","circumcision","circumcision"],
-  ["KRU03954","C00536","feast of circumcision","feast of circumcision"],
 
  ];
  const alternativePairsByRef=new Map();
