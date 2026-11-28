@@ -1931,7 +1931,16 @@
 
 
   ["KRU04694","D00017","to flow out","to flow","Rejected: Krupnik explicitly separates 'to flow' (sense 1) from 'to flow out' (sense 2). Jastrow's phrase 'to flow' matches the first sense, not the more specific second sense."],
-  ["KRU08294","I00811","an animal afflicted with an organic disease","organic disease","Rejected: the reader emits “organic disease” as a separate Jastrow sense, not as a complete gloss for the animal-disease definition. The complete animal-disease phrase is already mapped independently; this standalone sense must remain separate."]
+  ["KRU08294","I00811","an animal afflicted with an organic disease","organic disease","Rejected: the reader emits “organic disease” as a separate Jastrow sense, not as a complete gloss for the animal-disease definition. The complete animal-disease phrase is already mapped independently; this standalone sense must remain separate."],
+  ["KRU04454","C01132","to lie down","to cause to lie down","Rejected: Krupnik's unlabelled Qal sense is intransitive ('to lie down'); Jastrow's candidate is explicitly Af. ('to cause to lie down'). The shared root and words do not erase the causative distinction."],
+  ["KRU06892","H00561","to turn back","to cause to turn back","Rejected: Krupnik sense 2 is the simple return/turn-back form, while Jastrow's candidate is explicitly Af. and means to cause someone or something to turn back. Jastrow cites Targum Psalms 44:11 for the causative sense; Krupnik cites Psalms 114:3 for the intransitive sense."],
+  ["KRU19040","U01115","to cause to lie down","to lie down","Rejected: Krupnik's Aphel is causative ('to cause to lie down'); Jastrow's Qal phrase is intransitive ('to lie down'). The adjacent forms in the same dictionary entry remain distinct."],
+  ["KRU20018","V00843","to seize, to take hold on","to cause to be seized, cause to take hold","Rejected: Jastrow's Hifil is causative, while Krupnik's unlabelled base-form gloss is active Qal. Shared 'take hold' wording does not make the grammatical senses equivalent."],
+  ["KRU03506","C00027","to make swallow","to swallow","Rejected: Krupnik's candidate is causative ('to make swallow'), while Jastrow's gloss is the simple act 'to swallow'. The causative relation changes the meaning."],
+  ["KRU02796","B00776","to weep, to lament","to cause to weep","Rejected: Jastrow explicitly labels the candidate Pi. and defines it causatively ('to cause to weep'); Krupnik gives the simple intransitive 'to weep, to lament'."],
+  ["KRU02911","B00898","to make absorb, to sell in a lump","to absorb","Rejected: Jastrow's candidate is the Qal 'to absorb'; Krupnik's matched phrase is the Hifil 'to make absorb'. The causative and intransitive forms must not be consolidated."],
+  ["KRU02911","B00898","to absorb, to swallow","to cause swallowing, to make absorb","Rejected: Jastrow's Hifil is causative ('to make absorb'); Krupnik's numbered base-form sense is Qal ('to absorb, to swallow'). The reversed voice distinction is not a synonym match."],
+  ["KRU02200","A03397","to come","to bring, carry, cause to come","Rejected: Krupnik's base-form gloss is 'to come'; Jastrow's Af. candidate means 'to bring/cause to come'. The intransitive and causative meanings remain separate." ]
  ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU06494","G00538","at times","times","Deferred: the Krupnik entry explicitly distinguishes 'time' from 'times'; this phrase pair is not one-to-one."],
