@@ -73,6 +73,10 @@
   ["Q02074::the plain heir's right, single share","single share of the heir, opp. to the double share of the first-born son"],
   ['KRU07518::a pap made of fruits and spices with wine (used as sauce on the passover-night)','a pap made of fruits and spices with wine or vinegar'],
   ['KRU09233::a dish consisting of sour milk, bread and salt','a preserve consisting of sour milk, bread-crusts and salt'],
+  // Hullin 140b: both glosses describe the junction of neighboring tree branches.
+  ['KRU18006::interlaced branches','the interlaced branches of two neighboring trees.'],
+  // Nedarim VI:4: both glosses identify the same preserved small-fish preparation.
+  ['KRU16365::a preparation of small fish','small fish preserved in brine'],
  ]);
  const displayGloss=(ref,value)=>displayCorrections.get(ref+'::'+clean(value))||value;
  const stem=label=>{
@@ -1947,6 +1951,9 @@
   ["KRU02375","B00250","first fruits","the first","Rejected: Jastrow explicitly explains 'the first' as the lowest layer in a clay dam; Krupnik sense 2 means first fruits. Krupnik's separate sense 3 'lowest layer' is the matching sense and must remain distinct from first fruits."],
   ["KRU07673","H01900","to close up","to close a benediction","Rejected: Krupnik sense 1 is the physical act of closing an opening (Berakhot 6a); Jastrow sense 3 is the liturgical act of closing a benediction (Megillah 22b). The shared verb does not erase the numbered-sense and citation distinction."],
   ["KRU08552","J00234","weight, heaviness","feeling of heaviness","Rejected: Jastrow sense 3 is a feeling of heaviness (asthma) cited at Shabbat 140a; Krupnik's weight/heaviness sense is physical weight at Menahot 94b. Jastrow's separate sense 2 'weight' is already the matching sense."],
+  ["KRU11621","M01807","a trader enjoying a monopoly","a trading mart enjoying a monopoly.","Rejected: Jastrow describes the market/place enjoying monopoly privileges; Krupnik describes the individual trader. The shared monopoly wording does not make the referents identical."],
+  ["KRU06892","H00561","to turn back","to cause to turn back, to cause to flee","Rejected: Krupnik gives the intransitive act of turning back; Jastrow's Af. phrase is causative, making someone turn back or flee. Preserve the voice distinction."],
+  ["KRU01358","A02071","night","this evening, last night","Rejected: Krupnik's gloss is the general noun 'night'; Jastrow's phrase is an adverbial time expression ('this evening/last night'). The specific temporal expression is not interchangeable with the noun."],
  ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU06494","G00538","at times","times","Deferred: the Krupnik entry explicitly distinguishes 'time' from 'times'; this phrase pair is not one-to-one."],
