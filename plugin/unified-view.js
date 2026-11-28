@@ -82,6 +82,23 @@
   value=value.replace(/^[—\s]*\d+[).]?\s*/,'').replace(/\s+\d+[).]?\s*$/,'');
   return clean(value);
  };
+ const grammaticalStem=label=>{
+  const value=String(label||'').normalize('NFKC').toLowerCase();
+  // Normalize equivalent English and Hebrew stem labels. The dictionaries
+  // often name the same stem differently (e.g. "Hif." vs "הפ׳"), while the
+  // inflected Hebrew form following the label naturally differs by headword.
+  if(/\b(?:hif|hifil|hiph|hiphil)\b|הפ׳|הפעיל|הִפ׳/.test(value))return 'hifil';
+  if(/\b(?:af|afel)\b|אפ׳|אפעיל/.test(value))return 'afel';
+  if(/\b(?:nif|nifal)\b|נפ׳|נפעל/.test(value))return 'nifal';
+  if(/\b(?:pi|piel)\b|פיעל|פִּעֵל|פ׳/.test(value))return 'piel';
+  if(/\b(?:pu|pual)\b|פועל|פֻּעַל/.test(value))return 'pual';
+  if(/\b(?:hof|hofal|hophal)\b|הופעל|הופ׳/.test(value))return 'hofal';
+  if(/\b(?:hit|hitpael)\b|התפעל|התפ׳/.test(value))return 'hitpael';
+  if(/\b(?:pa|pael)\b|פַּעֵל/.test(value))return 'pael';
+  if(/\bithpeel\b|אתפעל|אתפ׳/.test(value))return 'ithpeel';
+  if(/\bithpaal\b|אתפעל/.test(value))return 'ithpaal';
+  return clean(value);
+ };
  const glossAlternatives=text=>{
   const out=[];let current='',depth=0;
   for(const ch of String(text||'')){
@@ -2506,8 +2523,10 @@
  }
  function compatibleForm(a,b){
   // A missing source label is unknown, not evidence of a different grammatical sense.
-  // Two explicit, conflicting labels remain separate.
-  return !a||!b||a===b;
+  // Compare grammatical stem classes rather than the full inflected labels:
+  // Jastrow "Hif. הִטְעִים" and Krupnik "הִטְעִים הפ׳" are both Hifil.
+  const first=grammaticalStem(a),second=grammaticalStem(b);
+  return !first||!second||first===second;
  }
  function sameMeaning(group,item,word){
   const itemForm=stem(item.meaning.label);
