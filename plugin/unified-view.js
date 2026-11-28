@@ -2385,8 +2385,6 @@
   ["KRU09260","K00464","to blind","to blind the eyes"],
   // The reader exposes the shared alternative “cloak”; the prayer-cloak context is cited in both sources.
   ["KRU08056","I00504","the prayer cloak","cloak"],
-  // Sukkah 32a: the palm-tree's top branch is the same lulav branch.
-  ["KRU09646","K00981","branch","top branch"],
   // Pesachim 28a: the spoon/trowel is the same utensil in both entries.
   ["KRU09646","K00981","spoon trowel","spoon"],
   // Sukkah 32a: the branch of the palm-tree is the palm-branch.
