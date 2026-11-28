@@ -71,6 +71,28 @@ const segmentIds=(ref,text,label,section,alternative,side)=>{
  }
  return out;
 };
+const reviewedAlternativeGlossesByPair=new Map();
+for(const encoded of U.reviewedSourceAlternativePairs||[]){
+ const [ids,glossText]=encoded.split('::'),values=glossText.split(' | ').map(clean);
+ if(values.length!==2)continue;
+ if(!reviewedAlternativeGlossesByPair.has(ids))reviewedAlternativeGlossesByPair.set(ids,new Set());
+ for(const value of values)reviewedAlternativeGlossesByPair.get(ids).add(value);
+}
+// If both alternatives already have an approved, source-scoped partner for
+// this exact pair of records, do not re-queue the off-diagonal cross-pair.
+// Otherwise a reviewed one-to-one mapping can create false semantic candidates
+// simply because its two glosses share a word (e.g. "circumcision" /
+// "feast of circumcision"). A genuine one-to-many mapping remains explicit in
+// the reviewed pair set and is therefore preserved.
+const filterUnreviewedAlternativeMatches=(ids,matches)=>{
+ const mapped=reviewedAlternativeGlossesByPair.get(ids);
+ return matches.filter(match=>{
+  const j=clean(match.jastrow),k=clean(match.krupnik);
+  const key=ids+'::'+[j,k].sort().join(' | ');
+  if(U.reviewedSourceAlternativePairs?.has(key))return false;
+  return !(mapped?.has(j)&&mapped?.has(k));
+ });
+};
 const annotateExactPairRisks=list=>{
  const pairs=new Map(),candidateFlags=new Map();
  const exactMatches=candidate=>candidate.exactAlternativeMatches|| (candidate.exactAlternativeMatch?[candidate.bestAlternativeMatch]:[]);
@@ -128,6 +150,16 @@ const oneToManyFixture=[
 ];
 annotateExactPairRisks(oneToManyFixture);
 assert(oneToManyFixture.every(item=>item.reviewFlags.includes('one-jastrow-sense-matches-multiple-krupnik-senses')),'one source phrase must not bridge two separate counterpart senses');
+
+const reviewedCrossAlternatives=filterUnreviewedAlternativeMatches('C00536|KRU03954',[
+ {jastrow:'circumcision',krupnik:'feast of circumcision'},
+ {jastrow:'feast of circumcision',krupnik:'circumcision'}
+]);
+assert.equal(reviewedCrossAlternatives.length,0,'off-diagonal overlaps must not re-queue alternatives that already have approved source-scoped partners');
+const partiallyReviewedAlternatives=filterUnreviewedAlternativeMatches('C00536|KRU03954',[
+ {jastrow:'circumcision',krupnik:'a distinct unmatched gloss'}
+]);
+assert.equal(partiallyReviewedAlternatives.length,1,'a new alternative without an approved counterpart must remain reviewable');
 
 if(samePartOfSpeech('to lament','lament'))throw new Error('Candidate queue must preserve verb/noun distinctions');
 if(!samePartOfSpeech('to lament','to mourn'))throw new Error('Same-part-of-speech synonyms should remain reviewable');
@@ -196,10 +228,7 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
      continue;
     }
     if(U.synonymKey(jp.text)===U.synonymKey(kg.text)||U.sharesReviewedSynonym(jp.text,kg.text))continue;
-    const alternativeMatches=partPairs.filter(match=>{
-     const key=ids+'::'+[clean(match.jastrow),clean(match.krupnik)].sort().join(' | ');
-     return !U.reviewedSourceAlternativePairs?.has(key);
-    });
+    const alternativeMatches=filterUnreviewedAlternativeMatches(ids,partPairs);
     if(!alternativeMatches.length)continue;
     const best=alternativeMatches[0];
     const exactAlternativeMatch=best.canonicalEquivalent;
