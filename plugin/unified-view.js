@@ -2462,6 +2462,7 @@
 
   ["KRU03575","C00112","a Giblean) balcony","Giblean"],
 
+  ["KRU08143","I00609","to give to taste","to give to taste"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
