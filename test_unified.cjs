@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,323,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,332,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -150,6 +150,26 @@ const letterSense=signAndLetter.find(group=>group.text.includes('letter'));
 assert(signSense&&signSense.sources.some(source=>source.entry.r==='A03394')&&signSense.sources.some(source=>source.entry.r==='KRU02199'&&source.meaning.label==='1'),'the sign alternative should pair only with Krupnik sense 1');
 assert(letterSense&&letterSense.sources.some(source=>source.entry.r==='A03394')&&letterSense.sources.some(source=>source.entry.r==='KRU02199'&&source.meaning.label==='2'),'the letter alternative should pair only with Krupnik sense 2');
 assert(!signSense.sources.some(source=>source.meaning.label==='2')&&!letterSense.sources.some(source=>source.meaning.label==='1'),'the two numbered Krupnik senses must not cross-merge');
+
+
+const trayBoard=U.merge([
+ {id:5001,entry:{h:'אַנְחוּתָה',r:'A02156'},meanings:[{text:'tray, board',label:''}]},
+ {id:5002,entry:{h:'אַנְחוּתָא',r:'KRU01417',source:'krupnik'},meanings:[{text:'board',label:'2'}]},
+ {id:5003,entry:{h:'נְחוּתָא',r:'KRU12550',source:'krupnik'},meanings:[{text:'tray',label:''}]}
+],'אַנְחוּתָה');
+const boardSense=trayBoard.find(group=>group.text.includes('board'));
+const traySense=trayBoard.find(group=>group.text.includes('tray'));
+assert(boardSense&&boardSense.sources.some(source=>source.entry.r==='A02156')&&boardSense.sources.some(source=>source.entry.r==='KRU01417'),'the Niddah 7a board sense should consolidate');
+assert(traySense&&traySense.sources.some(source=>source.entry.r==='A02156')&&traySense.sources.some(source=>source.entry.r==='KRU12550'),'the T’bul Yom tray sense should consolidate');
+assert(!boardSense.sources.some(source=>source.entry.r==='KRU12550')&&!traySense.sources.some(source=>source.entry.r==='KRU01417'),'board and tray senses must not cross-merge');
+
+const searchedAndExamined=U.merge([
+ {id:5004,entry:{h:'בָּדַק',r:'B00154'},meanings:[{text:'to search, examine, investigate, try',label:''}]},
+ {id:5005,entry:{h:'בָּדַק',r:'KRU02321',source:'krupnik'},meanings:[{text:'to search',label:'1'},{text:'to examine',label:'2'}]}
+],'בָּדַק');
+assert.equal(searchedAndExamined.length,2,'the source-reviewed search and examine senses must remain separately paired');
+assert(searchedAndExamined.every(group=>group.sources.some(source=>source.entry.r==='B00154')),'both split senses must retain the Jastrow source');
+assert(searchedAndExamined.every(group=>group.sources.some(source=>source.entry.r==='KRU02321')),'both split senses must retain the matching Krupnik source');
 
 // The related Jastrow cross-reference A03396 lists both alternatives in one
 // undivided gloss. When it is present alongside A03394, neither Krupnik
