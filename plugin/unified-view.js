@@ -2348,7 +2348,15 @@
   // Same Sanhedrin IV:1 source passage for witness examination/cross-examination.
   ["KRU05521","D01093","examination","examination of witnesses"],
   // Same Pesikta Rabbati XVI offering passage in both source dictionaries.
-  ["KRU05991","E00716","offering","offering on the altar"]
+  ["KRU05991","E00716","offering","offering on the altar"],
+  // Same Bekhorot 20b description of animals secreting milk.
+  ["KRU07129","H00968","to secrete milk","to yield milk"],
+  // Same Sanhedrin X:5 caravan-of-asses passage in both dictionaries.
+  ["KRU07302","H01230","caravan of asses","caravan"],
+  // Same Avodah Zarah 9a calculation and wording for the accumulated sum.
+  ["KRU06793","H00394","sum","accumulated sum"],
+  // Same Hullin 111b idiom expressing “far from him / God forbid”.
+  ["KRU07360","H01329","far from …, God forbid!","far from him!"]
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
