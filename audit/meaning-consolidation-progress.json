@@ -6,11 +6,11 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,492 retained whole-gloss mappings and all 291 retained alternative-level mappings (1,783 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,494 retained whole-gloss mappings and all 291 retained alternative-level mappings (1,785 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
-    "reviewedSourceGlossPairCount": 1492,
+    "reviewedSourceGlossPairCount": 1494,
     "reviewedSourceAlternativePairCount": 291,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
@@ -10399,6 +10399,20 @@
         "krupnikGloss": "a preparation of small fish",
         "jastrowGloss": "small fish preserved in brine",
         "evidence": "Both source entries cite Nedarim VI:4 and quote the same prohibition involving צחנה and טרית."
+      },
+      {
+        "krupnik": "KRU04655",
+        "jastrow": "C01408",
+        "krupnikGloss": "chalk",
+        "jastrowGloss": "chalk, white earth",
+        "evidence": "Jastrow C01408 explicitly cites Shabbat 50a; Krupnik KRU04655 cites the same passage."
+      },
+      {
+        "krupnik": "KRU17713",
+        "jastrow": "C01408",
+        "krupnikGloss": "chalk",
+        "jastrowGloss": "chalk, white earth",
+        "evidence": "Jastrow C01408 explicitly cites Yerushalmi Beitzah IV:62c; Krupnik KRU17713 cites the same passage. The two Krupnik records are two source attestations of the same chalk sense, not competing definitions."
       }
     ],
     "rejected": [
