@@ -3381,3 +3381,20 @@ const afelAnger=U.merge([
 assert(afelAnger.some(group=>group.sources.some(source=>source.entry.r==='H01239')&&group.sources.some(source=>source.entry.r==='KRU07309')),'English Af. and Hebrew אפ׳ labels must normalize to the same grammatical stem');
 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU08143','I00609','to give to taste','to give to taste')),'the Hifil give-to-taste mapping must remain source- and alternative-scoped');
+
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU03873','C00445',"to embolden one's heart, to become bold",'to swell, be bold')),'the Qal boldness sense must not match the Hifil causative');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU03873','C00445','to become bold','to swell, be bold')),'the Qal boldness sense must not match the derived Atpael');
+assertNoCrossSourceMerge('KRU03873','C00445',"to embolden one's heart, to become bold",'to swell, be bold','גוס','the base-form boldness sense must remain distinct from Hifil emboldening');
+assertNoCrossSourceMerge('KRU03873','C00445','to become bold','to swell, be bold','גוס','the base-form boldness sense must remain distinct from Atpael becoming bold');
+
+const baseBoldness=U.merge([
+ {id:7841,entry:sourceByRef.get('C00445'),meanings:[{text:'to swell, be bold',label:''}]},
+ {id:7842,entry:sourceByRef.get('KRU03873'),meanings:[{text:'to swell, to be bold',label:''}]}
+],'גוס');
+assert(baseBoldness.some(group=>group.sources.some(source=>source.entry.r==='C00445')&&group.sources.some(source=>source.entry.r==='KRU03873')),'the matching base-form boldness senses must still consolidate');
+
+const hifilBoldness=U.merge([
+ {id:7843,entry:sourceByRef.get('C00445'),meanings:[{text:'to embolden one’s heart',label:'Hif. הֵגִיס'}]},
+ {id:7844,entry:sourceByRef.get('KRU03873'),meanings:[{text:"to embolden one's heart",label:'הֵגִיס הפ׳'}]}
+],'גוס');
+assert(hifilBoldness.some(group=>group.sources.some(source=>source.entry.r==='C00445')&&group.sources.some(source=>source.entry.r==='KRU03873')),'the matching Hifil emboldening senses must still consolidate');
