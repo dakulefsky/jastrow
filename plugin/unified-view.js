@@ -1930,7 +1930,8 @@
 
 
 
-  ["KRU04694","D00017","to flow out","to flow","Rejected: Krupnik explicitly separates 'to flow' (sense 1) from 'to flow out' (sense 2). Jastrow's phrase 'to flow' matches the first sense, not the more specific second sense."]
+  ["KRU04694","D00017","to flow out","to flow","Rejected: Krupnik explicitly separates 'to flow' (sense 1) from 'to flow out' (sense 2). Jastrow's phrase 'to flow' matches the first sense, not the more specific second sense."],
+  ["KRU08294","I00811","an animal afflicted with an organic disease","organic disease","Rejected: the reader emits “organic disease” as a separate Jastrow sense, not as a complete gloss for the animal-disease definition. The complete animal-disease phrase is already mapped independently; this standalone sense must remain separate."]
  ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU06494","G00538","at times","times","Deferred: the Krupnik entry explicitly distinguishes 'time' from 'times'; this phrase pair is not one-to-one."],
@@ -2307,7 +2308,9 @@
   // 87th review tranche: isolate the liquid-measure sense from the cup sense.
   ["KRU01367","A02088","a liquid measure","a measure"],
   // 88th review tranche: isolate the Pi. transfer/assignment sense.
-  ["KRU06436","G00455","to transfer a privilege","to transfer"]
+  ["KRU06436","G00455","to transfer a privilege","to transfer"],
+  // Same Pesachim 68a substance: Jastrow's “glair” is explained by the entrails passage.
+  ["KRU19092","U01085","viscous substance of the entrails","viscous substance"]
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
