@@ -1946,6 +1946,7 @@
   ["KRU01358","A02071","night","last night","Rejected: Jastrow's phrase is the adverbial time reference 'last night'; Krupnik's gloss is the general noun 'night'. The specific temporal expression is not a synonym for the broader period."],
   ["KRU02375","B00250","first fruits","the first","Rejected: Jastrow explicitly explains 'the first' as the lowest layer in a clay dam; Krupnik sense 2 means first fruits. Krupnik's separate sense 3 'lowest layer' is the matching sense and must remain distinct from first fruits."],
   ["KRU07673","H01900","to close up","to close a benediction","Rejected: Krupnik sense 1 is the physical act of closing an opening (Berakhot 6a); Jastrow sense 3 is the liturgical act of closing a benediction (Megillah 22b). The shared verb does not erase the numbered-sense and citation distinction."],
+  ["KRU08552","J00234","weight, heaviness","feeling of heaviness","Rejected: Jastrow sense 3 is a feeling of heaviness (asthma) cited at Shabbat 140a; Krupnik's weight/heaviness sense is physical weight at Menahot 94b. Jastrow's separate sense 2 'weight' is already the matching sense."],
  ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU06494","G00538","at times","times","Deferred: the Krupnik entry explicitly distinguishes 'time' from 'times'; this phrase pair is not one-to-one."],
@@ -2367,7 +2368,15 @@
   // Physical close-up is a separate numbered sense from closing a benediction.
   ["KRU07673","H01900","to close up","to close up"],
   // Jastrow's heat and anger are semicolon-separated senses; only anger matches Krupnik.
-  ["KRU18406","T01125","anger","anger"]
+  ["KRU18406","T01125","anger","anger"],
+  // Same Targum Y. Genesis XLI:45 city: Tanis/Zoan in Lower Egypt.
+  ["KRU08114","I00013","Tanis in Egypt","Tanis"],
+  // Both glosses describe the garment's border/bosom.
+  ["KRU07437","H01483","border of a garment","border"],
+  // Genesis Rabbah 36 explicitly identifies this as the cloak worn by the prayer leader.
+  ["KRU08056","I00504","Tallith, the prayer cloak","the cloak of the leader in prayer"],
+  // Targum Y. Genesis XV:17: the sun sets.
+  ["KRU08099","I00560","to set (of the sun)","to set"]
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
