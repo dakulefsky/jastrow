@@ -7710,7 +7710,7 @@
       }
     ],
     "policy": "Rejected and deferred pairs are excluded from the pending discovery queue but remain recorded here with their source refs and rationale. Reconsider only with new source evidence.",
-    "reviewedSourceAlternativePairsAdded": 5,
+    "reviewedSourceAlternativePairsAdded": 8,
     "latestSourceAlternativeReview": {
       "date": "2026-11-29",
       "pairs": [
@@ -7743,6 +7743,24 @@
           "jastrow": "B00561",
           "krupnikAlternative": "spoil",
           "jastrowAlternative": "spoil."
+        },
+        {
+          "krupnik": "KRU03575",
+          "jastrow": "C00112",
+          "krupnikAlternative": "a Giblean) balcony",
+          "jastrowAlternative": "Giblean"
+        },
+        {
+          "krupnik": "KRU03954",
+          "jastrow": "C00536",
+          "krupnikAlternative": "circumcision",
+          "jastrowAlternative": "circumcision"
+        },
+        {
+          "krupnik": "KRU03954",
+          "jastrow": "C00536",
+          "krupnikAlternative": "feast of circumcision",
+          "jastrowAlternative": "feast of circumcision"
         }
       ],
       "rationale": "Approved only exact alternative-level pairings whose original source definitions/citations support the same sense. Where one source gloss contains multiple meanings, the pair registry maps each alternative separately so distinct numbered meanings remain separate in the reader."
