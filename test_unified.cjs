@@ -153,7 +153,7 @@ assert(!signSense.sources.some(source=>source.meaning.label==='2')&&!letterSense
 
 
 const trayBoard=U.merge([
- {id:5001,entry:{h:'אַנְחוּתָה',r:'A02156'},meanings:[{text:'tray, board',label:''}]},
+ {id:5001,entry:{h:'אַנְחוּתָה',alt:['אַנְחוּתָא','נְחוּתָא'],r:'A02156'},meanings:[{text:'tray, board',label:''}]},
  {id:5002,entry:{h:'אַנְחוּתָא',r:'KRU01417',source:'krupnik'},meanings:[{text:'board',label:'2'}]},
  {id:5003,entry:{h:'נְחוּתָא',r:'KRU12550',source:'krupnik'},meanings:[{text:'tray',label:''}]}
 ],'אַנְחוּתָה');
