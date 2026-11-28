@@ -3328,3 +3328,10 @@ const intransitiveLanguish=U.merge([
  {id:7812,entry:sourceByRef.get('KRU04686'),meanings:[{text:'to cause to languish',label:'הפ׳'}]}
 ],'דאב');
 assert.equal(intransitiveLanguish.length,2,'the Qal intransitive verb must not merge with the Hifil causative verb');
+
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU03193','B01105','to be cut','to be cut off, diminished')),'Nifal sense 2 must not be paired with the other dictionary’s Nifal sense 1');
+const crossNumberedCut=U.merge([
+ {id:7821,entry:sourceByRef.get('B01105'),meanings:[{text:'to be cut off, diminished',label:'Nif. נִבְצַר',section:'2)'}]},
+ {id:7822,entry:sourceByRef.get('KRU03193'),meanings:[{text:'to be cut',label:'1'}]}
+],'בצר');
+assert.equal(crossNumberedCut.length,2,'the cut-off/diminished sense must remain distinct from the numbered cut sense');
