@@ -1946,6 +1946,7 @@
   ["KRU00900","A01406","prohibition","a heavier prohibition","Rejected: Jastrow's numbered sense is a technically stronger prohibition imposing wider restrictions; Krupnik's gloss is the generic prohibition. The specific legal category must remain distinct."],
   ["KRU01358","A02071","night","last night","Rejected: Jastrow's phrase is the adverbial time reference 'last night'; Krupnik's gloss is the general noun 'night'. The specific temporal expression is not a synonym for the broader period."],
   ["KRU02375","B00250","first fruits","the first","Rejected: Jastrow explicitly explains 'the first' as the lowest layer in a clay dam; Krupnik sense 2 means first fruits. Krupnik's separate sense 3 'lowest layer' is the matching sense and must remain distinct from first fruits."],
+  ["KRU07673","H01900","to close up","to close a benediction","Rejected: Krupnik sense 1 is the physical act of closing an opening (Berakhot 6a); Jastrow sense 3 is the liturgical act of closing a benediction (Megillah 22b). The shared verb does not erase the numbered-sense and citation distinction."],
  ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU06494","G00538","at times","times","Deferred: the Krupnik entry explicitly distinguishes 'time' from 'times'; this phrase pair is not one-to-one."],
@@ -2356,7 +2357,15 @@
   // Same Avodah Zarah 9a calculation and wording for the accumulated sum.
   ["KRU06793","H00394","sum","accumulated sum"],
   // Same Hullin 111b idiom expressing “far from him / God forbid”.
-  ["KRU07360","H01329","far from …","far from him!"]
+  ["KRU07360","H01329","far from …","far from him!"],
+  // Both dictionaries cite Shabbat I:10 for the cake baked on coals.
+  ["KRU07595","H01775","cake","a thick cake"],
+  // Both dictionaries cite Bekhorot III:1 for the clot of blood.
+  ["KRU07595","H01775","clot","a clot of blood"],
+  // Megillah 22b: closing the benediction is the liturgical close/end sense.
+  ["KRU07673","H01900","to close","to close a benediction"],
+  // Tosefta Bava Kamma IX:31: the scroll/roll held in one's hand.
+  ["KRU07810","I00177","roll of papers","roll"]
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
