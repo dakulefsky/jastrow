@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict'),S=require('./plugin/search.js'),U=require('./plugin/unified-view.js'),fs=require('node:fs'),vm=require('node:vm');
 const c={window:{}};vm.createContext(c);for(const n of ['index','attested-forms','ranking','krupnik-index','phrases'])vm.runInContext(fs.readFileSync(__dirname+'/plugin/data/'+n+'.js','utf8'),c);
 const index=c.window.JASTROW_INDEX;
-assert.equal(U.reviewedSourceGlossPairCount,1490,'every reviewed source gloss pair must be loaded; malformed adjacent array entries must not be silently dropped');
+assert.equal(U.reviewedSourceGlossPairCount,1492,'every reviewed source gloss pair must be loaded; malformed adjacent array entries must not be silently dropped');
 
 const dataDir=__dirname+'/plugin/data';
 c.window.JASTROW_CHUNKS={};
@@ -1857,6 +1857,8 @@ assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU14047','O01700',"an unname
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU04680','C01432',"woman engaged in the wine-press","woman engaged in the wine press, wine treader")),'source-verified mapping should be registered for KRU04680/C01432');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU13073','N01375',"the status of the N’thinim (Josh. IX. 27)","the legal status of the Nathin; the class of N’thinim")),'source-verified mapping should be registered for KRU13073/N01375');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU05607','E00048',"destruction","removal, destruction")),'source-verified mapping should be registered for KRU05607/E00048');
+assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU18006','T00299','interlaced branches','the interlaced branches of two neighboring trees.')),'the Hullin 140b interlaced-branches sense must be source-reviewed');
+assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU16365','R00278','a preparation of small fish','small fish preserved in brine')),'the Nedarim VI:4 preserved-fish sense must be source-reviewed');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU08552','J00234',"weight, heaviness","weight")),'source-verified mapping should be registered for KRU08552/J00234');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU08816','J00581',"to be dear","to be dear, precious")),'source-verified mapping should be registered for KRU08816/J00581');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU08816','J00581',"to be heavy","to be heavy")),'source-verified mapping should be registered for KRU08816/J00581');
@@ -2682,6 +2684,9 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU17926','T00128',"to lie","
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU18302','T00918',"to be broken in","to be broken")),'reviewed false positive must remain rejected: T00918 / KRU18302');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU20168','V01113',"from below","below")),'reviewed false positive must remain rejected: V01113 / KRU20168');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16710','S00123',"holiness","his holiness")),'reviewed false positive must remain rejected: S00123 / KRU16710');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU11621','M01807','a trader enjoying a monopoly','a trading mart enjoying a monopoly.')),'trader and trading mart must remain distinct');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU06892','H00561','to turn back','to cause to turn back, to cause to flee')),'intransitive and causative turn-back senses must remain distinct');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU01358','A02071','night','this evening, last night')),'the noun night and the adverbial time expression must remain distinct');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU06494','G00538','at times','times')),'ambiguous time/times candidates must remain deferred');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU14780','P01211',"to sting","to sting, prick")),'reviewed decision must remain deferred: P01211 / KRU14780');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU14780','P01211',"to prick, to taunt","to sting, prick")),'reviewed decision must remain deferred: P01211 / KRU14780');
