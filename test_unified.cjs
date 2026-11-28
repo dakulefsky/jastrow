@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,332,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,333,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3434,3 +3434,10 @@ assert(sinnerMeaning.some(group=>group.sources.some(source=>source.entry.r==='A0
 
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU05897','E00566','rule, tradional law','traditional law, tradition, custom.')),'do not collapse two numbered Jastrow halacha senses into one Krupnik sense without further evidence');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU05981','E00709','mourning, lamentation, funeral address','funeral ceremonies, manifestations of mourning, funeral address, eulogy')),'the broader funeral/mourning gloss lists must remain deferred after the exact funeral-address alternative is handled');
+
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU07803','I00167','loaf of bread','loaf')),'the matching loaf alternative must be source-scoped');
+const loafMeaning=U.merge([
+ {id:7853,entry:sourceByRef.get('I00167'),meanings:[{text:'cake, loaf',label:''}]},
+ {id:7854,entry:sourceByRef.get('KRU07803'),meanings:[{text:'loaf of bread',label:''}]}
+],S.normalize(sourceByRef.get('I00167').h));
+assert(loafMeaning.some(group=>group.sources.some(source=>source.entry.r==='I00167')&&group.sources.some(source=>source.entry.r==='KRU07803')),'the shared Targum bread-loaf sense must consolidate');
