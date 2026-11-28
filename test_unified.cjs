@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,307,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,311,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -309,6 +309,53 @@ const farFromHim=U.merge([
  {id:7360,entry:{h:'חַס',r:'KRU07360',source:'krupnik'},meanings:[{text:'far from …, God forbid!',label:''}]}
 ],'חס');
 assert(farFromHim.some(group=>group.sources.some(source=>source.entry.r==='H01329')&&group.sources.some(source=>source.entry.r==='KRU07360')),'the shared Hullin 111b “far from him / God forbid” idiom should consolidate');
+
+const cakeAndClot=U.merge([
+ {id:1775,entry:{h:'חֲרָרָה',r:'H01775'},meanings:[
+  {text:'a thick cake',label:''},
+  {text:'pile of sheaves, temporary stack',label:''},
+  {text:'a clot of blood',label:''},
+  {text:'a ball of iron ore',label:''}
+ ]},
+ {id:7595,entry:{h:'חֲרָרָה',r:'KRU07595',source:'krupnik'},meanings:[
+  {text:'cake',label:'1'},
+  {text:'clot',label:'2'}
+ ]}
+],'חררה');
+assert(cakeAndClot.some(group=>group.sources.some(source=>source.entry.r==='H01775')&&group.sources.some(source=>source.entry.r==='KRU07595')&&group.text==='a thick cake'),'the cake sense should pair with the cake sense');
+assert(cakeAndClot.some(group=>group.sources.some(source=>source.entry.r==='H01775')&&group.sources.some(source=>source.entry.r==='KRU07595')&&group.text==='a clot of blood'),'the clot sense should pair with the clot sense');
+assert(cakeAndClot.some(group=>group.text==='pile of sheaves, temporary stack'&&group.sources.length===1),'the pile-of-sheaves sense must remain separate');
+assert(cakeAndClot.some(group=>group.text==='a ball of iron ore'&&group.sources.length===1),'the iron-ore sense must remain separate');
+
+const benedictionClose=U.merge([
+ {id:1900,entry:{h:'חֲתַם',r:'H01900'},meanings:[
+  {text:'to close up',label:'1)'},
+  {text:'to seal, sign',label:'2)'},
+  {text:'to close a benediction',label:'3)'}
+ ]},
+ {id:7673,entry:{h:'חֲתַם',r:'KRU07673',source:'krupnik'},meanings:[
+  {text:'to close up',label:'1)'},
+  {text:'to sign',label:'2)'},
+  {text:'to close, to end',label:'3)'}
+ ]}
+],'חתם');
+assert(benedictionClose.some(group=>group.sources.some(source=>source.entry.r==='H01900')&&group.sources.some(source=>source.entry.r==='KRU07673')&&group.text==='to close a benediction'),'the Megillah 22b prayer-closing sense should pair with close/end');
+assert(benedictionClose.some(group=>group.text==='to close up'&&group.sources.length===2),'the physical close-up sense should pair independently');
+
+const scrollRoll=U.merge([
+ {id:177,entry:{h:'טוֹמוֹס',r:'I00177'},meanings:[
+  {text:'scroll, roll, tome',label:'1)'},
+  {text:'document, record',label:'2)'},
+  {text:'census',label:'3)'}
+ ]},
+ {id:7810,entry:{h:'טוֹמוֹס',r:'KRU07810',source:'krupnik'},meanings:[
+  {text:'roll of papers',label:'1'},
+  {text:'record',label:'2'}
+ ]}
+],'טומוס');
+assert(scrollRoll.some(group=>group.sources.some(source=>source.entry.r==='I00177')&&group.sources.some(source=>source.entry.r==='KRU07810')&&group.text==='scroll, roll, tome'),'the Tosefta roll-of-papers sense should consolidate');
+assert(scrollRoll.some(group=>group.text==='census'&&group.sources.length===1),'the census sense must remain separate');
+
 
 const viscousSubstance=U.merge([
  {id:19092,entry:{h:'שִׁירְקָא',r:'KRU19092',source:'krupnik'},meanings:[{text:'viscous substance of the entrails',label:''}]},
