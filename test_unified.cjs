@@ -3335,3 +3335,41 @@ const crossNumberedCut=U.merge([
  {id:7822,entry:sourceByRef.get('KRU03193'),meanings:[{text:'to be cut',label:'1'}]}
 ],'בצר');
 assert.equal(crossNumberedCut.length,2,'the cut-off/diminished sense must remain distinct from the numbered cut sense');
+
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU07309','H01239','to make angry','to get hot, angry')),'base intransitive heat/anger must not pair with the Af. causative form');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU07530','H01647','to sting','to cause to sting, to prickle')),'the Af. causative sting form must not pair with the base intransitive sting');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU07820','I00189','to fly','to cause to fly, to bring on by flight')),'Hifil cause-to-fly must not pair with the base verb to fly');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU07820','I00189','to cause to fly','to fly swiftly')),'the base verb to fly must not pair with the Hifil causative');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU07878','I00270','to cause to grind','to mill, grind')),'the base grinding verb must not pair with Hifil cause-to-grind');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU08143','I00609','to give to taste','to examine, to taste, test, try, experience')),'the base taste/test verb must not pair with Hifil give-to-taste');
+
+assertNoCrossSourceMerge('KRU07309','H01239','to make angry','to get hot, angry','חמת','the base Qal anger sense must remain separate from the Af. causative');
+assertNoCrossSourceMerge('KRU07530','H01647','to sting','to cause to sting, to prickle','חרז','the Af. causative sting sense must remain separate from the simple sting sense');
+assertNoCrossSourceMerge('KRU07820','I00189','to fly','to cause to fly, to bring on by flight','טוס','the Hifil flight sense must remain separate from the intransitive verb');
+assertNoCrossSourceMerge('KRU07820','I00189','to cause to fly','to fly swiftly','טוס','the intransitive flight sense must remain separate from the Hifil causative');
+assertNoCrossSourceMerge('KRU07878','I00270','to cause to grind','to mill, grind','טחן','the Hifil grinding sense must remain separate from the base verb');
+assertNoCrossSourceMerge('KRU08143','I00609','to give to taste','to examine, to taste, test, try, experience','טעם','the Hifil give-to-taste sense must remain separate from the base taste/test verb');
+
+const simpleSting=U.merge([
+ {id:7831,entry:sourceByRef.get('H01647'),meanings:[{text:'to sting, perforate',label:'',section:'1)'}]},
+ {id:7832,entry:sourceByRef.get('KRU07530'),meanings:[{text:'to sting',label:'2'}]}
+],'חרז');
+assert(simpleSting.some(group=>group.sources.some(source=>source.entry.r==='H01647')&&group.sources.some(source=>source.entry.r==='KRU07530')),'the matching intransitive sting sense must still consolidate');
+
+const hifilFlight=U.merge([
+ {id:7833,entry:sourceByRef.get('I00189'),meanings:[{text:'to cause to fly, to bring on by flight',label:'Hif. הֵטִיס'}]},
+ {id:7834,entry:sourceByRef.get('KRU07820'),meanings:[{text:'to cause to fly',label:''}]}
+],'טוס');
+assert(hifilFlight.some(group=>group.sources.some(source=>source.entry.r==='I00189')&&group.sources.some(source=>source.entry.r==='KRU07820')),'the matching Hifil cause-to-fly sense must still consolidate');
+
+const hifilGrind=U.merge([
+ {id:7835,entry:sourceByRef.get('I00270'),meanings:[{text:'to cause to grind',label:'Hif. הִטְחִין'}]},
+ {id:7836,entry:sourceByRef.get('KRU07878'),meanings:[{text:'to cause to grind',label:''}]}
+],'טחן');
+assert(hifilGrind.some(group=>group.sources.some(source=>source.entry.r==='I00270')&&group.sources.some(source=>source.entry.r==='KRU07878')),'the matching Hifil cause-to-grind sense must still consolidate');
+
+const hifilTaste=U.merge([
+ {id:7837,entry:sourceByRef.get('I00609'),meanings:[{text:'to give to taste',label:'Hif. הִטְעִים',section:'1)'}]},
+ {id:7838,entry:sourceByRef.get('KRU08143'),meanings:[{text:'to give to taste',label:'הִטְעִים הפ׳ 1'}]}
+],'טעם');
+assert(hifilTaste.some(group=>group.sources.some(source=>source.entry.r==='I00609')&&group.sources.some(source=>source.entry.r==='KRU08143')),'the matching Hifil give-to-taste sense must still consolidate');
