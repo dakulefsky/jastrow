@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,322,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,323,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -2709,6 +2709,13 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU01358','A02071','night','t
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU06494','G00538','at times','times')),'ambiguous time/times candidates must remain deferred');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU14780','P01211',"to sting","to sting, prick")),'reviewed decision must remain deferred: P01211 / KRU14780');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU17632','S01839','a ceremony of severing family connections with a man who married beneath his social rank','cutting off, severing family connections; ḳ’tsatsah, a ceremony attending the sale of an heirloom to an outsider, and the marriage of a man beneath his social rank')),'the Ketzatzah partial-sense candidate must remain deferred until its exact clause is isolatable');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU09440','K00703','is there any? has any? etc. (introducing a question)','is there any? has any?')),'the interrogative כלום sense must be reviewed as a source-scoped alternative pair');
+const interrogativeKolum=U.merge([
+ {id:7094,entry:sourceByRef.get('KRU09440'),meanings:[{text:'is there any? has any? etc. (introducing a question)',label:'3)'}]},
+ {id:7003,entry:sourceByRef.get('K00703'),meanings:[{text:'is there any? has any?',label:'2)'}]}
+ ],'כלום');
+assert.equal(interrogativeKolum.length,1,'the shared interrogative sense should consolidate without absorbing the other numbered senses');
+assert.equal(interrogativeKolum[0].sources.length,2,'both source records should remain available for the interrogative sense');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU14780','P01211',"to prick, to taunt","to sting, prick")),'reviewed decision must remain deferred: P01211 / KRU14780');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU03808','C00369','clapper of a bell','clapper')),'cross-reference-only clapper candidate must remain deferred');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU06441','G00462',"claim","possession, taking possession, claim")),'one-to-many or source-uncertain candidate must remain deferred: G00462 / KRU06441');
