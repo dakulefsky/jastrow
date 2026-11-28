@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "4e51d6751211f0347901e82cfdc195521f55d335",
-    "latestGeneratedFromCommit": "4e51d6751211f0347901e82cfdc195521f55d335",
+    "generatedFromCommit": "17ac6d0a4912517291b60ee64aca6a1b5ec4b123",
+    "latestGeneratedFromCommit": "17ac6d0a4912517291b60ee64aca6a1b5ec4b123",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -73,11 +73,11 @@
     "exactAlternativeCandidates": 2953,
     "runtimeRuleHandledCandidates": 2441,
     "ambiguityFlaggedExactCandidates": 512,
-    "nonExactSemanticCandidates": 1077,
+    "nonExactSemanticCandidates": 1067,
     "rejectedKnownCandidates": 32,
-    "deferredKnownCandidates": 66,
-    "candidates": 4030,
-    "note": "Regenerated from the original 47,919 source entries and the actual Jastrow reader phrase extractor. 4,030 candidate rows remain after recorded decisions: 2,441 exact-alternative matches are handled by guarded runtime rules, 512 exact matches remain flagged for ambiguity review, and 1,077 non-exact semantic candidates remain for manual review. Thirty-two known false positives are rejected and 66 uncertain or extractor-limited cases remain deferred."
+    "deferredKnownCandidates": 67,
+    "candidates": 4020,
+    "note": "Regenerated from all 47,919 source entries and the actual Jastrow reader phrase extractor. 4,020 candidate rows remain: 2,441 exact-alternative matches are handled by guarded runtime rules, 512 exact matches remain flagged for ambiguity review, and 1,067 non-exact semantic candidates remain for manual review. Thirty-two known false positives are rejected and 67 uncertain or extractor-limited cases are deferred."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -9743,19 +9743,19 @@
     ]
   },
   "latestValidation": {
-    "commit": "4e51d6751211f0347901e82cfdc195521f55d335",
+    "commit": "17ac6d0a4912517291b60ee64aca6a1b5ec4b123",
     "date": "2026-11-28",
     "counts": {
       "sourceScopedWholeGlossMappings": 1490,
-      "sourceScopedAlternativeMappings": 312,
+      "sourceScopedAlternativeMappings": 322,
       "curatedSynonymFamilies": 23,
       "readerVerifiedJastrowPhrases": 1786,
-      "remainingCandidateRows": 4030,
+      "remainingCandidateRows": 4020,
       "runtimeRuleHandledExactAlternatives": 2441,
       "ambiguityFlaggedExactCandidates": 512,
-      "nonExactSemanticCandidates": 1077,
+      "nonExactSemanticCandidates": 1067,
       "rejectedKnownCandidates": 32,
-      "deferredKnownCandidates": 66
+      "deferredKnownCandidates": 67
     },
     "checks": {
       "unifiedMeaningTests": "passed",
@@ -9769,7 +9769,7 @@
       "hebrewChromiumAndOfflineBehavior": "passed",
       "releaseWorkflow": "passed validation and both offline builds; English and Hebrew store publishing, store-card updates, and installable release steps skipped because PR #48 remains open"
     },
-    "regressionCoverage": "Added 19 source-scoped alternative-pair records (18 net new after replacing one false alternative pair), removed three unsafe whole-gloss records, and rejected 16 additional false candidates while deferring seven uncertain/extractor-limited candidates. Regression tests cover causative versus intransitive verbs, public-service and movable-property sense matching, source-specific place names, milk production versus milking, separate cake/clot senses, physical versus liturgical closing, semicolon-separated senses, and preservation of the original dictionary sources."
+    "regressionCoverage": "Added 10 source-scoped alternative mappings and one rejection/defer decision. Tests cover Tanis, garment borders, annual fairs, Jesus of Nazareth, blindness, the prayer-cloak alternative, sunset, spoon/palm-branch, and technical treading contact. A generic-fish match was deferred because the real reader does not expose the generic phrase; a proposed top-branch-to-generic-branch link was withdrawn to preserve the numbered-sense distinction."
   },
   "eightyNinthReviewedTranche": {
     "attemptedCandidates": 3,
@@ -10257,5 +10257,130 @@
       "Seven uncertain or reader-extractor-limited pairs are deferred rather than guessed."
     ],
     "validation": "Unified tests, phrase-extractor audit, Hebrew consolidation, candidate inventory, English offline Bavli build, Hebrew offline Steinsaltz Bavli build, English Chromium regressions, and Hebrew Chromium checks all passed on 4e51d6751211f0347901e82cfdc195521f55d335. Store publishing and installable release steps were skipped because PR #48 is open."
+  },
+  "ninetyFirstReviewedTranche": {
+    "attemptedCandidates": 12,
+    "addedSourceAlternativePairs": 10,
+    "acceptedAlternativePairs": [
+      [
+        "KRU08114",
+        "I00013",
+        "Tanis in Egypt",
+        "Tanis"
+      ],
+      [
+        "KRU07437",
+        "H01483",
+        "border of a garment",
+        "border"
+      ],
+      [
+        "KRU08099",
+        "I00560",
+        "to set (of the sun)",
+        "to set"
+      ],
+      [
+        "KRU08852",
+        "J00631",
+        "fair",
+        "annual fair"
+      ],
+      [
+        "KRU08888",
+        "J00680",
+        "Jesus of Nazareth",
+        "Jesus"
+      ],
+      [
+        "KRU09260",
+        "K00464",
+        "to blind",
+        "to blind the eyes"
+      ],
+      [
+        "KRU08056",
+        "I00504",
+        "the prayer cloak",
+        "cloak"
+      ],
+      [
+        "KRU09646",
+        "K00981",
+        "spoon trowel",
+        "spoon"
+      ],
+      [
+        "KRU10109",
+        "L00271",
+        "branch of the palm-tree",
+        "palm-branch"
+      ],
+      [
+        "KRU10697",
+        "M00334",
+        "contact by treading",
+        "treading"
+      ]
+    ],
+    "rejectedCandidates": 1,
+    "rejectedPairs": [
+      {
+        "records": [
+          "KRU08552",
+          "J00234"
+        ],
+        "meanings": [
+          "weight, heaviness",
+          "feeling of heaviness"
+        ],
+        "reason": "Jastrow's feeling-of-heaviness sense is a symptom-related meaning cited at Shabbat 140a; Krupnik's weight/heaviness is physical weight at Menahot 94b. Jastrow's separate 'weight' sense is the matching one."
+      }
+    ],
+    "deferredCandidates": 1,
+    "deferredPairs": [
+      {
+        "records": [
+          "KRU09202",
+          "K00216"
+        ],
+        "meanings": [
+          "fish",
+          "fish in the cauf"
+        ],
+        "reason": "The real reader phrase extractor exposes only 'fish in the cauf', not the generic 'fish' alternative in the source HTML. The generic match is therefore not reader-grounded and remains deferred."
+      }
+    ],
+    "withdrawnProposals": [
+      {
+        "records": [
+          "KRU09646",
+          "K00981"
+        ],
+        "meanings": [
+          "branch",
+          "top branch"
+        ],
+        "reason": "The exact 'branch' alternative is already handled; adding a second mapping to 'top branch' would collapse a distinct numbered sense."
+      },
+      {
+        "records": [
+          "KRU09202",
+          "K00216"
+        ],
+        "meanings": [
+          "fish",
+          "fish"
+        ],
+        "reason": "Removed after the real-reader phrase audit showed the generic Jastrow phrase is not emitted."
+      }
+    ],
+    "safeguards": [
+      "The prayer-cloak mapping uses only the reader-emitted alternative 'cloak' ↔ 'the prayer cloak'; the unexposed longer paraphrase was not used.",
+      "The physical spoon sense and palm-branch sense are mapped separately under a shared headword.",
+      "The generic top-branch sense is not merged with the ordinary branch sense.",
+      "The weight/symptom collision is rejected rather than merged."
+    ],
+    "validation": "Unified meaning tests, community dictionary validation, the 1,786-phrase real-reader audit, Hebrew consolidation, candidate inventory, both offline builds, and English/Hebrew Chromium checks all passed on 17ac6d0a4912517291b60ee64aca6a1b5ec4b123. Both publishing workflows skipped store updates and installable releases because PR #48 remains open."
   }
 }
