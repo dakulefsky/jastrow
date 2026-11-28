@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,317,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,319,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -1640,6 +1640,19 @@ const fishMeanings=U.merge([
 ],'כוורא');
 assert(fishMeanings.some(group=>group.sources.some(source=>source.entry.r==='K00216')&&group.sources.some(source=>source.entry.r==='KRU09202')&&group.text==='fish'),'the Gittin 36a generic fish phrase should consolidate');
 assert(fishMeanings.some(group=>group.text==='fish in the cauf'&&group.sources.length===1&&group.sources[0].entry.r==='K00216'),'the separate cauf-specific phrase must remain independent');
+
+const jesusOfNazareth=U.merge([
+ {id:680,entry:{h:'יֵשׁוּ',r:'J00680'},meanings:[{text:'Jesus',label:''}]},
+ {id:8888,entry:{h:'יֵשׁוּ',r:'KRU08888',source:'krupnik'},meanings:[{text:'Jesus of Nazareth',label:''}]}
+],'ישו');
+assert(jesusOfNazareth.some(group=>group.sources.some(source=>source.entry.r==='J00680')&&group.sources.some(source=>source.entry.r==='KRU08888')),'the explicit Jesus-of-Nazareth definitions should consolidate');
+
+const blindness=U.merge([
+ {id:464,entry:{h:'כְּחַל',r:'K00464'},meanings:[{text:'to blind the eyes',label:'2)'}]},
+ {id:9260,entry:{h:'כְּחַל',r:'KRU09260',source:'krupnik'},meanings:[{text:'to blind',label:'2'}]}
+],'כחל');
+assert(blindness.some(group=>group.sources.some(source=>source.entry.r==='K00464')&&group.sources.some(source=>source.entry.r==='KRU09260')),'the Berakhot 58a blindness sense should consolidate');
+
 
 
 assert.equal(hardSeaFloor[0].sources.length,2,'both source records for the hard sea floor should remain');
