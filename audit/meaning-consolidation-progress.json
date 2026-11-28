@@ -6,7 +6,7 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,489 retained whole-gloss mappings and all 291 retained alternative-level mappings (1,780 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,492 retained whole-gloss mappings and all 291 retained alternative-level mappings (1,783 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
@@ -62,7 +62,7 @@
   },
   "candidateInventory": {
     "generatedFromCommit": "17ac6d0a4912517291b60ee64aca6a1b5ec4b123",
-    "latestGeneratedFromCommit": "17ac6d0a4912517291b60ee64aca6a1b5ec4b123",
+    "latestGeneratedFromCommit": "2ab04d14b2f01db000d7ce799f82c1ee93e28d7c",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -73,11 +73,11 @@
     "exactAlternativeCandidates": 2953,
     "runtimeRuleHandledCandidates": 2441,
     "ambiguityFlaggedExactCandidates": 512,
-    "nonExactSemanticCandidates": 1067,
-    "rejectedKnownCandidates": 32,
+    "nonExactSemanticCandidates": 1062,
+    "rejectedKnownCandidates": 35,
     "deferredKnownCandidates": 67,
-    "candidates": 4020,
-    "note": "Regenerated from all 47,919 source entries and the actual Jastrow reader phrase extractor. 4,020 candidate rows remain: 2,441 exact-alternative matches are handled by guarded runtime rules, 512 exact matches remain flagged for ambiguity review, and 1,067 non-exact semantic candidates remain for manual review. Thirty-two known false positives are rejected and 67 uncertain or extractor-limited cases are deferred."
+    "candidates": 4015,
+    "note": "Regenerated from all 47,919 source entries and the actual Jastrow reader phrase extractor. 4,015 candidate rows remain: 2,441 exact-alternative matches are handled by guarded runtime rules, 512 exact matches remain flagged for ambiguity review, and 1,062 non-exact semantic candidates remain for manual review. Thirty-five known false positives are rejected and 67 uncertain or extractor-limited cases are deferred."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
