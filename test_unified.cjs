@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,302,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,306,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -284,6 +284,31 @@ const altarOffering=U.merge([
 ],'העלאה');
 assert(altarOffering.some(group=>group.sources.some(source=>source.entry.r==='E00716')&&group.sources.some(source=>source.entry.r==='KRU05991')),'the shared Pesikta Rabbati altar-offering sense should consolidate');
 assert(altarOffering.some(group=>group.text.includes('throwing over one’s shoulders')&&group.sources.length===1&&group.sources[0].entry.r==='E00716'),'the separate clothing/wrapping sense must remain independent');
+
+const milkProduction=U.merge([
+ {id:968,entry:{h:'חָלַב',r:'H00968'},meanings:[{text:'to milk; to yield milk',label:''}]},
+ {id:7129,entry:{h:'חָלַב',r:'KRU07129',source:'krupnik'},meanings:[{text:'to milk',label:'1)'},{text:'to secrete milk',label:'2)'}]}
+],'חלב');
+assert(milkProduction.some(group=>group.sources.some(source=>source.entry.r==='H00968')&&group.sources.some(source=>source.entry.r==='KRU07129')&&group.text==='to yield milk'),'the yield-milk sense should consolidate with secrete-milk');
+assert(milkProduction.some(group=>group.sources.some(source=>source.entry.r==='H00968')&&group.sources.some(source=>source.entry.r==='KRU07129')&&group.text==='to milk'),'the separate act of milking should remain correctly paired');
+
+const donkeyCaravan=U.merge([
+ {id:1230,entry:{h:'חַמֶּרֶת',r:'H01230'},meanings:[{text:'a company of ass-drivers, caravan',label:''}]},
+ {id:7302,entry:{h:'חַמֶּרֶת',r:'KRU07302',source:'krupnik'},meanings:[{text:'caravan of asses',label:''}]}
+],'חמרת');
+assert(donkeyCaravan.some(group=>group.sources.some(source=>source.entry.r==='H01230')&&group.sources.some(source=>source.entry.r==='KRU07302')),'the Sanhedrin caravan-of-asses sense should consolidate');
+
+const accumulatedSum=U.merge([
+ {id:394,entry:{h:'חוּמְרָא III',r:'H00394'},meanings:[{text:'accumulated sum, result of calculation',label:''}]},
+ {id:6793,entry:{h:'חוּמְרָא',r:'KRU06793',source:'krupnik'},meanings:[{text:'sum',label:'4'}]}
+],'חומרא');
+assert(accumulatedSum.some(group=>group.sources.some(source=>source.entry.r==='H00394')&&group.sources.some(source=>source.entry.r==='KRU06793')),'the shared Avodah Zarah calculation-sum sense should consolidate');
+
+const farFromHim=U.merge([
+ {id:1329,entry:{h:'חַס II',r:'H01329'},meanings:[{text:'far from him!',label:''}]},
+ {id:7360,entry:{h:'חַס',r:'KRU07360',source:'krupnik'},meanings:[{text:'far from …, God forbid!',label:''}]}
+],'חס');
+assert(farFromHim.some(group=>group.sources.some(source=>source.entry.r==='H01329')&&group.sources.some(source=>source.entry.r==='KRU07360')),'the shared Hullin 111b “far from him / God forbid” idiom should consolidate');
 
 const viscousSubstance=U.merge([
  {id:19092,entry:{h:'שִׁירְקָא',r:'KRU19092',source:'krupnik'},meanings:[{text:'viscous substance of the entrails',label:''}]},
