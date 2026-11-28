@@ -246,7 +246,7 @@ assertDeferredPair("KRU13129","KRU13134","עי׳ הִסְבִּיר פָּנִי
 assertDeferredPair("KRU19026","KRU19092","זיבת ליחה פס׳ ס״ח ע״א: מיחוי קרביו – שירקא דמעיא.","ליחה האדוקה במעיים פס׳ ס״ח ע״א: מיחוי קרביו - שירקא דמעיא.");
 assertDeferredPair("KRU06489","KRU06491","עי׳ זָמַם. תרג׳ יב״ע בר׳ י״ג ז׳: הוון זממין בעירהון; שם דב׳ כ״ה כ׳ (לא תחסום שור): לא תזממון פום תורא. אֵזֵּים אפ׳, עי׳ הֵזִים ( זָמַם ). ב״ק ע״ג: דאפכינהו ואזמינהו. אִתְּזַם, אִתְּזוֹם אתפ׳ עי׳ נִזְדַּמֵּם (זָמַּם). שם: אטבוחה דקא מיתזמי איתזום. אִתְזְמִים אתפ׳ נדהם תרג׳ יש׳ כ״ט ט׳ (השתעשעו): אתזמימו.","כנ״ל 2. תרג׳ יש׳ ל״ז כ״ט (ומתגי בשפתיך): וזמם בשפוותך; שבת קי״א ע״ב: קיטרא דזממא.");
 assertDeferredPair("KRU17544","KRU17546","עי׳ נִכְפָּה 1. (כפה) ירוש׳ נד׳ פ״ח מ׳ ע״ג: דרגש נזקפת ואינה ניקפת.","עי׳ קִיפָה. ספרא שמיני פרק ג׳ פרשה ד׳: צירן ורוטבן ואת הקפה שלהן.");
-assert.equal(ctx.HebrewMeaningConsolidation.deferredSynonymPairs.size,9,'all ambiguous Hebrew source pairs must remain explicitly deferred');
+assert.equal(ctx.HebrewMeaningConsolidation.deferredSynonymPairs.size,11,'all ambiguous Hebrew source pairs must remain explicitly deferred');
 assertDeferredPair('KRU12499','KRU12500',"התרומם","התנופף ברוח");
 
 assertRejectedPair("KRU03133","KRU03135","פנה והסיר","פער פיו");
@@ -280,4 +280,6 @@ assertRejectedPair("KRU04389","KRU04390","גשר צר","שם מקום");
 assertRejectedPair("KRU04389","KRU04390","גשר צר","יומא י״ח ע״א: יהושע בן גמלא.");
 assertRejectedPair("KRU04435","KRU04436","זנב","מרמה");
 assertRejectedPair("KRU04579","KRU04580","גרעין החרוב","אשה שנתיהדה");
+assertDeferredPair("KRU03025","KRU03026","חמוץ,","יין שנחמץ");
+assertDeferredPair("KRU04460","KRU04461","טמון, שמור","אוצר");
 console.log('PASS: shared Hebrew meaning consolidation preserves exact source wording, labels, source records, and phrase boundaries.');
