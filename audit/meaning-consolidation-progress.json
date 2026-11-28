@@ -6,11 +6,11 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,494 retained whole-gloss mappings and all 291 retained alternative-level mappings (1,785 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,496 retained whole-gloss mappings and all 291 retained alternative-level mappings (1,787 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
-    "reviewedSourceGlossPairCount": 1494,
+    "reviewedSourceGlossPairCount": 1496,
     "reviewedSourceAlternativePairCount": 291,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
@@ -10413,6 +10413,20 @@
         "krupnikGloss": "chalk",
         "jastrowGloss": "chalk, white earth",
         "evidence": "Jastrow C01408 explicitly cites Yerushalmi Beitzah IV:62c; Krupnik KRU17713 cites the same passage. The two Krupnik records are two source attestations of the same chalk sense, not competing definitions."
+      },
+      {
+        "krupnik": "KRU05683",
+        "jastrow": "A00544",
+        "krupnikGloss": "rim",
+        "jastrowGloss": "border of a vessel, rim",
+        "evidence": "Both sources cite Kelim XXV:6 for the rim/border of a vessel."
+      },
+      {
+        "krupnik": "KRU05683",
+        "jastrow": "E00194",
+        "krupnikGloss": "rim",
+        "jastrowGloss": "border, rim",
+        "evidence": "E00194 explicitly cross-refers to A00544; it is a duplicate attestation of the same border/rim sense, not a separate homonym."
       }
     ],
     "rejected": [
