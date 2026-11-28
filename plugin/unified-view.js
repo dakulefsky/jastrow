@@ -2356,7 +2356,7 @@
   // Same Avodah Zarah 9a calculation and wording for the accumulated sum.
   ["KRU06793","H00394","sum","accumulated sum"],
   // Same Hullin 111b idiom expressing “far from him / God forbid”.
-  ["KRU07360","H01329","far from …, God forbid!","far from him!"]
+  ["KRU07360","H01329","far from …","far from him!"]
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
