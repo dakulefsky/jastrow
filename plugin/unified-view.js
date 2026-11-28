@@ -1245,7 +1245,6 @@
   ["KRU07070","H00859","partition","partition, screen"],
   ["KRU07081","H00879","contest","heated contest"],
   ["KRU07086","H00887","freedom","freedom, emancipation"],
-  ["KRU07129","H00968","to milk","to milk; to yield milk"],
   ["KRU07159","H01009","division","division, partition"],
   ["KRU07182","H01047","rounded","rounded, going all around"],
   ["KRU07188","H01057","substitution","replacement, substitution"],
@@ -2350,6 +2349,7 @@
   // Same Pesikta Rabbati XVI offering passage in both source dictionaries.
   ["KRU05991","E00716","offering","offering on the altar"],
   // Same Bekhorot 20b description of animals secreting milk.
+  ["KRU07129","H00968","to milk","to milk"],
   ["KRU07129","H00968","to secrete milk","to yield milk"],
   // Same Sanhedrin X:5 caravan-of-asses passage in both dictionaries.
   ["KRU07302","H01230","caravan of asses","caravan"],
