@@ -196,10 +196,12 @@
   ["KRU13129","KRU13134","עי׳ הִסְבִּיר פָּנִים. תרג׳ איכה ה׳ י״ב (פני זקנים לא נהדרו): אפי סביא לא סברו.","עי׳ סֵבֶר פָּנִים. ויק״ר פ״ה: סבר אפוי דר׳ יודן.","Deferred: related 'showing/receiving with a face' expressions, but the second entry is explicitly numbered as another homonym and the source references do not prove identical lexical senses."],
   ["KRU19026","KRU19092","זיבת ליחה פס׳ ס״ח ע״א: מיחוי קרביו – שירקא דמעיא.","ליחה האדוקה במעיים פס׳ ס״ח ע״א: מיחוי קרביו - שירקא דמעיא.","Deferred: the second entry is explicitly numbered as a separate homonym; 'mucus discharge' and 'mucus adhering in the intestines' overlap contextually but have different semantic scope."],
   ["KRU06489","KRU06491","עי׳ זָמַם. תרג׳ יב״ע בר׳ י״ג ז׳: הוון זממין בעירהון; שם דב׳ כ״ה כ׳ (לא תחסום שור): לא תזממון פום תורא. אֵזֵּים אפ׳, עי׳ הֵזִים ( זָמַם ). ב״ק ע״ג: דאפכינהו ואזמינהו. אִתְּזַם, אִתְּזוֹם אתפ׳ עי׳ נִזְדַּמֵּם (זָמַּם). שם: אטבוחה דקא מיתזמי איתזום. אִתְזְמִים אתפ׳ נדהם תרג׳ יש׳ כ״ט ט׳ (השתעשעו): אתזמימו.","כנ״ל 2. תרג׳ יש׳ ל״ז כ״ט (ומתגי בשפתיך): וזמם בשפוותך; שבת קי״א ע״ב: קיטרא דזממא.","Deferred: KRU06491 is explicitly a separately numbered homonym and cross-refers to sense 2; KRU06489 contains several forms and meanings, so the shared headword alone cannot establish which sense is intended."],
-  ["KRU17544","KRU17546","עי׳ נִכְפָּה 1. (כפה) ירוש׳ נד׳ פ״ח מ׳ ע״ג: דרגש נזקפת ואינה ניקפת.","עי׳ קִיפָה. ספרא שמיני פרק ג׳ פרשה ד׳: צירן ורוטבן ואת הקפה שלהן.","Deferred: both entries are cross-references to different headwords/forms with no shared explicit gloss; the relation cannot be resolved safely from these source lines alone."]
+  ["KRU17544","KRU17546","עי׳ נִכְפָּה 1. (כפה) ירוש׳ נד׳ פ״ח מ׳ ע״ג: דרגש נזקפת ואינה ניקפת.","עי׳ קִיפָה. ספרא שמיני פרק ג׳ פרשה ד׳: צירן ורוטבן ואת הקפה שלהן.","Deferred: both entries are cross-references to different headwords/forms with no shared explicit gloss; the relation cannot be resolved safely from these source lines alone."],
 
 
- ].map(([a,b,x,y,reason])=>{
+   ["KRU03025","KRU03026","חמוץ,","יין שנחמץ","Deferred: the Hebrew glosses 'sour/fermenting' and 'wine that has fermented' may describe the same lexical phenomenon, but the source examples differ. Do not merge until the exact intended sense is confirmed."],
+  ["KRU04460","KRU04461","טמון, שמור","אוצר","Deferred: 'hidden/stored' and 'treasure/storehouse' are related but not demonstrably synonymous; preserve the distinction pending source-context review."],
+].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];
  }));
