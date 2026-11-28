@@ -230,29 +230,29 @@ const ctesiphon=U.merge([
 assert(ctesiphon.some(group=>group.sources.some(source=>source.entry.r==='A02909')&&group.sources.some(source=>source.entry.r==='KRU17047')),'the shared Ctesiphon place-name sense should consolidate');
 
 const angaria=U.merge([
- {id:2108,entry:sourceByRef.get('A02108'),meanings:[{text:'forced labor, service',label:''}]},
- {id:1384,entry:sourceByRef.get('KRU01384'),meanings:[{text:'public service',label:'1'},{text:'force',label:'2'}]}
+ {id:2108,entry:{h:'אַנְגַּרְיָא',r:'A02108'},meanings:[{text:'forced labor, service',label:''}]},
+ {id:1384,entry:{h:'אַנְגַּרְיָא',r:'KRU01384',source:'krupnik'},meanings:[{text:'public service',label:'1'},{text:'force',label:'2'}]}
 ],'אַנְגַּרְיָא');
 assert(angaria.some(group=>group.sources.some(source=>source.entry.r==='A02108')&&group.sources.some(source=>source.entry.r==='KRU01384')),'the public-service alternative should consolidate');
 assert(angaria.some(group=>group.text==='forced labor'&&group.sources.length===1&&group.sources[0].entry.r==='A02108'),'Jastrow forced labor must remain a separate alternative');
 assert(angaria.some(group=>group.text==='force'&&group.sources.length===1&&group.sources[0].entry.r==='KRU01384'),'Krupnik force must remain a separate numbered sense');
 
 const movableProperty=U.merge([
- {id:8283,entry:sourceByRef.get('KRU08283'),meanings:[{text:'moveable property',label:''}]},
- {id:793,entry:sourceByRef.get('I00793'),meanings:[{text:'guarded things, property',label:''}]}
+ {id:8283,entry:{h:'טַרְיָיתָא',r:'KRU08283',source:'krupnik'},meanings:[{text:'moveable property',label:''}]},
+ {id:793,entry:{h:'טַרְיָיתָא',r:'I00793'},meanings:[{text:'guarded things, property',label:''}]}
 ],'טַרְיָיתָא');
 assert(movableProperty.some(group=>group.sources.some(source=>source.entry.r==='I00793')&&group.sources.some(source=>source.entry.r==='KRU08283')),'the property alternative in the shared Deut. 11:6 citation should consolidate');
 assert(movableProperty.some(group=>group.text==='guarded things'&&group.sources.length===1&&group.sources[0].entry.r==='I00793'),'Jastrow guarded-things wording must remain separate');
 
 const northernAfrica=U.merge([
- {id:1833,entry:sourceByRef.get('KRU01833'),meanings:[{text:'Northern Africa',label:''}]},
- {id:2823,entry:sourceByRef.get('A02823'),meanings:[{text:'Africa',label:''}]}
+ {id:1833,entry:{h:'אַפְרִיקִי',r:'KRU01833',source:'krupnik'},meanings:[{text:'Northern Africa',label:''}]},
+ {id:2823,entry:{h:'אַפְרִיקִי',r:'A02823'},meanings:[{text:'Africa',label:''}]}
 ],'אַפְרִיקִי');
 assert(northernAfrica.some(group=>group.sources.some(source=>source.entry.r==='A02823')&&group.sources.some(source=>source.entry.r==='KRU01833')),'the Roman Africa/Northern Africa place-name sense should consolidate');
 
 const beshani=U.merge([
- {id:2713,entry:sourceByRef.get('KRU02713'),meanings:[{text:'inhabitant of Beshan',label:''}]},
- {id:747,entry:sourceByRef.get('B00747'),meanings:[{text:'inhabitant',label:'1)'}]}
+ {id:2713,entry:{h:'בֵּישָׁנִי',r:'KRU02713',source:'krupnik'},meanings:[{text:'inhabitant of Beshan',label:''}]},
+ {id:747,entry:{h:'בֵּישָׁנִי',r:'B00747'},meanings:[{text:'inhabitant',label:'1)'}]}
 ],'בֵּישָׁנִי');
 assert(beshani.some(group=>group.sources.some(source=>source.entry.r==='B00747')&&group.sources.some(source=>source.entry.r==='KRU02713')),'the inhabitant-of-Beshan meaning should consolidate');
 const viscousSubstance=U.merge([
