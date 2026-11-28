@@ -3431,3 +3431,6 @@ const sinnerMeaning=U.merge([
  {id:7852,entry:sourceByRef.get('KRU00763'),meanings:[{text:'sinning',label:''}]}
 ],S.normalize(sourceByRef.get('A01207').h));
 assert(sinnerMeaning.some(group=>group.sources.some(source=>source.entry.r==='A01207')&&group.sources.some(source=>source.entry.r==='KRU00763')),'the shared Y. Taanit foul-mouthed/sinner phrase must consolidate');
+
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU05897','E00566','rule, tradional law','traditional law, tradition, custom.')),'do not collapse two numbered Jastrow halacha senses into one Krupnik sense without further evidence');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU05981','E00709','mourning, lamentation, funeral address','funeral ceremonies, manifestations of mourning, funeral address, eulogy')),'the broader funeral/mourning gloss lists must remain deferred after the exact funeral-address alternative is handled');
