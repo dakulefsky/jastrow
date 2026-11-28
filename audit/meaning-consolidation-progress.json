@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "976f90a191709d9284a25692c86845a92dc8e6f0",
-    "latestGeneratedFromCommit": "976f90a191709d9284a25692c86845a92dc8e6f0",
+    "generatedFromCommit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
+    "latestGeneratedFromCommit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,11 +72,11 @@
     "exactAlternativeCandidates": 2943,
     "runtimeRuleHandledCandidates": 2443,
     "ambiguityFlaggedExactCandidates": 500,
-    "nonExactSemanticCandidates": 1019,
-    "rejectedKnownCandidates": 62,
+    "nonExactSemanticCandidates": 1018,
+    "rejectedKnownCandidates": 63,
     "deferredKnownCandidates": 73,
-    "candidates": 3962,
-    "note": "Latest inventory regenerated from branch commit 976f90a: 3,962 candidate rows, 2,443 guarded runtime exact-alternative matches, 500 exact-but-ambiguous candidates, and 1,019 non-exact semantic candidates. Sixty-two known false positives are rejected and 73 uncertain/extractor-limited cases deferred. The builder now suppresses off-diagonal candidate pairs when both alternatives already have approved source-scoped partners; the 10 removed rows were checked against those approved mappings. Raw pre-filter candidate count is omitted because the current workflow artifact does not emit that measure."
+    "candidates": 3961,
+    "note": "Latest inventory regenerated from branch commit 77a148fc: 3,961 candidate rows, 2,443 guarded runtime exact-alternative matches, 500 exact-but-ambiguous candidates, and 1,018 non-exact semantic candidates. Sixty-three known false positives are rejected and 73 uncertain/extractor-limited cases deferred. The builder suppresses off-diagonal cross-pairs when both alternatives already have approved source-scoped partners. The new causative-weeping rejection removes only that Pi'el candidate; Jastrow's separate intransitive 'to mourn, lament' phrase remains and is handled by an exact runtime alternative rule. Raw pre-filter candidate count is omitted because the current workflow artifact does not emit that measure."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -11872,5 +11872,21 @@
     ],
     "deferred": [],
     "policy": "Source-grounded review: reject wrong numbered senses, causative/intransitive mismatches, noun/adjective differences, and generic/specific category mismatches. No automatic merges."
+  },
+  "fourthSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "976f90a191709d9284a25692c86845a92dc8e6f0",
+    "accepted": [],
+    "rejected": [
+      {
+        "krupnik": "KRU02796",
+        "jastrow": "B00776",
+        "krupnikGloss": "to weep, to lament",
+        "jastrowGloss": "to cause to weep, make cry",
+        "reason": "Rejected: Jastrow's Pi'el sense 1 is causative ('to cause to weep, make cry'); Krupnik's base-form sense is intransitive ('to weep, to lament'). Jastrow separately records the intransitive Pi'el mourning sense, so the causative phrase must not be attached to Krupnik's base verb. The separate 'to mourn, lament' phrase remains independently available and is handled by the exact alternative runtime rule."
+      }
+    ],
+    "deferred": [],
+    "policy": "Preserve verbal stem and valency. A causative action is not synonymous with the corresponding intransitive action; a distinct intransitive sense in the same Jastrow entry may still be a valid exact match."
   }
 }
