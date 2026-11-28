@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,329,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,330,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3407,3 +3407,10 @@ const pielClear=U.merge([
  {id:7846,entry:sourceByRef.get('KRU06827'),meanings:[{text:'to make clear, to make evident',label:'חִוֵּר פיעל,'}]}
 ],'חור');
 assert(pielClear.some(group=>group.sources.some(source=>source.entry.r==='H00443')&&group.sources.some(source=>source.entry.r==='KRU06827')),'the matching Piel make-clear senses must still consolidate');
+
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU07427','H01468','cutaneous eruption','eruption')),'the source-matched cutaneous eruption alternative must be explicitly mapped');
+const cutaneousEruption=U.merge([
+ {id:7847,entry:sourceByRef.get('H01468'),meanings:[{text:'sore, eruption',label:''}]},
+ {id:7848,entry:sourceByRef.get('KRU07427'),meanings:[{text:'cutaneous eruption',label:''}]}
+],'חפפית');
+assert(cutaneousEruption.some(group=>group.sources.some(source=>source.entry.r==='H01468')&&group.sources.some(source=>source.entry.r==='KRU07427')),'the shared Shabbat 77b cutaneous-eruption sense must consolidate');
