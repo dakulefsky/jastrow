@@ -2940,14 +2940,18 @@ const grainStorageGroup=grainStorage.find(group=>group.sources.some(source=>sour
 assert(grainStorageGroup,'the shared Gittin 47a grain-storage meaning should consolidate');
 assert.equal(grainStorageGroup.sources.length,2,'both grain-storage source records should remain available');
 
-const tenancy=U.merge([
- {id:5003,entry:sourceByRef.get('D00666'),meanings:[{text:'a binding relation, the relation of a serf or peasant, a sort of tenancy',label:''}]},
- {id:5004,entry:sourceByRef.get('KRU05179'),meanings:[{text:'tenancy',label:''}]},
- {id:5005,entry:sourceByRef.get('KRU05187'),meanings:[{text:'tenancy',label:''}]}
-],'דִּיסְתּוֹרָא');
-const tenancyGroup=tenancy.find(group=>group.sources.some(source=>source.entry.r==='D00666'));
-assert(tenancyGroup,'the Jastrow/Krupnik tenancy meaning should consolidate');
-assert.equal(tenancyGroup.sources.length,3,'both distinct Krupnik citations and the Jastrow source should remain together');
+const jastrowTenancy={id:5003,entry:sourceByRef.get('D00666'),meanings:[{text:'a binding relation, the relation of a serf or peasant, a sort of tenancy',label:''}]};
+const krupnikPluralTenancy={id:5004,entry:sourceByRef.get('KRU05179'),meanings:[{text:'tenancy',label:''}]};
+const krupnikSingularTenancy={id:5005,entry:sourceByRef.get('KRU05187'),meanings:[{text:'tenancy',label:''}]};
+const pluralTenancy=U.merge([jastrowTenancy,krupnikPluralTenancy],'דיסטורין');
+assert(pluralTenancy.some(group=>group.sources.some(source=>source.entry.r==='D00666')&&group.sources.some(source=>source.entry.r==='KRU05179')),'the plural-form Krupnik tenancy record should consolidate with Jastrow when that form is looked up');
+const singularTenancy=U.merge([jastrowTenancy,krupnikSingularTenancy],'דיסתורא');
+assert(singularTenancy.some(group=>group.sources.some(source=>source.entry.r==='D00666')&&group.sources.some(source=>source.entry.r==='KRU05187')),'the singular-form Krupnik tenancy record should consolidate with Jastrow when that form is looked up');
+const combinedTenancy=U.merge([jastrowTenancy,krupnikPluralTenancy,krupnikSingularTenancy],'דיסתורין');
+const combinedTenancyGroup=combinedTenancy.find(group=>group.sources.some(source=>source.entry.r==='D00666'));
+assert(combinedTenancyGroup,'the Jastrow tenancy meaning should remain available in a combined lookup');
+assert.equal(combinedTenancyGroup.sources.length,2,'the unified result should not bridge two incompatible Krupnik headword forms transitively');
+assert(combinedTenancy.some(group=>group.sources.length===1&&group.sources.some(source=>source.entry.r==='KRU05179'||source.entry.r==='KRU05187')),'the other independently cited headword form must remain available as its own result');
 
 
 // 87th semantic-review tranche: match only the measure sense, not the cup.
