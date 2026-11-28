@@ -2489,6 +2489,7 @@
   ["KRU07427","H01468","cutaneous eruption","eruption"],
   ["KRU08302","I00819","a sort of wasps","wasps"],
   ["KRU00763","A01207","sinning","one in the habit of sinning"],
+  ["KRU07803","I00167","loaf of bread","loaf"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
