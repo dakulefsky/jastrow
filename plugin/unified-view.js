@@ -2407,6 +2407,9 @@
   ["KRU10109","L00271","branch of the palm-tree","palm-branch"],
   // Hagigah II:7: the technical impurity is contact by treading.
   ["KRU10697","M00334","contact by treading","treading"],
+  // Both numbered senses explicitly define the interrogative use of כלום;
+  // Krupnik's parenthetical is explanatory, not a separate dictionary sense.
+  ["KRU09440","K00703","is there any? has any? etc. (introducing a question)","is there any? has any?"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
