@@ -2404,6 +2404,10 @@
  function reviewedEquivalent(source,item){
   if(!compatibleEntries(source.entry,item.entry))return false;
   const otherMeaning=item.sourceMeaning||item.meaning;
+  // A whole-gloss review must never bridge semicolon-separated senses.
+  // Those senses can still match independently through alternative-level
+  // mappings or the exact alternative matcher below.
+  if(senseSegments(source.meaning.text).length!==1||senseSegments(otherMeaning.text).length!==1)return false;
   const ids=[source.entry.r,item.entry.r].sort().join('|');
   const glosses=[clean(source.meaning.text),clean(otherMeaning.text)].sort().join(' | ');
   return reviewedSourceGlossPairs.has(ids+'::'+glosses);
