@@ -2365,8 +2365,6 @@
   ["KRU07673","H01900","to close","to close a benediction"],
   // Tosefta Bava Kamma IX:31: the scroll/roll held in one's hand.
   ["KRU07810","I00177","roll of papers","roll"],
-  // Physical close-up is a separate numbered sense from closing a benediction.
-  ["KRU07673","H01900","to close up","to close up"]
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
