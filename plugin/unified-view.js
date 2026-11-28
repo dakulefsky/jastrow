@@ -1893,6 +1893,10 @@
   ['KRU05038','D00483','storing up','storing of grain, piling up'],
   ['KRU05179','D00666','tenancy','a binding relation, the relation of a serf or peasant, a sort of tenancy'],
   ['KRU05187','D00666','tenancy','a binding relation, the relation of a serf or peasant, a sort of tenancy'],
+  // Hullin 140b: both glosses describe the junction of neighboring tree branches.
+  ["KRU18006","T00299","interlaced branches","the interlaced branches of two neighboring trees."],
+  // Nedarim VI:4: both glosses identify the same preserved small-fish preparation.
+  ["KRU16365","R00278","a preparation of small fish","small fish preserved in brine"],
  ].filter(pair=>Array.isArray(pair)&&pair.length===4).map(pair=>{const [a,b,x,y]=pair;return [a,b].sort().join('|')+'::'+[clean(x),clean(y)].sort().join(' | ');}));
  // Alternative-level matches are narrower than whole-gloss matches:
  // one shared sense can consolidate without absorbing neighboring meanings.
@@ -2399,11 +2403,7 @@
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
   const key=[kr,jr].sort().join('|')+'::'+[clean(kg),clean(jg)].sort().join(' | ');
   for(const [ref,own] of [[kr,kg],[jr,jg]]){
-   if(!alternativePairsByRef.has(ref))alternativePairsByRef.set(ref,[  // Hullin 140b: both glosses describe the junction of neighboring tree branches.
-  ["KRU18006","T00299","interlaced branches","the interlaced branches of two neighboring trees."],
-  // Nedarim VI:4: both glosses identify the same preserved small-fish preparation.
-  ["KRU16365","R00278","a preparation of small fish","small fish preserved in brine"],
- ]);
+   if(!alternativePairsByRef.has(ref))alternativePairsByRef.set(ref,[ ]);
    alternativePairsByRef.get(ref).push({key,own});
   }
  }
