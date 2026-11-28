@@ -2777,6 +2777,29 @@ assert.equal(animalAfflictedWithDisease.length,2,'the animal-disease sense shoul
 assert.equal(animalAfflictedWithDisease.find(group=>group.sources.length===2)?.text,'an animal afflicted with an organic disease','the complete animal-disease definition should display once');
 assert(animalAfflictedWithDisease.some(group=>group.text==='organic disease'&&group.sources.length===1),'the separate organic-disease sense must remain independent');
 
+// Shared verb roots do not justify merging Qal/intransitive meanings with
+// causative Af./Hif./Pi. forms. Each candidate below is a deliberate false
+// positive from the semantic-overlap inventory.
+const voiceMismatchCases=[
+ ['KRU04454','C01132','to recline (for meals), to lie down, to sleep','to cause to lie down','גְּנֵי'],
+ ['KRU06892','H00561','to turn back','to cause to turn back','חֲזַר'],
+ ['KRU19040','U01115','to cause to lie down','to lie down','שְׁכֵב'],
+ ['KRU20018','V00843','to seize, to take hold on','to cause to be seized, cause to take hold','תָּפַס'],
+ ['KRU03506','C00027','to make swallow','to swallow','גְּאַם'],
+ ['KRU02796','B00776','to weep, to lament','to cause to weep','בכי'],
+ ['KRU02911','B00898','to make absorb, to sell in a lump','to absorb','בָּלַע'],
+ ['KRU02911','B00898','to absorb, to swallow','to cause swallowing, to make absorb','בָּלַע'],
+ ['KRU02200','A03397','to come','to bring, carry, cause to come','אֲתָא']
+];
+for(const [krRef,jRef,krMeaning,jMeaning,headword] of voiceMismatchCases){
+ const groups=U.merge([
+  {id:90000,entry:sourceByRef.get(krRef),meanings:[{text:krMeaning,label:''}]},
+  {id:90001,entry:sourceByRef.get(jRef),meanings:[{text:jMeaning,label:''}]}
+ ],headword);
+ assert.equal(groups.length,2,krRef+'/'+jRef+' must preserve the active/intransitive versus causative voice distinction');
+}
+assert([...U.rejectedSourceGlossPairs.values()].some(reason=>reason.includes('causative distinction')),'the causative-voice false positives must be explicitly rejected in the review inventory');
+
 const fecalMassAndUrine=U.merge([
  {id:14617,entry:sourceByRef.get('KRU14617'),meanings:[{text:'fecal mass; jet of urine',label:'4'}]},
  {id:866,entry:sourceByRef.get('P00866'),meanings:[{text:'the fecal mass in the rectum;',label:''}]}
