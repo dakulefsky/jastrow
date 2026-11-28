@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,328,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,329,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3373,3 +3373,4 @@ const hifilTaste=U.merge([
  {id:7838,entry:sourceByRef.get('KRU08143'),meanings:[{text:'to give to taste',label:'הִטְעִים הפ׳ 1'}]}
 ],'טעם');
 assert(hifilTaste.some(group=>group.sources.some(source=>source.entry.r==='I00609')&&group.sources.some(source=>source.entry.r==='KRU08143')),'the matching Hifil give-to-taste sense must still consolidate');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU08143','I00609','to give to taste','to give to taste')),'the Hifil give-to-taste mapping must remain source- and alternative-scoped');
