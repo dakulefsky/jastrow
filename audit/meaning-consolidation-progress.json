@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,496 retained whole-gloss mappings and all 329 retained alternative-level mappings (1,825 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,496 retained whole-gloss mappings and all 332 retained alternative-level mappings (1,828 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1496,
-    "reviewedSourceAlternativePairCount": 329,
+    "reviewedSourceAlternativePairCount": 332,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "630ec3b9215ddd9fe43414ea7774fd3654d30bd1",
-    "latestGeneratedFromCommit": "630ec3b9215ddd9fe43414ea7774fd3654d30bd1",
+    "generatedFromCommit": "1cf687db63e3694d617b6aa6ff6d573e33c8e4e8",
+    "latestGeneratedFromCommit": "1cf687db63e3694d617b6aa6ff6d573e33c8e4e8",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,11 +72,11 @@
     "exactAlternativeCandidates": 2943,
     "runtimeRuleHandledCandidates": 2443,
     "ambiguityFlaggedExactCandidates": 500,
-    "nonExactSemanticCandidates": 1007,
-    "rejectedKnownCandidates": 74,
-    "deferredKnownCandidates": 73,
-    "candidates": 3950,
-    "note": "Latest inventory regenerated from branch commit 630ec3b: 3,950 candidate rows, 2,443 guarded runtime exact-alternative matches, 500 exact-but-ambiguous candidates, and 1,007 non-exact semantic candidates. Seventy-four known false positives are rejected and 73 uncertain/extractor-limited cases deferred. The builder suppresses off-diagonal cross-pairs when both alternatives already have approved source-scoped partners. Recent source reviews removed nine additional cross-stem/numbered-sense false positives; one source-scoped Hifil 'to give to taste' mapping was added. English and Hebrew inventories were both regenerated from the original sources."
+    "nonExactSemanticCandidates": 1001,
+    "rejectedKnownCandidates": 75,
+    "deferredKnownCandidates": 75,
+    "candidates": 3944,
+    "note": "Latest inventory regenerated from branch commit 1cf687d: 3,944 candidate rows, 2,443 guarded runtime exact-alternative matches, 500 exact-but-ambiguous candidates, and 1,001 non-exact semantic candidates. Seventy-five known false positives are rejected and 75 uncertain or numbered-sense/extractor-limited cases deferred. The builder suppresses off-diagonal cross-pairs when both alternatives already have approved source-scoped partners. The latest review added source-scoped cutaneous-eruption, wasp, and sinner mappings and deferred two broad numbered-sense/funeral overlaps. Both English and Hebrew inventories were regenerated from the original sources."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -10908,33 +10908,33 @@
     ]
   },
   "latestValidation": {
-    "commit": "630ec3b9215ddd9fe43414ea7774fd3654d30bd1",
+    "commit": "1cf687db63e3694d617b6aa6ff6d573e33c8e4e8",
     "date": "2026-11-29",
     "counts": {
       "sourceScopedWholeGlossMappings": 1496,
-      "sourceScopedAlternativeMappings": 329,
+      "sourceScopedAlternativeMappings": 332,
       "curatedSynonymFamilies": 23,
-      "readerVerifiedJastrowPhrases": 1825,
-      "remainingCandidateRows": 3950,
+      "readerVerifiedJastrowPhrases": 1828,
+      "remainingCandidateRows": 3944,
       "runtimeRuleHandledExactAlternatives": 2443,
       "ambiguityFlaggedExactCandidates": 500,
-      "nonExactSemanticCandidates": 1007,
-      "rejectedKnownCandidates": 74,
-      "deferredKnownCandidates": 73
+      "nonExactSemanticCandidates": 1001,
+      "rejectedKnownCandidates": 75,
+      "deferredKnownCandidates": 75
     },
     "checks": {
-      "unifiedMeaningTests": "passed, including English/Hebrew stem normalization, same-stem consolidation, and cross-stem/numbered-sense separation fixtures",
+      "unifiedMeaningTests": "passed, including English/Hebrew stem normalization, valid same-stem consolidation, cross-stem/numbered-sense separation, and the new source-mapping/deferred-pair fixtures",
       "communityDictionary": "passed",
-      "phraseExtractorAudit": "passed: all 1,825 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
+      "phraseExtractorAudit": "passed: all 1,828 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
       "hebrewConsolidation": "passed, including source/grouping tests, Hebrew UI/offline checks, and review-queue build",
-      "candidateInventory": "passed: rebuilt from all 47,919 original source entries; 3,950 rows remain after recorded decisions",
-      "englishOfflineBavliBuild": "passed",
-      "hebrewOfflineSteinsaltzBavliBuild": "passed",
-      "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start submenu",
-      "hebrewChromiumAndOfflineBehavior": "passed",
-      "releaseWorkflow": "passed validation and both offline builds; English and Hebrew store publishing, store-card updates, and installable release steps skipped because PR #48 remains open"
+      "candidateInventory": "passed: rebuilt from all 47,919 original source entries; 3,944 rows remain after recorded decisions",
+      "englishOfflineBavliBuild": "passed on preceding checkpoint 0a06c25; current checkpoint adds only two deferred-review records",
+      "hebrewOfflineSteinsaltzBavliBuild": "passed on preceding checkpoint 0a06c25; current checkpoint adds only two deferred-review records",
+      "englishChromiumRegressions": "passed on preceding checkpoint 0a06c25: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start submenu",
+      "hebrewChromiumAndOfflineBehavior": "passed on preceding checkpoint 0a06c25",
+      "releaseWorkflow": "current checkpoint 1cf687d release validation is pending/in progress; publishing, store-card updates, and installable release remain main-only and will not run from this PR branch"
     },
-    "regressionCoverage": "Added source-specific rejection coverage for causative/intransitive mismatches and cross-numbered Nifal senses; added same-stem counterpart tests for Qal, Hifil, Afel, and Piel. Added the source-scoped Hifil 'to give to taste' mapping and normalized English/Hebrew stem labels."
+    "regressionCoverage": "The inventory builder suppresses off-diagonal cross-pairs after approved source-scoped alternative mappings. Tests cover causative/intransitive and numbered-sense separation; English/Hebrew Hifil, Afel, and Piel label normalization; valid same-stem consolidation; and source-backed cutaneous-eruption, wasp, and sinner mappings."
   },
   "eightyNinthReviewedTranche": {
     "attemptedCandidates": 3,
@@ -11992,5 +11992,67 @@
     ],
     "deferred": [],
     "methodology": "Normalize grammatical stem classes across English and Hebrew labels (e.g. Hif. ↔ הפ׳, Af. ↔ אפ׳, Pi. ↔ פיעל) rather than comparing the full inflected labels literally. Missing labels remain unknown; explicitly conflicting stem classes remain separate. Regression tests cover both the valid same-stem counterparts and the rejected cross-stem pairs."
+  },
+  "seventhSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "ec0b2d1b9c754dca7a8375d03bbb71f8e4359bef",
+    "accepted": [
+      {
+        "krupnik": "KRU07427",
+        "jastrow": "H01468",
+        "krupnikGloss": "cutaneous eruption",
+        "jastrowGloss": "eruption",
+        "reason": "Both original entries define the same cutaneous condition and cite the same Shabbat 77b passage. The source-scoped alternative mapping preserves Jastrow's original 'sore, eruption' wording."
+      },
+      {
+        "krupnik": "KRU08302",
+        "jastrow": "I00819",
+        "krupnikGloss": "a sort of wasps",
+        "jastrowGloss": "wasps",
+        "reason": "Both entries identify the same kind of wasps in Targum Jonathan to Deuteronomy 7:20. Jastrow's surrounding source prose says 'a sort of wasps' while its reader-emitted gloss is 'wasps'."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU06997",
+        "jastrow": "H00736",
+        "krupnikGloss": "necessaries of life",
+        "jastrowGloss": "life, support; health",
+        "reason": "Krupnik's entry is the compound expression חיי נפש ('necessaries of life'), not the general headword meaning 'life'. Jastrow cites חיי נפש as a phrase/example under the broader headword but does not define the headword itself as 'necessaries of life'."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU05897",
+        "jastrow": "E00566",
+        "krupnikGloss": "rule, traditional law",
+        "jastrowGloss": "traditional law, tradition, custom",
+        "reason": "Krupnik sense 1 combines 'rule' and 'traditional law', while Jastrow separates 'practice/adopted opinion/rule' (sense 1) from 'traditional law/tradition/custom' (sense 2). The exact 'rule' alternative is already handled; mapping the second Jastrow sense to the same Krupnik numbered sense could collapse distinct Jastrow senses."
+      },
+      {
+        "krupnik": "KRU05981",
+        "jastrow": "E00709",
+        "krupnikGloss": "mourning, lamentation, funeral address",
+        "jastrowGloss": "funeral ceremonies, manifestations of mourning, funeral address, eulogy",
+        "reason": "Both entries contain overlapping but non-identical lists of funeral-related meanings. The exact 'funeral address' alternative is already handled; the remaining cross-overlaps are not sufficiently one-to-one to merge the entire source senses."
+      }
+    ],
+    "policy": "Accept narrow source-backed alternative mappings; reject compound-expression versus headword and person/verb or stem mismatches; defer broad lists where mapping one alternative would collapse distinct numbered senses."
+  },
+  "eighthSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "ec0b2d1b9c754dca7a8375d03bbb71f8e4359bef",
+    "accepted": [
+      {
+        "krupnik": "KRU00763",
+        "jastrow": "A01207",
+        "krupnikGloss": "sinning",
+        "jastrowGloss": "one in the habit of sinning",
+        "reason": "Both entries describe the same Ithpeel form in the same Yerushalmi Taanit phrase (הוה איחטא בלישנא). The alternative-level mapping is source-scoped and preserves the distinct original wording."
+      }
+    ],
+    "rejected": [],
+    "deferred": [],
+    "policy": "Prefer exact phrase-level evidence from the same source passage over broad lexical overlap."
   }
 }
