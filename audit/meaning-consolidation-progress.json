@@ -52,7 +52,8 @@
       "Review non-exact overlaps semantically against the original entries; shared words alone are insufficient.",
       "Keep Hebrew and English behavior aligned while preserving language-specific gloss and label semantics.",
       "Record decisions and source provenance durably.",
-      "Do not lower the acceptance threshold to reduce the queue; prioritize clear same-sense variants and defer entries whose numbered or semicolon-separated senses cannot be isolated safely."
+      "Do not lower the acceptance threshold to reduce the queue; prioritize clear same-sense variants and defer entries whose numbered or semicolon-separated senses cannot be isolated safely.",
+      "Continue a targeted audit of whole-gloss mappings whose source glosses contain semicolons; semicolons sometimes separate numbered senses and sometimes merely list same-sense synonyms, so review the original source and citations instead of applying a blanket rule."
     ]
   },
   "publishing": {
@@ -60,23 +61,23 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "1e07f189c2cabb60460feeb4bbdbfc219e519a05",
+    "generatedFromCommit": "4e51d6751211f0347901e82cfdc195521f55d335",
+    "latestGeneratedFromCommit": "4e51d6751211f0347901e82cfdc195521f55d335",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
     "jastrowEntriesWithReaderPhrases": 19341,
     "sharedHeadwordRecordPairs": 16731,
+    "jastrowHeadwordIndexAssociations": 43604,
+    "rawCandidates": 4321,
     "exactAlternativeCandidates": 2953,
     "runtimeRuleHandledCandidates": 2441,
     "ambiguityFlaggedExactCandidates": 512,
-    "nonExactSemanticCandidates": 1106,
-    "note": "Latest successful regenerated inventory from the original 47,919 source entries and the actual Jastrow reader phrase extractor: 4,059 candidate rows remain after decisions. Of these, 2,441 exact-alternative matches are handled by guarded runtime rules, 512 exact matches remain flagged for ambiguity review, and 1,106 non-exact semantic candidates remain for manual review. Twenty-one known false positives are rejected and 61 uncertain or extractor-limited cases remain deferred.",
-    "rejectedKnownCandidates": 21,
-    "deferredKnownCandidates": 61,
-    "rawCandidates": 4321,
-    "jastrowHeadwordIndexAssociations": 43604,
-    "latestGeneratedFromCommit": "1e07f189c2cabb60460feeb4bbdbfc219e519a05",
-    "candidates": 4059
+    "nonExactSemanticCandidates": 1077,
+    "rejectedKnownCandidates": 32,
+    "deferredKnownCandidates": 66,
+    "candidates": 4030,
+    "note": "Regenerated from the original 47,919 source entries and the actual Jastrow reader phrase extractor. 4,030 candidate rows remain after recorded decisions: 2,441 exact-alternative matches are handled by guarded runtime rules, 512 exact matches remain flagged for ambiguity review, and 1,077 non-exact semantic candidates remain for manual review. Thirty-two known false positives are rejected and 66 uncertain or extractor-limited cases remain deferred."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -9742,19 +9743,19 @@
     ]
   },
   "latestValidation": {
-    "commit": "1e07f189c2cabb60460feeb4bbdbfc219e519a05",
+    "commit": "4e51d6751211f0347901e82cfdc195521f55d335",
     "date": "2026-11-28",
     "counts": {
-      "sourceScopedWholeGlossMappings": 1492,
-      "sourceScopedAlternativeMappings": 294,
+      "sourceScopedWholeGlossMappings": 1490,
+      "sourceScopedAlternativeMappings": 312,
       "curatedSynonymFamilies": 23,
       "readerVerifiedJastrowPhrases": 1786,
-      "remainingCandidateRows": 4059,
+      "remainingCandidateRows": 4030,
       "runtimeRuleHandledExactAlternatives": 2441,
       "ambiguityFlaggedExactCandidates": 512,
-      "nonExactSemanticCandidates": 1106,
-      "rejectedKnownCandidates": 21,
-      "deferredKnownCandidates": 61
+      "nonExactSemanticCandidates": 1077,
+      "rejectedKnownCandidates": 32,
+      "deferredKnownCandidates": 66
     },
     "checks": {
       "unifiedMeaningTests": "passed",
@@ -9766,9 +9767,9 @@
       "hebrewOfflineSteinsaltzBavliBuild": "passed",
       "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start submenu",
       "hebrewChromiumAndOfflineBehavior": "passed",
-      "releaseWorkflow": "passed validation and both offline builds; store publishing, store-card updates, and installable release steps skipped because this is an open pull request"
+      "releaseWorkflow": "passed validation and both offline builds; English and Hebrew store publishing, store-card updates, and installable release steps skipped because PR #48 remains open"
     },
-    "regressionCoverage": "Added a source-scoped viscous-substance alternative mapping (U01085/KRU19092), rejected the separate organic-disease fragment from the animal-disease match (I00811/KRU08294), and deferred the detached John’s bread reader fragment (C01287/KRU04579). Tests confirm unmatched alternatives and distinct senses remain independent."
+    "regressionCoverage": "Added 19 source-scoped alternative-pair records (18 net new after replacing one false alternative pair), removed three unsafe whole-gloss records, and rejected 16 additional false candidates while deferring seven uncertain/extractor-limited candidates. Regression tests cover causative versus intransitive verbs, public-service and movable-property sense matching, source-specific place names, milk production versus milking, separate cake/clot senses, physical versus liturgical closing, semicolon-separated senses, and preservation of the original dictionary sources."
   },
   "eightyNinthReviewedTranche": {
     "attemptedCandidates": 3,
@@ -9822,5 +9823,439 @@
       "Both incomplete St. John’s bread fragments (“the seed of St.” and “John’s bread”) remain deferred; neither is treated as a complete synonym."
     ],
     "validation": "Unified meaning tests, real Chromium phrase audit, both candidate inventories, English and Hebrew offline builds, and English/Hebrew Chromium regressions passed on code checkpoint 1e07f189c2cabb60460feeb4bbdbfc219e519a05."
+  },
+  "ninetiethReviewedTranche": {
+    "attemptedCandidates": 42,
+    "addedSourceGlossPairs": 0,
+    "removedSourceGlossPairRecords": 3,
+    "netSourceGlossPairCountChange": -2,
+    "addedSourceAlternativePairRecords": 19,
+    "removedSourceAlternativePairRecords": 1,
+    "netSourceAlternativePairCountChange": 18,
+    "acceptedAlternativePairs": [
+      [
+        "KRU01384",
+        "A02108",
+        "public service",
+        "service"
+      ],
+      [
+        "KRU08283",
+        "I00793",
+        "moveable property",
+        "property"
+      ],
+      [
+        "KRU01833",
+        "A02823",
+        "Northern Africa",
+        "Africa"
+      ],
+      [
+        "KRU02713",
+        "B00747",
+        "inhabitant of Beshan",
+        "inhabitant"
+      ],
+      [
+        "KRU04675",
+        "C01425",
+        "to touch",
+        "to touch a substance"
+      ],
+      [
+        "KRU05853",
+        "E00495",
+        "permission",
+        "legal permission"
+      ],
+      [
+        "KRU05521",
+        "D01093",
+        "examination",
+        "examination of witnesses"
+      ],
+      [
+        "KRU05991",
+        "E00716",
+        "offering",
+        "offering on the altar"
+      ],
+      [
+        "KRU07129",
+        "H00968",
+        "to milk",
+        "to milk"
+      ],
+      [
+        "KRU07129",
+        "H00968",
+        "to secrete milk",
+        "to yield milk"
+      ],
+      [
+        "KRU07302",
+        "H01230",
+        "caravan of asses",
+        "caravan"
+      ],
+      [
+        "KRU06793",
+        "H00394",
+        "sum",
+        "accumulated sum"
+      ],
+      [
+        "KRU07360",
+        "H01329",
+        "far from …",
+        "far from him!"
+      ],
+      [
+        "KRU07595",
+        "H01775",
+        "cake",
+        "a thick cake"
+      ],
+      [
+        "KRU07595",
+        "H01775",
+        "clot",
+        "a clot of blood"
+      ],
+      [
+        "KRU07673",
+        "H01900",
+        "to close",
+        "to close a benediction"
+      ],
+      [
+        "KRU07810",
+        "I00177",
+        "roll of papers",
+        "roll"
+      ],
+      [
+        "KRU07673",
+        "H01900",
+        "to close up",
+        "to close up"
+      ],
+      [
+        "KRU18406",
+        "T01125",
+        "anger",
+        "anger"
+      ]
+    ],
+    "replacedOrRemovedWholeGlossPairs": [
+      {
+        "records": [
+          "KRU07129",
+          "H00968"
+        ],
+        "reason": "Replaced a whole-gloss match between 'to milk; to yield milk' and 'to milk' with two separate sense-level mappings: milking ↔ milking, and yielding milk ↔ secreting milk."
+      },
+      {
+        "records": [
+          "KRU07673",
+          "H01900"
+        ],
+        "reason": "Removed the cross-sense whole-gloss/alternative link that paired physical 'to close up' with liturgical 'to close a benediction'; replaced it with separate physical-close and prayer-close mappings."
+      },
+      {
+        "records": [
+          "KRU18406",
+          "T01125"
+        ],
+        "reason": "Replaced a whole-gloss match between 'anger' and 'heat; anger, excitement' with an anger-only source alternative mapping, leaving heat distinct."
+      }
+    ],
+    "rejectedCandidates": 16,
+    "rejectedPairs": [
+      {
+        "records": [
+          "KRU04454",
+          "C01132"
+        ],
+        "meanings": [
+          "to lie down",
+          "to cause to lie down"
+        ],
+        "reason": "Intransitive and causative forms are different meanings."
+      },
+      {
+        "records": [
+          "KRU06892",
+          "H00561"
+        ],
+        "meanings": [
+          "to turn back",
+          "to cause to turn back"
+        ],
+        "reason": "Simple return/turn-back versus causative Af. form."
+      },
+      {
+        "records": [
+          "KRU19040",
+          "U01115"
+        ],
+        "meanings": [
+          "to cause to lie down",
+          "to lie down"
+        ],
+        "reason": "Aphel causative versus Qal intransitive."
+      },
+      {
+        "records": [
+          "KRU20018",
+          "V00843"
+        ],
+        "meanings": [
+          "to seize, to take hold on",
+          "to cause to be seized, cause to take hold"
+        ],
+        "reason": "Active Qal versus causative Hifil."
+      },
+      {
+        "records": [
+          "KRU03506",
+          "C00027"
+        ],
+        "meanings": [
+          "to make swallow",
+          "to swallow"
+        ],
+        "reason": "Causative versus simple action."
+      },
+      {
+        "records": [
+          "KRU02796",
+          "B00776"
+        ],
+        "meanings": [
+          "to weep, to lament",
+          "to cause to weep"
+        ],
+        "reason": "Simple intransitive versus causative Pi."
+      },
+      {
+        "records": [
+          "KRU02911",
+          "B00898"
+        ],
+        "meanings": [
+          "to make absorb, to sell in a lump",
+          "to absorb"
+        ],
+        "reason": "Causative Hifil versus intransitive Qal."
+      },
+      {
+        "records": [
+          "KRU02911",
+          "B00898"
+        ],
+        "meanings": [
+          "to absorb, to swallow",
+          "to cause swallowing, to make absorb"
+        ],
+        "reason": "The two numbered verbal forms reverse the active/causative relation."
+      },
+      {
+        "records": [
+          "KRU02200",
+          "A03397"
+        ],
+        "meanings": [
+          "to come",
+          "to bring, carry, cause to come"
+        ],
+        "reason": "Intransitive 'to come' versus causative 'to bring/cause to come'."
+      },
+      {
+        "records": [
+          "KRU05021",
+          "D00458"
+        ],
+        "meanings": [
+          "testament, will",
+          "I disposed by will"
+        ],
+        "reason": "Krupnik defines a noun; Jastrow's phrase is a finite Greek verb."
+      },
+      {
+        "records": [
+          "KRU00105",
+          "A00172"
+        ],
+        "meanings": [
+          "precious stone",
+          "stone"
+        ],
+        "reason": "A specific precious stone is not synonymous with the generic material/object sense."
+      },
+      {
+        "records": [
+          "KRU00900",
+          "A01406"
+        ],
+        "meanings": [
+          "prohibition",
+          "a coincidental prohibition"
+        ],
+        "reason": "A specific technical legal category is not interchangeable with the general prohibition."
+      },
+      {
+        "records": [
+          "KRU00900",
+          "A01406"
+        ],
+        "meanings": [
+          "prohibition",
+          "a heavier prohibition"
+        ],
+        "reason": "A specific technical legal category is not interchangeable with the general prohibition."
+      },
+      {
+        "records": [
+          "KRU01358",
+          "A02071"
+        ],
+        "meanings": [
+          "night",
+          "last night"
+        ],
+        "reason": "A specific temporal expression is not a synonym for the general noun night."
+      },
+      {
+        "records": [
+          "KRU02375",
+          "B00250"
+        ],
+        "meanings": [
+          "first fruits",
+          "the first"
+        ],
+        "reason": "Jastrow's phrase means the lowest layer in a clay dam; Krupnik's first-fruits sense is distinct."
+      },
+      {
+        "records": [
+          "KRU07673",
+          "H01900"
+        ],
+        "meanings": [
+          "to close up",
+          "to close a benediction"
+        ],
+        "reason": "Physical closing (Berakhot 6a) is distinct from liturgical closing of a benediction (Megillah 22b)."
+      }
+    ],
+    "deferredCandidates": 7,
+    "deferredPairs": [
+      {
+        "records": [
+          "KRU10644",
+          "M00245"
+        ],
+        "meanings": [
+          "belonging to the desert) pasture animals",
+          "belonging to the desert"
+        ],
+        "reason": "Krupnik combines the adjective and a separate plural sense in one English gloss; no one-to-one phrase is exposed."
+      },
+      {
+        "records": [
+          "KRU16081",
+          "Q01967"
+        ],
+        "meanings": [
+          "first course (minor dish); desert",
+          "a minor dish, salad, hash"
+        ],
+        "reason": "Parenthetical alternative and course/dessert uses cannot safely be isolated from the reader output."
+      },
+      {
+        "records": [
+          "KRU03790",
+          "C00535"
+        ],
+        "meanings": [
+          "circumciser or of Gezer",
+          "of Gezer"
+        ],
+        "reason": "The reader does not isolate Krupnik's 'or' alternative."
+      },
+      {
+        "records": [
+          "KRU00290",
+          "A00466"
+        ],
+        "meanings": [
+          "subject of Hadrian",
+          "Hadrian"
+        ],
+        "reason": "The Jastrow source markup leaves the possessive suffix outside the italic fragment; 'Hadrian' is incomplete."
+      },
+      {
+        "records": [
+          "KRU01589",
+          "A02430"
+        ],
+        "meanings": [
+          "Asia Minor",
+          "Asia"
+        ],
+        "reason": "Jastrow has a general Asia gloss and a separately numbered Asia Minor sense; the candidate fragment does not identify the exact displayed sense."
+      },
+      {
+        "records": [
+          "KRU01486",
+          "A02261"
+        ],
+        "meanings": [
+          "violent",
+          "a violent man"
+        ],
+        "reason": "Different grammatical forms and source citations need reconciliation."
+      },
+      {
+        "records": [
+          "KRU03025",
+          "B00991"
+        ],
+        "meanings": [
+          "sour, fermenting",
+          "fermenting wine"
+        ],
+        "reason": "Adjectival quality versus wine/product sense requires further source-level review."
+      }
+    ],
+    "evidence": [
+      "A02108/KRU01384: both cite Bava Metzia VI:3; Jastrow's explanation specifically describes seizure for public service.",
+      "I00793/KRU08283: both cite Targum Jonathan Deuteronomy 11:6; the verse's possessions/substance context supports the property/movable-property match.",
+      "A02823/KRU01833: Jastrow identifies the historical Roman province of Africa especially with Northern Africa; both cite the Duke of Africa passage in Lamentations Rabbah.",
+      "B00747/KRU02713: both cite Megillah 24b for an inhabitant/native of Beshan.",
+      "C01425/KRU04675: both cite Hallah II:2 for a ship touching ground.",
+      "E00495/KRU05853: both cite Yevamot I:2a and Yerushalmi Shabbat VII:9d for legal permission.",
+      "D01093/KRU05521: both cite Sanhedrin IV:1 for examination of witnesses.",
+      "E00716/KRU05991: both cite the altar-offering passage in Pesikta Rabbati XVI.",
+      "H00968/KRU07129: Bekhorot 20b supports the separate 'yield/secrete milk' sense; the 'to milk' sense remains a distinct mapping.",
+      "H01230/KRU07302: both cite Sanhedrin X:5 for a caravan of asses.",
+      "H00394/KRU06793: both cite Avodah Zarah 9a for the accumulated calculation sum.",
+      "H01329/KRU07360: both cite Hullin 111b for the 'far from him / God forbid' idiom.",
+      "H01775/KRU07595: Shabbat I:10 supports cake; Bekhorot III:1 supports clot of blood. The two numbered senses are mapped independently.",
+      "H01900/KRU07673: Megillah 22b supports liturgical closing; the physical close-up sense remains independently paired.",
+      "I00177/KRU07810: both cite Tosefta Bava Kamma IX:31 for the roll of papers.",
+      "T01125/KRU18406: the anger alternative is matched independently; the separate heat sense remains distinct."
+    ],
+    "safeguards": [
+      "Causative and intransitive verb forms remain distinct even when they share a root and overlapping English words.",
+      "The milk and closing entries now map their numbered senses independently rather than using whole-gloss links that crossed senses.",
+      "Cake and clot are paired as two separate senses under the same headword; the unrelated pile-of-sheaves and iron-ore meanings remain independent.",
+      "The physical act of closing and the liturgical act of closing a benediction remain separate.",
+      "The complete original source records and their unmatched gloss wording remain available; no source entry is deleted.",
+      "Seven uncertain or reader-extractor-limited pairs are deferred rather than guessed."
+    ],
+    "validation": "Unified tests, phrase-extractor audit, Hebrew consolidation, candidate inventory, English offline Bavli build, Hebrew offline Steinsaltz Bavli build, English Chromium regressions, and Hebrew Chromium checks all passed on 4e51d6751211f0347901e82cfdc195521f55d335. Store publishing and installable release steps were skipped because PR #48 is open."
   }
 }
