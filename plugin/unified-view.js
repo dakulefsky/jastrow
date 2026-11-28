@@ -2026,6 +2026,7 @@
   ["KRU01589","A02430","Asia Minor","Asia","Deferred: Jastrow's entry has an unnumbered general 'Asia' gloss and a separately numbered 'Asia Minor' sense. The candidate inventory's headword-level fragment does not establish which displayed Jastrow sense is being matched; preserve the explicit sense boundary."],
   ["KRU01486","A02261","violent","a violent man","Deferred: Jastrow glosses a person ('a violent man') and cites Bava Batra 45a, while Krupnik uses the adjective 'violent' and cites Sanhedrin 45a. The related wording may be equivalent in context, but the source citations and grammatical form need reconciliation before mapping."],
   ["KRU03025","B00991","sour, fermenting","fermenting wine","Deferred: Jastrow defines fermenting wine/wine turned to vinegar, while Krupnik gives the adjective 'sour, fermenting'. The shared root and source theme are suggestive, but the noun/product versus adjectival-quality distinction needs a source-level one-to-one check."],
+  ["KRU09202","K00216","fish","fish in the cauf","Deferred: the real Jastrow reader phrase extractor emits only 'fish in the cauf'; the generic 'fish' wording is present in source HTML but is not exposed as a reader phrase, so a one-to-one mapping is not reader-grounded."],
  ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2381,7 +2382,9 @@
   // Sanhedrin 43a and Avodah Zarah 17a identify the same person.
   ["KRU08888","J00680","Jesus of Nazareth","Jesus"],
   // Berakhot 58a: the same causative sense of putting out someone's eyes.
-  ["KRU09260","K00464","to blind","to blind the eyes"]
+  ["KRU09260","K00464","to blind","to blind the eyes"],
+  // The reader exposes the shared alternative “cloak”; the prayer-cloak context is cited in both sources.
+  ["KRU08056","I00504","the prayer cloak","cloak"]
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
