@@ -10,7 +10,7 @@
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
-    "reviewedSourceGlossPairCount": 1489,
+    "reviewedSourceGlossPairCount": 1492,
     "reviewedSourceAlternativePairCount": 291,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
@@ -10382,5 +10382,49 @@
       "The weight/symptom collision is rejected rather than merged."
     ],
     "validation": "Unified meaning tests, community dictionary validation, the 1,786-phrase real-reader audit, Hebrew consolidation, candidate inventory, both offline builds, and English/Hebrew Chromium checks all passed on 17ac6d0a4912517291b60ee64aca6a1b5ec4b123. Both publishing workflows skipped store updates and installable releases because PR #48 remains open."
+  },
+  "reviewedSemanticTranche": {
+    "date": "2026-11-29",
+    "accepted": [
+      {
+        "krupnik": "KRU18006",
+        "jastrow": "T00299",
+        "krupnikGloss": "interlaced branches",
+        "jastrowGloss": "the interlaced branches of two neighboring trees.",
+        "evidence": "Both source entries cite Hullin 140b for the same junction of two neighboring trees."
+      },
+      {
+        "krupnik": "KRU16365",
+        "jastrow": "R00278",
+        "krupnikGloss": "a preparation of small fish",
+        "jastrowGloss": "small fish preserved in brine",
+        "evidence": "Both source entries cite Nedarim VI:4 and quote the same prohibition involving צחנה and טרית."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU11621",
+        "jastrow": "M01807",
+        "reason": "Trader (person) versus trading mart (market/place)."
+      },
+      {
+        "krupnik": "KRU06892",
+        "jastrow": "H00561",
+        "reason": "Krupnik's intransitive 'to turn back' differs from Jastrow's causative 'to cause to turn back/flee'."
+      },
+      {
+        "krupnik": "KRU01358",
+        "jastrow": "A02071",
+        "reason": "General noun 'night' differs from Jastrow's adverbial 'this evening/last night'."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU03025",
+        "jastrow": "B00991",
+        "reason": "Same source theme is suggestive, but noun/product 'fermenting wine' versus adjectival 'sour, fermenting' still needs a one-to-one lexical-form decision; no merge made."
+      }
+    ],
+    "policy": "Accepted only where exact source citations and reader-displayed phrases support the same individual sense. Similar wording with a changed referent, voice, or grammatical use is explicitly rejected."
   }
 }
