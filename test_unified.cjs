@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,293,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,294,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -228,6 +228,14 @@ const ctesiphon=U.merge([
  {id:3068,entry:{h:'אִקְטִיסְפּוֹן',r:'KRU17047',source:'krupnik'},meanings:[{text:'Ctesiphon on the bank of Tigris',label:''}]}
 ],'אִקְטִיסְפּוֹן');
 assert(ctesiphon.some(group=>group.sources.some(source=>source.entry.r==='A02909')&&group.sources.some(source=>source.entry.r==='KRU17047')),'the shared Ctesiphon place-name sense should consolidate');
+const viscousSubstance=U.merge([
+ {id:19092,entry:{h:'שִׁירְקָא',r:'KRU19092',source:'krupnik'},meanings:[{text:'viscous substance of the entrails',label:''}]},
+ {id:1085,entry:{h:'שִׁירְקָא',r:'U01085'},meanings:[{text:'viscous substance, glair',label:''}]}
+],'שִׁירְקָא');
+assert(viscousSubstance.some(group=>group.sources.some(source=>source.entry.r==='U01085')&&group.sources.some(source=>source.entry.r==='KRU19092')),'the shared viscous-substance sense should consolidate');
+assert([...U.reviewedSourceAlternativePairs].some(key=>key.includes('KRU19092|U01085')&&key.includes('viscous substance')),'the viscous-substance mapping must remain source- and alternative-scoped');
+assert([...U.rejectedSourceGlossPairs.values()].some(reason=>reason.includes('separate Jastrow sense')&&reason.includes('organic disease')),'the standalone organic-disease sense must remain rejected as a false match');
+
 const chafingPlace=U.merge([
  {id:3069,entry:{h:'טְמִינָה',r:'I00550'},meanings:[{text:'a place for chafing dishes',label:''}]},
  {id:3070,entry:{h:'טְמִינָה',r:'KRU08091',source:'krupnik'},meanings:[{text:'a place for keeping dishes warm',label:''}]}
