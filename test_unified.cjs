@@ -3421,3 +3421,6 @@ const waspMeaning=U.merge([
  {id:7850,entry:sourceByRef.get('KRU08302'),meanings:[{text:'a sort of wasps',label:''}]}
 ],S.normalize(sourceByRef.get('I00819').h));
 assert(waspMeaning.some(group=>group.sources.some(source=>source.entry.r==='I00819')&&group.sources.some(source=>source.entry.r==='KRU08302')),'the shared Targum Jonathan Deut. 7:20 wasp sense must consolidate');
+
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU06997','H00736','necessaries of life','life, support; health')),'a compound חיי נפש expression must not be equated with the general headword life');
+assertNoCrossSourceMerge('KRU06997','H00736','necessaries of life','life, support; health','חיים','the compound necessaries-of-life phrase must remain distinct from the general life sense');
