@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,330,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,331,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3414,3 +3414,10 @@ const cutaneousEruption=U.merge([
  {id:7848,entry:sourceByRef.get('KRU07427'),meanings:[{text:'cutaneous eruption',label:''}]}
 ],'חפפית');
 assert(cutaneousEruption.some(group=>group.sources.some(source=>source.entry.r==='H01468')&&group.sources.some(source=>source.entry.r==='KRU07427')),'the shared Shabbat 77b cutaneous-eruption sense must consolidate');
+
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU08302','I00819','a sort of wasps','wasps')),'the same Targum wasp term must have a source-scoped alternative mapping');
+const waspMeaning=U.merge([
+ {id:7849,entry:sourceByRef.get('I00819'),meanings:[{text:'wasps',label:''}]},
+ {id:7850,entry:sourceByRef.get('KRU08302'),meanings:[{text:'a sort of wasps',label:''}]}
+],S.normalize(sourceByRef.get('I00819').h));
+assert(waspMeaning.some(group=>group.sources.some(source=>source.entry.r==='I00819')&&group.sources.some(source=>source.entry.r==='KRU08302')),'the shared Targum Jonathan Deut. 7:20 wasp sense must consolidate');
