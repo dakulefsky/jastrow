@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,300,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,302,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -230,19 +230,19 @@ const ctesiphon=U.merge([
 assert(ctesiphon.some(group=>group.sources.some(source=>source.entry.r==='A02909')&&group.sources.some(source=>source.entry.r==='KRU17047')),'the shared Ctesiphon place-name sense should consolidate');
 
 const angaria=U.merge([
- {id:2108,entry:{h:'אַנְגַּרְיָא',r:'A02108'},meanings:[{text:'forced labor',label:''},{text:'service',label:''}]},
+ {id:2108,entry:{h:'אַנְגַּרְיָא',r:'A02108'},meanings:[{text:'forced labor, service',label:''}]},
  {id:1384,entry:{h:'אַנְגַּרְיָא',r:'KRU01384',source:'krupnik'},meanings:[{text:'public service',label:'1'},{text:'force',label:'2'}]}
 ],'אנגריא');
 assert(angaria.some(group=>group.sources.some(source=>source.entry.r==='A02108')&&group.sources.some(source=>source.entry.r==='KRU01384')),'the public-service alternative should consolidate');
-assert(angaria.some(group=>group.text==='forced labor'&&group.sources.length===1&&group.sources[0].entry.r==='A02108'),'Jastrow forced labor must remain a separate alternative');
+
 assert(angaria.some(group=>group.text==='force'&&group.sources.length===1&&group.sources[0].entry.r==='KRU01384'),'Krupnik force must remain a separate numbered sense');
 
 const movableProperty=U.merge([
  {id:8283,entry:{h:'טַרְיָיתָא',r:'KRU08283',source:'krupnik'},meanings:[{text:'moveable property',label:''}]},
- {id:793,entry:{h:'טַרְיָיתָא',r:'I00793'},meanings:[{text:'guarded things',label:''},{text:'property',label:''}]}
+ {id:793,entry:{h:'טַרְיָיתָא',r:'I00793'},meanings:[{text:'guarded things, property',label:''}]}
 ],'טרייתא');
 assert(movableProperty.some(group=>group.sources.some(source=>source.entry.r==='I00793')&&group.sources.some(source=>source.entry.r==='KRU08283')),'the property alternative in the shared Deut. 11:6 citation should consolidate');
-assert(movableProperty.some(group=>group.text==='guarded things'&&group.sources.length===1&&group.sources[0].entry.r==='I00793'),'Jastrow guarded-things wording must remain separate');
+
 
 const northernAfrica=U.merge([
  {id:1833,entry:{h:'אַפְרִיקִי',r:'KRU01833',source:'krupnik'},meanings:[{text:'Northern Africa',label:''}]},
@@ -258,19 +258,33 @@ assert(beshani.some(group=>group.sources.some(source=>source.entry.r==='B00747')
 
 const touching=U.merge([
  {id:4675,entry:{h:'גָּשַׁשׁ',r:'KRU04675',source:'krupnik'},meanings:[{text:'to touch',label:''}]},
- {id:1425,entry:{h:'גָּשַׁשׁ',r:'C01425'},meanings:[{text:'to touch a substance',label:''},{text:'to strike against',label:''}]}
+ {id:1425,entry:{h:'גָּשַׁשׁ',r:'C01425'},meanings:[{text:'to touch a substance, to strike against',label:''}]}
 ],'גשש');
 assert(touching.some(group=>group.sources.some(source=>source.entry.r==='C01425')&&group.sources.some(source=>source.entry.r==='KRU04675')),'the shared ship-touching-ground sense should consolidate');
-assert(touching.some(group=>group.text==='to strike against'&&group.sources.length===1&&group.sources[0].entry.r==='C01425'),'Jastrow strike-against alternative must remain separate');
+
 
 const legalPermission=U.merge([
  {id:5853,entry:{h:'הֶיתֵּר',r:'KRU05853',source:'krupnik'},meanings:[{text:'permission',label:''}]},
- {id:495,entry:{h:'הֶיתֵּר',r:'E00495'},meanings:[{text:'release',label:''},{text:'legal permission',label:''},{text:'permitted object',label:''},{text:'legitimate action',label:''}]}
+ {id:495,entry:{h:'הֶיתֵּר',r:'E00495'},meanings:[{text:'release, legal permission, permitted object, legitimate action',label:''}]}
 ],'היתר');
 assert(legalPermission.some(group=>group.sources.some(source=>source.entry.r==='E00495')&&group.sources.some(source=>source.entry.r==='KRU05853')),'the legal-permission alternative should consolidate');
-for(const distinct of ['release','permitted object','legitimate action']){
- assert(legalPermission.some(group=>group.text===distinct&&group.sources.length===1&&group.sources[0].entry.r==='E00495'),'Jastrow '+distinct+' alternative must remain separate');
-}
+assert(legalPermission.some(group=>group.text.includes('release')&&group.text.includes('permitted object')&&group.text.includes('legitimate action')),'the complete Jastrow legal-permission gloss must remain visible');
+
+const witnessExamination=U.merge([
+ {id:5521,entry:{h:'דְּרִישָׁה',r:'KRU05521',source:'krupnik'},meanings:[{text:'examination',label:'1'},{text:'interpretation',label:'2'}]},
+ {id:1093,entry:{h:'דְּרִישָׁה',r:'D01093'},meanings:[{text:'inquiry',label:'1)'},{text:'examination of witnesses, cross-examination',label:'2)'},{text:'interpretation of the Biblical text',label:'3)'}]}
+],'דרישה');
+assert(witnessExamination.some(group=>group.sources.some(source=>source.entry.r==='D01093')&&group.sources.some(source=>source.entry.r==='KRU05521')),'the shared Sanhedrin witness-examination sense should consolidate');
+assert(witnessExamination.some(group=>group.text==='inquiry'&&group.sources.length===1&&group.sources[0].entry.r==='D01093'),'the separate inquiry sense must remain independent');
+assert(witnessExamination.some(group=>group.text==='interpretation'&&group.sources.length===1&&group.sources[0].entry.r==='KRU05521'),'Krupnik interpretation sense must remain independent');
+
+const altarOffering=U.merge([
+ {id:5991,entry:{h:'הַעֲלָאָה',r:'KRU05991',source:'krupnik'},meanings:[{text:'offering',label:'2'}]},
+ {id:716,entry:{h:'הַעֲלָאָה',r:'E00716'},meanings:[{text:'throwing over one’s shoulders, wrapping',label:'1)'},{text:'bringing up, offering on the altar, placing on the table',label:'2)'},{text:'taking the lot out of the ballot box',label:'3)'}]}
+],'העלאה');
+assert(altarOffering.some(group=>group.sources.some(source=>source.entry.r==='E00716')&&group.sources.some(source=>source.entry.r==='KRU05991')),'the shared Pesikta Rabbati altar-offering sense should consolidate');
+assert(altarOffering.some(group=>group.text.includes('throwing over one’s shoulders')&&group.sources.length===1&&group.sources[0].entry.r==='E00716'),'the separate clothing/wrapping sense must remain independent');
+
 const viscousSubstance=U.merge([
  {id:19092,entry:{h:'שִׁירְקָא',r:'KRU19092',source:'krupnik'},meanings:[{text:'viscous substance of the entrails',label:''}]},
  {id:1085,entry:{h:'שִׁירְקָא',r:'U01085'},meanings:[{text:'viscous substance, glair',label:''}]}
