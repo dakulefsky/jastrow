@@ -1861,6 +1861,13 @@ assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU18006','T00299','interlace
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU16365','R00278','a preparation of small fish','small fish preserved in brine')),'the Nedarim VI:4 preserved-fish sense must be source-reviewed');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU04655','C01408','chalk','chalk, white earth')),'the Shabbat 50a chalk source must be linked to Jastrow C01408');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU17713','C01408','chalk','chalk, white earth')),'the Yerushalmi Beitzah chalk source must be linked to Jastrow C01408');
+for(const [krRef,lookup] of [['KRU04655','גרתקון'],['KRU17713','קרטיקון']]){
+ const chalkGroups=U.merge([
+  {id:7001,entry:sourceByRef.get(krRef),meanings:[{text:'chalk',label:''}]},
+  {id:7002,entry:sourceByRef.get('C01408'),meanings:[{text:'chalk, white earth',label:''}]}
+ ],lookup);
+ assert(chalkGroups.some(group=>group.sources.some(source=>source.entry.r===krRef)&&group.sources.some(source=>source.entry.r==='C01408')),'the source-verified chalk sense must merge at lookup '+lookup+' for '+krRef);
+}
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU08552','J00234',"weight, heaviness","weight")),'source-verified mapping should be registered for KRU08552/J00234');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU08816','J00581',"to be dear","to be dear, precious")),'source-verified mapping should be registered for KRU08816/J00581');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU08816','J00581',"to be heavy","to be heavy")),'source-verified mapping should be registered for KRU08816/J00581');
