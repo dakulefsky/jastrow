@@ -2289,7 +2289,6 @@
   ["KRU08390","J00028","it corresponds to","corresponds to"],
   ["KRU12467","N00343","good","it is good"],
   ["KRU04637","C01379","to deduct from","deduct"],
-  ["KRU07673","H01900","to close","to close up"],
   ["KRU05163","D00634","to have a law-suit","have a law-suit with"],
   ["KRU11129","M00995","to arrive","to arrive at"],
   ["KRU07227","H01112","to differ with","to differ."],
@@ -2365,7 +2364,9 @@
   // Megillah 22b: closing the benediction is the liturgical close/end sense.
   ["KRU07673","H01900","to close","to close a benediction"],
   // Tosefta Bava Kamma IX:31: the scroll/roll held in one's hand.
-  ["KRU07810","I00177","roll of papers","roll"]
+  ["KRU07810","I00177","roll of papers","roll"],
+  // Physical close-up is a separate numbered sense from closing a benediction.
+  ["KRU07673","H01900","to close up","to close up"]
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
