@@ -7710,7 +7710,7 @@
       }
     ],
     "policy": "Rejected and deferred pairs are excluded from the pending discovery queue but remain recorded here with their source refs and rationale. Reconsider only with new source evidence.",
-    "reviewedSourceAlternativePairsAdded": 9,
+    "reviewedSourceAlternativePairsAdded": 5,
     "latestSourceAlternativeReview": {
       "date": "2026-11-29",
       "pairs": [
@@ -7733,30 +7733,6 @@
           "jastrowAlternative": "rashness"
         },
         {
-          "krupnik": "KRU02321",
-          "jastrow": "B00154",
-          "krupnikAlternative": "to search",
-          "jastrowAlternative": "to search"
-        },
-        {
-          "krupnik": "KRU02321",
-          "jastrow": "B00154",
-          "krupnikAlternative": "to examine",
-          "jastrowAlternative": "examine"
-        },
-        {
-          "krupnik": "KRU02523",
-          "jastrow": "B00518",
-          "krupnikAlternative": "vanity",
-          "jastrowAlternative": "vanity"
-        },
-        {
-          "krupnik": "KRU02523",
-          "jastrow": "B00518",
-          "krupnikAlternative": "idleness",
-          "jastrowAlternative": "idleness"
-        },
-        {
           "krupnik": "KRU02600",
           "jastrow": "B00561",
           "krupnikAlternative": "plunder",
@@ -7770,6 +7746,40 @@
         }
       ],
       "rationale": "Approved only exact alternative-level pairings whose original source definitions/citations support the same sense. Where one source gloss contains multiple meanings, the pair registry maps each alternative separately so distinct numbered meanings remain separate in the reader."
+    },
+    "deferredSourceGlossPairsAdded": 4,
+    "latestDeferredReview": {
+      "date": "2026-11-29",
+      "pairs": [
+        {
+          "krupnik": "KRU02321",
+          "jastrow": "B00154",
+          "krupnikAlternative": "to search",
+          "jastrowAlternative": "to search",
+          "reason": "Deferred: Jastrow combines 'to search' and 'examine' in one reader gloss, while Krupnik divides them into separate numbered senses. A record-level reader mapping cannot isolate the two without assigning the broader Jastrow gloss to both distinct senses."
+        },
+        {
+          "krupnik": "KRU02321",
+          "jastrow": "B00154",
+          "krupnikAlternative": "to examine",
+          "jastrowAlternative": "examine",
+          "reason": "Deferred: Jastrow combines 'to search' and 'examine' in one reader gloss, while Krupnik divides them into separate numbered senses. A record-level reader mapping cannot isolate the two without assigning the broader Jastrow gloss to both distinct senses."
+        },
+        {
+          "krupnik": "KRU02523",
+          "jastrow": "B00518",
+          "krupnikAlternative": "vanity",
+          "jastrowAlternative": "vanity",
+          "reason": "Deferred: Jastrow combines 'vanity' and 'idleness' in one reader gloss, while Krupnik separates them into distinct numbered senses. Do not merge the two meanings through a broad record-level gloss."
+        },
+        {
+          "krupnik": "KRU02523",
+          "jastrow": "B00518",
+          "krupnikAlternative": "idleness",
+          "jastrowAlternative": "idleness",
+          "reason": "Deferred: Jastrow combines 'vanity' and 'idleness' in one reader gloss, while Krupnik separates them into distinct numbered senses. Do not merge the two meanings through a broad record-level gloss."
+        }
+      ]
     }
   },
   "thirtyEighthReviewedTranche": {
