@@ -3373,4 +3373,11 @@ const hifilTaste=U.merge([
  {id:7838,entry:sourceByRef.get('KRU08143'),meanings:[{text:'to give to taste',label:'הִטְעִים הפ׳ 1'}]}
 ],'טעם');
 assert(hifilTaste.some(group=>group.sources.some(source=>source.entry.r==='I00609')&&group.sources.some(source=>source.entry.r==='KRU08143')),'the matching Hifil give-to-taste sense must still consolidate');
+
+const afelAnger=U.merge([
+ {id:7839,entry:sourceByRef.get('H01239'),meanings:[{text:'to make angry',label:'Af. אַחְמֵית'}]},
+ {id:7840,entry:sourceByRef.get('KRU07309'),meanings:[{text:'to make angry',label:'אַחְמֵת אפ׳'}]}
+],'חמת');
+assert(afelAnger.some(group=>group.sources.some(source=>source.entry.r==='H01239')&&group.sources.some(source=>source.entry.r==='KRU07309')),'English Af. and Hebrew אפ׳ labels must normalize to the same grammatical stem');
+
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU08143','I00609','to give to taste','to give to taste')),'the Hifil give-to-taste mapping must remain source- and alternative-scoped');
