@@ -169,13 +169,13 @@ const gibleanBalcony=U.merge([
 ],'גִּבְלִית');
 assert(gibleanBalcony.some(group=>group.sources.some(source=>source.entry.r==='C00112')&&group.sources.some(source=>source.entry.r==='KRU03575')),'the Giblean balcony definition should consolidate on its shared source citation');
 
-const circumcisionSenses=U.merge([
+const splitCeremonyAnatomy=U.merge([
  {id:5012,entry:{h:'גְּזוּרְתָּא',r:'C00536'},meanings:[{text:'circumcision, feast of circumcision; the circumcised membrum',label:''}]},
  {id:5013,entry:{h:'גְּזוּרְתָּא',r:'KRU03954',source:'krupnik'},meanings:[{text:'circumcision, feast of circumcision',label:'1'},{text:'the circumcised membrum',label:'2'}]}
 ],'גְּזוּרְתָּא');
-assert.equal(circumcisionSenses.length,2,'the ceremony and anatomical meanings must remain distinct');
-assert(circumcisionSenses.some(group=>group.sources.some(source=>source.entry.r==='C00536')&&group.sources.some(source=>source.entry.r==='KRU03954'&&source.meaning.label==='1')),'the circumcision ceremony should consolidate');
-assert(circumcisionSenses.some(group=>group.sources.some(source=>source.entry.r==='C00536')&&group.sources.some(source=>source.entry.r==='KRU03954'&&source.meaning.label==='2')),'the anatomical sense should remain separately paired');
+assert.equal(splitCeremonyAnatomy.length,2,'the ceremony and anatomical meanings must remain distinct');
+assert(splitCeremonyAnatomy.some(group=>group.sources.some(source=>source.entry.r==='C00536')&&group.sources.some(source=>source.entry.r==='KRU03954'&&source.meaning.label==='1')),'the circumcision ceremony should consolidate');
+assert(splitCeremonyAnatomy.some(group=>group.sources.some(source=>source.entry.r==='C00536')&&group.sources.some(source=>source.entry.r==='KRU03954'&&source.meaning.label==='2')),'the anatomical sense should remain separately paired');
 
 // The related Jastrow cross-reference A03396 lists both alternatives in one
 // undivided gloss. When it is present alongside A03394, neither Krupnik
@@ -610,7 +610,7 @@ const recoverStrong=U.merge([
 ],'בְּרִי');
 assert(recoverStrong.some(group=>group.sources.some(source=>source.entry.r==='KRU03320')&&group.sources.some(source=>source.entry.r==='B01237')),'the shared recovery/health sense should consolidate');
 
-const circumcisionSenses=U.merge([
+const splitCeremonyAnatomy=U.merge([
  {id:3001,entry:{h:'גְּזוּרְתָּא',r:'KRU03954',source:'krupnik'},meanings:[
   {text:'circumcision, feast of circumcision',label:'1'},
   {text:'the circumcised membrum',label:'2'}
@@ -619,8 +619,8 @@ const circumcisionSenses=U.merge([
   {text:'circumcision, feast of circumcision; the circumcised membrum',section:''}
  ]}
 ],'גְּזוּרְתָּא');
-const circumcisionSense1=circumcisionSenses.find(group=>group.sources.some(source=>source.entry.r==='KRU03954'&&source.meaning.text==='circumcision, feast of circumcision')&&group.sources.some(source=>source.entry.r==='C00536'));
-const circumcisionSense2=circumcisionSenses.find(group=>group.sources.some(source=>source.entry.r==='KRU03954'&&source.meaning.text==='the circumcised membrum')&&group.sources.some(source=>source.entry.r==='C00536'));
+const circumcisionSense1=splitCeremonyAnatomy.find(group=>group.sources.some(source=>source.entry.r==='KRU03954'&&source.meaning.text==='circumcision, feast of circumcision')&&group.sources.some(source=>source.entry.r==='C00536'));
+const circumcisionSense2=splitCeremonyAnatomy.find(group=>group.sources.some(source=>source.entry.r==='KRU03954'&&source.meaning.text==='the circumcised membrum')&&group.sources.some(source=>source.entry.r==='C00536'));
 assert(circumcisionSense1&&circumcisionSense2&&circumcisionSense1!==circumcisionSense2,'the two circumcision sub-senses must consolidate separately without swallowing each other');
 
 const dressedSkin=U.merge([
