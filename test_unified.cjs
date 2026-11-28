@@ -264,8 +264,8 @@ assert(touching.some(group=>group.sources.some(source=>source.entry.r==='C01425'
 
 
 const legalPermission=U.merge([
- {id:5853,entry:{h:'הֶיתֵּר',r:'KRU05853',source:'krupnik'},meanings:[{text:'permission',label:''}]},
- {id:495,entry:{h:'הֶיתֵּר',r:'E00495'},meanings:[{text:'release, legal permission, permitted object, legitimate action',label:''}]}
+ {id:495,entry:{h:'הֶיתֵּר',r:'E00495'},meanings:[{text:'release, legal permission, permitted object, legitimate action',label:''}]},
+ {id:5853,entry:{h:'הֶיתֵּר',r:'KRU05853',source:'krupnik'},meanings:[{text:'permission',label:''}]}
 ],'היתר');
 assert(legalPermission.some(group=>group.sources.some(source=>source.entry.r==='E00495')&&group.sources.some(source=>source.entry.r==='KRU05853')),'the legal-permission alternative should consolidate');
 assert(legalPermission.some(group=>group.text.includes('release')&&group.text.includes('permitted object')&&group.text.includes('legitimate action')),'the complete Jastrow legal-permission gloss must remain visible');
