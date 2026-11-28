@@ -2484,6 +2484,7 @@
 
   ["KRU08143","I00609","to give to taste","to give to taste"],
   ["KRU07427","H01468","cutaneous eruption","eruption"],
+  ["KRU08302","I00819","a sort of wasps","wasps"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
