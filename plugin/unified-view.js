@@ -1962,6 +1962,7 @@
   ["KRU11621","M01807","a trader enjoying a monopoly","a trading mart enjoying a monopoly.","Rejected: Jastrow describes the market/place enjoying monopoly privileges; Krupnik describes the individual trader. The shared monopoly wording does not make the referents identical."],
   ["KRU06892","H00561","to turn back","to cause to turn back, to cause to flee","Rejected: Krupnik gives the intransitive act of turning back; Jastrow's Af. phrase is causative, making someone turn back or flee. Preserve the voice distinction."],
   ["KRU01358","A02071","night","this evening, last night","Rejected: Krupnik's gloss is the general noun 'night'; Jastrow's phrase is an adverbial time expression ('this evening/last night'). The specific temporal expression is not interchangeable with the noun."],
+  ["KRU07673","H01900","to close, to end","to close up","Rejected: Krupnik sense 3 means to finish/close a benediction (Megillah 22b), while Jastrow sense 1 means physically closing an opening (Berakhot 6a). The shared verb is not the same numbered or contextual sense."],
  ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU06494","G00538","at times","times","Deferred: the Krupnik entry explicitly distinguishes 'time' from 'times'; this phrase pair is not one-to-one."],
@@ -2410,6 +2411,9 @@
   // Both numbered senses explicitly define the interrogative use of כלום;
   // Krupnik's parenthetical is explanatory, not a separate dictionary sense.
   ["KRU09440","K00703","is there any? has any? etc. (introducing a question)","is there any? has any?"],
+  // KRU03954 sense 1 is the circumcision ceremony; keep C00536's second gloss separate.
+  ["KRU03954","C00536","circumcision","circumcision"],
+  ["KRU03954","C00536","feast of circumcision","feast of circumcision"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
