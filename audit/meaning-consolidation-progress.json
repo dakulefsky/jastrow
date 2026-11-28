@@ -393,10 +393,10 @@
         "missing-gloss": 283
       },
       "rawCandidates": 567,
-      "reviewedNonSynonymPairs": 84,
-      "deferredSynonymPairs": 9,
+      "reviewedNonSynonymPairs": 115,
+      "deferredSynonymPairs": 11,
       "latestGeneratedFromCommit": "743bbac8a98b486499caa424ae44ed4e19757e0a",
-      "note": "Latest generated inventory from 20,177 original Hebrew source records: 475 candidate rows, 84 source-reviewed non-synonyms excluded, 9 deferred pairs, 1 guarded exact-alternative runtime match, and 474 candidates still requiring manual semantic review.",
+      "note": "Latest review expands source-reviewed Hebrew non-synonyms from 84 to 115 and explicit deferrals from 9 to 11. The regenerated queue will confirm the remaining manual-review count.",
       "reviewedSenseSegmentPairs": 2,
       "partialHebrewOverlap": 1
     },
@@ -1324,9 +1324,350 @@
           "עי׳ קִיפָה. ספרא שמיני פרק ג׳ פרשה ד׳: צירן ורוטבן ואת הקפה שלהן."
         ],
         "reason": "To coagulate/become thick versus the separate Kippa² food/liquid term; distinct homonymous senses."
+      },
+      {
+        "records": [
+          "KRU03133",
+          "KRU03135"
+        ],
+        "meanings": [
+          "פנה והסיר",
+          "פער פיו"
+        ],
+        "reason": "To clear/remove versus to open the mouth wide; distinct actions and source examples."
+      },
+      {
+        "records": [
+          "KRU03293",
+          "KRU03294"
+        ],
+        "meanings": [
+          "שם אבן טובה",
+          "אבות פ״ד מ״ח: ר׳ יוחנן בן ברוקא אמר כל המחלל; עיר׳ פ״ח מ״ב: ברוקה."
+        ],
+        "reason": "A gemstone name versus the personal name of Rabbi Yohanan ben Broka; distinct homonymous referents."
+      },
+      {
+        "records": [
+          "KRU03441",
+          "KRU03442"
+        ],
+        "meanings": [
+          "אדם",
+          "בשורה"
+        ],
+        "reason": "Mortal person versus tidings/news; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU03530",
+          "KRU03531"
+        ],
+        "meanings": [
+          "זמן קצוב, הנקודה שממנו מתחיל או גומר דבר",
+          "שם מקום"
+        ],
+        "reason": "A time limit/boundary versus a place name; distinct senses."
+      },
+      {
+        "records": [
+          "KRU03545",
+          "KRU03546"
+        ],
+        "meanings": [
+          "נבחר",
+          "שם צמח"
+        ],
+        "reason": "Excellent/selected versus the name of a plant; distinct lexical meanings."
+      },
+      {
+        "records": [
+          "KRU03634",
+          "KRU03691"
+        ],
+        "meanings": [
+          "שם איש",
+          "צָבור"
+        ],
+        "reason": "A personal name versus the adjective 'heaped/piled'; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU03660",
+          "KRU03661"
+        ],
+        "meanings": [
+          "בא בשנים",
+          "קלע וסבך חוטים או שערות וכדומה"
+        ],
+        "reason": "To become of age versus to plait threads or hair; unrelated actions."
+      },
+      {
+        "records": [
+          "KRU03862",
+          "KRU03863"
+        ],
+        "meanings": [
+          "גדוד",
+          "מעפורת, אדרת שמתכסים בה להנצל מאבק"
+        ],
+        "reason": "A troop/band versus a protective garment or duster; distinct objects."
+      },
+      {
+        "records": [
+          "KRU03887",
+          "KRU03888"
+        ],
+        "meanings": [
+          "1) גוף",
+          "נחזור לעניננו (בתלמוד: אחרי שהופסק הענין ע״י שקלא וטריא) a talmudical term גוּפא used for taking up a text or subject after an interruption by a discussion: returning to our subject | גוּפא <"
+        ],
+        "reason": "The noun 'body/substance' versus the Talmudic discourse marker 'returning to our subject'; distinct lexical and discourse functions."
+      },
+      {
+        "records": [
+          "KRU03937",
+          "KRU03938"
+        ],
+        "meanings": [
+          "שם עוף טורף",
+          "אוצר, גנזך"
+        ],
+        "reason": "A bird of prey versus a treasury/storehouse; distinct referents."
+      },
+      {
+        "records": [
+          "KRU04071",
+          "KRU04072"
+        ],
+        "meanings": [
+          "גר",
+          "נואף"
+        ],
+        "reason": "A convert/proselyte versus an adulterer; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU04120",
+          "KRU04121"
+        ],
+        "meanings": [
+          "שנולד בזמן אחד",
+          "קנה, סוף, בד נבוב"
+        ],
+        "reason": "Being born at the same time versus a reed/cane or hollow stalk; distinct senses."
+      },
+      {
+        "records": [
+          "KRU04120",
+          "KRU04121"
+        ],
+        "meanings": [
+          "שנולד בזמן אחד",
+          "שם עצם פרטי"
+        ],
+        "reason": "Being of the same age versus a personal name; distinct senses."
+      },
+      {
+        "records": [
+          "KRU04172",
+          "KRU04173"
+        ],
+        "meanings": [
+          "בעל אחות האשה",
+          "צד, שכנות"
+        ],
+        "reason": "A specific kinship relation (wife's sister's husband) versus side/neighborhood; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU04172",
+          "KRU04173"
+        ],
+        "meanings": [
+          "בעל אחות האשה",
+          "בהשאלה: דרך, אופן"
+        ],
+        "reason": "A specific kinship relation versus the transferred sense 'way/manner'; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU04185",
+          "KRU04186"
+        ],
+        "meanings": [
+          "חיבוק",
+          "זר, מסגרת"
+        ],
+        "reason": "An embrace versus a rim/frame/railing; distinct senses."
+      },
+      {
+        "records": [
+          "KRU04185",
+          "KRU04186"
+        ],
+        "meanings": [
+          "סתימה",
+          "זר, מסגרת"
+        ],
+        "reason": "Closing/sealing versus a rim/frame/railing; distinct senses."
+      },
+      {
+        "records": [
+          "KRU04202",
+          "KRU04203"
+        ],
+        "meanings": [
+          "מין חולי",
+          "שתיל"
+        ],
+        "reason": "A disease versus a plant shoot/sapling; distinct referents."
+      },
+      {
+        "records": [
+          "KRU04202",
+          "KRU04203"
+        ],
+        "meanings": [
+          "מין חולי",
+          "תוצאה (מה שיוצא מדבר)"
+        ],
+        "reason": "A disease versus the result/consequence of an act; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU04312",
+          "KRU04313"
+        ],
+        "meanings": [
+          "שם מדינה (בחצי אי אזיא)",
+          "התגלות"
+        ],
+        "reason": "Galatia, a geographical region, versus revelation; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU04383",
+          "KRU04384"
+        ],
+        "meanings": [
+          "שלם",
+          "החלט"
+        ],
+        "reason": "Perfect/complete versus a concluded decision; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU04383",
+          "KRU04384"
+        ],
+        "meanings": [
+          "כליל",
+          "כלייה"
+        ],
+        "reason": "The adverb 'entirely' versus destruction/annihilation; related wording does not make them equivalent."
+      },
+      {
+        "records": [
+          "KRU04383",
+          "KRU04384"
+        ],
+        "meanings": [
+          "כליל",
+          "החלט"
+        ],
+        "reason": "The adverb 'entirely' versus a concluded decision; distinct grammatical and semantic functions."
+      },
+      {
+        "records": [
+          "KRU04389",
+          "KRU04390"
+        ],
+        "meanings": [
+          "גמל",
+          "שם מקום"
+        ],
+        "reason": "Camel versus the place name Gamala; distinct homonymous senses."
+      },
+      {
+        "records": [
+          "KRU04389",
+          "KRU04390"
+        ],
+        "meanings": [
+          "גמל",
+          "יומא י״ח ע״א: יהושע בן גמלא."
+        ],
+        "reason": "Camel versus the personal name Gamla/Gamliel; distinct homonymous senses."
+      },
+      {
+        "records": [
+          "KRU04389",
+          "KRU04390"
+        ],
+        "meanings": [
+          "צמד",
+          "שם מקום"
+        ],
+        "reason": "A teaming arrangement versus the place name Gamala; distinct senses."
+      },
+      {
+        "records": [
+          "KRU04389",
+          "KRU04390"
+        ],
+        "meanings": [
+          "צמד",
+          "יומא י״ח ע״א: יהושע בן גמלא."
+        ],
+        "reason": "A teaming arrangement versus the personal name Gamla/Gamliel; distinct senses."
+      },
+      {
+        "records": [
+          "KRU04389",
+          "KRU04390"
+        ],
+        "meanings": [
+          "גשר צר",
+          "שם מקום"
+        ],
+        "reason": "A narrow bridge versus the place name Gamala; distinct referents."
+      },
+      {
+        "records": [
+          "KRU04389",
+          "KRU04390"
+        ],
+        "meanings": [
+          "גשר צר",
+          "יומא י״ח ע״א: יהושע בן גמלא."
+        ],
+        "reason": "A narrow bridge versus the personal name Gamla/Gamliel; distinct referents."
+      },
+      {
+        "records": [
+          "KRU04435",
+          "KRU04436"
+        ],
+        "meanings": [
+          "זנב",
+          "מרמה"
+        ],
+        "reason": "A tail versus deception/fallacy; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU04579",
+          "KRU04580"
+        ],
+        "meanings": [
+          "גרעין החרוב",
+          "אשה שנתיהדה"
+        ],
+        "reason": "A carob seed versus a woman who converted to Judaism; distinct meanings."
       }
     ],
-    "reviewedNonSynonymPairCount": 84,
+    "reviewedNonSynonymPairCount": 115,
     "deferredSynonymPairs": [
       {
         "records": [
@@ -1426,9 +1767,31 @@
           "עי׳ קִיפָה. ספרא שמיני פרק ג׳ פרשה ד׳: צירן ורוטבן ואת הקפה שלהן."
         ],
         "reason": "Both entries are cross-references to different headwords/forms with no shared explicit gloss; the relation cannot be resolved safely from these source lines alone."
+      },
+      {
+        "records": [
+          "KRU03025",
+          "KRU03026"
+        ],
+        "meanings": [
+          "חמוץ,",
+          "יין שנחמץ"
+        ],
+        "reason": "Deferred: the Hebrew glosses 'sour/fermenting' and 'wine that has fermented' may describe the same lexical phenomenon, but the source examples differ. Do not merge until the exact intended sense is confirmed."
+      },
+      {
+        "records": [
+          "KRU04460",
+          "KRU04461"
+        ],
+        "meanings": [
+          "טמון, שמור",
+          "אוצר"
+        ],
+        "reason": "Deferred: 'hidden/stored' and 'treasure/storehouse' are related but not demonstrably synonymous; preserve the distinction pending source-context review."
       }
     ],
-    "deferredSynonymPairCount": 9
+    "deferredSynonymPairCount": 11
   },
   "secondReviewedTranche": {
     "attemptedRows": 46,
