@@ -6363,6 +6363,94 @@
           "to flow"
         ],
         "reason": "Rejected: Krupnik explicitly separates 'to flow' (sense 1) from 'to flow out' (sense 2). Jastrow's phrase 'to flow' matches the first sense, not the more specific second sense."
+      },
+      {
+        "refs": [
+          "KRU04454",
+          "C01132"
+        ],
+        "glosses": [
+          "to recline (for meals), to lie down, to sleep",
+          "to cause to lie down"
+        ],
+        "reason": "Rejected: Jastrow's candidate is explicitly the Af. causative 'to cause to lie down'; Krupnik's cited entry gives the base/reflexive actions 'to recline, lie down, sleep'. The causative and non-causative forms must remain separate."
+      },
+      {
+        "refs": [
+          "KRU19040",
+          "U01115"
+        ],
+        "glosses": [
+          "to cause to lie down",
+          "to lie down; to die; to lie with"
+        ],
+        "reason": "Rejected: Krupnik's candidate is the Af. causative 'to cause to lie down', while Jastrow's base-form gloss describes lying down, dying, or lying with. The change in verbal stem and valency is substantive."
+      },
+      {
+        "refs": [
+          "KRU03359",
+          "B01292"
+        ],
+        "glosses": [
+          "a benediction of consolation",
+          "benediction, prayer to be recited on certain occasions"
+        ],
+        "reason": "Rejected: Krupnik's phrase is a particular benediction of consolation; Jastrow's phrase is the general category of a benediction/prayer. A specific subtype is not interchangeable with the broader category."
+      },
+      {
+        "refs": [
+          "KRU03589",
+          "C00131"
+        ],
+        "glosses": [
+          "a certain man, euphem: I, thou",
+          "man"
+        ],
+        "reason": "Rejected: Jastrow's 'man' is the ordinary noun, while Krupnik records a euphemistic pronominal use ('I, thou'). The shared lexical gloss does not establish the same grammatical use."
+      },
+      {
+        "refs": [
+          "KRU04798",
+          "D00142"
+        ],
+        "glosses": [
+          "gold coin",
+          "gold"
+        ],
+        "reason": "Rejected: Jastrow's gloss denotes gold as a substance/material; Krupnik's numbered gloss denotes a gold coin. The material and the object made from it are distinct senses."
+      },
+      {
+        "refs": [
+          "KRU04826",
+          "D00178"
+        ],
+        "glosses": [
+          "with one’s back to",
+          "back"
+        ],
+        "reason": "Rejected: Jastrow's gloss is the noun 'back'; Krupnik's phrase is the relational idiom 'with one's back to'. The shared word does not make the noun and phrase equivalent."
+      },
+      {
+        "refs": [
+          "KRU04855",
+          "D00335"
+        ],
+        "glosses": [
+          "careful, accurate",
+          "calculating, accurate scholar"
+        ],
+        "reason": "Rejected: Jastrow describes a person (an accurate/calculating scholar), while Krupnik's phrase describes the quality 'careful, accurate'. Person and attribute are different grammatical meanings."
+      },
+      {
+        "refs": [
+          "KRU04934",
+          "D00335"
+        ],
+        "glosses": [
+          "accurate",
+          "calculating, accurate scholar"
+        ],
+        "reason": "Rejected: Jastrow describes a person (an accurate/calculating scholar), while Krupnik's phrase describes the quality 'accurate'. Person and attribute are different grammatical meanings."
       }
     ],
     "deferredSourceGlossPairs": [
@@ -7003,6 +7091,61 @@
           "large court"
         ],
         "reason": "Deferred: Jastrow's 'large court' is explained as centenaria/large weights or a large court in different contexts, while Krupnik's entry is a courtyard. The source examples and semantic focus do not establish equivalence."
+      },
+      {
+        "refs": [
+          "KRU06023",
+          "A02838"
+        ],
+        "glosses": [
+          "setting apart, offering",
+          "separation, setting apart for a sacred purpose"
+        ],
+        "reason": "Deferred: Jastrow's source entry also has a separate 'thing set apart, offering, gift' explanation, while Krupnik divides isolation for sacred purposes from setting-apart/offering senses. The candidate phrase alone does not identify the correct numbered segment safely."
+      },
+      {
+        "refs": [
+          "KRU03378",
+          "B01318"
+        ],
+        "glosses": [
+          "hair, thread",
+          "something white, white thread"
+        ],
+        "reason": "Deferred: both sources cite the same Gittin 69a and Shabbat 67a examples for a white hair/thread, strongly suggesting a shared referent. However, Jastrow's source segment also says 'something white' and Krupnik combines 'hair, thread'; defer until the reader's alternative boundaries can isolate 'white thread' without absorbing the broader gloss."
+      },
+      {
+        "refs": [
+          "KRU03472",
+          "B01384"
+        ],
+        "glosses": [
+          "symptom of virginity",
+          "virginity, token"
+        ],
+        "reason": "Deferred: the glosses overlap, but Jastrow includes both virginity and its token/symptom, while Krupnik gives only the symptom. The sources cite different passages; retain the narrower distinction pending closer source review."
+      },
+      {
+        "refs": [
+          "KRU03800",
+          "C00362"
+        ],
+        "glosses": [
+          "membrum virile",
+          "membrum"
+        ],
+        "reason": "Deferred: 'membrum' may be an abbreviated euphemism for the male organ, but the current source excerpts do not establish that the generic-looking Jastrow gloss is exactly equivalent to Krupnik's explicit anatomical gloss."
+      },
+      {
+        "refs": [
+          "KRU03801",
+          "C00362"
+        ],
+        "glosses": [
+          "body, cadaver",
+          "inner body, creature"
+        ],
+        "reason": "Deferred: the source glosses may overlap at 'body', but Jastrow's 'inner body/creature' and Krupnik's 'body/cadaver' have different semantic focus. Keep separate until citations establish a shared individual sense."
       }
     ],
     "policy": "Rejected and deferred pairs are excluded from the pending discovery queue but remain recorded here with their source refs and rationale. Reconsider only with new source evidence."
@@ -10471,5 +10614,106 @@
       }
     ],
     "policy": "Accepted only where exact source citations and reader-displayed phrases support the same individual sense. Similar wording with a changed referent, voice, or grammatical use is explicitly rejected."
+  },
+  "nextSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "4eec2fd324240de59926f60b37d05038403ea0bb",
+    "accepted": [],
+    "rejected": [
+      {
+        "krupnik": "KRU04454",
+        "jastrow": "C01132",
+        "krupnikGloss": "to recline (for meals), to lie down, to sleep",
+        "jastrowGloss": "to cause to lie down",
+        "reason": "Rejected: Jastrow's candidate is explicitly the Af. causative 'to cause to lie down'; Krupnik's cited entry gives the base/reflexive actions 'to recline, lie down, sleep'. The causative and non-causative forms must remain separate."
+      },
+      {
+        "krupnik": "KRU19040",
+        "jastrow": "U01115",
+        "krupnikGloss": "to cause to lie down",
+        "jastrowGloss": "to lie down; to die; to lie with",
+        "reason": "Rejected: Krupnik's candidate is the Af. causative 'to cause to lie down', while Jastrow's base-form gloss describes lying down, dying, or lying with. The change in verbal stem and valency is substantive."
+      },
+      {
+        "krupnik": "KRU03359",
+        "jastrow": "B01292",
+        "krupnikGloss": "a benediction of consolation",
+        "jastrowGloss": "benediction, prayer to be recited on certain occasions",
+        "reason": "Rejected: Krupnik's phrase is a particular benediction of consolation; Jastrow's phrase is the general category of a benediction/prayer. A specific subtype is not interchangeable with the broader category."
+      },
+      {
+        "krupnik": "KRU03589",
+        "jastrow": "C00131",
+        "krupnikGloss": "a certain man, euphem: I, thou",
+        "jastrowGloss": "man",
+        "reason": "Rejected: Jastrow's 'man' is the ordinary noun, while Krupnik records a euphemistic pronominal use ('I, thou'). The shared lexical gloss does not establish the same grammatical use."
+      },
+      {
+        "krupnik": "KRU04798",
+        "jastrow": "D00142",
+        "krupnikGloss": "gold coin",
+        "jastrowGloss": "gold",
+        "reason": "Rejected: Jastrow's gloss denotes gold as a substance/material; Krupnik's numbered gloss denotes a gold coin. The material and the object made from it are distinct senses."
+      },
+      {
+        "krupnik": "KRU04826",
+        "jastrow": "D00178",
+        "krupnikGloss": "with one’s back to",
+        "jastrowGloss": "back",
+        "reason": "Rejected: Jastrow's gloss is the noun 'back'; Krupnik's phrase is the relational idiom 'with one's back to'. The shared word does not make the noun and phrase equivalent."
+      },
+      {
+        "krupnik": "KRU04855",
+        "jastrow": "D00335",
+        "krupnikGloss": "careful, accurate",
+        "jastrowGloss": "calculating, accurate scholar",
+        "reason": "Rejected: Jastrow describes a person (an accurate/calculating scholar), while Krupnik's phrase describes the quality 'careful, accurate'. Person and attribute are different grammatical meanings."
+      },
+      {
+        "krupnik": "KRU04934",
+        "jastrow": "D00335",
+        "krupnikGloss": "accurate",
+        "jastrowGloss": "calculating, accurate scholar",
+        "reason": "Rejected: Jastrow describes a person (an accurate/calculating scholar), while Krupnik's phrase describes the quality 'accurate'. Person and attribute are different grammatical meanings."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU06023",
+        "jastrow": "A02838",
+        "krupnikGloss": "setting apart, offering",
+        "jastrowGloss": "separation, setting apart for a sacred purpose",
+        "reason": "Deferred: Jastrow's source entry also has a separate 'thing set apart, offering, gift' explanation, while Krupnik divides isolation for sacred purposes from setting-apart/offering senses. The candidate phrase alone does not identify the correct numbered segment safely."
+      },
+      {
+        "krupnik": "KRU03378",
+        "jastrow": "B01318",
+        "krupnikGloss": "hair, thread",
+        "jastrowGloss": "something white, white thread",
+        "reason": "Deferred: both sources cite the same Gittin 69a and Shabbat 67a examples for a white hair/thread, strongly suggesting a shared referent. However, Jastrow's source segment also says 'something white' and Krupnik combines 'hair, thread'; defer until the reader's alternative boundaries can isolate 'white thread' without absorbing the broader gloss."
+      },
+      {
+        "krupnik": "KRU03472",
+        "jastrow": "B01384",
+        "krupnikGloss": "symptom of virginity",
+        "jastrowGloss": "virginity, token",
+        "reason": "Deferred: the glosses overlap, but Jastrow includes both virginity and its token/symptom, while Krupnik gives only the symptom. The sources cite different passages; retain the narrower distinction pending closer source review."
+      },
+      {
+        "krupnik": "KRU03800",
+        "jastrow": "C00362",
+        "krupnikGloss": "membrum virile",
+        "jastrowGloss": "membrum",
+        "reason": "Deferred: 'membrum' may be an abbreviated euphemism for the male organ, but the current source excerpts do not establish that the generic-looking Jastrow gloss is exactly equivalent to Krupnik's explicit anatomical gloss."
+      },
+      {
+        "krupnik": "KRU03801",
+        "jastrow": "C00362",
+        "krupnikGloss": "body, cadaver",
+        "jastrowGloss": "inner body, creature",
+        "reason": "Deferred: the source glosses may overlap at 'body', but Jastrow's 'inner body/creature' and Krupnik's 'body/cadaver' have different semantic focus. Keep separate until citations establish a shared individual sense."
+      }
+    ],
+    "policy": "Conservative semantic review: reject grammatical/semantic category mismatches; defer broad/narrow or multi-sense cases when the reader-visible boundary cannot isolate one sense. No automatic merges."
   }
 }
