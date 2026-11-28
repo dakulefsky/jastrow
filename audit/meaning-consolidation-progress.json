@@ -385,7 +385,7 @@
       "repeatedHeadwordForms": 1726,
       "candidates": 442,
       "runtimeRuleHandledCandidates": 1,
-      "manualReviewCandidates": 441,
+      "manualReviewCandidates": 406,
       "evidenceCounts": {
         "exact-gloss": 1,
         "shared-content-terms": 0,
@@ -393,10 +393,10 @@
         "missing-gloss": 283
       },
       "rawCandidates": 567,
-      "reviewedNonSynonymPairs": 115,
+      "reviewedNonSynonymPairs": 150,
       "deferredSynonymPairs": 11,
       "latestGeneratedFromCommit": "467a1af2d7e70656fe45b76667b06b3b69eacdab",
-      "note": "Regenerated from 20,177 original Hebrew source records. The queue now contains 442 rows: 115 source-reviewed non-synonym pairs are excluded, 11 ambiguous pairs remain explicitly deferred, one exact Hebrew alternative is handled by the guarded runtime rule, and 441 candidates still require manual semantic review. English gloss overlap is only a discovery clue; Hebrew definitions remain authoritative.",
+      "note": "The source-reviewed Hebrew non-synonym register now covers 150 pairs (up from 115). Thirty-five additional homonym/distinct-sense collisions were checked against the Hebrew glosses and source citations. The regenerated inventory is still pending; do not infer that every remaining candidate is a synonym.",
       "reviewedSenseSegmentPairs": 2,
       "partialHebrewOverlap": 1
     },
@@ -1665,9 +1665,394 @@
           "אשה שנתיהדה"
         ],
         "reason": "A carob seed versus a woman who converted to Judaism; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU04583",
+          "KRU04584"
+        ],
+        "meanings": [
+          "שם מקום",
+          "מה שנגרד מהכלי"
+        ],
+        "reason": "A place name versus material scraped from a utensil; distinct senses."
+      },
+      {
+        "records": [
+          "KRU04970",
+          "KRU04973"
+        ],
+        "meanings": [
+          "נתרגל",
+          "1) דרך ודרס"
+        ],
+        "reason": "Getting accustomed versus treading/threshing/disregarding; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU05145",
+          "KRU05146"
+        ],
+        "meanings": [
+          "שמא, אולי",
+          "מכסה"
+        ],
+        "reason": "Perhaps/maybe versus a cover; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU05228",
+          "KRU05229"
+        ],
+        "meanings": [
+          "מגודלים",
+          "מוט כפול"
+        ],
+        "reason": "Grown/adult versus a double pole; distinct referents."
+      },
+      {
+        "records": [
+          "KRU05234",
+          "KRU05235"
+        ],
+        "meanings": [
+          "זֵר",
+          "דירה"
+        ],
+        "reason": "A crown/wreath versus a dwelling; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU05469",
+          "KRU05470"
+        ],
+        "meanings": [
+          "דור",
+          "מין אבן טובה"
+        ],
+        "reason": "Generation versus a precious stone; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU05469",
+          "KRU05470"
+        ],
+        "meanings": [
+          "שורה",
+          "מין אבן טובה"
+        ],
+        "reason": "A row/line versus a precious stone; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU05469",
+          "KRU05470"
+        ],
+        "meanings": [
+          "מדורה",
+          "מין אבן טובה"
+        ],
+        "reason": "A pyre/fire versus a precious stone; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU05469",
+          "KRU05471"
+        ],
+        "meanings": [
+          "דור",
+          "תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא."
+        ],
+        "reason": "Generation versus a court/yard in the cited Esther passage; distinct senses."
+      },
+      {
+        "records": [
+          "KRU05469",
+          "KRU05471"
+        ],
+        "meanings": [
+          "דור",
+          "פסח׳ כ״ו ע״א: אסא דרא."
+        ],
+        "reason": "Generation versus dampness in the cited Pesachim passage; distinct senses."
+      },
+      {
+        "records": [
+          "KRU05470",
+          "KRU05471"
+        ],
+        "meanings": [
+          "מין אבן טובה",
+          "תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא."
+        ],
+        "reason": "A precious stone versus a court/yard; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU05470",
+          "KRU05471"
+        ],
+        "meanings": [
+          "מין אבן טובה",
+          "פסח׳ כ״ו ע״א: אסא דרא."
+        ],
+        "reason": "A precious stone versus dampness; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU05870",
+          "KRU05871"
+        ],
+        "meanings": [
+          "תרג׳ מש׳ כ״ג ז׳ (כן הוא): הכן הוא.",
+          "הזמנה, התכוננות"
+        ],
+        "reason": "'Thus' in the cited proverb versus preparation/designation; distinct senses."
+      },
+      {
+        "records": [
+          "KRU05870",
+          "KRU05871"
+        ],
+        "meanings": [
+          "תרג׳ מש׳ כ״ג ז׳ (כן הוא): הכן הוא.",
+          "ציון הדרכים לערי מקלט"
+        ],
+        "reason": "'Thus' versus marking roads to cities of refuge; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU06294",
+          "KRU06295"
+        ],
+        "meanings": [
+          "קטן",
+          "שם אמוראים"
+        ],
+        "reason": "Small/little versus names of Amoraim; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU06396",
+          "KRU06397"
+        ],
+        "meanings": [
+          "שם אמורא",
+          "פסיק״ר כ״ג־כ״ד: אייתין זימנא וכו׳ <"
+        ],
+        "reason": "A personal name of an Amora versus the cited summons expression; distinct senses."
+      },
+      {
+        "records": [
+          "KRU06396",
+          "KRU06397"
+        ],
+        "meanings": [
+          "זמן",
+          "פסיק״ר כ״ג־כ״ד: אייתין זימנא וכו׳ <"
+        ],
+        "reason": "Time versus the cited summons expression; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU06396",
+          "KRU06397"
+        ],
+        "meanings": [
+          "פעם …",
+          "פסיק״ר כ״ג־כ״ד: אייתין זימנא וכו׳ <"
+        ],
+        "reason": "An occurrence/occasion versus the cited summons expression; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU06415",
+          "KRU06416"
+        ],
+        "meanings": [
+          "נאד",
+          "חיבור וקישור"
+        ],
+        "reason": "A skin-bag versus connection/binding; distinct senses."
+      },
+      {
+        "records": [
+          "KRU06415",
+          "KRU06416"
+        ],
+        "meanings": [
+          "נאד",
+          "חיוב, התחייבות"
+        ],
+        "reason": "A skin-bag versus obligation/commitment; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU06415",
+          "KRU06416"
+        ],
+        "meanings": [
+          "כבל",
+          "חיבור וקישור"
+        ],
+        "reason": "A chain versus connection/binding; related imagery does not establish synonymy."
+      },
+      {
+        "records": [
+          "KRU06415",
+          "KRU06416"
+        ],
+        "meanings": [
+          "כבל",
+          "חיוב, התחייבות"
+        ],
+        "reason": "A chain versus obligation/commitment; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU06613",
+          "KRU06614"
+        ],
+        "meanings": [
+          "דוד",
+          "שמות אמוראים"
+        ],
+        "reason": "An uncle versus names of Amoraim; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU06976",
+          "KRU06977"
+        ],
+        "meanings": [
+          "מסביב",
+          "תפוח"
+        ],
+        "reason": "Around/surrounding versus an apple/apple-tree; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU06976",
+          "KRU06977"
+        ],
+        "meanings": [
+          "מסביב",
+          "פעמון"
+        ],
+        "reason": "Around/surrounding versus a bell; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU07059",
+          "KRU07060"
+        ],
+        "meanings": [
+          "שטף",
+          "שם עיר בארץ ישראל"
+        ],
+        "reason": "An inundation/flow versus a town in the Land of Israel; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU07060",
+          "KRU07061"
+        ],
+        "meanings": [
+          "שם עיר בארץ ישראל",
+          "שבת נ״ט ע״א: חיפה דמליח ולא קמיח ולא עפיץ."
+        ],
+        "reason": "Haifa, a town, versus untanned skin in the cited Shabbat passage; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU07124",
+          "KRU07125"
+        ],
+        "meanings": [
+          "מתוק",
+          "חומץ"
+        ],
+        "reason": "Sweetness versus vinegar; opposing and distinct meanings."
+      },
+      {
+        "records": [
+          "KRU07125",
+          "KRU07127"
+        ],
+        "meanings": [
+          "חומץ",
+          "חול"
+        ],
+        "reason": "Vinegar versus sand; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU07125",
+          "KRU07127"
+        ],
+        "meanings": [
+          "חומץ",
+          "מין עוף"
+        ],
+        "reason": "Vinegar versus a bird/Phoenix; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU07154",
+          "KRU07155"
+        ],
+        "meanings": [
+          "תרג׳ ירוש׳ בר׳ ט״ז ז׳ (שור): חלוצא; יב״ע שם שם י״ד (ברד): חלוצה.",
+          "אלמנה שהיבם שלה מאן לקחתה וחלצה לו נעלו כדין"
+        ],
+        "reason": "A cited place-name/form versus a widow released by the halitzah ceremony; distinct referents."
+      },
+      {
+        "records": [
+          "KRU07219",
+          "KRU07220"
+        ],
+        "meanings": [
+          "נצר",
+          "הפך"
+        ],
+        "reason": "A shoot/sprout versus reversal/turning back; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU07219",
+          "KRU07220"
+        ],
+        "meanings": [
+          "גומא",
+          "הפך"
+        ],
+        "reason": "A reed versus reversal/turning back; distinct meanings."
+      },
+      {
+        "records": [
+          "KRU07568",
+          "KRU07569"
+        ],
+        "meanings": [
+          "הכריז חרם ונדוי",
+          "הקדיש"
+        ],
+        "reason": "To proclaim a ban/excommunication versus to consecrate/dedicate; distinct legal actions."
+      },
+      {
+        "records": [
+          "KRU07568",
+          "KRU07569"
+        ],
+        "meanings": [
+          "פרס רשת",
+          "הקדיש"
+        ],
+        "reason": "To spread a net versus to consecrate/dedicate; unrelated actions."
       }
     ],
-    "reviewedNonSynonymPairCount": 115,
+    "reviewedNonSynonymPairCount": 150,
     "deferredSynonymPairs": [
       {
         "records": [
