@@ -1930,6 +1930,7 @@
  // proposing known false positives or unresolved cases.
  const sourceGlossDecisionKey=(a,b,x,y)=>[a,b].sort().join('|')+'::'+[clean(x),clean(y)].sort().join(' | ');
  const rejectedSourceGlossPairs=new Map([
+  ["KRU06827","H00443","to make clear, to make evident","to perforate; to be transparent, white, clear","Rejected: Jastrow's base-form phrase describes perforating/being transparent or clear; Krupnik's candidate is Piel causative ('to make clear, to make evident'). Jastrow separately records a Piel 'to make clear, evident' sense, which is the corresponding derived form."],
   ["KRU03873","C00445","to embolden one's heart, to become bold","to swell, be bold","Rejected: Jastrow's base-form sense is 'to swell, be bold'; Krupnik's candidate is the derived Hifil phrase 'to embolden one's heart, to become bold'. The matching Hifil alternative is separately source-mapped."],
   ["KRU03873","C00445","to become bold","to swell, be bold","Rejected: Jastrow's base-form sense 'to swell, be bold' must not be paired with Krupnik's derived Atpael 'to become bold'. The base-form Qal meaning is separately available in Krupnik."],
   ["KRU07309","H01239","to make angry","to get hot, angry","Rejected: Jastrow's base-form sense is intransitive ('to get hot, angry'); Krupnik's candidate is Af. causative ('to make angry'). Jastrow separately records the Af. form with the matching causative meaning, so the base-form sense must remain distinct."],
