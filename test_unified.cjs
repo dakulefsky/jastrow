@@ -3398,3 +3398,12 @@ const hifilBoldness=U.merge([
  {id:7844,entry:sourceByRef.get('KRU03873'),meanings:[{text:"to embolden one's heart",label:'הֵגִיס הפ׳'}]}
 ],'גוס');
 assert(hifilBoldness.some(group=>group.sources.some(source=>source.entry.r==='C00445')&&group.sources.some(source=>source.entry.r==='KRU03873')),'the matching Hifil emboldening senses must still consolidate');
+
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU06827','H00443','to make clear, to make evident','to perforate; to be transparent, white, clear')),'the base transparency/perforation phrase must not pair with the Piel make-clear form');
+assertNoCrossSourceMerge('KRU06827','H00443','to make clear, to make evident','to perforate; to be transparent, white, clear','חור','the base transparency sense must remain separate from the Piel causative clear-making sense');
+
+const pielClear=U.merge([
+ {id:7845,entry:sourceByRef.get('H00443'),meanings:[{text:'to make clear, evident',label:'Pi. חִוֵּור'}]},
+ {id:7846,entry:sourceByRef.get('KRU06827'),meanings:[{text:'to make clear, to make evident',label:'חִוֵּר פיעל,'}]}
+],'חור');
+assert(pielClear.some(group=>group.sources.some(source=>source.entry.r==='H00443')&&group.sources.some(source=>source.entry.r==='KRU06827')),'the matching Piel make-clear senses must still consolidate');
