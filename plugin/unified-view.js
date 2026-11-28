@@ -2021,6 +2021,8 @@
   ["KRU06922","H00615","to sin","to cause to sin","Rejected: Krupnik's base verb 'to sin' is intransitive; Jastrow's Hif. is causative 'to cause to sin'. These are different verbal stems and valencies."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
+  ["KRU05897","E00566","rule, tradional law","traditional law, tradition, custom.","Deferred: Krupnik sense 1 combines 'rule' and 'traditional law', while Jastrow separates 'practice/adopted opinion/rule' (sense 1) from 'traditional law/tradition/custom' (sense 2). The exact 'rule' alternative is already handled; mapping the second Jastrow sense to the same Krupnik numbered sense could collapse distinct Jastrow senses, so retain for later source review."],
+  ["KRU05981","E00709","mourning, lamentation, funeral address","funeral ceremonies, manifestations of mourning, funeral address, eulogy","Deferred: both entries contain overlapping but non-identical lists of funeral-related meanings. The exact 'funeral address' alternative is already handled; the remaining cross-overlaps ('manifestations of mourning'/'mourning' and 'funeral ceremonies'/'funeral address') are not sufficiently one-to-one to merge the entire source senses."],
   ["KRU06494","G00538","at times","times","Deferred: the Krupnik entry explicitly distinguishes 'time' from 'times'; this phrase pair is not one-to-one."],
   ["KRU06494","G00538","at other times","times","Deferred: the Krupnik entry explicitly distinguishes 'time' from 'times'; this phrase pair is not one-to-one."],
   ["KRU19531","U02126","skilled in boring","one known to be skilled in boring","Deferred: source-citation verification was not completed."],
