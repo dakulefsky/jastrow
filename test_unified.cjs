@@ -211,6 +211,12 @@ const truncatedStJohnsBread=U.merge([
 assert.equal(truncatedStJohnsBread.length,2,'an incomplete Jastrow fragment must not be merged with the complete Krupnik seed definition');
 assert(!truncatedStJohnsBread.some(group=>group.sources.some(source=>source.entry.r==='C01287')&&group.sources.some(source=>source.entry.r==='KRU04579')),'the truncated “the seed of St.” phrase must remain unmerged');
 assert([...U.deferredSourceGlossPairs.values()].some(reason=>reason.includes('reader extractor')&&reason.includes('complete phrase')),'the truncated source phrase must remain explicitly deferred');
+const detachedStJohnsBread=U.merge([
+ {id:3073,entry:{h:'גֵּרָה I',r:'C01287'},meanings:[{text:'John’s bread',label:'',section:'—2)'}]},
+ {id:3074,entry:{h:'גֵּרָה',r:'KRU04579',source:'krupnik'},meanings:[{text:'seed of St. John’s bread',label:'2'}]}
+],'גֵּרָה');
+assert.equal(detachedStJohnsBread.length,2,'the detached “John’s bread” reader fragment must not merge with the complete Krupnik definition');
+assert([...U.deferredSourceGlossPairs.values()].some(reason=>reason.includes('detached fragment')&&reason.includes('John’s bread')),'the detached italic fragment must remain explicitly deferred');
 
 const calyx=U.merge([
  {id:3065,entry:{h:'גִּבְעוֹל',r:'C00124'},meanings:[{text:'calyx',label:''}]},
