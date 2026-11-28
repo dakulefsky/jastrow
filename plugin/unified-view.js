@@ -2374,7 +2374,6 @@
   // Both glosses describe the garment's border/bosom.
   ["KRU07437","H01483","border of a garment","border"],
   // Genesis Rabbah 36 explicitly identifies this as the cloak worn by the prayer leader.
-  ["KRU08056","I00504","Tallith, the prayer cloak","the cloak of the leader in prayer"],
   // Targum Y. Genesis XV:17: the sun sets.
   ["KRU08099","I00560","to set (of the sun)","to set"]
  ];
