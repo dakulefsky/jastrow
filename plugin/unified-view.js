@@ -1901,6 +1901,10 @@
   // the two Krupnik records document the same chalk used to clean silverware.
   ["KRU04655","C01408","chalk","chalk, white earth"],
   ["KRU17713","C01408","chalk","chalk, white earth"],
+  // KRU05683 cites Kelim XXV:6, the same source cited by A00544.
+  // E00194 explicitly cross-refers to A00544 and repeats its border/rim gloss.
+  ["KRU05683","A00544","rim","border of a vessel, rim"],
+  ["KRU05683","E00194","rim","border, rim"],
  ].filter(pair=>Array.isArray(pair)&&pair.length===4).map(pair=>{const [a,b,x,y]=pair;return [a,b].sort().join('|')+'::'+[clean(x),clean(y)].sort().join(' | ');}));
  // Alternative-level matches are narrower than whole-gloss matches:
  // one shared sense can consolidate without absorbing neighboring meanings.
