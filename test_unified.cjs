@@ -2963,3 +2963,14 @@ const liquidMeasure=cupAndMeasure.find(group=>group.sources.some(source=>source.
 assert(liquidMeasure,'the shared Bava Batra 58b liquid-measure sense should consolidate');
 assert.equal(liquidMeasure.sources.length,2,'both liquid-measure source records should remain available');
 assert(cupAndMeasure.some(group=>group.text==='a small cup'&&group.sources.length===1),'the separate small-cup sense must remain independent');
+
+
+// 88th semantic-review tranche: match the Pi. transfer sense only.
+const privilegeTransfer=U.merge([
+ {id:5201,entry:sourceByRef.get('G00455'),meanings:[{text:'to obtain a privilege for, take possession in behalf of; to transfer, make an assignment to',label:'Pi. זִכָּה  זִיכָּ׳',section:'—2)'}]},
+ {id:5202,entry:sourceByRef.get('KRU06436'),meanings:[{text:'to transfer a privilege',label:''}]}
+],'זכי');
+const privilegeTransferGroup=privilegeTransfer.find(group=>group.sources.some(source=>source.entry.r==='G00455')&&group.sources.some(source=>source.entry.r==='KRU06436'));
+assert(privilegeTransferGroup,'the shared Bava Batra privilege-transfer sense should consolidate');
+assert.equal(privilegeTransferGroup.sources.length,2,'both privilege-transfer source records should remain available');
+assert(privilegeTransfer.some(group=>group.sources.length===1&&group.sources.some(source=>source.entry.r==='G00455')&&group.text.includes('to obtain a privilege for')),'the separate acquire/hold-a-privilege sense must remain independent');
