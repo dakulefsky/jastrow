@@ -82,7 +82,7 @@
     "addedUniqueSourceGlossPairs": 17,
     "attemptedRows": 28,
     "rejectedNotDisplayed": 0,
-    "currentTotal": 703,
+    "currentTotal": 706,
     "acceptedPairs": [
       [
         "KRU08934",
@@ -9663,6 +9663,39 @@
     "safeguards": [
       "Removed both incomplete-phrase mappings so no partial English fragment can be displayed as a complete definition.",
       "Keep both candidate pairs deferred until the reader extractor can represent the complete phrase and parenthetical structure."
+    ]
+  },
+  "eightySixthReviewedTranche": {
+    "attemptedCandidates": 3,
+    "addedUniqueSourceGlossPairs": 3,
+    "acceptedPairs": [
+      [
+        "KRU05038",
+        "D00483",
+        "storing up",
+        "storing of grain, piling up"
+      ],
+      [
+        "KRU05179",
+        "D00666",
+        "tenancy",
+        "a binding relation, the relation of a serf or peasant, a sort of tenancy"
+      ],
+      [
+        "KRU05187",
+        "D00666",
+        "tenancy",
+        "a binding relation, the relation of a serf or peasant, a sort of tenancy"
+      ]
+    ],
+    "evidence": [
+      "D00483/KRU05038: both define the storing of grain; both cite Gittin 47a and the same דיגונך passage.",
+      "D00666/KRU05179: Jastrow's definition explicitly identifies a form of tenancy; Krupnik defines חכירה as tenancy. Their shared headword and the cited Yalkut Leviticus passage support the same sense.",
+      "D00666/KRU05187: the same tenancy sense is independently cited by Krupnik at Kiddushin 60b, which is also cited by Jastrow D00666."
+    ],
+    "safeguards": [
+      "The two KRU tenancy records are retained as separate source references, not discarded as duplicates.",
+      "No neighboring headword senses or grammatical forms are affected."
     ]
   },
   "latestValidation": {
