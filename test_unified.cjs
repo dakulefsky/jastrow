@@ -825,7 +825,7 @@ const finalSemanticFixtures=[
  {word:'יֵבָא',kr:'KRU08390',jr:'J00028',k:'it corresponds to',j:'it agrees with, corresponds to'},
  {word:'נוֹחַ II',kr:'KRU12467',jr:'N00343',k:'good, better (for)',j:'it is good'},
  {word:'גָּרַע I',kr:'KRU04637',jr:'C01379',k:'to deduct from',j:'to scrape off, to diminish, deduct'},
- {word:'חֲתַם',kr:'KRU07673',jr:'H01900',k:'to close, to end',j:'to close up'}
+ {word:'חֲתַם',kr:'KRU07673',jr:'H01900',k:'to close, to end',j:'to close a benediction'}
 ];
 for(const [n,item] of finalSemanticFixtures.entries()){
  const groups=U.merge([
