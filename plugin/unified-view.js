@@ -2443,7 +2443,6 @@
   // Krupnik's parenthetical is explanatory, not a separate dictionary sense.
   ["KRU09440","K00703","is there any? has any? etc. (introducing a question)","is there any? has any?"],
   ["KRU01417","A02156","board","board"],
-  ["KRU12550","A02156","tray","tray"],
   ["KRU01919","A02935","rashness","rashness"],
   ["KRU02321","B00154","to search","to search"],
   ["KRU02321","B00154","to examine","examine"],
