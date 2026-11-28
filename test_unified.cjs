@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,332,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,331,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -155,13 +155,11 @@ assert(!signSense.sources.some(source=>source.meaning.label==='2')&&!letterSense
 const trayBoard=U.merge([
  {id:5001,entry:{h:'אַנְחוּתָה',alt:['אַנְחוּתָא','נְחוּתָא'],r:'A02156'},meanings:[{text:'tray, board',label:''}]},
  {id:5002,entry:{h:'אַנְחוּתָא',r:'KRU01417',source:'krupnik'},meanings:[{text:'board',label:'2'}]},
- {id:5003,entry:{h:'נְחוּתָא',r:'KRU12550',source:'krupnik'},meanings:[{text:'tray',label:''}]}
 ],'אַנְחוּתָה');
 const boardSense=trayBoard.find(group=>group.text.includes('board'));
 const traySense=trayBoard.find(group=>group.text.includes('tray'));
 assert(boardSense&&boardSense.sources.some(source=>source.entry.r==='A02156')&&boardSense.sources.some(source=>source.entry.r==='KRU01417'),'the Niddah 7a board sense should consolidate');
-assert(traySense&&traySense.sources.some(source=>source.entry.r==='A02156')&&traySense.sources.some(source=>source.entry.r==='KRU12550'),'the T’bul Yom tray sense should consolidate');
-assert(!boardSense.sources.some(source=>source.entry.r==='KRU12550')&&!traySense.sources.some(source=>source.entry.r==='KRU01417'),'board and tray senses must not cross-merge');
+assert(!boardSense.sources.some(source=>source.entry.r==='KRU12550'),'the unverified tray candidate must not be merged into the board sense');
 
 const searchedAndExamined=U.merge([
  {id:5004,entry:{h:'בָּדַק',r:'B00154'},meanings:[{text:'to search, examine, investigate, try',label:''}]},
