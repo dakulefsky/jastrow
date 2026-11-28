@@ -62,7 +62,7 @@
   },
   "candidateInventory": {
     "generatedFromCommit": "17ac6d0a4912517291b60ee64aca6a1b5ec4b123",
-    "latestGeneratedFromCommit": "e478cd9f4d06bc383d2f85410e55eeb33d0ec9f3",
+    "latestGeneratedFromCommit": "e2affa4c55ff9e8fef8674f3428b59033258be72",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -70,14 +70,14 @@
     "sharedHeadwordRecordPairs": 16731,
     "jastrowHeadwordIndexAssociations": 43604,
     "rawCandidates": 4321,
-    "exactAlternativeCandidates": 2951,
+    "exactAlternativeCandidates": 2949,
     "runtimeRuleHandledCandidates": 2441,
-    "ambiguityFlaggedExactCandidates": 510,
-    "nonExactSemanticCandidates": 1062,
+    "ambiguityFlaggedExactCandidates": 508,
+    "nonExactSemanticCandidates": 1060,
     "rejectedKnownCandidates": 35,
-    "deferredKnownCandidates": 67,
-    "candidates": 4013,
-    "note": "Regenerated from all 47,919 source entries and the actual Jastrow reader phrase extractor. 4,013 candidate rows remain: 2,441 exact-alternative matches are handled by guarded runtime rules, 510 exact matches remain flagged for ambiguity review, and 1,062 non-exact semantic candidates remain for manual review. Thirty-five known false positives are rejected and 67 uncertain or extractor-limited cases are deferred."
+    "deferredKnownCandidates": 68,
+    "candidates": 4009,
+    "note": "Regenerated from all 47,919 source entries and the actual Jastrow reader phrase extractor. 4,009 candidate rows remain: 2,441 exact-alternative matches are handled by guarded runtime rules, 508 exact matches remain flagged for ambiguity review, and 1,060 non-exact semantic candidates remain for manual review. Thirty-five known false positives are rejected and 68 uncertain or extractor-limited cases are deferred."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
