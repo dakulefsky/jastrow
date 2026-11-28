@@ -9698,6 +9698,27 @@
       "No neighboring headword senses or grammatical forms are affected."
     ]
   },
+  "eightySeventhReviewedTranche": {
+    "attemptedCandidates": 1,
+    "addedSourceGlossPairs": 0,
+    "addedSourceAlternativePairs": 1,
+    "acceptedAlternativePairs": [
+      [
+        "KRU01367",
+        "A02088",
+        "a liquid measure",
+        "a measure"
+      ]
+    ],
+    "evidence": [
+      "A02088 defines anbag as a small cup and a measure containing one fourth of a Log; it cites Bava Batra 58b for the measure and cup usages.",
+      "KRU01367 defines the corresponding Hebrew term as a liquid measure and cites Bava Batra 58b and Kiddushin 70a."
+    ],
+    "safeguards": [
+      "The mapping is restricted to the semicolon-separated 'a measure' segment of Jastrow A02088.",
+      "The distinct 'a small cup' sense remains an independent dictionary result."
+    ]
+  },
   "latestValidation": {
     "commit": "2ee4ba49fa590d3e07d6628352a56bbc86a2a7fb",
     "date": "2026-11-27",
