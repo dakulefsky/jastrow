@@ -2375,7 +2375,11 @@
   ["KRU07437","H01483","border of a garment","border"],
   // Genesis Rabbah 36 explicitly identifies this as the cloak worn by the prayer leader.
   // Targum Y. Genesis XV:17: the sun sets.
-  ["KRU08099","I00560","to set (of the sun)","to set"]
+  ["KRU08099","I00560","to set (of the sun)","to set"],
+  // Jastrow's annual fair and Krupnik's fair are the same market institution.
+  ["KRU08852","J00631","fair","annual fair"],
+  // Both cite Gittin 36a for the generic sense “fish”; do not merge the separate cauf phrase.
+  ["KRU09202","K00216","fish","fish"]
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
