@@ -73,10 +73,6 @@
   ["Q02074::the plain heir's right, single share","single share of the heir, opp. to the double share of the first-born son"],
   ['KRU07518::a pap made of fruits and spices with wine (used as sauce on the passover-night)','a pap made of fruits and spices with wine or vinegar'],
   ['KRU09233::a dish consisting of sour milk, bread and salt','a preserve consisting of sour milk, bread-crusts and salt'],
-  // Hullin 140b: both glosses describe the junction of neighboring tree branches.
-  ['KRU18006::interlaced branches','the interlaced branches of two neighboring trees.'],
-  // Nedarim VI:4: both glosses identify the same preserved small-fish preparation.
-  ['KRU16365::a preparation of small fish','small fish preserved in brine'],
  ]);
  const displayGloss=(ref,value)=>displayCorrections.get(ref+'::'+clean(value))||value;
  const stem=label=>{
@@ -2403,7 +2399,11 @@
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
   const key=[kr,jr].sort().join('|')+'::'+[clean(kg),clean(jg)].sort().join(' | ');
   for(const [ref,own] of [[kr,kg],[jr,jg]]){
-   if(!alternativePairsByRef.has(ref))alternativePairsByRef.set(ref,[]);
+   if(!alternativePairsByRef.has(ref))alternativePairsByRef.set(ref,[  // Hullin 140b: both glosses describe the junction of neighboring tree branches.
+  ["KRU18006","T00299","interlaced branches","the interlaced branches of two neighboring trees."],
+  // Nedarim VI:4: both glosses identify the same preserved small-fish preparation.
+  ["KRU16365","R00278","a preparation of small fish","small fish preserved in brine"],
+ ]);
    alternativePairsByRef.get(ref).push({key,own});
   }
  }
