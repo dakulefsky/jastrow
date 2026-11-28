@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,312,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,316,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -1603,6 +1603,37 @@ const heatAndAnger=U.merge([
 ],'חמה');
 assert(heatAndAnger.some(group=>group.sources.some(source=>source.entry.r==='T01125')&&group.sources.some(source=>source.entry.r==='KRU18406')&&group.text.includes('anger')),'the anger sense should match independently across a semicolon boundary');
 assert(heatAndAnger.some(group=>group.text==='heat'&&group.sources.length===1&&group.sources[0].entry.r==='T01125'),'the separate heat sense must not be absorbed into anger');
+
+const tanis=U.merge([
+ {id:13,entry:{h:'טַאֲנֵיס',r:'I00013'},meanings:[{text:'Tanis',label:''}]},
+ {id:8114,entry:{h:'טַאֲנֵיס',r:'KRU08114',source:'krupnik'},meanings:[{text:'Tanis in Egypt',label:''}]}
+],'טאניס');
+assert(tanis.some(group=>group.sources.some(source=>source.entry.r==='I00013')&&group.sources.some(source=>source.entry.r==='KRU08114')),'the two explicit Tanis-in-Egypt definitions should consolidate');
+
+const garmentBorder=U.merge([
+ {id:1483,entry:{h:'חֵפֶת',r:'H01483'},meanings:[{text:'border',label:''}]},
+ {id:7437,entry:{h:'חֵפֶת',r:'KRU07437',source:'krupnik'},meanings:[{text:'border of a garment',label:''}]}
+],'חפת');
+assert(garmentBorder.some(group=>group.sources.some(source=>source.entry.r==='H01483')&&group.sources.some(source=>source.entry.r==='KRU07437')),'the garment-border definitions should consolidate');
+
+const prayerCloak=U.merge([
+ {id:504,entry:{h:'טַלִּית',r:'I00504'},meanings:[{text:'the cloak of the leader in prayer',label:''}]},
+ {id:8056,entry:{h:'טַלִּית',r:'KRU08056',source:'krupnik'},meanings:[{text:'Tallith, the prayer cloak',label:'2'}]}
+],'טלית');
+assert(prayerCloak.some(group=>group.sources.some(source=>source.entry.r==='I00504')&&group.sources.some(source=>source.entry.r==='KRU08056')),'the prayer-cloak sub-sense should consolidate using the shared Genesis Rabbah citation');
+
+const sunset=U.merge([
+ {id:560,entry:{h:'טְמַע',r:'I00560'},meanings:[{text:'to set',label:'2)'}]},
+ {id:8099,entry:{h:'טְמַע',r:'KRU08099',source:'krupnik'},meanings:[{text:'to set (of the sun)',label:'2'}]}
+],'טמע');
+assert(sunset.some(group=>group.sources.some(source=>source.entry.r==='I00560')&&group.sources.some(source=>source.entry.r==='KRU08099')),'the shared Targum Y. Genesis XV:17 sunset sense should consolidate');
+
+const heavinessCollision=U.merge([
+ {id:234,entry:{h:'יוֹקְרָא',r:'J00234'},meanings:[{text:'feeling of heaviness',label:'3)'}]},
+ {id:8552,entry:{h:'יוֹקְרָא',r:'KRU08552',source:'krupnik'},meanings:[{text:'weight, heaviness',label:'2'}]}
+],'יוקרא');
+assert(!heavinessCollision.some(group=>group.sources.some(source=>source.entry.r==='J00234')&&group.sources.some(source=>source.entry.r==='KRU08552')),'the asthma-related feeling of heaviness must not merge with physical weight');
+
 assert.equal(hardSeaFloor[0].sources.length,2,'both source records for the hard sea floor should remain');
 
 const animalLyingDown=U.merge([
