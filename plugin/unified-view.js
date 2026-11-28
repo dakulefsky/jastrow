@@ -1930,6 +1930,8 @@
  // proposing known false positives or unresolved cases.
  const sourceGlossDecisionKey=(a,b,x,y)=>[a,b].sort().join('|')+'::'+[clean(x),clean(y)].sort().join(' | ');
  const rejectedSourceGlossPairs=new Map([
+  ["KRU03873","C00445","to embolden one's heart, to become bold","to swell, be bold","Rejected: Jastrow's base-form sense is 'to swell, be bold'; Krupnik's candidate is the derived Hifil phrase 'to embolden one's heart, to become bold'. The matching Hifil alternative is separately source-mapped."],
+  ["KRU03873","C00445","to become bold","to swell, be bold","Rejected: Jastrow's base-form sense 'to swell, be bold' must not be paired with Krupnik's derived Atpael 'to become bold'. The base-form Qal meaning is separately available in Krupnik."],
   ["KRU07309","H01239","to make angry","to get hot, angry","Rejected: Jastrow's base-form sense is intransitive ('to get hot, angry'); Krupnik's candidate is Af. causative ('to make angry'). Jastrow separately records the Af. form with the matching causative meaning, so the base-form sense must remain distinct."],
   ["KRU07530","H01647","to sting","to cause to sting, to prickle","Rejected: Jastrow's Af. form is causative ('to cause to sting, to prickle'); Krupnik sense 2 is the simple intransitive ('to sting'). Jastrow's separate base-form sting sense is the relevant counterpart."],
   ["KRU07820","I00189","to fly","to cause to fly, to bring on by flight","Rejected: Jastrow's Hifil phrase is causative ('to cause to fly'); Krupnik's candidate is the base intransitive ('to fly'). Preserve the distinct Hifil and base-form senses."],
