@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,298,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,300,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -255,6 +255,22 @@ const beshani=U.merge([
  {id:747,entry:{h:'בֵּישָׁנִי',r:'B00747'},meanings:[{text:'inhabitant',label:'1)'}]}
 ],'בישני');
 assert(beshani.some(group=>group.sources.some(source=>source.entry.r==='B00747')&&group.sources.some(source=>source.entry.r==='KRU02713')),'the inhabitant-of-Beshan meaning should consolidate');
+
+const touching=U.merge([
+ {id:4675,entry:{h:'גָּשַׁשׁ',r:'KRU04675',source:'krupnik'},meanings:[{text:'to touch',label:''}]},
+ {id:1425,entry:{h:'גָּשַׁשׁ',r:'C01425'},meanings:[{text:'to touch a substance',label:''},{text:'to strike against',label:''}]}
+],'גשש');
+assert(touching.some(group=>group.sources.some(source=>source.entry.r==='C01425')&&group.sources.some(source=>source.entry.r==='KRU04675')),'the shared ship-touching-ground sense should consolidate');
+assert(touching.some(group=>group.text==='to strike against'&&group.sources.length===1&&group.sources[0].entry.r==='C01425'),'Jastrow strike-against alternative must remain separate');
+
+const legalPermission=U.merge([
+ {id:5853,entry:{h:'הֶיתֵּר',r:'KRU05853',source:'krupnik'},meanings:[{text:'permission',label:''}]},
+ {id:495,entry:{h:'הֶיתֵּר',r:'E00495'},meanings:[{text:'release',label:''},{text:'legal permission',label:''},{text:'permitted object',label:''},{text:'legitimate action',label:''}]}
+],'היתר');
+assert(legalPermission.some(group=>group.sources.some(source=>source.entry.r==='E00495')&&group.sources.some(source=>source.entry.r==='KRU05853')),'the legal-permission alternative should consolidate');
+for(const distinct of ['release','permitted object','legitimate action']){
+ assert(legalPermission.some(group=>group.text===distinct&&group.sources.length===1&&group.sources[0].entry.r==='E00495'),'Jastrow '+distinct+' alternative must remain separate');
+}
 const viscousSubstance=U.merge([
  {id:19092,entry:{h:'שִׁירְקָא',r:'KRU19092',source:'krupnik'},meanings:[{text:'viscous substance of the entrails',label:''}]},
  {id:1085,entry:{h:'שִׁירְקָא',r:'U01085'},meanings:[{text:'viscous substance, glair',label:''}]}
