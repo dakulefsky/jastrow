@@ -9695,7 +9695,8 @@
     ],
     "safeguards": [
       "The two KRU tenancy records are retained as separate source references, not discarded as duplicates.",
-      "No neighboring headword senses or grammatical forms are affected."
+      "No neighboring headword senses or grammatical forms are affected.",
+      "The plural and singular Krupnik headword forms are tested independently against Jastrow; if both appear together, the runtime's pairwise compatibility guard prevents an unsafe transitive bridge."
     ]
   },
   "eightySeventhReviewedTranche": {
@@ -9720,20 +9721,32 @@
     ]
   },
   "latestValidation": {
-    "commit": "2ee4ba49fa590d3e07d6628352a56bbc86a2a7fb",
-    "date": "2026-11-27",
+    "commit": "c9d4ac39a56e83d3c236b04e7926621948cd2ab2",
+    "date": "2026-11-28",
+    "counts": {
+      "sourceScopedWholeGlossMappings": 1492,
+      "sourceScopedAlternativeMappings": 292,
+      "curatedSynonymFamilies": 23,
+      "readerVerifiedJastrowPhrases": 1784,
+      "remainingCandidateRows": 4062,
+      "runtimeRuleHandledExactAlternatives": 2441,
+      "ambiguityFlaggedExactCandidates": 512,
+      "nonExactSemanticCandidates": 1109,
+      "rejectedKnownCandidates": 20,
+      "deferredKnownCandidates": 60
+    },
     "checks": {
       "unifiedMeaningTests": "passed",
       "communityDictionary": "passed",
-      "phraseExtractorAudit": "passed",
+      "phraseExtractorAudit": "passed: all 1,784 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
       "hebrewConsolidation": "passed",
       "candidateInventory": "passed",
       "englishOfflineBavliBuild": "passed",
       "hebrewOfflineSteinsaltzBavliBuild": "passed",
       "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start submenu",
       "hebrewChromiumAndOfflineBehavior": "passed",
-      "releaseWorkflow": "passed validation/build; store publishing, store-card updates, and installable release steps skipped because this is an open pull request"
+      "releaseWorkflow": "passed validation and both offline builds; store publishing, store-card updates, and installable release steps skipped because this is an open pull request"
     },
-    "regressionCoverage": "Added a one-to-one test for Jastrow A03394 ('sign, type; letter') against Krupnik KRU02199's separately numbered sign and letter senses. Added a test confirming that the related A03396 cross-reference remains separate for the אָת lookup form, and that the shared אָתָא alternate form does not force an ambiguous cross-dictionary merge."
+    "regressionCoverage": "Added source-grounded consolidation tests for grain storage (D00483/KRU05038), both individually matched tenancy headword variants (D00666/KRU05179 and D00666/KRU05187), and the partial liquid-measure match (A02088/KRU01367). Tests ensure the small-cup meaning remains separate and that incompatible headword forms are not bridged transitively."
   }
 }
