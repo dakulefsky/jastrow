@@ -6814,6 +6814,204 @@
           "calculating, accurate scholar"
         ],
         "reason": "Rejected: Jastrow describes a person (an accurate/calculating scholar), while Krupnik's phrase describes the quality 'accurate'. Person and attribute are different grammatical meanings."
+      },
+      {
+        "refs": [
+          "KRU04983",
+          "D00407"
+        ],
+        "glosses": [
+          "to push",
+          "to push aside, drive off"
+        ],
+        "reason": "Rejected: Jastrow's candidate is the Af. 'to push aside/drive off'; Krupnik sense 1 is the base 'to push'. Krupnik's separate sense 2 'to set aside' is the appropriate related sense, so this pair would attach the Af. meaning to the wrong numbered sense."
+      },
+      {
+        "refs": [
+          "KRU04994",
+          "D00411"
+        ],
+        "glosses": [
+          "to fear",
+          "to frighten, to cause fear"
+        ],
+        "reason": "Rejected: Jastrow's Pa. is causative 'to frighten/cause fear'; Krupnik's candidate is the intransitive 'to fear'. The change in valency is substantive."
+      },
+      {
+        "refs": [
+          "KRU05030",
+          "D00470"
+        ],
+        "glosses": [
+          "Divine Speech",
+          "utterance, speech, dictate"
+        ],
+        "reason": "Rejected: the Jastrow phrase is the general noun 'utterance/speech'; Krupnik's candidate is the technical, hypostasized Divine Speech. Jastrow separately identifies that technical sense, so the general gloss must not be merged into it."
+      },
+      {
+        "refs": [
+          "KRU05424",
+          "D00964"
+        ],
+        "glosses": [
+          "to force",
+          "to hammer, force into a groove"
+        ],
+        "reason": "Rejected: Jastrow's candidate is the base-form action of hammering/fitting into a groove; Krupnik's numbered sense is the derived Pi. 'to force/enforce'. Jastrow's separate Pi. sense is the matching legal-enforcement meaning."
+      },
+      {
+        "refs": [
+          "KRU05591",
+          "E00024"
+        ],
+        "glosses": [
+          "bringing about",
+          "carrying, bringing"
+        ],
+        "reason": "Rejected: Jastrow sense 1 is physical carrying/bringing; Krupnik sense 2 is 'bringing about/making'. The sources explicitly distinguish the physical action from causing a result."
+      },
+      {
+        "refs": [
+          "KRU05663",
+          "E00156"
+        ],
+        "glosses": [
+          "one afflicted with dropsy",
+          "dropsy;"
+        ],
+        "reason": "Rejected: Jastrow's gloss names the disease; Krupnik's numbered sense names a person afflicted with it. Disease and patient are not synonymous."
+      },
+      {
+        "refs": [
+          "KRU05691",
+          "E00230"
+        ],
+        "glosses": [
+          "to dispose of oneself",
+          "to change one’s legal status, to dispose of"
+        ],
+        "reason": "Rejected: Krupnik's reflexive phrase 'to dispose of oneself' differs from Jastrow's Pi. sense 'to dispose of/change one's legal status'. The grammatical direction and valency differ."
+      },
+      {
+        "refs": [
+          "KRU05879",
+          "E00526"
+        ],
+        "glosses": [
+          "cause of fitness",
+          "preparation; fitness"
+        ],
+        "reason": "Rejected: Jastrow's gloss names preparation/fitness as a state or quality; Krupnik's numbered gloss is the cause that produces fitness. Cause and resulting state are distinct."
+      },
+      {
+        "refs": [
+          "KRU06074",
+          "E00858"
+        ],
+        "glosses": [
+          "here is, behold",
+          "here is a case of one, if"
+        ],
+        "reason": "Rejected: these are different discourse constructions: Krupnik's deictic 'here is/behold' versus Jastrow's conditional/legal formula 'here is a case of one, if'. Shared opening words are insufficient."
+      },
+      {
+        "refs": [
+          "KRU06199",
+          "F00094"
+        ],
+        "glosses": [
+          "a disease of the eye",
+          "in the eye"
+        ],
+        "reason": "Rejected: Jastrow's phrase locates something 'in the eye'; Krupnik names an eye disease. Location and disease are different meanings."
+      },
+      {
+        "refs": [
+          "KRU06334",
+          "G00246"
+        ],
+        "glosses": [
+          "to let run",
+          "to flow, run"
+        ],
+        "reason": "Rejected: Krupnik's candidate is causative 'to let run'; Jastrow's phrase is intransitive 'to flow/run'. The separate Krupnik 'to flow' sense is the appropriate match."
+      },
+      {
+        "refs": [
+          "KRU06377",
+          "G00345"
+        ],
+        "glosses": [
+          "forged",
+          "forgery, a forged document"
+        ],
+        "reason": "Rejected: Krupnik's adjective 'forged' describes an object; Jastrow's noun phrase names forgery/a forged document. The grammatical category and referent differ."
+      },
+      {
+        "refs": [
+          "KRU06432",
+          "G00433"
+        ],
+        "glosses": [
+          "beer",
+          "Egyptian beer"
+        ],
+        "reason": "Rejected: Jastrow's phrase identifies a specific regional beer; Krupnik's gloss is the broader beverage category. A subtype is not interchangeable with the generic term."
+      },
+      {
+        "refs": [
+          "KRU06463",
+          "G00489"
+        ],
+        "glosses": [
+          "sprinkling",
+          "sprinkling fluid, perfume"
+        ],
+        "reason": "Rejected: Krupnik's gloss names a liquid/substance used for sprinkling; Jastrow's gloss names the action or substance as a broad phrase. The source definitions do not establish the same individual sense."
+      },
+      {
+        "refs": [
+          "KRU06568",
+          "G00695"
+        ],
+        "glosses": [
+          "to make shine",
+          "to shine, sparkle, rise"
+        ],
+        "reason": "Rejected: Krupnik's Hif. is causative 'to make shine'; Jastrow's candidate is the base intransitive 'to shine/sparkle/rise'. The separate derived form must remain distinct."
+      },
+      {
+        "refs": [
+          "KRU06605",
+          "H00040"
+        ],
+        "glosses": [
+          "to fall with force",
+          "to force, to knock open"
+        ],
+        "reason": "Rejected: Krupnik's Nif. is passive/intransitive 'to fall with force'; Jastrow's candidate is active 'to force/knock open'. The voice and direction of the action differ."
+      },
+      {
+        "refs": [
+          "KRU06867",
+          "H00526"
+        ],
+        "glosses": [
+          "to see",
+          "to show, let see, reveal; to lay before a teacher for examination"
+        ],
+        "reason": "Rejected: Krupnik's base form means 'to see'; Jastrow's candidate is Af. causative 'to show/let see'. The source entry separately lists the base-form seeing sense."
+      },
+      {
+        "refs": [
+          "KRU06922",
+          "H00615"
+        ],
+        "glosses": [
+          "to sin",
+          "to cause to sin"
+        ],
+        "reason": "Rejected: Krupnik's base verb 'to sin' is intransitive; Jastrow's Hif. is causative 'to cause to sin'. These are different verbal stems and valencies."
       }
     ],
     "deferredSourceGlossPairs": [
@@ -11078,5 +11276,140 @@
       }
     ],
     "policy": "Conservative semantic review: reject grammatical/semantic category mismatches; defer broad/narrow or multi-sense cases when the reader-visible boundary cannot isolate one sense. No automatic merges."
+  },
+  "followingSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "467a1af2d7e70656fe45b76667b06b3b69eacdab",
+    "accepted": [],
+    "rejected": [
+      {
+        "krupnik": "KRU04983",
+        "jastrow": "D00407",
+        "krupnikGloss": "to push",
+        "jastrowGloss": "to push aside, drive off",
+        "reason": "Rejected: Jastrow's candidate is the Af. 'to push aside/drive off'; Krupnik sense 1 is the base 'to push'. Krupnik's separate sense 2 'to set aside' is the appropriate related sense, so this pair would attach the Af. meaning to the wrong numbered sense."
+      },
+      {
+        "krupnik": "KRU04994",
+        "jastrow": "D00411",
+        "krupnikGloss": "to fear",
+        "jastrowGloss": "to frighten, to cause fear",
+        "reason": "Rejected: Jastrow's Pa. is causative 'to frighten/cause fear'; Krupnik's candidate is the intransitive 'to fear'. The change in valency is substantive."
+      },
+      {
+        "krupnik": "KRU05030",
+        "jastrow": "D00470",
+        "krupnikGloss": "Divine Speech",
+        "jastrowGloss": "utterance, speech, dictate",
+        "reason": "Rejected: the Jastrow phrase is the general noun 'utterance/speech'; Krupnik's candidate is the technical, hypostasized Divine Speech. Jastrow separately identifies that technical sense, so the general gloss must not be merged into it."
+      },
+      {
+        "krupnik": "KRU05424",
+        "jastrow": "D00964",
+        "krupnikGloss": "to force",
+        "jastrowGloss": "to hammer, force into a groove",
+        "reason": "Rejected: Jastrow's candidate is the base-form action of hammering/fitting into a groove; Krupnik's numbered sense is the derived Pi. 'to force/enforce'. Jastrow's separate Pi. sense is the matching legal-enforcement meaning."
+      },
+      {
+        "krupnik": "KRU05591",
+        "jastrow": "E00024",
+        "krupnikGloss": "bringing about",
+        "jastrowGloss": "carrying, bringing",
+        "reason": "Rejected: Jastrow sense 1 is physical carrying/bringing; Krupnik sense 2 is 'bringing about/making'. The sources explicitly distinguish the physical action from causing a result."
+      },
+      {
+        "krupnik": "KRU05663",
+        "jastrow": "E00156",
+        "krupnikGloss": "one afflicted with dropsy",
+        "jastrowGloss": "dropsy;",
+        "reason": "Rejected: Jastrow's gloss names the disease; Krupnik's numbered sense names a person afflicted with it. Disease and patient are not synonymous."
+      },
+      {
+        "krupnik": "KRU05691",
+        "jastrow": "E00230",
+        "krupnikGloss": "to dispose of oneself",
+        "jastrowGloss": "to change one’s legal status, to dispose of",
+        "reason": "Rejected: Krupnik's reflexive phrase 'to dispose of oneself' differs from Jastrow's Pi. sense 'to dispose of/change one's legal status'. The grammatical direction and valency differ."
+      },
+      {
+        "krupnik": "KRU05879",
+        "jastrow": "E00526",
+        "krupnikGloss": "cause of fitness",
+        "jastrowGloss": "preparation; fitness",
+        "reason": "Rejected: Jastrow's gloss names preparation/fitness as a state or quality; Krupnik's numbered gloss is the cause that produces fitness. Cause and resulting state are distinct."
+      },
+      {
+        "krupnik": "KRU06074",
+        "jastrow": "E00858",
+        "krupnikGloss": "here is, behold",
+        "jastrowGloss": "here is a case of one, if",
+        "reason": "Rejected: these are different discourse constructions: Krupnik's deictic 'here is/behold' versus Jastrow's conditional/legal formula 'here is a case of one, if'. Shared opening words are insufficient."
+      },
+      {
+        "krupnik": "KRU06199",
+        "jastrow": "F00094",
+        "krupnikGloss": "a disease of the eye",
+        "jastrowGloss": "in the eye",
+        "reason": "Rejected: Jastrow's phrase locates something 'in the eye'; Krupnik names an eye disease. Location and disease are different meanings."
+      },
+      {
+        "krupnik": "KRU06334",
+        "jastrow": "G00246",
+        "krupnikGloss": "to let run",
+        "jastrowGloss": "to flow, run",
+        "reason": "Rejected: Krupnik's candidate is causative 'to let run'; Jastrow's phrase is intransitive 'to flow/run'. The separate Krupnik 'to flow' sense is the appropriate match."
+      },
+      {
+        "krupnik": "KRU06377",
+        "jastrow": "G00345",
+        "krupnikGloss": "forged",
+        "jastrowGloss": "forgery, a forged document",
+        "reason": "Rejected: Krupnik's adjective 'forged' describes an object; Jastrow's noun phrase names forgery/a forged document. The grammatical category and referent differ."
+      },
+      {
+        "krupnik": "KRU06432",
+        "jastrow": "G00433",
+        "krupnikGloss": "beer",
+        "jastrowGloss": "Egyptian beer",
+        "reason": "Rejected: Jastrow's phrase identifies a specific regional beer; Krupnik's gloss is the broader beverage category. A subtype is not interchangeable with the generic term."
+      },
+      {
+        "krupnik": "KRU06463",
+        "jastrow": "G00489",
+        "krupnikGloss": "sprinkling",
+        "jastrowGloss": "sprinkling fluid, perfume",
+        "reason": "Rejected: Krupnik's gloss names a liquid/substance used for sprinkling; Jastrow's gloss names the action or substance as a broad phrase. The source definitions do not establish the same individual sense."
+      },
+      {
+        "krupnik": "KRU06568",
+        "jastrow": "G00695",
+        "krupnikGloss": "to make shine",
+        "jastrowGloss": "to shine, sparkle, rise",
+        "reason": "Rejected: Krupnik's Hif. is causative 'to make shine'; Jastrow's candidate is the base intransitive 'to shine/sparkle/rise'. The separate derived form must remain distinct."
+      },
+      {
+        "krupnik": "KRU06605",
+        "jastrow": "H00040",
+        "krupnikGloss": "to fall with force",
+        "jastrowGloss": "to force, to knock open",
+        "reason": "Rejected: Krupnik's Nif. is passive/intransitive 'to fall with force'; Jastrow's candidate is active 'to force/knock open'. The voice and direction of the action differ."
+      },
+      {
+        "krupnik": "KRU06867",
+        "jastrow": "H00526",
+        "krupnikGloss": "to see",
+        "jastrowGloss": "to show, let see, reveal; to lay before a teacher for examination",
+        "reason": "Rejected: Krupnik's base form means 'to see'; Jastrow's candidate is Af. causative 'to show/let see'. The source entry separately lists the base-form seeing sense."
+      },
+      {
+        "krupnik": "KRU06922",
+        "jastrow": "H00615",
+        "krupnikGloss": "to sin",
+        "jastrowGloss": "to cause to sin",
+        "reason": "Rejected: Krupnik's base verb 'to sin' is intransitive; Jastrow's Hif. is causative 'to cause to sin'. These are different verbal stems and valencies."
+      }
+    ],
+    "deferred": [],
+    "policy": "Source-grounded review: reject wrong numbered senses, causative/intransitive mismatches, noun/adjective differences, and generic/specific category mismatches. No automatic merges."
   }
 }
