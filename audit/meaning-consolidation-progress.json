@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,496 retained whole-gloss mappings and all 328 retained alternative-level mappings (1,824 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,496 retained whole-gloss mappings and all 329 retained alternative-level mappings (1,825 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1496,
-    "reviewedSourceAlternativePairCount": 328,
+    "reviewedSourceAlternativePairCount": 329,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
-    "latestGeneratedFromCommit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
+    "generatedFromCommit": "630ec3b9215ddd9fe43414ea7774fd3654d30bd1",
+    "latestGeneratedFromCommit": "630ec3b9215ddd9fe43414ea7774fd3654d30bd1",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,11 +72,11 @@
     "exactAlternativeCandidates": 2943,
     "runtimeRuleHandledCandidates": 2443,
     "ambiguityFlaggedExactCandidates": 500,
-    "nonExactSemanticCandidates": 1018,
-    "rejectedKnownCandidates": 63,
+    "nonExactSemanticCandidates": 1007,
+    "rejectedKnownCandidates": 74,
     "deferredKnownCandidates": 73,
-    "candidates": 3961,
-    "note": "Latest inventory regenerated from branch commit 77a148fc: 3,961 candidate rows, 2,443 guarded runtime exact-alternative matches, 500 exact-but-ambiguous candidates, and 1,018 non-exact semantic candidates. Sixty-three known false positives are rejected and 73 uncertain/extractor-limited cases deferred. The builder suppresses off-diagonal cross-pairs when both alternatives already have approved source-scoped partners. The new causative-weeping rejection removes only that Pi'el candidate; Jastrow's separate intransitive 'to mourn, lament' phrase remains and is handled by an exact runtime alternative rule. Raw pre-filter candidate count is omitted because the current workflow artifact does not emit that measure."
+    "candidates": 3950,
+    "note": "Latest inventory regenerated from branch commit 630ec3b: 3,950 candidate rows, 2,443 guarded runtime exact-alternative matches, 500 exact-but-ambiguous candidates, and 1,007 non-exact semantic candidates. Seventy-four known false positives are rejected and 73 uncertain/extractor-limited cases deferred. The builder suppresses off-diagonal cross-pairs when both alternatives already have approved source-scoped partners. Recent source reviews removed nine additional cross-stem/numbered-sense false positives; one source-scoped Hifil 'to give to taste' mapping was added. English and Hebrew inventories were both regenerated from the original sources."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -10908,33 +10908,33 @@
     ]
   },
   "latestValidation": {
-    "commit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
+    "commit": "630ec3b9215ddd9fe43414ea7774fd3654d30bd1",
     "date": "2026-11-29",
     "counts": {
       "sourceScopedWholeGlossMappings": 1496,
-      "sourceScopedAlternativeMappings": 328,
+      "sourceScopedAlternativeMappings": 329,
       "curatedSynonymFamilies": 23,
-      "readerVerifiedJastrowPhrases": 1824,
-      "remainingCandidateRows": 3961,
+      "readerVerifiedJastrowPhrases": 1825,
+      "remainingCandidateRows": 3950,
       "runtimeRuleHandledExactAlternatives": 2443,
       "ambiguityFlaggedExactCandidates": 500,
-      "nonExactSemanticCandidates": 1018,
-      "rejectedKnownCandidates": 63,
+      "nonExactSemanticCandidates": 1007,
+      "rejectedKnownCandidates": 74,
       "deferredKnownCandidates": 73
     },
     "checks": {
-      "unifiedMeaningTests": "passed, including the new causative-versus-intransitive runtime separation fixture",
+      "unifiedMeaningTests": "passed, including English/Hebrew stem normalization, same-stem consolidation, and cross-stem/numbered-sense separation fixtures",
       "communityDictionary": "passed",
-      "phraseExtractorAudit": "passed: all 1,824 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
-      "hebrewConsolidation": "passed, including source/grouping tests and Hebrew UI/offline checks",
-      "candidateInventory": "passed: rebuilt from all 47,919 original source entries; 3,961 rows remain after recorded decisions",
+      "phraseExtractorAudit": "passed: all 1,825 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
+      "hebrewConsolidation": "passed, including source/grouping tests, Hebrew UI/offline checks, and review-queue build",
+      "candidateInventory": "passed: rebuilt from all 47,919 original source entries; 3,950 rows remain after recorded decisions",
       "englishOfflineBavliBuild": "passed",
       "hebrewOfflineSteinsaltzBavliBuild": "passed",
       "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start submenu",
       "hebrewChromiumAndOfflineBehavior": "passed",
       "releaseWorkflow": "passed validation and both offline builds; English and Hebrew store publishing, store-card updates, and installable release steps skipped because PR #48 remains open"
     },
-    "regressionCoverage": "The inventory builder now suppresses off-diagonal cross-pairs when both alternatives already have approved source-scoped partners. Added a source-reviewed rejection for Jastrow B00776 Pi'el 'to cause to weep' versus Krupnik KRU02796 'to weep', with a runtime test proving the causative and intransitive senses remain separate. The distinct Jastrow Pi'el 'to mourn, lament' phrase remains independently available and is handled by an exact alternative rule."
+    "regressionCoverage": "Added source-specific rejection coverage for causative/intransitive mismatches and cross-numbered Nifal senses; added same-stem counterpart tests for Qal, Hifil, Afel, and Piel. Added the source-scoped Hifil 'to give to taste' mapping and normalized English/Hebrew stem labels."
   },
   "eightyNinthReviewedTranche": {
     "attemptedCandidates": 3,
@@ -11888,5 +11888,109 @@
     ],
     "deferred": [],
     "policy": "Preserve verbal stem and valency. A causative action is not synonymous with the corresponding intransitive action; a distinct intransitive sense in the same Jastrow entry may still be a valid exact match."
+  },
+  "fifthSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "99b2b95923a7d36ac845690d77385a261f77743a",
+    "accepted": [],
+    "rejected": [
+      {
+        "krupnik": "KRU04686",
+        "jastrow": "D00005",
+        "krupnikGloss": "to cause to languish",
+        "jastrowGloss": "to melt, pine away, languish",
+        "reason": "Jastrow's Qal sense is intransitive; Krupnik's candidate is explicitly Hifil and causative. Jastrow has a separate Hifil source definition, but it is not emitted as a reader phrase in the current inventory, so no runtime mapping is forced."
+      },
+      {
+        "krupnik": "KRU03193",
+        "jastrow": "B01105",
+        "krupnikGloss": "to be cut",
+        "jastrowGloss": "to be cut off, diminished",
+        "reason": "These are different numbered Nifal senses: Jastrow sense 2 versus Krupnik sense 1. Jastrow separately has Nifal sense 1 'to be cut'; the cross-numbered candidate must not be accepted."
+      }
+    ],
+    "deferred": [],
+    "policy": "Do not bridge numbered senses or causative/intransitive forms merely because they share a lexical root or one English token."
+  },
+  "sixthSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "1c75735bb5b6a4a7760ce5eaba0f65600143bc45",
+    "accepted": [
+      {
+        "krupnik": "KRU08143",
+        "jastrow": "I00609",
+        "krupnikGloss": "to give to taste",
+        "jastrowGloss": "to give to taste",
+        "scope": "Hifil sense only",
+        "reason": "Both source dictionaries define the same Hifil action. Added a source-scoped alternative mapping; normalized stem labels now recognize English 'Hif.' and Hebrew 'הפ׳' as the same grammatical class."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU07309",
+        "jastrow": "H01239",
+        "krupnikGloss": "to make angry",
+        "jastrowGloss": "to get hot, angry",
+        "reason": "Krupnik's Afel is causative; Jastrow's base-form phrase is intransitive. Jastrow's separate Afel source definition is not used to broaden this base-form match."
+      },
+      {
+        "krupnik": "KRU07530",
+        "jastrow": "H01647",
+        "krupnikGloss": "to sting",
+        "jastrowGloss": "to cause to sting, to prickle",
+        "reason": "Jastrow's Afel is causative; Krupnik's numbered sense is the simple intransitive sting. The distinct Jastrow base sting sense remains handled by the runtime rule."
+      },
+      {
+        "krupnik": "KRU07820",
+        "jastrow": "I00189",
+        "krupnikGloss": "to fly",
+        "jastrowGloss": "to cause to fly, to bring on by flight",
+        "reason": "Jastrow Hifil causative versus Krupnik base intransitive."
+      },
+      {
+        "krupnik": "KRU07820",
+        "jastrow": "I00189",
+        "krupnikGloss": "to cause to fly",
+        "jastrowGloss": "to fly swiftly",
+        "reason": "Jastrow base intransitive versus Krupnik Hifil causative."
+      },
+      {
+        "krupnik": "KRU07878",
+        "jastrow": "I00270",
+        "krupnikGloss": "to cause to grind",
+        "jastrowGloss": "to mill, grind",
+        "reason": "Krupnik Hifil causative versus Jastrow base-form intransitive."
+      },
+      {
+        "krupnik": "KRU08143",
+        "jastrow": "I00609",
+        "krupnikGloss": "to give to taste",
+        "jastrowGloss": "to examine, to taste, test, try, experience",
+        "reason": "Krupnik Hifil causative versus Jastrow base-form taste/test sense; the separate Hifil pair is mapped independently."
+      },
+      {
+        "krupnik": "KRU03873",
+        "jastrow": "C00445",
+        "krupnikGloss": "to embolden one's heart, to become bold",
+        "jastrowGloss": "to swell, be bold",
+        "reason": "Jastrow base form versus Krupnik Hifil derived form."
+      },
+      {
+        "krupnik": "KRU03873",
+        "jastrow": "C00445",
+        "krupnikGloss": "to become bold",
+        "jastrowGloss": "to swell, be bold",
+        "reason": "Jastrow base form versus Krupnik Atpael derived form."
+      },
+      {
+        "krupnik": "KRU06827",
+        "jastrow": "H00443",
+        "krupnikGloss": "to make clear, to make evident",
+        "jastrowGloss": "to perforate; to be transparent, white, clear",
+        "reason": "Jastrow base-form transparency/perforation phrase versus Krupnik Piel causative clear-making form. The separate Jastrow Piel sense remains separately testable."
+      }
+    ],
+    "deferred": [],
+    "methodology": "Normalize grammatical stem classes across English and Hebrew labels (e.g. Hif. ↔ הפ׳, Af. ↔ אפ׳, Pi. ↔ פיעל) rather than comparing the full inflected labels literally. Missing labels remain unknown; explicitly conflicting stem classes remain separate. Regression tests cover both the valid same-stem counterparts and the rejected cross-stem pairs."
   }
 }
