@@ -2075,6 +2075,10 @@
   ["KRU03472","B01384","symptom of virginity","virginity, token","Deferred: the glosses overlap, but Jastrow includes both virginity and its token/symptom, while Krupnik gives only the symptom. The sources cite different passages; retain the narrower distinction pending closer source review."],
   ["KRU03800","C00362","membrum virile","membrum","Deferred: 'membrum' may be an abbreviated euphemism for the male organ, but the current source excerpts do not establish that the generic-looking Jastrow gloss is exactly equivalent to Krupnik's explicit anatomical gloss."],
   ["KRU03801","C00362","body, cadaver","inner body, creature","Deferred: the source glosses may overlap at 'body', but Jastrow's 'inner body/creature' and Krupnik's 'body/cadaver' have different semantic focus. Keep separate until citations establish a shared individual sense."],
+  ["KRU02321","B00154","to search","to search","Deferred: Jastrow combines 'to search' and 'examine' in one reader gloss, while Krupnik divides them into separate numbered senses. A record-level reader mapping cannot isolate the two without assigning the broader Jastrow gloss to both distinct senses."],
+  ["KRU02321","B00154","to examine","examine","Deferred: Jastrow combines 'to search' and 'examine' in one reader gloss, while Krupnik divides them into separate numbered senses. A record-level reader mapping cannot isolate the two without assigning the broader Jastrow gloss to both distinct senses."],
+  ["KRU02523","B00518","vanity","vanity","Deferred: Jastrow combines 'vanity' and 'idleness' in one reader gloss, while Krupnik separates them into distinct numbered senses. Do not merge the two meanings through a broad record-level gloss."],
+  ["KRU02523","B00518","idleness","idleness","Deferred: Jastrow combines 'vanity' and 'idleness' in one reader gloss, while Krupnik separates them into distinct numbered senses. Do not merge the two meanings through a broad record-level gloss."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2444,10 +2448,6 @@
   ["KRU09440","K00703","is there any? has any? etc. (introducing a question)","is there any? has any?"],
   ["KRU01417","A02156","board","board"],
   ["KRU01919","A02935","rashness","rashness"],
-  ["KRU02321","B00154","to search","to search"],
-  ["KRU02321","B00154","to examine","examine"],
-  ["KRU02523","B00518","vanity","vanity"],
-  ["KRU02523","B00518","idleness","idleness"],
   ["KRU02600","B00561","plunder","plunder"],
   ["KRU02608","B00561","spoil","spoil."],
 
