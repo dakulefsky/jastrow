@@ -9720,6 +9720,27 @@
       "The distinct 'a small cup' sense remains an independent dictionary result."
     ]
   },
+  "eightyEighthReviewedTranche": {
+    "attemptedCandidates": 1,
+    "addedSourceGlossPairs": 0,
+    "addedSourceAlternativePairs": 1,
+    "acceptedAlternativePairs": [
+      [
+        "KRU06436",
+        "G00455",
+        "to transfer a privilege",
+        "to transfer"
+      ]
+    ],
+    "evidence": [
+      "Jastrow G00455's Pi. sense 2 includes 'to transfer, make an assignment to' and cites Bava Batra VIII:6 with the phrase זי׳ בה לאחר.",
+      "Krupnik KRU06436 defines the corresponding Pi. form as 'to transfer a privilege' and cites Bava Batra IX:6 with the same Hebrew phrase."
+    ],
+    "safeguards": [
+      "The match is restricted to the second semicolon-delimited Jastrow sense.",
+      "The first Pi. sense ('to obtain a privilege for, take possession in behalf of') remains independent."
+    ]
+  },
   "latestValidation": {
     "commit": "c9d4ac39a56e83d3c236b04e7926621948cd2ab2",
     "date": "2026-11-28",
