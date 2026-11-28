@@ -230,7 +230,7 @@ const ctesiphon=U.merge([
 assert(ctesiphon.some(group=>group.sources.some(source=>source.entry.r==='A02909')&&group.sources.some(source=>source.entry.r==='KRU17047')),'the shared Ctesiphon place-name sense should consolidate');
 
 const angaria=U.merge([
- {id:2108,entry:{h:'אַנְגַּרְיָא',r:'A02108'},meanings:[{text:'forced labor, service',label:''}]},
+ {id:2108,entry:{h:'אַנְגַּרְיָא',r:'A02108'},meanings:[{text:'forced labor',label:''},{text:'service',label:''}]},
  {id:1384,entry:{h:'אַנְגַּרְיָא',r:'KRU01384',source:'krupnik'},meanings:[{text:'public service',label:'1'},{text:'force',label:'2'}]}
 ],'אנגריא');
 assert(angaria.some(group=>group.sources.some(source=>source.entry.r==='A02108')&&group.sources.some(source=>source.entry.r==='KRU01384')),'the public-service alternative should consolidate');
@@ -239,7 +239,7 @@ assert(angaria.some(group=>group.text==='force'&&group.sources.length===1&&group
 
 const movableProperty=U.merge([
  {id:8283,entry:{h:'טַרְיָיתָא',r:'KRU08283',source:'krupnik'},meanings:[{text:'moveable property',label:''}]},
- {id:793,entry:{h:'טַרְיָיתָא',r:'I00793'},meanings:[{text:'guarded things, property',label:''}]}
+ {id:793,entry:{h:'טַרְיָיתָא',r:'I00793'},meanings:[{text:'guarded things',label:''},{text:'property',label:''}]}
 ],'טרייתא');
 assert(movableProperty.some(group=>group.sources.some(source=>source.entry.r==='I00793')&&group.sources.some(source=>source.entry.r==='KRU08283')),'the property alternative in the shared Deut. 11:6 citation should consolidate');
 assert(movableProperty.some(group=>group.text==='guarded things'&&group.sources.length===1&&group.sources[0].entry.r==='I00793'),'Jastrow guarded-things wording must remain separate');
