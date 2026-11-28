@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,331,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,327,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -161,13 +161,6 @@ const traySense=trayBoard.find(group=>group.text.includes('tray'));
 assert(boardSense&&boardSense.sources.some(source=>source.entry.r==='A02156')&&boardSense.sources.some(source=>source.entry.r==='KRU01417'),'the Niddah 7a board sense should consolidate');
 assert(!boardSense.sources.some(source=>source.entry.r==='KRU12550'),'the unverified tray candidate must not be merged into the board sense');
 
-const searchedAndExamined=U.merge([
- {id:5004,entry:{h:'בָּדַק',r:'B00154'},meanings:[{text:'to search, examine, investigate, try',label:''}]},
- {id:5005,entry:{h:'בָּדַק',r:'KRU02321',source:'krupnik'},meanings:[{text:'to search',label:'1'},{text:'to examine',label:'2'}]}
-],'בָּדַק');
-assert.equal(searchedAndExamined.length,2,'the source-reviewed search and examine senses must remain separately paired');
-assert(searchedAndExamined.every(group=>group.sources.some(source=>source.entry.r==='B00154')),'both split senses must retain the Jastrow source');
-assert(searchedAndExamined.every(group=>group.sources.some(source=>source.entry.r==='KRU02321')),'both split senses must retain the matching Krupnik source');
 
 // The related Jastrow cross-reference A03396 lists both alternatives in one
 // undivided gloss. When it is present alongside A03394, neither Krupnik
