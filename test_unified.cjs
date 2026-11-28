@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,327,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,330,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -161,6 +161,21 @@ const traySense=trayBoard.find(group=>group.text.includes('tray'));
 assert(boardSense&&boardSense.sources.some(source=>source.entry.r==='A02156')&&boardSense.sources.some(source=>source.entry.r==='KRU01417'),'the Niddah 7a board sense should consolidate');
 assert(!boardSense.sources.some(source=>source.entry.r==='KRU12550'),'the unverified tray candidate must not be merged into the board sense');
 
+
+
+const gibleanBalcony=U.merge([
+ {id:5010,entry:{h:'גִּבְלִית',r:'C00112'},meanings:[{text:'Giblean',label:''}]},
+ {id:5011,entry:{h:'גִּבְלִית',r:'KRU03575',source:'krupnik'},meanings:[{text:'a Giblean) balcony',label:''}]}
+],'גִּבְלִית');
+assert(gibleanBalcony.some(group=>group.sources.some(source=>source.entry.r==='C00112')&&group.sources.some(source=>source.entry.r==='KRU03575')),'the Giblean balcony definition should consolidate on its shared source citation');
+
+const circumcisionSenses=U.merge([
+ {id:5012,entry:{h:'גְּזוּרְתָּא',r:'C00536'},meanings:[{text:'circumcision, feast of circumcision; the circumcised membrum',label:''}]},
+ {id:5013,entry:{h:'גְּזוּרְתָּא',r:'KRU03954',source:'krupnik'},meanings:[{text:'circumcision, feast of circumcision',label:'1'},{text:'the circumcised membrum',label:'2'}]}
+],'גְּזוּרְתָּא');
+assert.equal(circumcisionSenses.length,2,'the ceremony and anatomical meanings must remain distinct');
+assert(circumcisionSenses.some(group=>group.sources.some(source=>source.entry.r==='C00536')&&group.sources.some(source=>source.entry.r==='KRU03954'&&source.meaning.label==='1')),'the circumcision ceremony should consolidate');
+assert(circumcisionSenses.some(group=>group.sources.some(source=>source.entry.r==='C00536')&&group.sources.some(source=>source.entry.r==='KRU03954'&&source.meaning.label==='2')),'the anatomical sense should remain separately paired');
 
 // The related Jastrow cross-reference A03396 lists both alternatives in one
 // undivided gloss. When it is present alongside A03394, neither Krupnik
