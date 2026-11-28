@@ -2344,7 +2344,11 @@
   // Same Hallah II:2 ship-touching-ground passage in both source dictionaries.
   ["KRU04675","C01425","to touch","to touch a substance"],
   // Both sources cite Yevamot I:2a and Yerushalmi Shabbat VII:9d for legal permission.
-  ["KRU05853","E00495","permission","legal permission"]
+  ["KRU05853","E00495","permission","legal permission"],
+  // Same Sanhedrin IV:1 source passage for witness examination/cross-examination.
+  ["KRU05521","D01093","examination","examination of witnesses"],
+  // Same Pesikta Rabbati XVI offering passage in both source dictionaries.
+  ["KRU05991","E00716","offering","offering on the altar"]
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
