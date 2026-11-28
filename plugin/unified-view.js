@@ -2378,8 +2378,6 @@
   ["KRU08099","I00560","to set (of the sun)","to set"],
   // Jastrow's annual fair and Krupnik's fair are the same market institution.
   ["KRU08852","J00631","fair","annual fair"],
-  // Both cite Gittin 36a for the generic sense “fish”; do not merge the separate cauf phrase.
-  ["KRU09202","K00216","fish","fish"],
   // Sanhedrin 43a and Avodah Zarah 17a identify the same person.
   ["KRU08888","J00680","Jesus of Nazareth","Jesus"],
   // Berakhot 58a: the same causative sense of putting out someone's eyes.
