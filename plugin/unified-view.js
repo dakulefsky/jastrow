@@ -2491,6 +2491,7 @@
   ["KRU00763","A01207","sinning","one in the habit of sinning"],
   ["KRU07803","I00167","loaf of bread","loaf"],
   ["KRU05399","D00656","document","official document"],
+  ["KRU08324","I00859","to cast","to cast with force"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
