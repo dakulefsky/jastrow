@@ -2304,7 +2304,9 @@
   ["KRU17047","A02909","Ctesiphon on the bank of Tigris","Ctesiphon"],
   ["KRU08091","I00550","a place for keeping dishes warm","a place for chafing dishes"],
   // 87th review tranche: isolate the liquid-measure sense from the cup sense.
-  ["KRU01367","A02088","a liquid measure","a measure"]
+  ["KRU01367","A02088","a liquid measure","a measure"],
+  // 88th review tranche: isolate the Pi. transfer/assignment sense.
+  ["KRU06436","G00455","to transfer a privilege","to transfer"]
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
