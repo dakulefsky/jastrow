@@ -10908,33 +10908,33 @@
     ]
   },
   "latestValidation": {
-    "commit": "17ac6d0a4912517291b60ee64aca6a1b5ec4b123",
-    "date": "2026-11-28",
+    "commit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
+    "date": "2026-11-29",
     "counts": {
-      "sourceScopedWholeGlossMappings": 1490,
-      "sourceScopedAlternativeMappings": 322,
+      "sourceScopedWholeGlossMappings": 1496,
+      "sourceScopedAlternativeMappings": 328,
       "curatedSynonymFamilies": 23,
-      "readerVerifiedJastrowPhrases": 1786,
-      "remainingCandidateRows": 4020,
-      "runtimeRuleHandledExactAlternatives": 2441,
-      "ambiguityFlaggedExactCandidates": 512,
-      "nonExactSemanticCandidates": 1067,
-      "rejectedKnownCandidates": 32,
-      "deferredKnownCandidates": 67
+      "readerVerifiedJastrowPhrases": 1824,
+      "remainingCandidateRows": 3961,
+      "runtimeRuleHandledExactAlternatives": 2443,
+      "ambiguityFlaggedExactCandidates": 500,
+      "nonExactSemanticCandidates": 1018,
+      "rejectedKnownCandidates": 63,
+      "deferredKnownCandidates": 73
     },
     "checks": {
-      "unifiedMeaningTests": "passed",
+      "unifiedMeaningTests": "passed, including the new causative-versus-intransitive runtime separation fixture",
       "communityDictionary": "passed",
-      "phraseExtractorAudit": "passed: all 1,786 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
-      "hebrewConsolidation": "passed",
-      "candidateInventory": "passed",
+      "phraseExtractorAudit": "passed: all 1,824 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
+      "hebrewConsolidation": "passed, including source/grouping tests and Hebrew UI/offline checks",
+      "candidateInventory": "passed: rebuilt from all 47,919 original source entries; 3,961 rows remain after recorded decisions",
       "englishOfflineBavliBuild": "passed",
       "hebrewOfflineSteinsaltzBavliBuild": "passed",
       "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start submenu",
       "hebrewChromiumAndOfflineBehavior": "passed",
       "releaseWorkflow": "passed validation and both offline builds; English and Hebrew store publishing, store-card updates, and installable release steps skipped because PR #48 remains open"
     },
-    "regressionCoverage": "Added 10 source-scoped alternative mappings and one rejection/defer decision. Tests cover Tanis, garment borders, annual fairs, Jesus of Nazareth, blindness, the prayer-cloak alternative, sunset, spoon/palm-branch, and technical treading contact. A generic-fish match was deferred because the real reader does not expose the generic phrase; a proposed top-branch-to-generic-branch link was withdrawn to preserve the numbered-sense distinction."
+    "regressionCoverage": "The inventory builder now suppresses off-diagonal cross-pairs when both alternatives already have approved source-scoped partners. Added a source-reviewed rejection for Jastrow B00776 Pi'el 'to cause to weep' versus Krupnik KRU02796 'to weep', with a runtime test proving the causative and intransitive senses remain separate. The distinct Jastrow Pi'el 'to mourn, lament' phrase remains independently available and is handled by an exact alternative rule."
   },
   "eightyNinthReviewedTranche": {
     "attemptedCandidates": 3,
