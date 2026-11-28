@@ -2827,6 +2827,20 @@ for(const [krRef,jRef,krMeaning,jMeaning,headword] of voiceMismatchCases){
 }
 assert([...U.rejectedSourceGlossPairs.values()].some(reason=>reason.includes('causative distinction')),'the causative-voice false positives must be explicitly rejected in the review inventory');
 
+function assertNoCrossSourceMerge(krRef,jRef,krMeaning,jMeaning,headword,description){
+ const groups=U.merge([
+  {id:91000,entry:sourceByRef.get(krRef),meanings:[{text:krMeaning,label:''}]},
+  {id:91001,entry:sourceByRef.get(jRef),meanings:[{text:jMeaning,label:''}]}
+ ],headword);
+ assert(!groups.some(group=>group.sources.some(source=>source.entry.r===krRef)&&group.sources.some(source=>source.entry.r===jRef)),description);
+}
+assertNoCrossSourceMerge('KRU05021','D00458','testament, will','I disposed by will','*דיאתימון','a finite verb must not merge with the noun testament/will');
+assertNoCrossSourceMerge('KRU00105','A00172','precious stone','stone','אֶבֶן','the general stone meaning must not be absorbed into precious stone');
+assertNoCrossSourceMerge('KRU00900','A01406','prohibition','a coincidental prohibition','אִיסּוּר II','a coincidental prohibition must remain a specific legal category');
+assertNoCrossSourceMerge('KRU00900','A01406','prohibition','a heavier prohibition','אִיסּוּר II','a heavier prohibition must remain a specific legal category');
+assertNoCrossSourceMerge('KRU01358','A02071','night','last night','אֶמֶשׁ','last night must not be collapsed into the generic noun night');
+assertNoCrossSourceMerge('KRU02375','B00250','first fruits','the first','בּוּכְרָא II','the clay-dam lowest layer must not merge with first fruits');
+
 const fecalMassAndUrine=U.merge([
  {id:14617,entry:sourceByRef.get('KRU14617'),meanings:[{text:'fecal mass; jet of urine',label:'4'}]},
  {id:866,entry:sourceByRef.get('P00866'),meanings:[{text:'the fecal mass in the rectum;',label:''}]}
