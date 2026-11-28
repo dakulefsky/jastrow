@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,323,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,322,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -1662,7 +1662,8 @@ const branchAndSpoon=U.merge([
   {text:'spoon trowel',label:'4)'}
  ]}
 ],'כורה');
-assert(branchAndSpoon.filter(group=>group.sources.some(source=>source.entry.r==='K00981')&&group.sources.some(source=>source.entry.r==='KRU09646')&&group.text.toLowerCase().includes('branch')).length===1,'the palm-branch sense should pair independently');
+assert(branchAndSpoon.some(group=>group.sources.some(source=>source.entry.r==='K00981')&&group.sources.some(source=>source.entry.r==='KRU09646')&&group.text.toLowerCase().includes('branch')),'the ordinary branch sense should pair through the exact alternative rule');
+assert(branchAndSpoon.some(group=>group.text==='top branch'&&group.sources.length===1&&group.sources[0].entry.r==='K00981'),'the more specific top-branch sense must remain independent from generic branch');
 assert(branchAndSpoon.some(group=>group.sources.some(source=>source.entry.r==='K00981')&&group.sources.some(source=>source.entry.r==='KRU09646')&&group.text.toLowerCase().includes('spoon')),'the Pesachim 28a spoon sense should pair independently');
 
 const palmBranch=U.merge([
