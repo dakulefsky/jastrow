@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,323,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,325,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -2706,10 +2706,20 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16710','S00123',"holiness"
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU11621','M01807','a trader enjoying a monopoly','a trading mart enjoying a monopoly.')),'trader and trading mart must remain distinct');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU06892','H00561','to turn back','to cause to turn back, to cause to flee')),'intransitive and causative turn-back senses must remain distinct');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU01358','A02071','night','this evening, last night')),'the noun night and the adverbial time expression must remain distinct');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU07673','H01900','to close, to end','to close up')),'physical closing and liturgical ending must remain distinct senses');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU06494','G00538','at times','times')),'ambiguous time/times candidates must remain deferred');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU14780','P01211',"to sting","to sting, prick")),'reviewed decision must remain deferred: P01211 / KRU14780');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU17632','S01839','a ceremony of severing family connections with a man who married beneath his social rank','cutting off, severing family connections; ḳ’tsatsah, a ceremony attending the sale of an heirloom to an outsider, and the marriage of a man beneath his social rank')),'the Ketzatzah partial-sense candidate must remain deferred until its exact clause is isolatable');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU09440','K00703','is there any? has any? etc. (introducing a question)','is there any? has any?')),'the interrogative כלום sense must be reviewed as a source-scoped alternative pair');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU03954','C00536','circumcision','circumcision')),'the circumcision alternative must be reviewed separately');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU03954','C00536','feast of circumcision','feast of circumcision')),'the feast-of-circumcision alternative must be reviewed separately');
+const circumcisionSense=U.merge([
+ {id:7039,entry:sourceByRef.get('KRU03954'),meanings:[{text:'circumcision, feast of circumcision',label:'1)'}]},
+ {id:536,entry:sourceByRef.get('C00536'),meanings:[{text:'circumcision, feast of circumcision; the circumcised membrum',label:''}]}
+ ],'גזורתא');
+assert.equal(circumcisionSense.length,2,'the ceremony segment should consolidate while the separate bodily sense remains apart');
+assert(circumcisionSense.some(group=>group.sources.length===2&&group.text.includes('circumcision')),'the circumcision ceremony should merge across both dictionaries');
+assert(circumcisionSense.some(group=>group.sources.length===1&&group.text==='the circumcised membrum'),'the additional Jastrow bodily sense must remain independent');
 const interrogativeKolum=U.merge([
  {id:7094,entry:sourceByRef.get('KRU09440'),meanings:[{text:'is there any? has any? etc. (introducing a question)',label:'3)'}]},
  {id:7003,entry:sourceByRef.get('K00703'),meanings:[{text:'is there any? has any?',label:'2)'}]}
