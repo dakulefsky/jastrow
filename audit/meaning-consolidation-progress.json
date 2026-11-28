@@ -7710,7 +7710,7 @@
       }
     ],
     "policy": "Rejected and deferred pairs are excluded from the pending discovery queue but remain recorded here with their source refs and rationale. Reconsider only with new source evidence.",
-    "reviewedSourceAlternativePairsAdded": 8,
+    "reviewedSourceAlternativePairsAdded": 7,
     "latestSourceAlternativeReview": {
       "date": "2026-11-29",
       "pairs": [
