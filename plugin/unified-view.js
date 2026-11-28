@@ -2411,9 +2411,6 @@
   // Both numbered senses explicitly define the interrogative use of כלום;
   // Krupnik's parenthetical is explanatory, not a separate dictionary sense.
   ["KRU09440","K00703","is there any? has any? etc. (introducing a question)","is there any? has any?"],
-  // KRU03954 sense 1 is the circumcision ceremony; keep C00536's second gloss separate.
-  ["KRU03954","C00536","circumcision","circumcision"],
-  ["KRU03954","C00536","feast of circumcision","feast of circumcision"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
