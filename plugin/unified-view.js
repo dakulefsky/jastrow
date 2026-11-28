@@ -2319,7 +2319,15 @@
   // 88th review tranche: isolate the Pi. transfer/assignment sense.
   ["KRU06436","G00455","to transfer a privilege","to transfer"],
   // Same Pesachim 68a substance: Jastrow's “glair” is explained by the entrails passage.
-  ["KRU19092","U01085","viscous substance of the entrails","viscous substance"]
+  ["KRU19092","U01085","viscous substance of the entrails","viscous substance"],
+  // 90th review tranche: the same Bava Metzia passage defines angaria as public service.
+  ["KRU01384","A02108","public service","service"],
+  // The same Targum Jonathan Deut. 11:6 phrase denotes the property in their possession.
+  ["KRU08283","I00793","moveable property","property"],
+  // Jastrow explicitly identifies Africa here with the Roman province of Northern Africa.
+  ["KRU01833","A02823","Northern Africa","Africa"],
+  // Both dictionaries cite Megillah 24b for a native/inhabitant of Beshan.
+  ["KRU02713","B00747","inhabitant of Beshan","inhabitant"]
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
