@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,331,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,332,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3424,3 +3424,10 @@ assert(waspMeaning.some(group=>group.sources.some(source=>source.entry.r==='I008
 
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU06997','H00736','necessaries of life','life, support; health')),'a compound חיי נפש expression must not be equated with the general headword life');
 assertNoCrossSourceMerge('KRU06997','H00736','necessaries of life','life, support; health','חיים','the compound necessaries-of-life phrase must remain distinct from the general life sense');
+
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU00763','A01207','sinning','one in the habit of sinning')),'the same Ithpeel sinner phrase must have a source-scoped gloss mapping');
+const sinnerMeaning=U.merge([
+ {id:7851,entry:sourceByRef.get('A01207'),meanings:[{text:'one in the habit of sinning',label:''}]},
+ {id:7852,entry:sourceByRef.get('KRU00763'),meanings:[{text:'sinning',label:''}]}
+],S.normalize(sourceByRef.get('A01207').h));
+assert(sinnerMeaning.some(group=>group.sources.some(source=>source.entry.r==='A01207')&&group.sources.some(source=>source.entry.r==='KRU00763')),'the shared Y. Taanit foul-mouthed/sinner phrase must consolidate');
