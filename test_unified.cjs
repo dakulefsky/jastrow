@@ -2928,3 +2928,23 @@ assert(ceremonyGroup&&ceremonyGroup.text.includes('ḳ’tsatsah'),'the specific
 assert(familySeveringCeremony.some(group=>group.text==='timber'&&group.sources.length===1),'the unrelated timber sense must remain independent');
 assert(familySeveringCeremony.some(group=>group.text==='cutting off, severing family connections'&&group.sources.length===1),'the general severing gloss must remain independent');
 
+
+
+// 86th semantic-review tranche: verify source-grounded meanings consolidate
+// while preserving all original dictionary citations.
+const grainStorage=U.merge([
+ {id:5001,entry:sourceByRef.get('D00483'),meanings:[{text:'storing of grain, piling up',label:''}]},
+ {id:5002,entry:sourceByRef.get('KRU05038'),meanings:[{text:'storing up',label:''}]}
+],'דִּיגּוּן');
+const grainStorageGroup=grainStorage.find(group=>group.sources.some(source=>source.entry.r==='D00483')&&group.sources.some(source=>source.entry.r==='KRU05038'));
+assert(grainStorageGroup,'the shared Gittin 47a grain-storage meaning should consolidate');
+assert.equal(grainStorageGroup.sources.length,2,'both grain-storage source records should remain available');
+
+const tenancy=U.merge([
+ {id:5003,entry:sourceByRef.get('D00666'),meanings:[{text:'a binding relation, the relation of a serf or peasant, a sort of tenancy',label:''}]},
+ {id:5004,entry:sourceByRef.get('KRU05179'),meanings:[{text:'tenancy',label:''}]},
+ {id:5005,entry:sourceByRef.get('KRU05187'),meanings:[{text:'tenancy',label:''}]}
+],'דִּיסְתּוֹרָא');
+const tenancyGroup=tenancy.find(group=>group.sources.some(source=>source.entry.r==='D00666'));
+assert(tenancyGroup,'the Jastrow/Krupnik tenancy meaning should consolidate');
+assert.equal(tenancyGroup.sources.length,3,'both distinct Krupnik citations and the Jastrow source should remain together');
