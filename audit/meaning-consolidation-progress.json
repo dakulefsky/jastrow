@@ -60,7 +60,7 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "bcdf2f42aa57f84128feafa879a28752be5bb3da",
+    "generatedFromCommit": "1e07f189c2cabb60460feeb4bbdbfc219e519a05",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -69,14 +69,14 @@
     "exactAlternativeCandidates": 2953,
     "runtimeRuleHandledCandidates": 2441,
     "ambiguityFlaggedExactCandidates": 512,
-    "nonExactSemanticCandidates": 1113,
-    "note": "Latest successful regenerated inventory from the original 47,919 source entries and the actual Jastrow reader phrase extractor: 4,066 candidate rows remain after decisions. Of these, 2,441 exact-alternative matches are handled by guarded runtime rules, 512 exact matches remain flagged for ambiguity review, and 1,113 non-exact semantic candidates remain for manual review. Twenty known false positives are rejected and 60 uncertain or extractor-limited cases remain deferred.",
-    "rejectedKnownCandidates": 20,
-    "deferredKnownCandidates": 60,
+    "nonExactSemanticCandidates": 1106,
+    "note": "Latest successful regenerated inventory from the original 47,919 source entries and the actual Jastrow reader phrase extractor: 4,059 candidate rows remain after decisions. Of these, 2,441 exact-alternative matches are handled by guarded runtime rules, 512 exact matches remain flagged for ambiguity review, and 1,106 non-exact semantic candidates remain for manual review. Twenty-one known false positives are rejected and 61 uncertain or extractor-limited cases remain deferred.",
+    "rejectedKnownCandidates": 21,
+    "deferredKnownCandidates": 61,
     "rawCandidates": 4321,
     "jastrowHeadwordIndexAssociations": 43604,
-    "latestGeneratedFromCommit": "2ee4ba49fa590d3e07d6628352a56bbc86a2a7fb",
-    "candidates": 4066
+    "latestGeneratedFromCommit": "1e07f189c2cabb60460feeb4bbdbfc219e519a05",
+    "candidates": 4059
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -9742,24 +9742,24 @@
     ]
   },
   "latestValidation": {
-    "commit": "401de0f709f7a27371f4e80b9dd7454d48fd309d",
+    "commit": "1e07f189c2cabb60460feeb4bbdbfc219e519a05",
     "date": "2026-11-28",
     "counts": {
       "sourceScopedWholeGlossMappings": 1492,
-      "sourceScopedAlternativeMappings": 293,
+      "sourceScopedAlternativeMappings": 294,
       "curatedSynonymFamilies": 23,
-      "readerVerifiedJastrowPhrases": 1785,
-      "remainingCandidateRows": 4062,
+      "readerVerifiedJastrowPhrases": 1786,
+      "remainingCandidateRows": 4059,
       "runtimeRuleHandledExactAlternatives": 2441,
       "ambiguityFlaggedExactCandidates": 512,
-      "nonExactSemanticCandidates": 1109,
-      "rejectedKnownCandidates": 20,
-      "deferredKnownCandidates": 60
+      "nonExactSemanticCandidates": 1106,
+      "rejectedKnownCandidates": 21,
+      "deferredKnownCandidates": 61
     },
     "checks": {
       "unifiedMeaningTests": "passed",
       "communityDictionary": "passed",
-      "phraseExtractorAudit": "passed: all 1,785 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
+      "phraseExtractorAudit": "passed: all 1,786 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
       "hebrewConsolidation": "passed",
       "candidateInventory": "passed",
       "englishOfflineBavliBuild": "passed",
@@ -9768,6 +9768,59 @@
       "hebrewChromiumAndOfflineBehavior": "passed",
       "releaseWorkflow": "passed validation and both offline builds; store publishing, store-card updates, and installable release steps skipped because this is an open pull request"
     },
-    "regressionCoverage": "Added source-grounded consolidation tests for grain storage (D00483/KRU05038), both individually matched tenancy headword variants (D00666/KRU05179 and D00666/KRU05187), the partial liquid-measure match (A02088/KRU01367), and the partial Pi. privilege-transfer match (G00455/KRU06436). Tests ensure the small-cup and acquire/hold-a-privilege meanings remain separate and incompatible headword forms are not bridged transitively."
+    "regressionCoverage": "Added a source-scoped viscous-substance alternative mapping (U01085/KRU19092), rejected the separate organic-disease fragment from the animal-disease match (I00811/KRU08294), and deferred the detached John’s bread reader fragment (C01287/KRU04579). Tests confirm unmatched alternatives and distinct senses remain independent."
+  },
+  "eightyNinthReviewedTranche": {
+    "attemptedCandidates": 3,
+    "addedUniqueSourceGlossPairs": 0,
+    "addedSourceGlossPairs": 0,
+    "addedSourceAlternativePairs": 1,
+    "acceptedAlternativePairs": [
+      [
+        "KRU19092",
+        "U01085",
+        "viscous substance of the entrails",
+        "viscous substance"
+      ]
+    ],
+    "rejectedCandidates": 1,
+    "rejectedPairs": [
+      {
+        "records": [
+          "KRU08294",
+          "I00811"
+        ],
+        "meanings": [
+          "an animal afflicted with an organic disease",
+          "organic disease"
+        ],
+        "reason": "The reader emits “organic disease” as a separate Jastrow sense, not as a complete gloss for the animal-disease definition. The complete animal-disease phrase is already mapped independently; this standalone sense must remain separate."
+      }
+    ],
+    "deferredCandidates": 1,
+    "deferredPairs": [
+      {
+        "records": [
+          "KRU04579",
+          "C01287"
+        ],
+        "meanings": [
+          "seed of St. John’s bread",
+          "John’s bread"
+        ],
+        "reason": "Jastrow's source markup splits “the seed of St. John’s bread” across adjacent italic spans. The reader extractor emits “John’s bread” as a detached fragment without “seed of St.”; this fragment is not a complete dictionary meaning and must not be matched to Krupnik’s full definition. Defer until the reader can surface the complete source phrase."
+      }
+    ],
+    "evidence": [
+      "U01085/KRU19092: Jastrow defines “viscous substance, glair” and explains the Pesachim 68a passage as the viscous material of the entrails; Krupnik defines “viscous substance of the entrails” and cites the same Pesachim 68a passage. Only the Jastrow alternative “viscous substance” is linked.",
+      "I00811/KRU08294: the complete animal-disease phrase remains linked, but the separate reader-emitted “organic disease” gloss is a distinct Jastrow sense and is explicitly rejected as a candidate for the complete Krupnik definition.",
+      "C01287/KRU04579: the original markup and real reader extractor confirm that “John’s bread” is a detached italic fragment, not a complete definition."
+    ],
+    "safeguards": [
+      "The accepted viscous-substance mapping is source-scoped and alternative-level; the unmatched “glair” wording and original source records remain available.",
+      "The standalone “organic disease” sense remains independent and cannot be absorbed into the animal-disease mapping.",
+      "Both incomplete St. John’s bread fragments (“the seed of St.” and “John’s bread”) remain deferred; neither is treated as a complete synonym."
+    ],
+    "validation": "Unified meaning tests, real Chromium phrase audit, both candidate inventories, English and Hebrew offline builds, and English/Hebrew Chromium regressions passed on code checkpoint 1e07f189c2cabb60460feeb4bbdbfc219e519a05."
   }
 }
