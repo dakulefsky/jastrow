@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,496 retained whole-gloss mappings and all 294 retained alternative-level mappings (1,790 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,496 retained whole-gloss mappings and all 292 retained alternative-level mappings (1,788 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1496,
-    "reviewedSourceAlternativePairCount": 294,
+    "reviewedSourceAlternativePairCount": 292,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -10434,13 +10434,6 @@
         "krupnikGloss": "is there any? has any? etc. (introducing a question)",
         "jastrowGloss": "is there any? has any?",
         "evidence": "Both numbered entries explicitly define the interrogative use of כלום; the added Krupnik parenthetical is explanatory. The mapping is alternative-scoped and does not merge the other numbered senses."
-      },
-      {
-        "krupnik": "KRU03954",
-        "jastrow": "C00536",
-        "krupnikGloss": "circumcision; feast of circumcision",
-        "jastrowGloss": "circumcision; feast of circumcision",
-        "evidence": "KRU03954 numbered sense 1 and Jastrow C00536's first semicolon-delimited segment both describe circumcision/the feast. Alternative-level matching preserves Jastrow's additional 'circumcised membrum' sense."
       }
     ],
     "rejected": [
