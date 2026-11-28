@@ -2406,6 +2406,8 @@
   ["KRU10109","L00271","branch of the palm-tree","palm-branch"],
   // Hagigah II:7: the technical impurity is contact by treading.
   ["KRU10697","M00334","contact by treading","treading"]
+  // Kethubot 28b: isolate the ceremony sense while leaving the other gloss material separate.
+  ["KRU17632","S01839","a ceremony of severing family connections with a man who married beneath his social rank","severing family connections"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
