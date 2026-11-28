@@ -3313,3 +3313,5 @@ const privilegeTransferGroup=privilegeTransfer.find(group=>group.sources.some(so
 assert(privilegeTransferGroup,'the shared Bava Batra privilege-transfer sense should consolidate');
 assert.equal(privilegeTransferGroup.sources.length,2,'both privilege-transfer source records should remain available');
 assert(privilegeTransfer.some(group=>group.sources.length===1&&group.sources.some(source=>source.entry.r==='G00455')&&group.text.includes('to obtain a privilege for')),'the separate acquire/hold-a-privilege sense must remain independent');
+
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU02796','B00776','to weep, to lament','to cause to weep, make cry')),'causative to cause to weep must remain distinct from the intransitive to weep');
