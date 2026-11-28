@@ -3321,3 +3321,10 @@ const causativeWeeping=U.merge([
  {id:7802,entry:sourceByRef.get('KRU02796'),meanings:[{text:'to weep, to lament',label:''}]}
 ],'בכי');
 assert.equal(causativeWeeping.length,2,'the Pi. causative to make someone weep must remain distinct from the base intransitive verb to weep');
+
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU04686','D00005','to cause to languish','to melt, pine away, languish')),'Qal intransitive languishing must remain distinct from Hifil causative languishing');
+const intransitiveLanguish=U.merge([
+ {id:7811,entry:sourceByRef.get('D00005'),meanings:[{text:'to melt, pine away, languish',label:''}]},
+ {id:7812,entry:sourceByRef.get('KRU04686'),meanings:[{text:'to cause to languish',label:'הפ׳'}]}
+],'דאב');
+assert.equal(intransitiveLanguish.length,2,'the Qal intransitive verb must not merge with the Hifil causative verb');
