@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "3967062cc02e216005463e848899bbec5d8e5a57",
-    "latestGeneratedFromCommit": "3967062cc02e216005463e848899bbec5d8e5a57",
+    "generatedFromCommit": "976f90a191709d9284a25692c86845a92dc8e6f0",
+    "latestGeneratedFromCommit": "976f90a191709d9284a25692c86845a92dc8e6f0",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -70,14 +70,14 @@
     "sharedHeadwordRecordPairs": 16731,
     "jastrowHeadwordIndexAssociations": 43604,
     "rawCandidates": 3972,
-    "exactAlternativeCandidates": 2945,
+    "exactAlternativeCandidates": 2943,
     "runtimeRuleHandledCandidates": 2443,
-    "ambiguityFlaggedExactCandidates": 502,
-    "nonExactSemanticCandidates": 1027,
+    "ambiguityFlaggedExactCandidates": 500,
+    "nonExactSemanticCandidates": 1019,
     "rejectedKnownCandidates": 62,
     "deferredKnownCandidates": 73,
-    "candidates": 3972,
-    "note": "Latest inventory regenerated from branch commit 3967062: 3,972 candidate rows, 2,443 guarded runtime exact-alternative matches, 502 exact-but-ambiguous candidates, and 1,027 non-exact semantic candidates. Sixty-two known false positives are rejected and 73 uncertain/extractor-limited cases deferred. The current candidate artifact was rebuilt from the original 47,919 source entries."
+    "candidates": 3962,
+    "note": "Latest inventory regenerated from branch commit 976f90a: 3,962 candidate rows, 2,443 guarded runtime exact-alternative matches, 500 exact-but-ambiguous candidates, and 1,019 non-exact semantic candidates. Sixty-two known false positives are rejected and 73 uncertain/extractor-limited cases deferred. The builder now suppresses off-diagonal candidate pairs when both alternatives already have approved source-scoped partners; the 10 removed rows were checked against those approved mappings."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -379,24 +379,24 @@
       }
     ],
     "candidateInventory": {
-      "generatedFromCommit": "bcdf2f42aa57f84128feafa879a28752be5bb3da",
+      "generatedFromCommit": "976f90a191709d9284a25692c86845a92dc8e6f0",
       "sourceRecords": 20177,
       "uniqueHeadwordForms": 20104,
       "repeatedHeadwordForms": 1726,
-      "candidates": 442,
+      "candidates": 407,
       "runtimeRuleHandledCandidates": 1,
       "manualReviewCandidates": 406,
       "evidenceCounts": {
         "exact-gloss": 1,
         "shared-content-terms": 0,
-        "different-glosses": 158,
+        "different-glosses": 123,
         "missing-gloss": 283
       },
       "rawCandidates": 567,
       "reviewedNonSynonymPairs": 150,
       "deferredSynonymPairs": 11,
-      "latestGeneratedFromCommit": "467a1af2d7e70656fe45b76667b06b3b69eacdab",
-      "note": "The source-reviewed Hebrew non-synonym register now covers 150 pairs (up from 115). Thirty-five additional homonym/distinct-sense collisions were checked against the Hebrew glosses and source citations. The regenerated inventory is still pending; do not infer that every remaining candidate is a synonym.",
+      "latestGeneratedFromCommit": "976f90a191709d9284a25692c86845a92dc8e6f0",
+      "note": "The source-reviewed Hebrew non-synonym register covers 150 pairs. The regenerated inventory from commit 976f90a contains 407 rows: 1 guarded exact-alternative runtime match and 406 candidates still requiring manual semantic review. Evidence counts: 1 exact-gloss, 0 shared-content-term, 123 different-gloss, 283 missing-gloss. Eleven ambiguous pairs remain deferred; do not infer that every remaining candidate is a synonym.",
       "reviewedSenseSegmentPairs": 2,
       "partialHebrewOverlap": 1
     },
