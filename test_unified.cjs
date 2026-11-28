@@ -2948,3 +2948,14 @@ const tenancy=U.merge([
 const tenancyGroup=tenancy.find(group=>group.sources.some(source=>source.entry.r==='D00666'));
 assert(tenancyGroup,'the Jastrow/Krupnik tenancy meaning should consolidate');
 assert.equal(tenancyGroup.sources.length,3,'both distinct Krupnik citations and the Jastrow source should remain together');
+
+
+// 87th semantic-review tranche: match only the measure sense, not the cup.
+const cupAndMeasure=U.merge([
+ {id:5101,entry:sourceByRef.get('A02088'),meanings:[{text:'a small cup; a measure',label:''}]},
+ {id:5102,entry:sourceByRef.get('KRU01367'),meanings:[{text:'a liquid measure',label:''}]}
+],'אַנְבַּג');
+const liquidMeasure=cupAndMeasure.find(group=>group.sources.some(source=>source.entry.r==='A02088')&&group.sources.some(source=>source.entry.r==='KRU01367'));
+assert(liquidMeasure,'the shared Bava Batra 58b liquid-measure sense should consolidate');
+assert.equal(liquidMeasure.sources.length,2,'both liquid-measure source records should remain available');
+assert(cupAndMeasure.some(group=>group.text==='a small cup'&&group.sources.length===1),'the separate small-cup sense must remain independent');
