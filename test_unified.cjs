@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,319,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,318,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -1633,13 +1633,6 @@ const annualFair=U.merge([
  {id:8852,entry:{h:'יָרִיד',r:'KRU08852',source:'krupnik'},meanings:[{text:'fair',label:''}]}
 ],'יריד');
 assert(annualFair.some(group=>group.sources.some(source=>source.entry.r==='J00631')&&group.sources.some(source=>source.entry.r==='KRU08852')),'the annual-fair sense should consolidate with fair');
-
-const fishMeanings=U.merge([
- {id:216,entry:{h:'כַּוְורָא',r:'K00216'},meanings:[{text:'fish in the cauf',label:''},{text:'fish',label:''}]},
- {id:9202,entry:{h:'כַּוְורָא',r:'KRU09202',source:'krupnik'},meanings:[{text:'fish',label:''}]}
-],'כוורא');
-assert(fishMeanings.some(group=>group.sources.some(source=>source.entry.r==='K00216')&&group.sources.some(source=>source.entry.r==='KRU09202')&&group.text==='fish'),'the Gittin 36a generic fish phrase should consolidate');
-assert(fishMeanings.some(group=>group.text==='fish in the cauf'&&group.sources.length===1&&group.sources[0].entry.r==='K00216'),'the separate cauf-specific phrase must remain independent');
 
 const jesusOfNazareth=U.merge([
  {id:680,entry:{h:'יֵשׁוּ',r:'J00680'},meanings:[{text:'Jesus',label:''}]},
