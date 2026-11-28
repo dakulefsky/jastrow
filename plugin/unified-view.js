@@ -2442,6 +2442,16 @@
   // Both numbered senses explicitly define the interrogative use of כלום;
   // Krupnik's parenthetical is explanatory, not a separate dictionary sense.
   ["KRU09440","K00703","is there any? has any? etc. (introducing a question)","is there any? has any?"],
+  ["KRU01417","A02156","board","board"],
+  ["KRU12550","A02156","tray","tray"],
+  ["KRU01919","A02935","rashness","rashness"],
+  ["KRU02321","B00154","to search","to search"],
+  ["KRU02321","B00154","to examine","examine"],
+  ["KRU02523","B00518","vanity","vanity"],
+  ["KRU02523","B00518","idleness","idleness"],
+  ["KRU02600","B00561","plunder","plunder"],
+  ["KRU02608","B00561","spoil","spoil."],
+
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
