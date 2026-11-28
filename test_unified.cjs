@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,318,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,319,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -1621,6 +1621,13 @@ const sunset=U.merge([
  {id:8099,entry:{h:'טְמַע',r:'KRU08099',source:'krupnik'},meanings:[{text:'to set (of the sun)',label:'2'}]}
 ],'טמע');
 assert(sunset.some(group=>group.sources.some(source=>source.entry.r==='I00560')&&group.sources.some(source=>source.entry.r==='KRU08099')),'the shared Targum Y. Genesis XV:17 sunset sense should consolidate');
+
+const prayerCloak=U.merge([
+ {id:504,entry:{h:'טַלִּית',r:'I00504'},meanings:[{text:'cover, sheet, cloak',label:''}]},
+ {id:8056,entry:{h:'טַלִּית',r:'KRU08056',source:'krupnik'},meanings:[{text:'Tallith, the prayer cloak',label:'2'}]}
+],'טלית');
+assert(prayerCloak.some(group=>group.sources.some(source=>source.entry.r==='I00504')&&group.sources.some(source=>source.entry.r==='KRU08056')),'the emitted cloak alternative should pair with the prayer-cloak sense');
+
 
 const heavinessCollision=U.merge([
  {id:234,entry:{h:'יוֹקְרָא',r:'J00234'},meanings:[{text:'feeling of heaviness',label:'3)'}]},
