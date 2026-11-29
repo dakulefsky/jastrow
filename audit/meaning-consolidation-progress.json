@@ -12952,6 +12952,14 @@
         "jastrowGloss": "swellings",
         "evidence": "Both original entries cite Bava Kama 85a for pathological swellings resulting from an injury; the plural/singular forms refer to the same medical sense.",
         "safeguard": "Kept in a separate alternative bucket from morbid growth; Jastrow's neighboring ulcers and eruptions alternatives are deliberately left unpaired."
+      },
+      {
+        "krupnik": "KRU19588",
+        "jastrow": "V00100",
+        "krupnikGloss": "quarrelsome",
+        "jastrowGloss": "quarrelsome man",
+        "evidence": "Both entries describe the person designated by the same Targum Proverbs XXII:10 phrase איש ריב ומדון; Jastrow renders the person explicitly and Krupnik gives the shorter adjectival gloss.",
+        "safeguard": "Exact source-pair mapping only; no general adjective/person normalization is introduced."
       }
     ],
     "rejected": [],
