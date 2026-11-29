@@ -12912,6 +12912,14 @@
         "jastrowGloss": "shaking",
         "evidence": "Both original records cite Bava Metzia 29b for the act of shaking a garment; Jastrow's reader-emitted phrase is the shorter 'shaking', and Krupnik states 'shaking of a garment'.",
         "safeguard": "Source-scoped to this exact Jastrow/Krupnik pair. The shared wording is not added to a global synonym family, and unreviewed lookalike records remain separate."
+      },
+      {
+        "krupnik": "KRU19967",
+        "jastrow": "V00764",
+        "krupnikGloss": "fermentation",
+        "jastrowGloss": "bubbling, beginning fermentation",
+        "evidence": "Both original entries cite Avodah Zarah 30b for the same wine-fermentation passage asking how long its bubbling/fermentation lasts; the reader phrases describe the same early fermentation process.",
+        "safeguard": "Source-scoped to this exact Jastrow/Krupnik pair. Jastrow's fuller wording is retained, and no general bubbling/fermentation synonym rule is introduced."
       }
     ],
     "rejected": [],
