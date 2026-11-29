@@ -2892,11 +2892,16 @@
     const bucketKeys=[...new Set(mappings.filter(mapping=>mapping.exact?clean(value)===clean(mapping.own):alternativeKey(value)===alternativeKey(mapping.own)).map(mapping=>mapping.key))];
     return {text:contextualAlternative(value,segment),bucketKeys,alternativeIndex};
    });
-   // A comma-delimited source gloss can contain several distinct senses.
-   // Once one phrase is source-reviewed, isolate each alternative so that
-   // neighboring unmatched phrases cannot leak into that reviewed result.
+   // Alternatives that point to the same reviewed source pair stay together;
+   // alternatives pointing to different numbered senses get separate buckets.
+   const matchedGroups=new Map();
    for(const item of classified.filter(item=>item.bucketKeys.length)){
-    buckets.push({text:item.text,bucketKeys:item.bucketKeys,bucketId:'reviewed-alternative-segment:'+ref+':'+clean(meaning.label)+':'+index+':'+item.alternativeIndex});
+    const key=[...item.bucketKeys].sort().join('||');
+    if(!matchedGroups.has(key))matchedGroups.set(key,{keys:item.bucketKeys,texts:[],indices:[]});
+    const group=matchedGroups.get(key);group.texts.push(item.text);group.indices.push(item.alternativeIndex);
+   }
+   for(const [key,group] of matchedGroups){
+    buckets.push({text:group.texts.join(', '),bucketKeys:group.keys,bucketId:'reviewed-alternative-segment:'+ref+':'+clean(meaning.label)+':'+index+':'+key});
    }
    const unmatched=classified.filter(item=>!item.bucketKeys.length).map(item=>item.text);
    if(unmatched.length)buckets.push({text:unmatched.join(', '),bucketKeys:[],bucketId:'unmatched-alternatives:'+ref+':'+clean(meaning.label)+':'+index});
