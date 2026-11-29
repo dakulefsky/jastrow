@@ -2048,6 +2048,12 @@
   ["KRU11379","M01366","hammer","striking with the hammer","Rejected: Krupnik's gloss names the instrument (hammer); Jastrow's gloss names the action of striking with it."],
   ["KRU11593","M01759","afternoon prayer","afternoon","Rejected: the time of day and the prayer performed at that time are related but distinct meanings."],
   ["KRU12052","M02669","haughty","a haughty man","Rejected: Krupnik's adjective describes a quality, while Jastrow's phrase is a noun denoting a person."],
+  ["KRU12466","N00340","to rest","to set at rest; to set down, place","Rejected: Jastrow's phrase is causative/transitive 'to set at rest, place'; Krupnik's candidate is intransitive 'to rest'. Different valency."],
+  ["KRU12466","N00340","to rest","to wish rest","Rejected: Jastrow's 'to wish rest' is not the same lexical action as Krupnik's intransitive 'to rest'."],
+  ["KRU12466","N00341","to rest","to give rest, to assuage","Rejected: Jastrow's phrase is causative 'to give rest'; Krupnik's candidate is intransitive 'to rest'. Different valency."],
+  ["KRU12574","N00534","to go down","to put down","Rejected: Jastrow's gloss is transitive 'to put down'; Krupnik's gloss is intransitive 'to go down'. Different direction and valency."],
+  ["KRU12574","N00534","to go down","to put down, rest; to let come down","Rejected: Jastrow's compound gloss includes transitive putting/letting down; Krupnik's candidate is intransitive going down."],
+  ["KRU12604","N00572","to move","to cause to move","Rejected: Jastrow's causative phrase 'to cause to move' differs from Krupnik's intransitive 'to move'."],
   ["KRU03339","B01267","bending the knee","knee, young shoot.","Rejected: Jastrow's 'knee, young shoot' is its separately numbered young-shoot sense; Krupnik's candidate is sense 1, bending the knee. The same headword does not make these senses equivalent."],
   ["KRU08594","J00294","to be warm, hot","to be in hot passion","Rejected: Jastrow describes ordinary warmth/heat and heating a flock; Krupnik's reflexive stem is specifically to become heated with passion. The shared root and word 'hot' do not establish the same verbal sense."],
   ["KRU04257","C00872","wheel","the wheel of) fortune","Rejected: Jastrow's candidate is the physical wheel, while Krupnik's numbered sense is the figurative wheel of fortune. They are distinct senses under the same headword."],
@@ -2211,6 +2217,7 @@
   ["KRU11116","M00982","burden, load","burden of prophecy","Deferred: Jastrow's candidate is the specific prophetic-burden sense, while Krupnik's entry defines general burden/load. The same headword does not establish the same numbered sense."],
   ["KRU11421","M01463","a full month, of thirty days","full.","Deferred: Jastrow's phrase is a specific thirty-day month; Krupnik's gloss is the broader adjective 'full'. The source usage needs narrower sense isolation."],
   ["KRU12042","M02645","garment","a garment made of","Deferred: Jastrow's entry names a garment made of an unspecified material; Krupnik's gloss is a generic garment. The shared noun does not establish the same specific referent."],
+  ["KRU12299","M03110","contempt","subject for self-elevation, object of contempt","Deferred: Jastrow combines two interpretive glosses in one reader phrase, while Krupnik's gloss is simply contempt. The source supports the contempt alternative but does not safely isolate the other interpretation."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2643,6 +2650,12 @@
   ["KRU11680","M01906","slap","slap in the face"],
   // Both cite Rosh Hashanah II:2 for the fire signals announcing the new moon.
   ["KRU12135","M02817","fire signal","signal"],
+  // Both cite Lamentations Rabbah I:7 for the wedding feast.
+  ["KRU12230","M02992","wedding) feast","feast"],
+  // Both cite Sanhedrin 43a for a person from Nazareth.
+  ["KRU12508","N00403","of Nazareth (in Galilaea)","of Nazareth"],
+  // Both cite Tosefta Challah I:7 for the professional baker.
+  ["KRU12578","N00536","baker","professional baker"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
