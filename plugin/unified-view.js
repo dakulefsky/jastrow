@@ -2551,8 +2551,9 @@
   ["KRU15689","Q01247","worthless matter","worthless matter"],
   ["KRU15875","Q01593","a chest in the wall","a chest in the wall"],
   ["KRU15912","Q01665","flying hair","flying hair"],
-  ["KRU15920","Q01677","odd sum","odd sum"],
-  ["KRU15920","Q01677","detail number","detail number"],
+  // Both alternatives are components of one numerical sense in each source.
+  ["KRU15920","Q01677","odd sum","odd sum","numerical-sense","numerical-sense"],
+  ["KRU15920","Q01677","detail number","detail number","numerical-sense","numerical-sense"],
   ["KRU15965","Q01763","to change money","to change money"],
   ["KRU15983","Q01791","single pigeon","single pigeon"],
   ["KRU15983","Q01791","a single berry","a single berry"],
