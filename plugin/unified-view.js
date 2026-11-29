@@ -2040,6 +2040,9 @@
   ["KRU09880","K01324","to be proper, to be fit","to be made fit; to be pronounced fit; to be prepared; to be fitted for levitical uncleanness","Rejected: Jastrow's candidate is Hifil causative/ritual qualification; Krupnik's gloss is the base Qal 'to be fit'. Different stems and valencies."],
   ["KRU09469","K00734","coronation","coronation tax","Rejected: Krupnik's gloss is the tax/levy associated with coronation; Jastrow's gloss is the coronation itself. The event and its tax are distinct."],
   ["KRU09927","K01392","to be afflicted with leprosy","to be smitten, afflicted","Rejected: Krupnik's Ithpael is the specific condition of being afflicted with leprosy; Jastrow's Qal sense is to touch/strike/afflict more generally. Different stems and meanings."],
+  ["KRU10800","M00471","to let sink","to decline, sink","Rejected: Jastrow's Qal is intransitive 'to decline/sink'; Krupnik's gloss is causative 'to let sink'. Different valencies."],
+  ["KRU10904","M00637","bald-headed","bald-headed person","Rejected: Jastrow's gloss is an adjective describing a state; Krupnik's gloss is a noun denoting a person. Different grammatical categories."],
+  ["KRU11090","M00938","burn (wound)","singe, burn","Rejected: Krupnik's gloss names a burn/wound (noun), while Jastrow's candidate is the action 'singe/burn'. The shared word does not establish the same part of speech or sense."],
   ["KRU03339","B01267","bending the knee","knee, young shoot.","Rejected: Jastrow's 'knee, young shoot' is its separately numbered young-shoot sense; Krupnik's candidate is sense 1, bending the knee. The same headword does not make these senses equivalent."],
   ["KRU08594","J00294","to be warm, hot","to be in hot passion","Rejected: Jastrow describes ordinary warmth/heat and heating a flock; Krupnik's reflexive stem is specifically to become heated with passion. The shared root and word 'hot' do not establish the same verbal sense."],
   ["KRU04257","C00872","wheel","the wheel of) fortune","Rejected: Jastrow's candidate is the physical wheel, while Krupnik's numbered sense is the figurative wheel of fortune. They are distinct senses under the same headword."],
@@ -2195,6 +2198,12 @@
   ["KRU09646","K00981","branch","top branch","Deferred: Jastrow specifies a top branch while Krupnik gives a broader branch sense; the cited passages do not yet establish an identical referent."],
   ["KRU09914","K01372","stain","dark-red stain","Deferred: Jastrow's entry defines the technical menstrual stain (ketem), while Krupnik's source gloss is a general stain; preserve the narrower legal sense until the usage is verified."],
   ["KRU09825","K01224","rectum","large intestines, great-gut and rectum","Deferred: Jastrow combines the large intestine and rectum in one phrase; Krupnik identifies only the rectum. The broader combined phrase should not be merged wholesale."],
+  ["KRU10029","L00133","a small vessel","bottle, a vessel","Deferred: Jastrow's gloss may describe a bottle while Krupnik gives the broader small-vessel category; the source citations do not yet establish exact equivalence."],
+  ["KRU10109","L00271","branch of the palm-tree","palm-branch, palm-tree","Deferred: Jastrow combines palm-branch and palm-tree usages, while Krupnik's entry is specifically the branch used for the lulav; do not merge the whole combined gloss without isolating the exact branch sense."],
+  ["KRU10378","L00627","pap of figs","pap","Deferred: Krupnik specifies fig pap while Jastrow gives the broader pap gloss; the narrower food subtype needs a source-level match before consolidation."],
+  ["KRU10950","M00713","to mix","to mix drugs","Deferred: Jastrow's drug-mixing citations differ from Krupnik's Bava Metzia wine-mixing passage. The shared verb does not yet establish the same usage."],
+  ["KRU11047","M00857","to protest","to protest against","Deferred: the glosses are close, but the source citations differ and Jastrow's entry has multiple senses. Preserve until a matching cited use is identified."],
+  ["KRU11116","M00982","burden, load","burden of prophecy","Deferred: Jastrow's candidate is the specific prophetic-burden sense, while Krupnik's entry defines general burden/load. The same headword does not establish the same numbered sense."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2611,6 +2620,14 @@
   ["KRU09746","K01086","the crest of the cock","crest"],
   // Jastrow's Roman legion and Krupnik's legion are the same military unit.
   ["KRU10025","L00127","legion","Roman legion"],
+  // Both cite Yerushalmi Chagigah II:77b for flames lapping.
+  ["KRU10157","L00349","lapping (of flames)","lapping"],
+  // Both cite Yalkut Isaiah 258 for diluting the wine.
+  ["KRU10733","M00368","to dilute the wine","dilute"],
+  // Both cite Targum Onkelos Leviticus 13:3 for the color white.
+  ["KRU11029","M00833","white colour","white"],
+  // Both cite Sanhedrin 100b for the false-treasure expression.
+  ["KRU11147","M01022","treasure","treasure in charge"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
