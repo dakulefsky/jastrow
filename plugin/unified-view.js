@@ -2128,6 +2128,10 @@
   ["KRU09231","K00420","dry date","date","Deferred: Jastrow identifies a date of a particular species used as a measure, while Krupnik says 'dry date'. The processing/species distinction is not resolved by the shared headword."],
   ["KRU09061","K00156","to dim","to make dim","Deferred: both glosses are causative, but the source records use different derived stems (Krupnik Afel, Jastrow Hifil). Keep separate until the stem and usage equivalence is verified from the cited passages."],
   ["KRU05685","E00196","camel","young camel,","Deferred: Jastrow specifies a young camel/dromedary while Krupnik gives the general animal category. The age/species distinction needs source-level reconciliation before merging."],
+  ["KRU03793","C00356","laughter","laughter, sneer","Deferred: Jastrow combines laughter and sneer in one comma-delimited source sense, while Krupnik separates them into numbered senses 1 and 2. The current reader grouping would bridge both targets into one result; preserve the numbered distinction until comma-alternative sense boundaries can be represented safely."],
+  ["KRU03793","C00356","sneer","laughter, sneer","Deferred: same combined-Jastrow/separate-Krupnik ambiguity; do not map this alternative independently while the reader groups the complete comma-delimited Jastrow sense."],
+  ["KRU04973","D00389","to tread","to tread, trample, thresh","Deferred: Jastrow combines tread/trample/thresh in one comma-delimited source sense, while Krupnik separates tread and thresh into numbered senses. Current grouping would bridge both numbered targets; preserve them until the reader can isolate alternatives safely."],
+  ["KRU04973","D00389","to thresh","to tread, trample, thresh","Deferred: same combined-Jastrow/separate-Krupnik ambiguity; do not map this alternative independently while the reader groups the complete comma-delimited Jastrow sense."],
   ["KRU13079","N01382","to give","to give answer, teach","Deferred: Krupnik gives the broad verb 'to give'; Jastrow gives the more specific idiomatic senses 'to give answer, teach'. The shared Targum citation does not establish that the broad gloss and the specific idiom are interchangeable."],
   ["KRU05337","D00864","a frameless door","door","Deferred: Krupnik defines a particular frameless/sliding door construction, while Jastrow's gloss is the general door/lid. The special subtype should not be merged into the broad sense without checking the source object's construction."],
   ["KRU05677","E00183","a species of thorn","thorn","Deferred: Jastrow uses 'thorn' broadly among several meanings and cites multiple plant passages; Krupnik identifies a particular thorn species from Job 30:4. The species-level equivalence is not established."],
@@ -2526,11 +2530,7 @@
   // Jastrow's "carry away" and Krupnik's "carry" describe the same transitive action; keep other senses apart.
   ["KRU05472","D01079","to carry","to carry away"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
-  ["KRU03793","C00356","laughter","laughter"],
-  ["KRU03793","C00356","sneer","sneer"],
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
-  ["KRU04973","D00389","to tread","to tread"],
-  ["KRU04973","D00389","to thresh","thresh"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
