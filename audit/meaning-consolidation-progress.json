@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,496 retained whole-gloss mappings and all 334 retained alternative-level mappings (1,830 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,496 retained whole-gloss mappings and all 336 retained alternative-level mappings (1,832 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1496,
-    "reviewedSourceAlternativePairCount": 334,
+    "reviewedSourceAlternativePairCount": 336,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
-    "latestGeneratedFromCommit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
+    "generatedFromCommit": "2b3d7e2453ad90cb0d2735bbd029da44b02c15c3",
+    "latestGeneratedFromCommit": "2b3d7e2453ad90cb0d2735bbd029da44b02c15c3",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,11 +72,12 @@
     "exactAlternativeCandidates": 2943,
     "runtimeRuleHandledCandidates": 2443,
     "ambiguityFlaggedExactCandidates": 500,
-    "nonExactSemanticCandidates": 1018,
-    "rejectedKnownCandidates": 63,
-    "deferredKnownCandidates": 73,
-    "candidates": 3961,
-    "note": "Latest candidate artifact regenerated from original dictionary data at commit 77a148fc. It contains 3,961 candidate rows: 2,443 guarded runtime exact-alternative matches, 500 ambiguity-flagged exact candidates, and 1,018 non-exact semantic candidates. Sixty-three known false positives are rejected and 73 uncertain/extractor-limited cases deferred. This is a review inventory, not an approval list."
+    "nonExactSemanticCandidates": 997,
+    "rejectedKnownCandidates": 75,
+    "deferredKnownCandidates": 75,
+    "candidates": 3940,
+    "note": "Latest candidate artifact regenerated from original dictionary data at commit 2b3d7e2453ad90cb0d2735bbd029da44b02c15c3. It contains 3,940 candidate rows: 2,443 guarded runtime exact-alternative matches, 500 ambiguity-flagged exact candidates, and 997 non-exact semantic candidates. Seventy-five known false positives are rejected and 75 uncertain/extractor-limited cases deferred. This is a review inventory, not an approval list.",
+    "reviewedSourceAlternativePairCount": 336
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -12077,5 +12078,23 @@
     "rejected": [],
     "deferred": [],
     "policy": "Accept only narrow alternative-level mappings supported by matching source phrases or citations; retain unmatched alternatives from the original gloss."
+  },
+  "tenthSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "2b3d7e2453ad90cb0d2735bbd029da44b02c15c3",
+    "accepted": [
+      {
+        "krupnik": "KRU09329",
+        "jastrow": "K00554",
+        "krupnikGloss": "a fish",
+        "jastrowGloss": "small fish",
+        "scope": "source-scoped alternative mapping",
+        "evidence": "Both source records identify the same Aramaic fish name and cite Tosefta Avodah Zarah IV (V), 11. Jastrow gives the more specific identification 'small fish, supposed to be stickleback'; Krupnik gives 'a fish'. The reader extractor emits the complete Jastrow phrase 'small fish'.",
+        "safeguard": "Only the exact Jastrow phrase 'small fish' is linked to the Krupnik gloss 'a fish'; original wording and source records remain intact."
+      }
+    ],
+    "rejected": [],
+    "deferred": [],
+    "policy": "Accept a narrower species gloss only when both original source records identify the same lexical referent in the same cited passage and the complete Jastrow phrase is emitted by the real reader extractor."
   }
 }
