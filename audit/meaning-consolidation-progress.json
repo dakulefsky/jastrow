@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "64ae6ef2351d4a297666a822b22e525d75b00aab",
-    "latestGeneratedFromCommit": "64ae6ef2351d4a297666a822b22e525d75b00aab",
+    "generatedFromCommit": "67e6b6607a78609e955881e3115a393464ab3046",
+    "latestGeneratedFromCommit": "67e6b6607a78609e955881e3115a393464ab3046",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,13 +72,14 @@
     "exactAlternativeCandidates": 2918,
     "runtimeRuleHandledCandidates": 2439,
     "ambiguityFlaggedExactCandidates": 479,
-    "nonExactSemanticCandidates": 744,
+    "nonExactSemanticCandidates": 742,
     "rejectedKnownCandidates": 157,
     "deferredKnownCandidates": 176,
-    "candidates": 3662,
-    "reviewedSourceAlternativePairCount": 426,
+    "candidates": 3660,
+    "reviewedSourceAlternativePairCount": 428,
     "reviewedSourceGlossPairCount": 1500,
-    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 64ae6ef. It contains 3,662 rows: 2,439 guarded runtime exact-alternative matches, 479 ambiguity-flagged exact matches, and 744 non-exact semantic candidates. 157 known false positives are rejected and 176 uncertain or sense-boundary cases are deferred. This is a discovery/review inventory, not an approval list."
+    "manualReviewCandidates": 1221,
+    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 67e6b66. It contains 3,660 rows: 2,439 guarded runtime exact-alternative matches, 479 ambiguity-flagged exact matches, and 742 non-exact semantic candidates. 157 known false positives are rejected and 176 uncertain or sense-boundary cases are deferred. Manual review remains 1,221 candidates. This is a discovery/review inventory, not an approval list."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -12260,24 +12261,25 @@
     "policy": "A single headword may have several adjacent lexical senses; approve only the exact source-backed referent and preserve related liturgical, specific, and broad senses separately."
   },
   "inventory": {
-    "generatedFromCommit": "9916d3a42ab9f13383adbb84f588f2406d3bb5e4",
-    "latestGeneratedFromCommit": "9916d3a42ab9f13383adbb84f588f2406d3bb5e4",
+    "generatedFromCommit": "67e6b6607a78609e955881e3115a393464ab3046",
+    "latestGeneratedFromCommit": "67e6b6607a78609e955881e3115a393464ab3046",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
     "jastrowEntriesWithReaderPhrases": 19341,
     "sharedHeadwordRecordPairs": 16731,
     "jastrowHeadwordIndexAssociations": 43604,
-    "exactAlternativeCandidates": 2926,
-    "runtimeRuleHandledCandidates": 2441,
-    "ambiguityFlaggedExactCandidates": 485,
-    "nonExactSemanticCandidates": 775,
-    "rejectedKnownCandidates": 144,
-    "deferredKnownCandidates": 168,
-    "candidates": 3701,
-    "reviewedSourceAlternativePairCount": 408,
+    "exactAlternativeCandidates": 2918,
+    "runtimeRuleHandledCandidates": 2439,
+    "ambiguityFlaggedExactCandidates": 479,
+    "nonExactSemanticCandidates": 742,
+    "rejectedKnownCandidates": 157,
+    "deferredKnownCandidates": 176,
+    "candidates": 3660,
+    "reviewedSourceAlternativePairCount": 428,
     "reviewedSourceGlossPairCount": 1500,
-    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 9916d3a. It contains 3,701 rows: 2,441 guarded runtime exact-alternative matches, 485 ambiguity-flagged exact candidates, and 775 non-exact semantic candidates. 144 known false positives are rejected and 168 uncertain or sense-boundary cases are deferred. Manual review remains 1,260 candidates (485 ambiguity-flagged exact matches plus 775 non-exact semantic candidates). This is a review inventory, not an approval list."
+    "manualReviewCandidates": 1221,
+    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 67e6b66. It contains 3,660 rows: 2,439 guarded runtime exact-alternative matches, 479 ambiguity-flagged exact matches, and 742 non-exact semantic candidates. 157 known false positives are rejected and 176 uncertain or sense-boundary cases are deferred. Manual review remains 1,221 candidates. This is a discovery/review inventory, not an approval list."
   },
   "fourteenthSemanticTranche": {
     "date": "2026-11-29",
