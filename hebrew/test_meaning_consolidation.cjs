@@ -130,6 +130,15 @@ assert(loatheGroup&&ctx.HebrewMeaningConsolidation.normalize(loatheGroup.text).i
 assert(loatheGroup.items.some(item=>item.p.meaning.includes('2) קצה נפשו')),'the original complete source part must remain attached');
 assert(ctx.HebrewMeaningConsolidation.reviewedSenseSegmentPairRefs.has(['KRU17474','KRU17475'].sort().join('|')),'the partial mapping must be recorded for candidate discovery');
 
+const recliningReferenceRecords=ctx.HEBREW_DICTIONARY.entries.filter(entry=>['KRU04454','KRU04418'].includes(entry.rid));
+assert.equal(recliningReferenceRecords.length,2,'both records for the גנא/גני see-reference must exist');
+const recliningReferenceGroups=merge([{word:'גנא',records:recliningReferenceRecords}],'גנא');
+const recliningReferenceGroup=recliningReferenceGroups.find(group=>group.items.some(item=>item.e.rid==='KRU04454')&&group.items.some(item=>item.e.rid==='KRU04418'));
+assert(recliningReferenceGroup,'the explicit ע״י גני cross-reference should consolidate with its cited lexical entry');
+assert.equal(recliningReferenceGroup.text,'הסיב לסעודה, שכב, ישן','the cross-reference should display the attested meaning rather than the shorthand');
+assert(recliningReferenceGroup.items.some(item=>item.e.rid==='KRU04418'&&String(item.p.text||'').includes('גיט׳ ס״ח ע״א')),'the original Gittin 68a citation must remain attached to the cross-reference');
+assert(ctx.HebrewMeaningConsolidation.reviewedSenseSegmentPairRefs.has(['KRU04454','KRU04418'].sort().join('|')),'the cross-reference mapping must be recorded for candidate discovery');
+
 const stumbleRecords=ctx.HEBREW_DICTIONARY.entries.filter(entry=>['KRU20037','KRU20038'].includes(entry.rid));
 assert.equal(stumbleRecords.length,2,'both source records for the numbered stumble sense must exist');
 const stumbleGroups=merge([{word:'תקל',records:stumbleRecords}],'תקל');
