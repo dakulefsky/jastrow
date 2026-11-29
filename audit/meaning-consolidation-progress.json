@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,496 retained whole-gloss mappings and all 336 retained alternative-level mappings (1,832 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,496 retained whole-gloss mappings and all 342 retained alternative-level mappings (1,838 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1496,
-    "reviewedSourceAlternativePairCount": 336,
+    "reviewedSourceAlternativePairCount": 342,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -61,23 +61,23 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "04aaecc73525796c53c1e9dc2088de07c200731a",
-    "latestGeneratedFromCommit": "04aaecc73525796c53c1e9dc2088de07c200731a",
+    "generatedFromCommit": "e4813c89eb7d70a440a3dfa39eb28a4f5ceaee10",
+    "latestGeneratedFromCommit": "e4813c89eb7d70a440a3dfa39eb28a4f5ceaee10",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
     "jastrowEntriesWithReaderPhrases": 19341,
     "sharedHeadwordRecordPairs": 16731,
     "jastrowHeadwordIndexAssociations": 43604,
-    "exactAlternativeCandidates": 2943,
+    "exactAlternativeCandidates": 2936,
     "runtimeRuleHandledCandidates": 2443,
-    "ambiguityFlaggedExactCandidates": 500,
-    "nonExactSemanticCandidates": 986,
-    "rejectedKnownCandidates": 80,
-    "deferredKnownCandidates": 81,
-    "candidates": 3929,
-    "note": "Latest candidate artifact regenerated from original dictionary data at commit 04aaecc73525796c53c1e9dc2088de07c200731a. It contains 3,929 candidate rows: 2,443 guarded runtime exact-alternative matches, 500 ambiguity-flagged exact candidates, and 986 non-exact semantic candidates. Eighty known false positives are rejected and 81 uncertain or extractor-limited cases are deferred. This is a review inventory, not an approval list.",
-    "reviewedSourceAlternativePairCount": 336
+    "ambiguityFlaggedExactCandidates": 493,
+    "nonExactSemanticCandidates": 977,
+    "rejectedKnownCandidates": 84,
+    "deferredKnownCandidates": 88,
+    "candidates": 3913,
+    "note": "Latest candidate artifact regenerated from all 47,919 original source entries at commit e4813c8. It contains 3,913 pending candidate rows: 2,443 guarded runtime exact-alternative matches, 493 ambiguity-flagged exact candidates, and 977 non-exact semantic candidates. Eighty-four known false positives are rejected and 88 uncertain or sense-boundary cases are deferred. This is a review inventory, not an approval list.",
+    "reviewedSourceAlternativePairCount": 342
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -354,7 +354,7 @@
         "meaning": "gullet"
       }
     ],
-    "note": "Hebrew consolidation uses original Krupnik/Silbermann Hebrew source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 2 exact partial-sense cross-references, 84 source-reviewed non-synonym candidates excluded from the review queue, and 9 ambiguous pairs explicitly deferred. The KRU20037/KRU20038 mapping isolates the second numbered sense 2) נכשל from the original full Hebrew source text while keeping the first sense 1) שקל separate.",
+    "note": "Hebrew consolidation uses original Krupnik/Silbermann Hebrew source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 2 exact partial-sense cross-references, 150 source-reviewed non-synonym candidates excluded from the review queue, and 12 ambiguous pairs explicitly deferred. The candidate builder now regression-checks that the KRU19026/KRU19092 mucus pair and KRU03025/KRU03026 citation-only pair stay out of the queue using exact candidate gloss fields.",
     "reviewedSenseSegmentPairs": 2,
     "reviewedSenseSegmentPairDetails": [
       {
@@ -379,24 +379,24 @@
       }
     ],
     "candidateInventory": {
-      "generatedFromCommit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
+      "generatedFromCommit": "e4813c89eb7d70a440a3dfa39eb28a4f5ceaee10",
       "sourceRecords": 20177,
       "uniqueHeadwordForms": 20104,
       "repeatedHeadwordForms": 1726,
-      "candidates": 407,
+      "candidates": 405,
       "runtimeRuleHandledCandidates": 1,
-      "manualReviewCandidates": 406,
+      "manualReviewCandidates": 404,
       "evidenceCounts": {
         "exact-gloss": 1,
         "shared-content-terms": 0,
-        "different-glosses": 123,
+        "different-glosses": 121,
         "missing-gloss": 283
       },
       "rawCandidates": 567,
       "reviewedNonSynonymPairs": 150,
-      "deferredSynonymPairs": 11,
-      "latestGeneratedFromCommit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
-      "note": "Latest Hebrew review inventory regenerated from original Krupnik and Silbermann source records at commit 77a148fc. It contains 407 candidate rows: 1 guarded exact-alternative runtime match and 406 candidates for manual semantic review. The source-reviewed Hebrew non-synonym register covers 150 pairs; 11 ambiguous pairs remain deferred. English gloss overlap is only a clue, not approval to merge Hebrew definitions.",
+      "deferredSynonymPairs": 12,
+      "latestGeneratedFromCommit": "e4813c89eb7d70a440a3dfa39eb28a4f5ceaee10",
+      "note": "Latest Hebrew review inventory regenerated from original Krupnik/Silbermann source records at commit e4813c8. It contains 405 candidate rows: 1 guarded exact-alternative runtime match and 404 candidates for manual semantic review. The source-reviewed Hebrew non-synonym register covers 150 pairs; 12 ambiguous pairs remain deferred. The queue builder now verifies that source-reviewed deferrals are excluded using the exact gloss fields, not full citation strings.",
       "reviewedSenseSegmentPairs": 2,
       "partialHebrewOverlap": 1
     },
@@ -12099,89 +12099,139 @@
   },
   "eleventhSemanticTranche": {
     "date": "2026-11-29",
-    "reviewedFromInventoryCommit": "04aaecc73525796c53c1e9dc2088de07c200731a",
-    "accepted": [],
-    "rejected": [
+    "reviewedFromInventoryCommit": "e4813c89eb7d70a440a3dfa39eb28a4f5ceaee10",
+    "accepted": [
       {
-        "krupnik": "KRU02359",
-        "jastrow": "B00227",
-        "krupnikGloss": "bright",
-        "jastrowGloss": "bright spot",
-        "reason": "Noun phrase versus adjective; the Jastrow gloss describes a bright spot in a cloud, while Krupnik gives the adjective bright."
+        "krupnik": "KRU09329",
+        "jastrow": "K00554",
+        "krupnikAlternative": "a fish",
+        "jastrowAlternative": "small fish",
+        "evidence": "Both entries identify the same fish name and cite Tosefta Avodah Zarah IV (V), 11; the Jastrow phrase is reader-emitted."
       },
       {
-        "krupnik": "KRU10778",
-        "jastrow": "M00434",
-        "krupnikGloss": "Persian festivals",
-        "jastrowGloss": "a Persian",
-        "reason": "Person/ethnonym versus festive season; Jastrow's source record separately describes the seasonal meaning."
+        "krupnik": "KRU05647",
+        "jastrow": "E00117",
+        "krupnikAlternative": "private",
+        "jastrowAlternative": "private man",
+        "evidence": "The original definitions and shared Yevamot 59a, Genesis Rabbah 96, and Ruth Rabbah 1:19 contexts support the private/commoner sense; mapped only to Krupnik sense 1."
+      },
+      {
+        "krupnik": "KRU05598",
+        "jastrow": "E00035",
+        "krupnikAlternative": "promise",
+        "jastrowAlternative": "divine promise",
+        "evidence": "Both entries cite Exodus Rabbah 38 for the fulfillment of the divine promise; the mapping is limited to Krupnik sense 2, separate from assurance and faith."
+      },
+      {
+        "krupnik": "KRU19845",
+        "jastrow": "V00552",
+        "krupnikAlternative": "band",
+        "jastrowAlternative": "band of demons",
+        "evidence": "Both definitions cite the same Berakhot 51a phrase about a band of destructive angels."
+      },
+      {
+        "krupnik": "KRU05472",
+        "jastrow": "D01079",
+        "krupnikAlternative": "to carry",
+        "jastrowAlternative": "to carry away",
+        "evidence": "Both define the same transitive carrying action; the mapping is limited to Krupnik sense 1 and does not absorb the separate winnow/scatter sense."
+      },
+      {
+        "krupnik": "KRU05087",
+        "jastrow": "D00542",
+        "krupnikAlternative": "lodger",
+        "jastrowAlternative": "lodger",
+        "evidence": "The headword form matches exactly (דַּיּוֹר) and the source definitions identify a lodger; the differently pointed KRU05113 spelling is not included."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU08594",
+        "jastrow": "J00294",
+        "krupnikGloss": "to be in hot passion",
+        "jastrowGloss": "to be warm, hot",
+        "reason": "Ordinary warmth/heat versus the reflexive passionate sense."
       },
       {
         "krupnik": "KRU04257",
-        "jastrow": "C00871",
+        "jastrow": "C00872",
         "krupnikGloss": "the wheel of) fortune",
         "jastrowGloss": "wheel",
-        "reason": "Figurative wheel of fortune versus physical wheel/wheel-work; distinct numbered senses."
+        "reason": "Figurative fortune versus physical wheel."
       },
       {
-        "krupnik": "KRU06229",
-        "jastrow": "G00040",
-        "krupnikGloss": "purchase",
-        "jastrowGloss": "purchase money",
-        "reason": "Act or transaction of buying versus money paid for a purchase."
+        "krupnik": "KRU04361",
+        "jastrow": "C00995",
+        "krupnikGloss": "Gamma, the third letter of the Greek alphabet",
+        "jastrowGloss": "the shape of a Gamma",
+        "reason": "The shape of a letter versus the letter itself."
       },
       {
-        "krupnik": "KRU09417",
-        "jastrow": "K00677",
-        "krupnikGloss": "a mad dog",
-        "jastrowGloss": "dog",
-        "reason": "Specific condition/subtype versus general animal term; not interchangeable."
+        "krupnik": "KRU04383",
+        "jastrow": "C01035",
+        "krupnikGloss": "entirely",
+        "jastrowGloss": "entirely burnt",
+        "reason": "Adverb versus adjectival/passive description."
+      },
+      {
+        "krupnik": "KRU05283",
+        "jastrow": "D00793",
+        "krupnikGloss": "male offspring",
+        "jastrowGloss": "the male of the flock, ram",
+        "reason": "General male offspring versus the specific animal ram."
+      },
+      {
+        "krupnik": "KRU05607",
+        "jastrow": "E00048",
+        "krupnikGloss": "the kindling of fire",
+        "jastrowGloss": "fire",
+        "reason": "Act of kindling versus fire/fuel."
       }
     ],
     "deferred": [
       {
-        "krupnik": "KRU15955",
-        "jastrow": "Q01747",
-        "krupnikGloss": "barley beer",
-        "jastrowGloss": "the second run of barley beer",
-        "reason": "Specific preparation versus broader gloss; source citations differ."
+        "krupnik": "KRU03793",
+        "jastrow": "C00356",
+        "krupnikAlternative": "laughter",
+        "jastrowGloss": "laughter, sneer",
+        "reason": "Jastrow combines the alternatives in one comma-delimited sense; Krupnik separates numbered senses 1 and 2, and the current reader grouping would bridge them."
       },
       {
-        "krupnik": "KRU05448",
-        "jastrow": "D01002",
-        "krupnikGloss": "twenty",
-        "jastrowGloss": "twenty beams",
-        "reason": "Same Yerushalmi passage, but it is unclear whether beams are lexical meaning or contextual object counted."
+        "krupnik": "KRU03793",
+        "jastrow": "C00356",
+        "krupnikAlternative": "sneer",
+        "jastrowGloss": "laughter, sneer",
+        "reason": "Same combined-Jastrow/separate-Krupnik ambiguity."
       },
       {
-        "krupnik": "KRU09493",
-        "jastrow": "K00279",
-        "krupnikGloss": "papaver",
-        "jastrowGloss": "Papaver Spinosum",
-        "reason": "Species-level identification versus genus-level gloss; shared passage does not yet establish exact species equivalence."
+        "krupnik": "KRU04973",
+        "jastrow": "D00389",
+        "krupnikAlternative": "to tread",
+        "jastrowGloss": "to tread, trample, thresh",
+        "reason": "Jastrow combines tread/trample/thresh in one comma-delimited sense; Krupnik separates tread and thresh into numbered senses."
       },
       {
-        "krupnik": "KRU09231",
-        "jastrow": "K00420",
-        "krupnikGloss": "dry date",
-        "jastrowGloss": "date",
-        "reason": "Specific date species used as a measure versus dry date; processing/species distinction unresolved."
+        "krupnik": "KRU04973",
+        "jastrow": "D00389",
+        "krupnikAlternative": "to thresh",
+        "jastrowGloss": "to tread, trample, thresh",
+        "reason": "Same combined-Jastrow/separate-Krupnik ambiguity."
       },
       {
-        "krupnik": "KRU09061",
-        "jastrow": "K00156",
-        "krupnikGloss": "to dim",
-        "jastrowGloss": "to make dim",
-        "reason": "Both causative, but source records use different derived stems (Afel versus Hifil); needs source-level verification."
+        "krupnik": "KRU05647",
+        "jastrow": "E00117",
+        "krupnikGloss": "untrained man, commoner, ignorant",
+        "jastrowGloss": "private man",
+        "reason": "The accepted mapping assigns the phrase only to the commoner/private sense 1; do not also attach it to untrained/ignorant sense 2 without a finer reader phrase boundary."
       },
       {
-        "krupnik": "KRU05685",
-        "jastrow": "E00196",
-        "krupnikGloss": "camel",
-        "jastrowGloss": "young camel,",
-        "reason": "Young camel/dromedary versus general animal category; age/species distinction unresolved."
+        "krupnik": "KRU05113",
+        "jastrow": "D00542",
+        "krupnikGloss": "lodger",
+        "jastrowGloss": "inhabitant, lodger, tenant",
+        "reason": "The KRU headword spelling differs from the exact-form KRU05087 match; keep it separate pending verification."
       }
     ],
-    "policy": "Record obvious grammatical, referential, and numbered-sense mismatches as rejected. Defer broader/narrower or uncertain species/preparation matches until the cited source text establishes equivalence. Do not approve merges based on shared tokens alone."
+    "policy": "Approve only exact source-scoped alternative matches with source/citation support and a single compatible sense target. Reject clear grammatical or referential mismatches. Defer mappings when one combined reader phrase would bridge distinct numbered senses or when a variant headword form remains unverified."
   }
 }
