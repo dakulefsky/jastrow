@@ -2851,7 +2851,15 @@
   // Both cite Sifra Vayikra N'dab IV:4 for piling pieces of flesh on the altar.
   ["KRU17890","T00054","to pile up","to pile up promiscuously"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
-  // Jastrow combines both actions in one sense; Krupnik numbers them separately.
+  // Reviewed comma alternatives are now isolated into separate reader buckets.
+  ["KRU03793","C00356","laughter","laughter"],
+  ["KRU03793","C00356","sneer","sneer"],
+  // Jastrow's combined gloss maps to Krupnik's numbered search and examine senses separately.
+  ["KRU02321","B00154","to search","to search"],
+  ["KRU02321","B00154","to examine","examine"],
+  // Jastrow's combined vanity/idleness gloss maps to the corresponding Krupnik senses separately.
+  ["KRU02523","B00518","vanity","vanity"],
+  ["KRU02523","B00518","idleness","idleness"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
