@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,448,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,449,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -146,6 +146,18 @@ const reviewedGarmentShaking=garmentShaking.find(group=>group.sources.some(sourc
 assert(reviewedGarmentShaking&&reviewedGarmentShaking.sources.some(source=>source.entry.r==='KRU12697'),'the Bava Metzia 29b garment-shaking phrase should consolidate');
 assert.equal(reviewedGarmentShaking.sources.length,2,'only the reviewed Jastrow/Krupnik source pair should consolidate');
 assert(garmentShaking.some(group=>group.sources.length===1&&group.sources[0].entry.r==='KRU-UNREVIEWED'),'an unreviewed lookalike must remain separate');
+
+// The two original entries cite Avodah Zarah 30b for the wine's first
+// fermentation/bubbling stage; this is a source-specific phrase match.
+const wineFermentation=U.merge([
+ {id:99011,entry:{h:'תְּסִיסָה',r:'V00764'},meanings:[{text:'bubbling, beginning fermentation',label:''}]},
+ {id:99012,entry:{h:'תְּסִיסָה',r:'KRU19967',source:'krupnik'},meanings:[{text:'fermentation',label:''}]},
+ {id:99013,entry:{h:'תְּסִיסָה',r:'KRU-UNREVIEWED',source:'krupnik'},meanings:[{text:'wine fermentation',label:''}]}
+],'תסיסה');
+const reviewedWineFermentation=wineFermentation.find(group=>group.sources.some(source=>source.entry.r==='V00764'));
+assert(reviewedWineFermentation&&reviewedWineFermentation.sources.some(source=>source.entry.r==='KRU19967'),'the Avodah Zarah 30b fermentation phrase should consolidate');
+assert.equal(reviewedWineFermentation.sources.length,2,'only the reviewed fermentation source pair should consolidate');
+assert(wineFermentation.some(group=>group.sources.length===1&&group.sources[0].entry.r==='KRU-UNREVIEWED'),'an unreviewed fermentation lookalike must remain separate');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
