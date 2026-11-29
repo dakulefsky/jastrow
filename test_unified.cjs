@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,336,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,337,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3428,6 +3428,13 @@ const smallFishMeaning=U.merge([
  {id:9329,entry:sourceByRef.get('KRU09329'),meanings:[{text:'a fish',label:''}]}
 ],S.normalize(sourceByRef.get('K00554').h));
 assert(smallFishMeaning.some(group=>group.sources.some(source=>source.entry.r==='K00554')&&group.sources.some(source=>source.entry.r==='KRU09329')),'the same Tosefta Abodah Zarah IV fish term must consolidate while preserving the source wording');
+
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU05647','E00117','private','private man')),'the private/commoner sense must be recorded as a source-scoped alternative mapping');
+const commonerMeaning=U.merge([
+ {id:5617,entry:sourceByRef.get('E00117'),meanings:[{text:'private man',label:'',section:''}]},
+ {id:5647,entry:sourceByRef.get('KRU05647'),meanings:[{text:'common, popular, private',label:'1'}]}
+],S.normalize(sourceByRef.get('E00117').h));
+assert(commonerMeaning.some(group=>group.sources.some(source=>source.entry.r==='E00117')&&group.sources.some(source=>source.entry.r==='KRU05647')),'Jastrow private man and Krupnik common/private sense must consolidate without merging unrelated meanings');
 
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU06997','H00736','necessaries of life','life, support; health')),'a compound חיי נפש expression must not be equated with the general headword life');
 assertNoCrossSourceMerge('KRU06997','H00736','necessaries of life','life, support; health','חיים','the compound necessaries-of-life phrase must remain distinct from the general life sense');
