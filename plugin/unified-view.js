@@ -2070,6 +2070,10 @@
   ["KRU15002","Q00076","deterioration","indemnity for deterioration","Rejected: Jastrow's gloss is compensation/indemnity for deterioration; Krupnik's gloss is the deterioration itself."],
   ["KRU15169","Q00380","purple purple cloak","purple","Rejected: Jastrow's phrase denotes a purple cloak/garment; Krupnik's gloss is the color purple. Object and color are distinct."],
   ["KRU15533","Q00991","to work","to make work, to subject, rule","Rejected: Jastrow's gloss is causative 'to make work/subject'; Krupnik's gloss is the base 'to work'."],
+  ["KRU15769","Q01943","to uncover oneself","to uncover","Rejected: Krupnik's Nifal is reflexive 'to uncover oneself'; Jastrow's candidate is the transitive action 'to uncover'. Different valency."],
+  ["KRU15958","Q01754","to fly","to cause to fly; to chase","Rejected: Jastrow's causative 'to cause to fly' differs from Krupnik's intransitive 'to fly'."],
+  ["KRU16009","Q01836","wonderful","wonderful deed, wonder.","Rejected: Jastrow's gloss is a noun denoting a deed/wonder; Krupnik's gloss is an adjective 'wonderful'."],
+  ["KRU16054","Q01915","Persian","Persian mile.","Rejected: Jastrow's gloss denotes a Persian mile (a measure); Krupnik's gloss is the adjective/ethnonym Persian."],
   ["KRU12805","N00917","to take","to cause to take","Rejected: Jastrow's causative 'to cause to take' is transitive; Krupnik's base gloss is 'to take'. The stems/valencies differ."],
   ["KRU12967","N01191","to hold","to cause to hold, to give, hand","Rejected: Jastrow's causative 'to cause to hold/give' differs from Krupnik's base 'to hold'."],
   ["KRU13282","O00335","to grow blind","to blind","Rejected: Jastrow's Pael is causative 'to blind'; Krupnik's gloss is inchoative 'to grow blind'. Different direction of action."],
@@ -2265,6 +2269,10 @@
   ["KRU15426","Q00796","spinner's coil","coil","Deferred: Jastrow's entry contains several numbered senses (cartilage, fruit protuberance, spinner's coil, whorl, stopper); the reader's short 'coil' gloss is ambiguous and the candidate source sense is not yet isolated."],
 
   ["KRU15739","Q01339","to distribute with the shovel","to distribute, spread","Deferred: Krupnik specifies distribution with a shovel while Jastrow gives the broader distribute/spread gloss; the tool-specific action needs a source-level match."],
+  ["KRU15889","Q01613","sheep","flock of sheep","Deferred: Jastrow gives a collective flock of sheep while Krupnik gives the animal category; the collective-versus-individual distinction needs review."],
+  ["KRU15917","Q01672","first class","first","Deferred: Jastrow gives the ordinal 'first' while Krupnik specifies 'first class'; the class/rank nuance is not established by the source."],
+  ["KRU15955","Q01747","barley beer","beer","Deferred: Krupnik specifies barley beer while Jastrow gives beer more generally; the beverage subtype should not be merged without source confirmation."],
+  ["KRU16068","Q01943","to pay","to pay a debt","Deferred: the meanings are close, but Jastrow's source gloss is specifically payment of a debt and Krupnik's entry also includes punishment/collection senses; preserve the numbered distinction."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2735,6 +2743,18 @@
   ["KRU15616","Q01136","a candlestick","a plain candlestick"],
   // Both cite Yerushalmi Beitzah I:60d for the inferior bean species.
   ["KRU15715","Q01292","a species of beans","beans"],
+  // Both cite Targum Esther VI:1 for a written column/page.
+  ["KRU15794","Q01433","column (of writing)","column"],
+  // Both cite Bava Batra 55a for an idle man exempt from taxes.
+  ["KRU15872","Q01587","idle man","idle"],
+  // Both cite Yerushalmi Avodah Zarah III:42d for a hen's young chicken.
+  ["KRU15959","Q01756","chicken","young chicken."],
+  // Both cite Targum Joel I:4 for the same locust species.
+  ["KRU15961","Q01757","a species of locusts","locusts"],
+  // Both cite Numbers Rabbah 12 for a curtained litter.
+  ["KRU15986","Q01795","litter","a curtained litter"],
+  // Both cite Yoma 22b for the leader of a community.
+  ["KRU16041","Q01898","leader","leader of a community"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
