@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,421,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,424,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3423,6 +3423,42 @@ const waspMeaning=U.merge([
 assert(waspMeaning.some(group=>group.sources.some(source=>source.entry.r==='I00819')&&group.sources.some(source=>source.entry.r==='KRU08302')),'the shared Targum Jonathan Deut. 7:20 wasp sense must consolidate');
 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU09329','K00554','a fish','small fish')),'the fish-name variant must be recorded as a source-scoped alternative mapping');
+
+const turningInside=U.merge([
+ {id:96895,entry:{h:'חֲזָרָה',r:'KRU06895',source:'krupnik'},meanings:[{text:'turning',label:'5'}]},
+ {id:50565,entry:{h:'חֲזָרָה',r:'H00565',source:'jastrow'},meanings:[{text:'turning backward, turning inside',label:'3)'}]}
+],'חזרה');
+assert.equal(turningInside.length,1,'the shared Moed Katan 24a turning-inside sense should consolidate');
+assert.equal(turningInside[0].sources.length,2,'the turning-inside result must retain both original sources');
+assert(turningInside[0].text.includes('turning inside')&&turningInside[0].text.includes('turning backward'),'unmatched Jastrow wording must remain visible');
+
+const youngAndSuckling=U.merge([
+ {id:98712,entry:{h:'יַנִּיק',r:'KRU08712',source:'krupnik'},meanings:[{text:'suckling',label:'1'},{text:'young man',label:'2'},{text:'twig',label:'3'}]},
+ {id:50442,entry:{h:'יַנִּיק',r:'J00442',source:'jastrow'},meanings:[{text:'suckling, child; young',label:'1)'},{text:'branch, twig',label:'2)'}]}
+],'יניק');
+assert.equal(youngAndSuckling.length,3,'suckling, young person, and twig must map to their corresponding numbered senses');
+assert(youngAndSuckling.every(group=>group.sources.length===2),'each age/plant sense must preserve both dictionary records');
+assert(youngAndSuckling.some(group=>group.text.includes('young man')&&group.text.includes('young')),'the Kiddushin 32b young-person gloss should consolidate');
+
+const appointmentAndTestimony=U.merge([
+ {id:98747,entry:{h:'יְעִידָה',r:'KRU08747',source:'krupnik'},meanings:[{text:'appointment',label:'3'},{text:'statement',label:'2'}]},
+ {id:50483,entry:{h:'יְעִידָה',r:'J00483',source:'jastrow'},meanings:[{text:'appointment, divine call',label:'2)'},{text:'statement of facts, testimony',label:'3)'}]}
+],'יעידה');
+assert.equal(appointmentAndTestimony.length,2,'appointment and witness-testimony senses must consolidate separately');
+assert(appointmentAndTestimony.every(group=>group.sources.length===2),'both source records must be retained for appointment and testimony');
+assert(appointmentAndTestimony.some(group=>group.text.includes('testimony')),'the unmatched testimony wording must remain visible');
+
+for(const [kr,jr,kg,jg] of [
+ ['KRU08535','J00206','Greek (language)','Grecian, Greek'],
+ ['KRU08593','J00288','single, lonely','single authority, opinion of one'],
+ ['KRU06924','H00617','sin','unexpiated sin, consequence of sin']
+]) assert(U.rejectedSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'distinct semantic candidates must remain rejected: '+kr+'/'+jr);
+
+for(const [kr,jr,kg,jg] of [
+ ['KRU08816','J00581','to make a present','to offer, present'],
+ ['KRU07166','H01018','to penetrate','to penetrate into cavities; to perforate']
+]) assert(U.deferredSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'uncertain semantic candidates must remain deferred: '+kr+'/'+jr);
+
 const smallFishMeaning=U.merge([
  {id:9554,entry:sourceByRef.get('K00554'),meanings:[{text:'small fish',label:''}]},
  {id:9329,entry:sourceByRef.get('KRU09329'),meanings:[{text:'a fish',label:''}]}
