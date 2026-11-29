@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,424,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,426,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3447,6 +3447,31 @@ const appointmentAndTestimony=U.merge([
 assert.equal(appointmentAndTestimony.length,2,'appointment and witness-testimony senses must consolidate separately');
 assert(appointmentAndTestimony.every(group=>group.sources.length===2),'both source records must be retained for appointment and testimony');
 assert(appointmentAndTestimony.some(group=>group.text.includes('testimony')),'the unmatched testimony wording must remain visible');
+
+const forsakenAndOrphan=U.merge([
+ {id:98919,entry:{h:'יָתוֹם',r:'KRU08919',source:'krupnik'},meanings:[{text:'forsaken',label:'1'},{text:'an orphan Amen, the responder not having heard the benediction to which the Amen refers',label:'2'}]},
+ {id:50720,entry:{h:'יָתוֹם',r:'J00720',source:'jastrow'},meanings:[{text:'single, alone, forsaken',label:'1'},{text:'fatherless, orphan, public charge',label:'2'}]}
+],'יתום');
+assert(forsakenAndOrphan.some(group=>group.sources.length===2&&group.text.includes('forsaken')),'the shared Mekhilta Bo 16 forsaken sense should consolidate');
+assert(forsakenAndOrphan.some(group=>group.sources.length===1&&group.text.includes('orphan Amen')),'the distinct orphan-Amen liturgical expression must remain separate');
+
+const rockAndPreciousStone=U.merge([
+ {id:99356,entry:{h:'כֵּיף ²',r:'KRU09356',source:'krupnik'},meanings:[{text:'stone',label:'1'},{text:'precious stone',label:'2'}]},
+ {id:50599,entry:{h:'כֵּיף ²',r:'K00599',source:'jastrow'},meanings:[{text:'rock, stone, ball',label:''}]}
+],'כיף');
+assert(rockAndPreciousStone.some(group=>group.sources.length===2&&group.text.includes('rock')&&group.text.includes('ball')),'the Moed Katan 25b hail-stone sense should consolidate while retaining Jastrow alternatives');
+assert(rockAndPreciousStone.some(group=>group.sources.length===1&&group.text==='precious stone'),'the separate precious-stone sense must remain independent');
+
+for(const [kr,jr,kg,jg] of [
+ ['KRU08919','J00720','an orphan Amen, the responder not having heard the benediction to which the Amen refers','fatherless, orphan, public charge'],
+ ['KRU09356','K00599','precious stone','rock, stone, ball']
+]) assert(U.rejectedSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'distinct homonymous senses must remain rejected: '+kr+'/'+jr);
+
+for(const [kr,jr,kg,jg] of [
+ ['KRU11593','M01758','rest','going to rest, decline'],
+ ['KRU11594','M01759','afternoon prayer','afternoon']
+]) assert(U.deferredSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'related but unverified senses must remain deferred: '+kr+'/'+jr);
+
 
 for(const [kr,jr,kg,jg] of [
  ['KRU08535','J00206','Greek (language)','Grecian, Greek'],
