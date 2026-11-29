@@ -1924,6 +1924,12 @@
   ["KRU05683","E00194","rim","border, rim"],
   // Both entries cite Berakhot 58a for royal appointment/permission.
   ["KRU06087","E00881","permission, appointment","appointment to office, authority, royal patent"],
+  // The three numbered Qal senses of בעי align one-to-one across both dictionaries.
+  ["KRU03083","B01037","to inquire, to ask","to search, inquire, ask, examine"],
+  ["KRU03083","B01037","to pray, to ask for mercy","to ask, pray"],
+  ["KRU03083","B01037","to desire, to require, to want","to ask, want, desire; to require"],
+  // Both entries cite Targum Canticles II:11 and Job IX:11 for the base-form "pass by" sense.
+  ["KRU07217","H01099","to pass by","to pass by, be gone"],
  ].filter(pair=>Array.isArray(pair)&&pair.length===4).map(pair=>{const [a,b,x,y]=pair;return [a,b].sort().join('|')+'::'+[clean(x),clean(y)].sort().join(' | ');}));
  // Alternative-level matches are narrower than whole-gloss matches:
  // one shared sense can consolidate without absorbing neighboring meanings.
@@ -2040,6 +2046,7 @@
   ["KRU07820","I00190","to fly","to cause to fly","Rejected: Jastrow's phrase is causative; Krupnik's is the intransitive base verb. Preserve the stem distinction."],
   ["KRU08207","I00692","leprosy","white spot, indication of leprosy","Rejected: Jastrow's phrase is a visible sign/indication of leprosy; Krupnik's gloss names the disease itself."],
   ["KRU08228","I00721","troublesome","a troublesome person, bore","Rejected: Jastrow names a person who is troublesome; Krupnik's adjective describes a quality. The person and attribute are not the same lexical meaning."],
+  ["KRU06639","H00106","saddle","a band with which the saddle or housing of an animal is fastened around its belly;","Rejected: Jastrow's sense 3 is the strap/band that fastens the saddle, while Krupnik's sense 3 is the saddle itself. The fastening band and the saddle are related but distinct objects."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU05897","E00566","rule, tradional law","traditional law, tradition, custom.","Deferred: Krupnik sense 1 combines 'rule' and 'traditional law', while Jastrow separates 'practice/adopted opinion/rule' (sense 1) from 'traditional law/tradition/custom' (sense 2). The exact 'rule' alternative is already handled; mapping the second Jastrow sense to the same Krupnik numbered sense could collapse distinct Jastrow senses, so retain for later source review."],
@@ -2149,8 +2156,6 @@
   ["KRU05677","E00183","a species of thorn","desolation, waste; desert plants, thorn","Deferred: Jastrow's full gloss combines desolation/waste with several desert-plant meanings; Krupnik identifies a particular thorn species from Job 30:4. The species-level equivalence is not established."],
   ["KRU04632","C01373","to grind into grits","grind","Deferred: Jastrow's verb includes crushing/splitting/grinding generally; Krupnik specifies grinding into grits. The narrower result may be a subtype of the broader action, but should not be merged without confirming the source usage."],
   ["KRU03025","B00991","sour, fermenting","fermenting wine, wine turned into vinegar","Deferred: the wine-specific Jastrow gloss and Krupnik's broader sour/fermenting gloss may be related, but the source citations do not establish an identical sense."],
-  ["KRU03083","B01037","to pray, to ask for mercy","to search, inquire, ask, examine","Deferred: Jastrow's broad search/inquiry gloss and Krupnik's specific prayer for mercy share only the word 'ask'; the source usage is not one-to-one."],
-  ["KRU03083","B01037","to pray, to ask for mercy","to ask, want, desire; to require","Deferred: Jastrow's want/require senses are not equivalent to Krupnik's prayer-for-mercy sense; preserve the distinct usage."],
   ["KRU04983","D00406","to push","to push away, thrust","Deferred: Jastrow specifies a directional pushing-away/thrusting sense, while Krupnik gives the general verb. The source context needs review before treating them as identical."],
   ["KRU05897","E00566","rule, tradional law","law","Deferred: Jastrow's broad 'law' gloss and Krupnik's rule/traditional-law gloss overlap, but the numbered Jastrow senses distinguish practice/adopted opinion from traditional law; do not collapse them."],
   ["KRU05938","E00642","change of religion, apostasy","change","Deferred: Krupnik specifies religious conversion/apostasy, while Jastrow gives the broader change; the narrower sense is not automatically interchangeable."],
