@@ -2116,6 +2116,13 @@
   ["KRU08207","I00692","leprosy","white spot, indication of leprosy","Rejected: Jastrow's phrase is a visible sign/indication of leprosy; Krupnik's gloss names the disease itself."],
   ["KRU08228","I00721","troublesome","a troublesome person, bore","Rejected: Jastrow names a person who is troublesome; Krupnik's adjective describes a quality. The person and attribute are not the same lexical meaning."],
   ["KRU06639","H00106","saddle","a band with which the saddle or housing of an animal is fastened around its belly;","Rejected: Jastrow's sense 3 is the strap/band that fastens the saddle, while Krupnik's sense 3 is the saddle itself. The fastening band and the saddle are related but distinct objects."],
+
+  ["KRU08535","J00206","Greek (language)","Grecian, Greek","Rejected: Krupnik's candidate is specifically the Greek language, while Jastrow's reader phrase describes a Grecian/Greek person or adjective. Jastrow's examples separately name Greek language and Greek culture; do not turn the adjective into a language sense."],
+  ["KRU08593","J00288","single, lonely","single authority, opinion of one","Rejected: Krupnik describes an individual/solitary state, while Jastrow's phrase means a single authority or the opinion of one person. The shared word 'single' does not make the institutional/opinion sense equivalent."],
+  ["KRU06924","H00617","sin","unexpiated sin, consequence of sin","Rejected: Jastrow's phrase specifies unexpiated sin or its consequence, while Krupnik gives the general category 'sin'. The source glosses do not establish the same individual sense."],
+
+  ["KRU08816","J00581","to make a present","to offer, present","Deferred: Jastrow's Pael phrase 'to offer, present' and Krupnik's Afel 'to make a present' are close but use different derived stems and cite different passages. Preserve the form distinction until the cited examples establish equivalence."],
+  ["KRU07166","H01018","to penetrate","to penetrate into cavities; to perforate","Deferred: Jastrow specifies penetration into cavities/perforation, while Krupnik's phrase is broader. Their cited passages differ, so the shared verb alone is insufficient to establish a one-to-one sense."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU05897","E00566","rule, tradional law","traditional law, tradition, custom.","Deferred: Krupnik sense 1 combines 'rule' and 'traditional law', while Jastrow separates 'practice/adopted opinion/rule' (sense 1) from 'traditional law/tradition/custom' (sense 2). The exact 'rule' alternative is already handled; mapping the second Jastrow sense to the same Krupnik numbered sense could collapse distinct Jastrow senses, so retain for later source review."],
@@ -2334,11 +2341,17 @@
   ["KRU06426","G00421","trimming","trimming"],
   ["KRU06562","G00684","the legal status of the non-priest","the legal status of the non-priest"],
   ["KRU06756","H00319","to rest upon one as a duty","to rest upon one as a duty"],
+  // Both entries cite Moed Katan 24a for turning the mourner's garment inside.
+  ["KRU06895","H00565","turning","turning inside"],
   ["KRU07294","H01218","to pass a restrictive law","to pass a restrictive law"],
   ["KRU07811","I00178","one whose sex is unknown","one whose sex is unknown"],
   ["KRU08096","I00556","to hide one’s self","to hide one’s self"],
   ["KRU08360","I00915","to hide one’s self","to hide one’s self"],
   ["KRU08363","I00915","to hide one’s self","to hide one’s self"],
+  // Jastrow and Krupnik cite the same Kiddushin 32b phrase for the young-person sense.
+  ["KRU08712","J00442","young man","young"],
+  // Both cite Sifra, Vayikra, Parashah 8 for the witness's statement/testimony.
+  ["KRU08747","J00483","statement","statement of facts"],
   ["KRU09482","K00755","to raise a crown of hair","to raise a crown of hair"],
   ["KRU10756","M00401","spices put on coals","spices put on coals"],
   ["KRU11222","M01119","vessel for heating water","vessel for heating water"],
