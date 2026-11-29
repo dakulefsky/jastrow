@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,338,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,339,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3448,6 +3448,14 @@ const assuranceFaithPromise=U.merge([
 const divinePromise=assuranceFaithPromise.find(group=>group.text.toLowerCase().includes('promise'));
 assert(divinePromise&&divinePromise.sources.some(source=>source.entry.r==='E00035')&&divinePromise.sources.some(source=>source.entry.r==='KRU05598'&&source.meaning.label==='2'),'divine promise must consolidate specifically with Krupnik sense 2');
 assert(!divinePromise.sources.some(source=>source.entry.r==='KRU05598'&&source.meaning.label!=='2'),'the divine-promise mapping must not collapse assurance or faith into the promise sense');
+
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU19845','V00552','band','band of demons')),'the Berakhot 51a band-of-demons sense must be source-scoped');
+const demonBand=U.merge([
+ {id:19845,entry:sourceByRef.get('V00552'),meanings:[{text:'band of oppressors, band of demons',label:'',section:''}]},
+ {id:5452,entry:sourceByRef.get('KRU19845'),meanings:[{text:'band',label:''}]}
+],S.normalize(sourceByRef.get('V00552').h));
+assert(demonBand.some(group=>group.sources.some(source=>source.entry.r==='V00552')&&group.sources.some(source=>source.entry.r==='KRU19845')),'the exact band of demons reading from Berakhot 51a must consolidate');
+
 
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU06997','H00736','necessaries of life','life, support; health')),'a compound חיי נפש expression must not be equated with the general headword life');
 assertNoCrossSourceMerge('KRU06997','H00736','necessaries of life','life, support; health','חיים','the compound necessaries-of-life phrase must remain distinct from the general life sense');
