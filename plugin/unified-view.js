@@ -2050,6 +2050,12 @@
   ["KRU17802","S02199","to congeal","to cause to congeal","Rejected: Krupnik's base verb means 'to congeal'; Jastrow's Hifil is causative 'to cause to congeal'. The direction of action differs."],
   ["KRU18104","T00536","to cause to trust","to trust","Rejected: Krupnik's base form means 'to trust'; Jastrow's Afel is causative 'to cause to trust'. The stem and valency differ."],
   ["KRU18104","T00536","to trust","to cause to trust","Rejected: Jastrow's base form means 'to trust'; Krupnik's Afel is causative 'to cause to trust'. The stem and valency differ."],
+  ["KRU18552","U00221","to reel","to cause to reel","Rejected: Krupnik's Qal means 'to reel'; Jastrow's Hifil means 'to cause to reel'. The valency is different."],
+  ["KRU18559","U00233","to run","to make run, to send","Rejected: Krupnik's base verb means 'to run'; Jastrow's Piel candidate is causative 'to make run/send'. The stem and direction differ."],
+  ["KRU18580","U00267","to cast, to throw","to cast the spindle, to spin","Rejected: Krupnik's 'to cast' means throw; Jastrow's spindle phrase means to spin. The same English token masks different actions."],
+  ["KRU18580","U00373","to cause to swim, to teach swimming","to roam, fly, swim, row","Rejected: Krupnik's Hifil is causative 'to cause to swim'; Jastrow's Qal phrase is intransitive 'to swim/roam'. The stems and valency differ."],
+  ["KRU18580","U00372","to cause to swim, to teach swimming","to roam, fly, float, swim","Rejected: Krupnik's Hifil is causative; Jastrow's Qal is intransitive. The source entries distinguish the two forms."],
+  ["KRU18580","U00372","to swim","to cause to swim","Rejected: Jastrow's Hifil is causative 'to cause to swim'; Krupnik's base form means 'to swim'. The direction of action differs."],
   ["KRU09839","K01245","issue of the womb","womb","Rejected: Krupnik's numbered sense means offspring/fruit of the womb; Jastrow's gloss denotes the womb itself. The organ and its issue are distinct referents."],
   ["KRU08552","J00234","weight, heaviness","feeling of heaviness;","Rejected: Jastrow's candidate is its separate sense 3, the feeling of heaviness/asthma (Sabbath 140a), while Krupnik's gloss is physical weight/heaviness (Menachot 94b). The shared headword record contains both senses, but the citations belong to different numbered meanings."],
   ["KRU08692","J00409","to cause to swear","to swear","Rejected: Jastrow and Krupnik both distinguish the Qal sense 'to swear' from the Afel sense 'to cause to swear'. This cross-pair reverses the numbered/derived senses and their citations."],
@@ -2257,6 +2263,9 @@
   ["KRU18039","T00357","grumbling woman","grumbling, discontent","Deferred: Krupnik defines a grumbling woman, while Jastrow's gloss includes the abstract state of grumbling/discontent; grammatical category and referent need isolation."],
   ["KRU17629","S01836","to be cut","to be cut off, excluded","Deferred: the Jastrow phrase includes exclusion as well as being cut; Krupnik's Nifal gloss is narrower and the numbered senses require further comparison."],
   ["KRU17819","S02235","to be hard","to be found hard, distasteful","Deferred: Jastrow's Hofal is 'to be found hard/difficult', while Krupnik's Qal is 'to be hard'; the grammatical form and contextual meaning are not yet aligned."],
+  ["KRU18471","U00081","a useless oath","oath","Deferred: Krupnik specifies an oath of expression/a useless oath while Jastrow gives the broader oath category; preserve the narrower legal subtype."],
+  ["KRU18601","U00299","to pause during the slaughtering","to stand still, pause; to dwell, tarry","Deferred: Krupnik's gloss is a specialized pause during slaughtering; Jastrow's full gloss bundles general pausing, dwelling, and tarrying."],
+  ["KRU18663","U00395","worth","worth its money, cheap","Deferred: Jastrow's entry separately numbers 'valued/worth' and 'cheap'; mapping the complete phrase to Krupnik's worth sense would cross numbered meanings."],
   ["KRU12197","M02922","thief","a sneak thief","Deferred: Jastrow identifies a particular kind of thief, while Krupnik gives the general category; the subtype relation is not enough to establish synonymy."],
   ["KRU09798","K01181","cutting","cutting of genitals, mutilation","Deferred: Jastrow's complete reader phrase bundles 'cutting of genitals' with 'mutilation'. Mapping only the first alternative would merge the whole source phrase and incorrectly absorb the distinct mutilation sense."],
   ["KRU05685","E00196","camel","young camel,","Deferred: Jastrow specifies a young camel/dromedary while Krupnik gives the general animal category. The age/species distinction needs source-level reconciliation before merging."],
@@ -2420,6 +2429,16 @@
   ["KRU17619","S01820","waist (figure)","figure"],
   // Both cite Targum Psalms 139:3 for the act of lying down.
   ["KRU17928","T00133","lying","lying down"],
+  // Both cite Targum Esther II:18 for the tax remission.
+  ["KRU18479","U00084","remission(of taxes)","remission"],
+  // Both cite Targum Onkelos Genesis 19:11 for the sudden blindness.
+  ["KRU18531","U00184","blindness","temporary blindness"],
+  // Both cite Targum Jeremiah 22:19 for being thrown/cast.
+  ["KRU18580","U00267","to be cast","to be cast about"],
+  // Both cite Gittin 31b for the destructive east wind.
+  ["KRU18581","U00269","east-wind","destructive east-wind"],
+  // Both cite Lamentations Rabbah I:1 for the bedstead posts.
+  ["KRU18678","U00427","posts of the bedstead","posts"],
   ["KRU07294","H01218","to pass a restrictive law","to pass a restrictive law"],
   ["KRU07811","I00178","one whose sex is unknown","one whose sex is unknown"],
   ["KRU08096","I00556","to hide one’s self","to hide one’s self"],
