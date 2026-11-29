@@ -132,7 +132,20 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,447,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,448,'every source-scoped alternative match must be loaded');
+
+// Both dictionaries cite Bava Metzia 29b for shaking a garment. The
+// source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
+// fuller wording, without turning the phrases into a global synonym rule.
+const garmentShaking=U.merge([
+ {id:99001,entry:{h:'נִיעוּר',r:'N00722'},meanings:[{text:'shaking',label:''}]},
+ {id:99002,entry:{h:'נִיעוּר',r:'KRU12697',source:'krupnik'},meanings:[{text:'shaking of a garment',label:''}]},
+ {id:99003,entry:{h:'נִיעוּר',r:'KRU-UNREVIEWED',source:'krupnik'},meanings:[{text:'shaking of a garment',label:''}]}
+],'ניעור');
+const reviewedGarmentShaking=garmentShaking.find(group=>group.sources.some(source=>source.entry.r==='N00722'));
+assert(reviewedGarmentShaking&&reviewedGarmentShaking.sources.some(source=>source.entry.r==='KRU12697'),'the Bava Metzia 29b garment-shaking phrase should consolidate');
+assert.equal(reviewedGarmentShaking.sources.length,2,'only the reviewed Jastrow/Krupnik source pair should consolidate');
+assert(garmentShaking.some(group=>group.sources.length===1&&group.sources[0].entry.r==='KRU-UNREVIEWED'),'an unreviewed lookalike must remain separate');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
