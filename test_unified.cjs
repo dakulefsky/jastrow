@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,341,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,343,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3473,6 +3473,19 @@ const carrySense=U.merge([
 const carryGroup=carrySense.find(group=>group.sources.some(source=>source.entry.r==='D01079'));
 assert(carryGroup&&carryGroup.sources.some(source=>source.entry.r==='KRU05472'&&source.meaning.label==='1'),'Jastrow carry away must pair specifically with Krupnik sense 1');
 assert(!carryGroup.sources.some(source=>source.entry.r==='KRU05472'&&source.meaning.label==='2'),'the carry mapping must not absorb the separate winnow/scatter sense');
+
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU03793','C00356','laughter','laughter')),'the Proverbs 14:13 laughter sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU03793','C00356','sneer','sneer')),'the Psalms 79:4 sneer sense must be source-scoped');
+const laughterAndSneer=U.merge([
+ {id:3793,entry:sourceByRef.get('KRU03793'),meanings:[{text:'laughter',label:'1'},{text:'sneer',label:'2'}]},
+ {id:356,entry:sourceByRef.get('C00356'),meanings:[{text:'laughter, sneer',label:'',section:''}]}
+],S.normalize(sourceByRef.get('C00356').h));
+assert.equal(laughterAndSneer.length,2,'the shared gloss must preserve laughter and sneer as separate numbered meanings');
+const laughterGroup=laughterAndSneer.find(group=>group.text.toLowerCase().includes('laughter'));
+const sneerGroup=laughterAndSneer.find(group=>group.text.toLowerCase().includes('sneer'));
+assert(laughterGroup&&laughterGroup.sources.some(source=>source.entry.r==='C00356')&&laughterGroup.sources.some(source=>source.entry.r==='KRU03793'&&source.meaning.label==='1'),'Proverbs 14:13 laughter must pair only with Krupnik sense 1');
+assert(sneerGroup&&sneerGroup.sources.some(source=>source.entry.r==='C00356')&&sneerGroup.sources.some(source=>source.entry.r==='KRU03793'&&source.meaning.label==='2'),'Psalms 79:4 sneer must pair only with Krupnik sense 2');
+
 
 
 
