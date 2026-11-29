@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 438 retained alternative-level mappings (1,938 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 443 retained alternative-level mappings (1,943 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 438,
+    "reviewedSourceAlternativePairCount": 443,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -61,25 +61,25 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "dbe46405704b3e3375457d44f6d87effe7285869",
-    "latestGeneratedFromCommit": "dbe46405704b3e3375457d44f6d87effe7285869",
+    "generatedFromCommit": "ec62bf67f780b1f2157cdb9d1e288a1bece09ca3",
+    "latestGeneratedFromCommit": "ec62bf67f780b1f2157cdb9d1e288a1bece09ca3",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
     "jastrowEntriesWithReaderPhrases": 19341,
     "sharedHeadwordRecordPairs": 16731,
     "jastrowHeadwordIndexAssociations": 43604,
-    "exactAlternativeCandidates": 2916,
-    "runtimeRuleHandledCandidates": 2439,
-    "ambiguityFlaggedExactCandidates": 477,
-    "nonExactSemanticCandidates": 704,
-    "rejectedKnownCandidates": 167,
-    "deferredKnownCandidates": 196,
-    "candidates": 3620,
-    "reviewedSourceAlternativePairCount": 438,
+    "exactAlternativeCandidates": 2915,
+    "runtimeRuleHandledCandidates": 2440,
+    "ambiguityFlaggedExactCandidates": 475,
+    "nonExactSemanticCandidates": 693,
+    "rejectedKnownCandidates": 170,
+    "deferredKnownCandidates": 199,
+    "candidates": 3608,
+    "reviewedSourceAlternativePairCount": 443,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1181,
-    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit dbe4640. It contains 3,620 rows: 2,439 guarded runtime exact-alternative matches, 477 ambiguity-flagged exact matches, and 704 non-exact semantic candidates. 167 known false positives are rejected and 196 uncertain or sense-boundary cases are deferred. Manual review remains 1,181 candidates. This is a discovery/review inventory, not an approval list."
+    "manualReviewCandidates": 1168,
+    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit ec62bf6. It contains 3,608 rows: 2,440 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 693 non-exact semantic candidates. 170 known false positives are rejected and 199 uncertain or sense-boundary cases are deferred. Manual review remains 1,168 candidates. This is a discovery/review inventory, not an approval list."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -12261,25 +12261,25 @@
     "policy": "A single headword may have several adjacent lexical senses; approve only the exact source-backed referent and preserve related liturgical, specific, and broad senses separately."
   },
   "inventory": {
-    "generatedFromCommit": "dbe46405704b3e3375457d44f6d87effe7285869",
-    "latestGeneratedFromCommit": "dbe46405704b3e3375457d44f6d87effe7285869",
+    "generatedFromCommit": "ec62bf67f780b1f2157cdb9d1e288a1bece09ca3",
+    "latestGeneratedFromCommit": "ec62bf67f780b1f2157cdb9d1e288a1bece09ca3",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
     "jastrowEntriesWithReaderPhrases": 19341,
     "sharedHeadwordRecordPairs": 16731,
     "jastrowHeadwordIndexAssociations": 43604,
-    "exactAlternativeCandidates": 2916,
-    "runtimeRuleHandledCandidates": 2439,
-    "ambiguityFlaggedExactCandidates": 477,
-    "nonExactSemanticCandidates": 704,
-    "rejectedKnownCandidates": 167,
-    "deferredKnownCandidates": 196,
-    "candidates": 3620,
-    "reviewedSourceAlternativePairCount": 438,
+    "exactAlternativeCandidates": 2915,
+    "runtimeRuleHandledCandidates": 2440,
+    "ambiguityFlaggedExactCandidates": 475,
+    "nonExactSemanticCandidates": 693,
+    "rejectedKnownCandidates": 170,
+    "deferredKnownCandidates": 199,
+    "candidates": 3608,
+    "reviewedSourceAlternativePairCount": 443,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1181,
-    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit dbe4640. It contains 3,620 rows: 2,439 guarded runtime exact-alternative matches, 477 ambiguity-flagged exact matches, and 704 non-exact semantic candidates. 167 known false positives are rejected and 196 uncertain or sense-boundary cases are deferred. Manual review remains 1,181 candidates. This is a discovery/review inventory, not an approval list."
+    "manualReviewCandidates": 1168,
+    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit ec62bf6. It contains 3,608 rows: 2,440 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 693 non-exact semantic candidates. 170 known false positives are rejected and 199 uncertain or sense-boundary cases are deferred. Manual review remains 1,168 candidates. This is a discovery/review inventory, not an approval list."
   },
   "fourteenthSemanticTranche": {
     "date": "2026-11-29",
@@ -12786,5 +12786,119 @@
       }
     ],
     "policy": "Use cited context and exact reader phrases; preserve causative/intransitive distinctions, grammatical categories, and broader/narrower referents."
+  },
+  "nineteenthSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "dbe46405704b3e3375457d44f6d87effe7285869",
+    "accepted": [
+      {
+        "krupnik": "KRU18479",
+        "jastrow": "U00084",
+        "krupnikGloss": "remission(of taxes)",
+        "jastrowGloss": "remission",
+        "evidence": "Both cite Targum Esther II:18 for the tax remission.",
+        "safeguard": "Only the tax-remission sense is mapped."
+      },
+      {
+        "krupnik": "KRU18531",
+        "jastrow": "U00184",
+        "krupnikGloss": "blindness",
+        "jastrowGloss": "temporary blindness",
+        "evidence": "Both cite Targum Onkelos Genesis 19:11 for the sudden blindness.",
+        "safeguard": "Only the precise temporary-blindness phrase is mapped; the other dazzling/light senses remain distinct."
+      },
+      {
+        "krupnik": "KRU18580",
+        "jastrow": "U00267",
+        "krupnikGloss": "to be cast",
+        "jastrowGloss": "to be cast about",
+        "evidence": "Both cite Targum Jeremiah 22:19 for being thrown/cast.",
+        "safeguard": "Source-scoped to the passive casting sense."
+      },
+      {
+        "krupnik": "KRU18581",
+        "jastrow": "U00269",
+        "krupnikGloss": "east-wind",
+        "jastrowGloss": "destructive east-wind",
+        "evidence": "Both cite Gittin 31b for the destructive east wind.",
+        "safeguard": "Only the east-wind sense is mapped."
+      },
+      {
+        "krupnik": "KRU18678",
+        "jastrow": "U00427",
+        "krupnikGloss": "posts of the bedstead",
+        "jastrowGloss": "posts",
+        "evidence": "Both cite Lamentations Rabbah I:1 for the four bedstead posts.",
+        "safeguard": "Source-scoped to the bedstead-posts sense."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU18552",
+        "jastrow": "U00221",
+        "krupnikGloss": "to reel",
+        "jastrowGloss": "to cause to reel",
+        "reason": "Qal intransitive versus Hifil causative."
+      },
+      {
+        "krupnik": "KRU18559",
+        "jastrow": "U00233",
+        "krupnikGloss": "to run",
+        "jastrowGloss": "to make run, to send",
+        "reason": "Base intransitive versus causative Piel."
+      },
+      {
+        "krupnik": "KRU18580",
+        "jastrow": "U00267",
+        "krupnikGloss": "to cast, to throw",
+        "jastrowGloss": "to cast the spindle, to spin",
+        "reason": "Throwing versus spinning; shared 'cast' is misleading."
+      },
+      {
+        "krupnik": "KRU18580",
+        "jastrow": "U00373",
+        "krupnikGloss": "to cause to swim, to teach swimming",
+        "jastrowGloss": "to roam, fly, swim, row",
+        "reason": "Causative Hifil versus intransitive Qal."
+      },
+      {
+        "krupnik": "KRU18580",
+        "jastrow": "U00372",
+        "krupnikGloss": "to cause to swim, to teach swimming",
+        "jastrowGloss": "to roam, fly, float, swim",
+        "reason": "Causative versus intransitive senses."
+      },
+      {
+        "krupnik": "KRU18580",
+        "jastrow": "U00372",
+        "krupnikGloss": "to swim",
+        "jastrowGloss": "to cause to swim",
+        "reason": "The reverse cross-pair also reverses the verbal stem and valency."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU18471",
+        "jastrow": "U00081",
+        "krupnikGloss": "a useless oath",
+        "jastrowGloss": "oath",
+        "reason": "Specific legal subtype versus broad category."
+      },
+      {
+        "krupnik": "KRU18601",
+        "jastrow": "U00299",
+        "krupnikGloss": "to pause during the slaughtering",
+        "jastrowGloss": "to stand still, pause; to dwell, tarry",
+        "reason": "Specialized pause during slaughtering versus a bundled general gloss."
+      },
+      {
+        "krupnik": "KRU18663",
+        "jastrow": "U00395",
+        "krupnikGloss": "worth",
+        "jastrowGloss": "worth its money, cheap",
+        "reason": "Jastrow separately numbers worth and cheap; avoid cross-numbered matching."
+      }
+    ],
+    "policy": "Use exact citations and reader phrases; reject mismatched verbal stems and actions, and defer category/subtype or bundled-gloss cases."
   }
 }
