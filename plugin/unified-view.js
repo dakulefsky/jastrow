@@ -2948,7 +2948,8 @@
    // If multiple Jastrow records have compatible display forms, an automatic
    // exact alternative match cannot decide which source entry is intended.
    // Only an explicitly reviewed source-scoped mapping may bridge that form.
-   if(prepared.some(record=>record.entry.source!=='krupnik'&&record.entry.r!==jastrow.entry.r&&compatibleEntries(record.entry,jastrow.entry,word)))continue;
+   const hasLookupForm=entry=>[entry.h,...(entry.alt||[])].filter(Boolean).some(form=>compatible(form,word,word));
+   if(prepared.some(record=>record.entry.source!=='krupnik'&&record.entry.r!==jastrow.entry.r&&hasLookupForm(record.entry)))continue;
    if(!compatibleEntries(k.entry,jastrow.entry,word))continue;
    for(const jm of jastrow.meanings)for(const km of k.meanings){
     if(!compatibleForm(stem(jm.label),stem(km.label)))continue;
