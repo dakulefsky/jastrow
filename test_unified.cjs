@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,353,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,357,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3467,6 +3467,34 @@ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU08324','I00859','to 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU09573','K00860','to bring in','bring home')),'the Bava Kamma VI:1 bring-in sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU09746','K01086','the crest of the cock','crest')),'the Shabbat 110b cock-crest sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU10025','L00127','legion','Roman legion')),'the Roman legion sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU10157','L00349','lapping (of flames)','lapping')),'the Yerushalmi Chagigah flame-lapping sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU10733','M00368','to dilute the wine','dilute')),'the Yalkut Isaiah wine-diluting sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11029','M00833','white colour','white')),'the Targum Leviticus white-colour sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11147','M01022','treasure','treasure in charge')),'the Sanhedrin 100b treasure sense must be source-scoped');
+
+const lappingMeaning=U.merge([
+ {id:349,entry:sourceByRef.get('L00349'),meanings:[{text:'licking, lapping',label:''}]},
+ {id:10157,entry:sourceByRef.get('KRU10157'),meanings:[{text:'lapping (of flames)',label:''}]}
+],S.normalize(sourceByRef.get('L00349').h));
+assert(lappingMeaning.some(group=>group.sources.some(source=>source.entry.r==='L00349')&&group.sources.some(source=>source.entry.r==='KRU10157')),'the flame-lapping glosses must merge on Yerushalmi Chagigah II:77b');
+
+const diluteWineMeaning=U.merge([
+ {id:368,entry:sourceByRef.get('M00368'),meanings:[{text:'to attenuate, dilute',label:'Af.'}]},
+ {id:10733,entry:sourceByRef.get('KRU10733'),meanings:[{text:'to dilute the wine',label:'Af.'}]}
+],S.normalize(sourceByRef.get('M00368').h));
+assert(diluteWineMeaning.some(group=>group.sources.some(source=>source.entry.r==='M00368')&&group.sources.some(source=>source.entry.r==='KRU10733')),'the wine-diluting glosses must merge on Yalkut Isaiah 258');
+
+const whiteMeaning=U.merge([
+ {id:833,entry:sourceByRef.get('M00833'),meanings:[{text:'white, white color',label:''}]},
+ {id:11029,entry:sourceByRef.get('KRU11029'),meanings:[{text:'white colour',label:''}]}
+],S.normalize(sourceByRef.get('M00833').h));
+assert(whiteMeaning.some(group=>group.sources.some(source=>source.entry.r==='M00833')&&group.sources.some(source=>source.entry.r==='KRU11029')),'the white-colour glosses must merge on Targum Onkelos Leviticus 13:3');
+
+const treasureMeaning=U.merge([
+ {id:1022,entry:sourceByRef.get('M01022'),meanings:[{text:'treasure in charge',label:''}]},
+ {id:11147,entry:sourceByRef.get('KRU11147'),meanings:[{text:'treasure',label:''}]}
+],S.normalize(sourceByRef.get('M01022').h));
+assert(treasureMeaning.some(group=>group.sources.some(source=>source.entry.r==='M01022')&&group.sources.some(source=>source.entry.r==='KRU11147')),'the false-treasure glosses must merge on Sanhedrin 100b');
 
 const bringInMeaning=U.merge([
  {id:860,entry:sourceByRef.get('K00860'),meanings:[{text:'to collect, gather; to cover, shelter, bring home',label:'1'}]},
@@ -3523,7 +3551,16 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU09509','J00789','how! how 
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU09880','K01324','to be proper, to be fit','to be made fit; to be pronounced fit; to be prepared; to be fitted for levitical uncleanness')),'the Qal fit sense must remain distinct from the Hifil qualification sense');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU09469','K00734','coronation','coronation tax')),'coronation must remain distinct from the coronation tax');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU09927','K01392','to be afflicted with leprosy','to be smitten, afflicted')),'the specific leprosy sense must remain distinct from general affliction');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU10800','M00471','to let sink','to decline, sink')),'causative letting-sink must remain distinct from intransitive sinking');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU10904','M00637','bald-headed','bald-headed person')),'the adjective must remain distinct from the person noun');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU11090','M00938','burn (wound)','singe, burn')),'the burn wound noun must remain distinct from the act of burning');
 for(const [kr,jr,kg,jg] of [
+ ['KRU10029','L00133','a small vessel','bottle, a vessel'],
+ ['KRU10109','L00271','branch of the palm-tree','palm-branch, palm-tree'],
+ ['KRU10378','L00627','pap of figs','pap'],
+ ['KRU10950','M00713','to mix','to mix drugs'],
+ ['KRU11047','M00857','to protest','to protest against'],
+ ['KRU11116','M00982','burden, load','burden of prophecy'],
  ['KRU09646','K00981','branch','top branch'],
  ['KRU09914','K01372','stain','dark-red stain'],
  ['KRU09825','K01224','rectum','large intestines, great-gut and rectum'],
