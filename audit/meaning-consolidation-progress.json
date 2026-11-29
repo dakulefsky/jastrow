@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 428 retained alternative-level mappings (1,928 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 433 retained alternative-level mappings (1,933 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 428,
+    "reviewedSourceAlternativePairCount": 433,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "1fe9a35ba4a77d7c9aef46225d9c34cc77604bef",
-    "latestGeneratedFromCommit": "1fe9a35ba4a77d7c9aef46225d9c34cc77604bef",
+    "generatedFromCommit": "0b6f59ac7c85042bf35ba46430d1ecf481fe04a0",
+    "latestGeneratedFromCommit": "0b6f59ac7c85042bf35ba46430d1ecf481fe04a0",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,14 +72,14 @@
     "exactAlternativeCandidates": 2916,
     "runtimeRuleHandledCandidates": 2439,
     "ambiguityFlaggedExactCandidates": 477,
-    "nonExactSemanticCandidates": 728,
-    "rejectedKnownCandidates": 162,
-    "deferredKnownCandidates": 187,
-    "candidates": 3644,
-    "reviewedSourceAlternativePairCount": 428,
+    "nonExactSemanticCandidates": 716,
+    "rejectedKnownCandidates": 164,
+    "deferredKnownCandidates": 192,
+    "candidates": 3632,
+    "reviewedSourceAlternativePairCount": 433,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1205,
-    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 1fe9a35. It contains 3,644 rows: 2,439 guarded runtime exact-alternative matches, 477 ambiguity-flagged exact matches, and 728 non-exact semantic candidates. 162 known false positives are rejected and 187 uncertain or sense-boundary cases are deferred. Manual review remains 1,205 candidates. This is a discovery/review inventory, not an approval list."
+    "manualReviewCandidates": 1193,
+    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 0b6f59a. It contains 3,632 rows: 2,439 guarded runtime exact-alternative matches, 477 ambiguity-flagged exact matches, and 716 non-exact semantic candidates. 164 known false positives are rejected and 192 uncertain or sense-boundary cases are deferred. Manual review remains 1,193 candidates. This is a discovery/review inventory, not an approval list."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -12261,8 +12261,8 @@
     "policy": "A single headword may have several adjacent lexical senses; approve only the exact source-backed referent and preserve related liturgical, specific, and broad senses separately."
   },
   "inventory": {
-    "generatedFromCommit": "1fe9a35ba4a77d7c9aef46225d9c34cc77604bef",
-    "latestGeneratedFromCommit": "1fe9a35ba4a77d7c9aef46225d9c34cc77604bef",
+    "generatedFromCommit": "0b6f59ac7c85042bf35ba46430d1ecf481fe04a0",
+    "latestGeneratedFromCommit": "0b6f59ac7c85042bf35ba46430d1ecf481fe04a0",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -12272,14 +12272,14 @@
     "exactAlternativeCandidates": 2916,
     "runtimeRuleHandledCandidates": 2439,
     "ambiguityFlaggedExactCandidates": 477,
-    "nonExactSemanticCandidates": 728,
-    "rejectedKnownCandidates": 162,
-    "deferredKnownCandidates": 187,
-    "candidates": 3644,
-    "reviewedSourceAlternativePairCount": 428,
+    "nonExactSemanticCandidates": 716,
+    "rejectedKnownCandidates": 164,
+    "deferredKnownCandidates": 192,
+    "candidates": 3632,
+    "reviewedSourceAlternativePairCount": 433,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1205,
-    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 1fe9a35. It contains 3,644 rows: 2,439 guarded runtime exact-alternative matches, 477 ambiguity-flagged exact matches, and 728 non-exact semantic candidates. 162 known false positives are rejected and 187 uncertain or sense-boundary cases are deferred. Manual review remains 1,205 candidates. This is a discovery/review inventory, not an approval list."
+    "manualReviewCandidates": 1193,
+    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 0b6f59a. It contains 3,632 rows: 2,439 guarded runtime exact-alternative matches, 477 ambiguity-flagged exact matches, and 716 non-exact semantic candidates. 164 known false positives are rejected and 192 uncertain or sense-boundary cases are deferred. Manual review remains 1,193 candidates. This is a discovery/review inventory, not an approval list."
   },
   "fourteenthSemanticTranche": {
     "date": "2026-11-29",
@@ -12572,5 +12572,105 @@
       }
     ],
     "policy": "Keep grammatical voice, direction of action, referent, and specificity intact. Do not split a complete reader phrase when the actual extractor emits it as a bundled phrase; defer rather than absorb neighboring senses."
+  },
+  "seventeenthSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "a70f06de2725c3f301937f1c2c832fc82f084230",
+    "accepted": [
+      {
+        "krupnik": "KRU14052",
+        "jastrow": "O01713",
+        "krupnikGloss": "to loosen the hair",
+        "jastrowGloss": "to loosen",
+        "evidence": "Both entries cite Sotah I:5 for the priest loosening the woman's hair.",
+        "safeguard": "Only the exact hair-loosening phrase is linked; the other senses of סתר remain separate."
+      },
+      {
+        "krupnik": "KRU13718",
+        "jastrow": "O01084",
+        "krupnikGloss": "rope of a yoke",
+        "jastrowGloss": "rope",
+        "evidence": "Both cite Sifra Bechukotai III for the rope of a yoke.",
+        "safeguard": "Source-scoped to the yoke-rope phrase."
+      },
+      {
+        "krupnik": "KRU14085",
+        "jastrow": "P00046",
+        "krupnikGloss": "basket",
+        "jastrowGloss": "a large basket",
+        "evidence": "Both cite Bava Metzia V:7 for the grape basket carried on the back.",
+        "safeguard": "Source-scoped to the grape-basket sense; saddle and chamber-pot senses remain distinct."
+      },
+      {
+        "krupnik": "KRU15132",
+        "jastrow": "Q00319",
+        "krupnikGloss": "lantern",
+        "jastrowGloss": "Punic lantern",
+        "evidence": "Both cite Tosefta Kelim Bava Metzia II:6 for the oil-holding lantern.",
+        "safeguard": "Source-scoped to this lantern; other meanings of the headword remain separate."
+      },
+      {
+        "krupnik": "KRU15727",
+        "jastrow": "Q01319",
+        "krupnikGloss": "agreement",
+        "jastrowGloss": "agreement to pay",
+        "evidence": "Both cite Moed Katan 18b for the payment agreement/dowry contract.",
+        "safeguard": "Only the agreement-to-pay phrase is mapped; P'sikta/section and small-share meanings remain separate."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU13714",
+        "jastrow": "O01078",
+        "krupnikGloss": "to get blind",
+        "jastrowGloss": "to blind, make blind",
+        "reason": "Reflexive/ingressive versus transitive/causative verbal meaning."
+      },
+      {
+        "krupnik": "KRU14945",
+        "jastrow": "P01516",
+        "krupnikGloss": "bar, ball",
+        "jastrowGloss": "crystal, glass ball",
+        "reason": "Metal bar/ingot versus glass or crystal ball."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU13680",
+        "jastrow": "O01015",
+        "krupnikGloss": "a weight and a coin",
+        "jastrowGloss": "Sela, a weight",
+        "reason": "Krupnik's numbered gloss combines a weight and coin; preserve both until the weight-only sense can be isolated."
+      },
+      {
+        "krupnik": "KRU14906",
+        "jastrow": "P00363",
+        "krupnikGloss": "the hollow of the knee",
+        "jastrowGloss": "knee",
+        "reason": "A specific hollow behind/under the knee may differ from the knee itself."
+      },
+      {
+        "krupnik": "KRU14593",
+        "jastrow": "P00839",
+        "krupnikGloss": "to change off, to take turns",
+        "jastrowGloss": "to turn, change",
+        "reason": "Reciprocal/iterative stem versus a broader base-form gloss."
+      },
+      {
+        "krupnik": "KRU14977",
+        "jastrow": "Q00029",
+        "krupnikGloss": "bran",
+        "jastrowGloss": "coarse bran",
+        "reason": "Specific coarse bran versus the broader category."
+      },
+      {
+        "krupnik": "KRU15540",
+        "jastrow": "Q01010",
+        "krupnikGloss": "street",
+        "jastrowGloss": "wide street, highway; open place",
+        "reason": "Jastrow includes highway/open-place meanings beyond the generic street gloss."
+      }
+    ],
+    "policy": "Approve only source-specific matches with the same cited passage and referent; reject grammatical or referential mismatches; defer broad/narrow and multi-meaning glosses."
   }
 }
