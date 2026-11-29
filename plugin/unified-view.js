@@ -2043,6 +2043,8 @@
   ["KRU11129","M00995","to reach, to arrive","to cause to reach; to fetch, bring, offer","Rejected: Krupnik's Qal 'to reach/arrive' is intransitive; Jastrow's Afel phrase is causative. Krupnik lists the causative 'to bring' separately."],
   ["KRU11476","M01571","to take counsel","to counsel, persuade","Rejected: Krupnik's Ithpael means to take counsel/consult; Jastrow's Afel phrase means to counsel or persuade another. The direction of the action differs."],
   ["KRU12062","M02683","bitter","bitterness, bitter disposition, grief","Rejected: Krupnik's adjective 'bitter' describes a quality; Jastrow's complete noun gloss denotes bitterness, disposition, or grief."],
+  ["KRU13714","O01078","to get blind","to blind, make blind","Rejected: Krupnik's reflexive/ingressive form means 'to get blind'; Jastrow's Piel is transitive/causative 'to blind'. The grammatical voice and direction differ."],
+  ["KRU14945","P01516","bar, ball","crystal, glass ball","Rejected: Jastrow describes a glass/crystal ball or lantern glass; Krupnik's numbered sense is a metal bar/ingot. The shared word 'ball' is not the same referent."],
   ["KRU09839","K01245","issue of the womb","womb","Rejected: Krupnik's numbered sense means offspring/fruit of the womb; Jastrow's gloss denotes the womb itself. The organ and its issue are distinct referents."],
   ["KRU08552","J00234","weight, heaviness","feeling of heaviness;","Rejected: Jastrow's candidate is its separate sense 3, the feeling of heaviness/asthma (Sabbath 140a), while Krupnik's gloss is physical weight/heaviness (Menachot 94b). The shared headword record contains both senses, but the citations belong to different numbered meanings."],
   ["KRU08692","J00409","to cause to swear","to swear","Rejected: Jastrow and Krupnik both distinguish the Qal sense 'to swear' from the Afel sense 'to cause to swear'. This cross-pair reverses the numbered/derived senses and their citations."],
@@ -2241,6 +2243,11 @@
   ["KRU11267","M01196","fine wool","lock of wool, wool, down","Deferred: Jastrow includes wool/down and an anatomical lining; Krupnik's gloss specifies fine wool. The quality distinction is not established as identical."],
   ["KRU11886","M02308","to wring out","to squeeze, wring, esp. to wring out the blood of the bird sacrifice","Deferred: the sources overlap in the sacrificial squeezing/draining context, but Jastrow's complete gloss bundles several actions and does not isolate the exact Krupnik phrase."],
   ["KRU11886","M02308","to wring out","to pour out to the last drop, to drain","Deferred: both involve draining in a sacrificial context, but the precise action and citation need further review."],
+  ["KRU13680","O01015","a weight and a coin","Sela, a weight","Deferred: Jastrow's gloss isolates the weight unit, while Krupnik combines weight and coin in one numbered sense; the coin component needs to remain visible."],
+  ["KRU14906","P00363","the hollow of the knee","knee","Deferred: the hollow behind/under the knee may be a narrower anatomical location than the knee itself; preserve the distinction pending source-level identification."],
+  ["KRU14593","P00839","to change off, to take turns","to turn, change","Deferred: Krupnik's Hitpael reciprocal sense means taking turns; Jastrow's base gloss 'to turn/change' is broader and uses a different stem."],
+  ["KRU14977","Q00029","bran","coarse bran","Deferred: Jastrow specifies coarse bran while Krupnik gives the broader category; related but not proven interchangeable."],
+  ["KRU15540","Q01010","street","wide street, highway; open place","Deferred: Jastrow's gloss includes highway/open-place meanings beyond the generic 'street'; preserve the broader semantic range."],
   ["KRU12197","M02922","thief","a sneak thief","Deferred: Jastrow identifies a particular kind of thief, while Krupnik gives the general category; the subtype relation is not enough to establish synonymy."],
   ["KRU09798","K01181","cutting","cutting of genitals, mutilation","Deferred: Jastrow's complete reader phrase bundles 'cutting of genitals' with 'mutilation'. Mapping only the first alternative would merge the whole source phrase and incorrectly absorb the distinct mutilation sense."],
   ["KRU05685","E00196","camel","young camel,","Deferred: Jastrow specifies a young camel/dromedary while Krupnik gives the general animal category. The age/species distinction needs source-level reconciliation before merging."],
@@ -2384,6 +2391,16 @@
   ["KRU06980","H00701","thorn","knotty thorn."],
   // Both entries use the word for a writing tablet; this maps only that precise alternative.
   ["KRU07725","I00069","tablet","tablet for writing"],
+  // Both cite Sotah I:5 for the priest loosening the woman's hair.
+  ["KRU14052","O01713","to loosen the hair","to loosen"],
+  // Both cite Sifra Bechukotai III for the rope of a yoke.
+  ["KRU13718","O01084","rope of a yoke","rope"],
+  // Both cite Bava Metzia V:7 for the grape basket carried on the back.
+  ["KRU14085","P00046","basket","a large basket"],
+  // Both cite Tosefta Kelim Bava Metzia II:6 for the oil-holding lantern.
+  ["KRU15132","Q00319","lantern","Punic lantern"],
+  // Both cite Moed Katan 18b for the agreement specifying payments/dowry.
+  ["KRU15727","Q01319","agreement","agreement to pay"],
   ["KRU07294","H01218","to pass a restrictive law","to pass a restrictive law"],
   ["KRU07811","I00178","one whose sex is unknown","one whose sex is unknown"],
   ["KRU08096","I00556","to hide one’s self","to hide one’s self"],
