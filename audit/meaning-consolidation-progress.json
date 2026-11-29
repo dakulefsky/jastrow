@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,497 retained whole-gloss mappings and all 344 retained alternative-level mappings (1,841 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 345 retained alternative-level mappings (1,845 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
-    "reviewedSourceGlossPairCount": 1497,
-    "reviewedSourceAlternativePairCount": 344,
+    "reviewedSourceGlossPairCount": 1500,
+    "reviewedSourceAlternativePairCount": 345,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -61,24 +61,24 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "2f0db6f349131039c7a0ba1406fe8b1d37301a7f",
-    "latestGeneratedFromCommit": "2f0db6f349131039c7a0ba1406fe8b1d37301a7f",
+    "generatedFromCommit": "11d56c6a4a45cdd112a5109541f5fb94c077dd3e",
+    "latestGeneratedFromCommit": "11d56c6a4a45cdd112a5109541f5fb94c077dd3e",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
     "jastrowEntriesWithReaderPhrases": 19341,
     "sharedHeadwordRecordPairs": 16731,
     "jastrowHeadwordIndexAssociations": 43604,
-    "exactAlternativeCandidates": 2936,
-    "runtimeRuleHandledCandidates": 2443,
-    "ambiguityFlaggedExactCandidates": 493,
-    "nonExactSemanticCandidates": 975,
-    "rejectedKnownCandidates": 84,
-    "deferredKnownCandidates": 88,
-    "candidates": 3911,
-    "note": "Latest candidate artifact regenerated from all 47,919 original source entries at commit 2f0db6f. It contains 3,911 pending candidate rows: 2,443 guarded runtime exact-alternative matches, 493 ambiguity-flagged exact candidates, and 975 non-exact semantic candidates. Eighty-four known false positives are rejected and 88 uncertain or sense-boundary cases are deferred. This is a review inventory, not an approval list.",
-    "reviewedSourceAlternativePairCount": 344,
-    "reviewedSourceGlossPairCount": 1497
+    "exactAlternativeCandidates": 2931,
+    "runtimeRuleHandledCandidates": 2442,
+    "ambiguityFlaggedExactCandidates": 489,
+    "nonExactSemanticCandidates": 956,
+    "rejectedKnownCandidates": 93,
+    "deferredKnownCandidates": 99,
+    "candidates": 3887,
+    "note": "Latest candidate artifact regenerated from all 47,919 original source entries at commit 11d56c6. It contains 3,887 pending candidate rows: 2,442 guarded runtime exact-alternative matches, 489 ambiguity-flagged exact candidates, and 956 non-exact semantic candidates. Ninety-three known false positives are rejected and 99 uncertain or sense-boundary cases are deferred. This is a review inventory, not an approval list.",
+    "reviewedSourceAlternativePairCount": 345,
+    "reviewedSourceGlossPairCount": 1500
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -380,7 +380,7 @@
       }
     ],
     "candidateInventory": {
-      "generatedFromCommit": "2f0db6f349131039c7a0ba1406fe8b1d37301a7f",
+      "generatedFromCommit": "11d56c6a4a45cdd112a5109541f5fb94c077dd3e",
       "sourceRecords": 20177,
       "uniqueHeadwordForms": 20104,
       "repeatedHeadwordForms": 1726,
@@ -396,8 +396,8 @@
       "rawCandidates": 567,
       "reviewedNonSynonymPairs": 150,
       "deferredSynonymPairs": 12,
-      "latestGeneratedFromCommit": "2f0db6f349131039c7a0ba1406fe8b1d37301a7f",
-      "note": "Latest Hebrew review inventory regenerated from original Krupnik/Silbermann source records at commit 2f0db6f. It contains 405 candidate rows: 1 guarded exact-alternative runtime match and 404 candidates for manual semantic review. The source-reviewed Hebrew non-synonym register covers 150 pairs; 12 ambiguous pairs remain deferred. The queue builder regression-checks that source-reviewed deferrals are excluded using exact candidate gloss fields.",
+      "latestGeneratedFromCommit": "11d56c6a4a45cdd112a5109541f5fb94c077dd3e",
+      "note": "Latest Hebrew review inventory regenerated from original Krupnik/Silbermann source records at commit 11d56c6. It contains 405 candidate rows: 1 guarded exact-alternative runtime match and 404 candidates for manual semantic review. The source-reviewed Hebrew non-synonym register covers 150 pairs; 12 ambiguous pairs remain deferred. The queue builder regression-checks that source-reviewed deferrals are excluded using exact candidate gloss fields.",
       "reviewedSenseSegmentPairs": 2,
       "partialHebrewOverlap": 1
     },
@@ -12100,7 +12100,7 @@
   },
   "eleventhSemanticTranche": {
     "date": "2026-11-29",
-    "reviewedFromInventoryCommit": "2f0db6f349131039c7a0ba1406fe8b1d37301a7f",
+    "reviewedFromInventoryCommit": "11d56c6a4a45cdd112a5109541f5fb94c077dd3e",
     "accepted": [
       {
         "krupnik": "KRU09329",
@@ -12167,6 +12167,49 @@
         "krupnikAlternative": "to be entitled, to take possession",
         "jastrowAlternative": "to take possession",
         "evidence": "Jastrow Qal sense 3 and Krupnik Qal sense 2 align on the Bava Metzia I:3-4 possession passages; each numbered sense is kept separate."
+      },
+      {
+        "mappingType": "alternative",
+        "krupnik": "KRU01486",
+        "jastrow": "A02261",
+        "krupnikAlternative": "violent",
+        "jastrowAlternative": "a violent man",
+        "evidence": "Both entries cite the same Sanhedrin 45a statement describing the violent person."
+      },
+      {
+        "mappingType": "whole-gloss",
+        "krupnik": "KRU03083",
+        "jastrow": "B01037",
+        "krupnikGloss": "to inquire, to ask",
+        "jastrowGloss": "to search, inquire, ask, examine",
+        "sensePair": "Krupnik 1 ↔ Jastrow 1",
+        "evidence": "The numbered inquiry/search senses share Berakhot 2b and Bava Kamma 33a source contexts."
+      },
+      {
+        "mappingType": "whole-gloss",
+        "krupnik": "KRU03083",
+        "jastrow": "B01037",
+        "krupnikGloss": "to pray, to ask for mercy",
+        "jastrowGloss": "to ask, pray",
+        "sensePair": "Krupnik 2 ↔ Jastrow 2",
+        "evidence": "The numbered prayer sense is supported by the shared Berakhot 8a context."
+      },
+      {
+        "mappingType": "whole-gloss",
+        "krupnik": "KRU03083",
+        "jastrow": "B01037",
+        "krupnikGloss": "to desire, to require, to want",
+        "jastrowGloss": "to ask, want, desire; to require",
+        "sensePair": "Krupnik 3 ↔ Jastrow 3",
+        "evidence": "The numbered desire/require sense shares Pesachim 9a, Ketubot 39b, and Bava Kamma 102b contexts."
+      },
+      {
+        "mappingType": "whole-gloss",
+        "krupnik": "KRU07217",
+        "jastrow": "H01099",
+        "krupnikGloss": "to pass by",
+        "jastrowGloss": "to pass by, be gone",
+        "evidence": "Both entries cite Targum Canticles II:11 and Job IX:11 for the base-form pass-by sense."
       }
     ],
     "rejected": [
@@ -12211,6 +12254,13 @@
         "krupnikGloss": "the kindling of fire",
         "jastrowGloss": "fire",
         "reason": "Act of kindling versus fire/fuel."
+      },
+      {
+        "krupnik": "KRU06639",
+        "jastrow": "H00106",
+        "krupnikGloss": "saddle",
+        "jastrowGloss": "a band with which the saddle or housing of an animal is fastened around its belly;",
+        "reason": "Jastrow's gloss names the strap/band that fastens the saddle, while Krupnik's gloss names the saddle itself."
       }
     ],
     "deferred": [
@@ -12255,8 +12305,36 @@
         "krupnikGloss": "lodger",
         "jastrowGloss": "inhabitant, lodger, tenant",
         "reason": "The KRU headword spelling differs from the exact-form KRU05087 match; keep it separate pending verification."
+      },
+      {
+        "krupnik": "KRU03083",
+        "jastrow": "B01037",
+        "krupnikGloss": "to inquire, to ask",
+        "jastrowGloss": "to ask, pray",
+        "reason": "Jastrow's numbered prayer sense is mapped to Krupnik sense 2; the shared 'ask' word must not cross-link to Krupnik inquiry sense 1."
+      },
+      {
+        "krupnik": "KRU03083",
+        "jastrow": "B01037",
+        "krupnikGloss": "to inquire, to ask",
+        "jastrowGloss": "to ask, want, desire; to require",
+        "reason": "Jastrow's numbered desire/require sense is mapped to Krupnik sense 3; the shared 'ask' word must not cross-link to Krupnik inquiry sense 1."
+      },
+      {
+        "krupnik": "KRU03083",
+        "jastrow": "B01037",
+        "krupnikGloss": "to pray, to ask for mercy",
+        "jastrowGloss": "to search, inquire, ask, examine",
+        "reason": "Jastrow's numbered inquiry sense is mapped to Krupnik sense 1; the shared 'ask' word must not cross-link to Krupnik prayer sense 2."
+      },
+      {
+        "krupnik": "KRU03083",
+        "jastrow": "B01037",
+        "krupnikGloss": "to pray, to ask for mercy",
+        "jastrowGloss": "to ask, want, desire; to require",
+        "reason": "Jastrow's numbered desire/require sense is mapped to Krupnik sense 3; the shared 'ask' word must not cross-link to Krupnik prayer sense 2."
       }
     ],
-    "policy": "Approve only exact source-scoped alternative matches with source/citation support and a single compatible sense target. Reject clear grammatical or referential mismatches. Defer mappings when one combined reader phrase would bridge distinct numbered senses or when a variant headword form remains unverified."
+    "policy": "Approve only source-backed whole-gloss or alternative mappings that preserve numbered senses and grammatical forms. Reject clear referential/grammatical mismatches. Defer cross-sense token overlaps when a shared word would create a false match across numbered senses."
   }
 }
