@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,443,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,448,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3440,7 +3440,12 @@ for(const [kr,jr,kg,jg] of [
  ['KRU18531','U00184','blindness','temporary blindness'],
  ['KRU18580','U00267','to be cast','to be cast about'],
  ['KRU18581','U00269','east-wind','destructive east-wind'],
- ['KRU18678','U00427','posts of the bedstead','posts']
+ ['KRU18678','U00427','posts of the bedstead','posts'],
+ ['KRU19036','U01107','hole','boring a hole'],
+ ['KRU19102','U01243','ditch for irrigation','ditch'],
+ ['KRU19167','U01380','to boil','to boil thoroughly'],
+ ['KRU19243','U01505','fat, fatty substance','fatty, oily substance'],
+ ['KRU19310','U01653','to tell','to tell a story']
 ]) assert(U.reviewedSourceAlternativePairs.has(decisionKey(kr,jr,kg,jg)),'source-cited phrase match must be registered: '+kr+'/'+jr);
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU09798','K01181','cutting','cutting of genitals, mutilation')),'the bundled cutting/mutilation phrase must remain deferred rather than absorb a distinct sense');
 
@@ -4318,7 +4323,12 @@ for(const [kr,jr,kg,jg] of [
  ['KRU18580','U00267','to cast, to throw','to cast the spindle, to spin'],
  ['KRU18580','U00373','to cause to swim, to teach swimming','to roam, fly, swim, row'],
  ['KRU18580','U00372','to cause to swim, to teach swimming','to roam, fly, float, swim'],
- ['KRU18580','U00372','to swim','to cause to swim']
+ ['KRU18580','U00372','to swim','to cause to swim'],
+ ['KRU19057','U01145','lying (down)','lying with, carnal connection'],
+ ['KRU19122','U01293','to err','to cause to err, let go astray'],
+ ['KRU19122','U01293','to cause to err','to let one\'s self go, err, forget'],
+ ['KRU19244','U01512','to hear','to cause to hear, cause to be heard, announce, proclaim'],
+ ['KRU19244','U01512','to understand','to give to understand; to teach, prove']
 ]) assert(U.rejectedSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'newly reviewed grammatical/referent mismatch must remain rejected: '+kr+'/'+jr);
 
 for(const [kr,jr,kg,jg] of [
@@ -4365,7 +4375,11 @@ for(const [kr,jr,kg,jg] of [
  ['KRU17819','S02235','to be hard','to be found hard, distasteful'],
  ['KRU18471','U00081','a useless oath','oath'],
  ['KRU18601','U00299','to pause during the slaughtering','to stand still, pause; to dwell, tarry'],
- ['KRU18663','U00395','worth','worth its money, cheap']
+ ['KRU18663','U00395','worth','worth its money, cheap'],
+ ['KRU19021','U01068','Temple service','service'],
+ ['KRU19271','U01585','to study; to teach','to study the Mishnah'],
+ ['KRU19298','U01631','hypotecary obligation','pledge, obligation'],
+ ['KRU19325','U01677','to smooth','to make smooth, flatter']
 ]) assert(U.deferredSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'newly reviewed narrow or unresolved overlap must remain deferred: '+kr+'/'+jr);
 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU00763','A01207','sinning','one in the habit of sinning')),'the same Ithpeel sinner phrase must have a source-scoped gloss mapping');
