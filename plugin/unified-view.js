@@ -2060,6 +2060,12 @@
   ["KRU13028","N01300","to cause to forget","to forget","Rejected: Jastrow's base form 'to forget' differs from Krupnik's causative 'to cause to forget'."],
   ["KRU13028","N01301","to cause to forget","to forget","Rejected: Krupnik's causative form 'to cause to forget' differs from Jastrow's base 'to forget'."],
   ["KRU13065","N01356","to cause to blow","to blow","Rejected: Jastrow's causative form 'to cause to blow' differs from Krupnik's base 'to blow'."],
+  ["KRU14050","O01705","to stop speaking","to stop up, close, shut","Rejected: Jastrow's gloss means to stop up/close an object; Krupnik's gloss means to stop speaking. The shared verb 'stop' is not a shared sense."],
+  ["KRU14118","P00089","to circle","to draw a circle","Rejected: Jastrow's Pi'el is the causative action of drawing a circle; Krupnik's Qal is to circle/be circular. Different stems and actions."],
+  ["KRU14686","P01052","to keep engaged","to work at, be engaged in","Rejected: Jastrow's Qal is to work/be engaged in; Krupnik's Hifil is causative 'to keep engaged'. Different stems and valencies."],
+  ["KRU14662","P00972","to fast","to cause privation; to cause to fast","Rejected: Jastrow's causative is to make someone fast; Krupnik's gloss is the intransitive act of fasting."],
+  ["KRU14634","P00903","to be made dim","to be dim","Rejected: Jastrow's Qal is intransitive 'to be dim'; Krupnik's Hifil is causative 'to make dim'. Different valencies."],
+  ["KRU14634","P00904","to be made dim","to be dim","Rejected: Jastrow's Qal is intransitive 'to be dim'; Krupnik's Hifil is causative 'to make dim'. Different valencies."],
   ["KRU12805","N00917","to take","to cause to take","Rejected: Jastrow's causative 'to cause to take' is transitive; Krupnik's base gloss is 'to take'. The stems/valencies differ."],
   ["KRU12967","N01191","to hold","to cause to hold, to give, hand","Rejected: Jastrow's causative 'to cause to hold/give' differs from Krupnik's base 'to hold'."],
   ["KRU13282","O00335","to grow blind","to blind","Rejected: Jastrow's Pael is causative 'to blind'; Krupnik's gloss is inchoative 'to grow blind'. Different direction of action."],
@@ -2238,6 +2244,12 @@
   ["KRU13680","O01015","a weight and a coin","a weight","Deferred: Jastrow's entry defines a Sela as a weight, while Krupnik's gloss adds a coin value; the metrological and monetary senses need separate review."],
   ["KRU13729","O01097","to lean against","to lean, to rely","Deferred: Jastrow's entry has several senses (pack, support, rely); Krupnik's Hithpael is 'to lean against'. The exact stem/sense match is not established."],
   ["KRU13841","O01294","to visit","to visit upon","Deferred: Jastrow's phrase is 'visit upon' while Krupnik gives 'visit'; the source citations differ and the object/valency nuance remains unresolved."],
+  ["KRU14085","P00046","basket","a large basket","Deferred: Jastrow specifies a large grape-carrying basket while Krupnik gives the broader basket category; no exact source passage yet confirms the same object."],
+  ["KRU14246","P00279","standing","standing at meetings, attendance while standing","Deferred: Jastrow's gloss is attendance/standing at assemblies; Krupnik's gloss is general standing. The narrower institutional sense needs source review."],
+  ["KRU14289","P00380","old wine","old","Deferred: Jastrow's entry may denote old wine specifically, while Krupnik's gloss is the general adjective old; preserve the substance/context distinction."],
+  ["KRU14444","P00629","dough","started dough","Deferred: Jastrow specifies dough that has started fermenting, while Krupnik gives the general dough term; the fermentation stage is not yet resolved."],
+  ["KRU14593","P00867","jet of urine","continuous flow, jet","Deferred: Jastrow's entry covers continuous flow/jet generally; Krupnik's phrase specifies urine. The bodily-fluid subtype needs separate confirmation."],
+  ["KRU14772","P01188","undoing of a prohibition","uprooting, undoing","Deferred: Jastrow's gloss combines uprooting and undoing, while Krupnik's phrase is the technical undoing of a prohibition. The legal sense is narrower."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2692,6 +2704,12 @@
   ["KRU13911","O01426","book","Biblical book"],
   // Both cite Bekhorot IX:7 for marking the tenth lamb with red.
   ["KRU13949","O01497","to paint red","to paint"],
+  // Both cite Targum Isaiah X:32 for the Temple court.
+  ["KRU14313","P00432","Temple court","court"],
+  // Both cite Genesis Rabbah 20 for the cardoon/thistle.
+  ["KRU14506","P00717","a species of thistles","thistles"],
+  // Both cite Beitzah 15a for felt-soled footwear.
+  ["KRU14820","P01299","felt-soles","felt-soles with heels"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
