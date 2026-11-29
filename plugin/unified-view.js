@@ -2453,6 +2453,10 @@
   ["KRU12697","N00722","shaking of a garment","shaking"],
   // Both cite Avodah Zarah 30b for the wine's early fermentation/bubbling.
   ["KRU19967","V00764","fermentation","bubbling, beginning fermentation"],
+  // Both identify the turnip-headed person in Bekhorot VII:1 (43b).
+  ["KRU10399","L00655","one whose head is turnipshaped","one whose head is turnip-shaped"],
+  // Both identify the mallet-headed person in Bekhorot VI:1.
+  ["KRU11916","M02378","one whose head is malletshaped","one whose head is mallet-shaped"],
   // Both cite Avodah Zarah 69b for the stopper-hole in the wine vessel.
   ["KRU19036","U01107","hole","boring a hole"],
   // Both identify the irrigation ditch of a field.
