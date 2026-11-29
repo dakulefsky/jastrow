@@ -2459,8 +2459,6 @@
   ["KRU11916","M02378","one whose head is malletshaped","one whose head is mallet-shaped","mallet-shaped head","mallet-shaped head"],
   // Both cite Bava Kama 85a for pathological growths; keep the two matched
   // alternatives in separate buckets so ulcers/eruptions do not get absorbed.
-  ["KRU16515","R00567","morbid growth","morbid growths","morbid growth","morbid growth"],
-  ["KRU16515","R00567","swelling","swellings","swelling","swelling"],
   // Both gloss the same person in Targum Proverbs XXII:10 as quarrelsome.
   ["KRU19588","V00100","quarrelsome","quarrelsome man","quarrelsome person","quarrelsome person"],
   // Both cite Avodah Zarah 69b for the stopper-hole in the wine vessel.
