@@ -2875,16 +2875,27 @@
   return out;
  };
  function meaningBuckets(ref,meaning,dynamicPairsByRef){
-  const segments=senseSegments(meaning.text),mappings=[...(alternativePairsByRef.get(ref)||[]),...(dynamicPairsByRef?.get(ref)||[])];
-  const buckets=segments.map((segment,index)=>{
-   const alternatives=glossAlternatives(segment);
-   const bucketKeys=mappings.filter(mapping=>alternatives.some(value=>mapping.exact?clean(value)===clean(mapping.own):alternativeKey(value)===alternativeKey(mapping.own))).map(mapping=>mapping.key);
-   return {text:segment,bucketKeys:[...new Set(bucketKeys)],bucketId:bucketKeys.length?'reviewed-alternative-segment':'unmatched-segment:'+ref+':'+clean(meaning.label)+':'+index};
-  });
-  // Once a phrase has an attested match, keep each semicolon-delimited sense
-  // distinct. If none match, preserve the original source phrase unchanged.
-  if(!buckets.some(bucket=>bucket.bucketKeys.length))return [{text:meaning.text,bucketKeys:[],bucketId:null}];
-  return buckets;
+  const segments=senseSegments(meaning.text),mappings=[...(alternativePairsByRef.get(ref)||[]),...(dynamicPairsByRef?.get(ref)||[])],buckets=[];
+  for(let index=0;index<segments.length;index++){
+   const segment=segments[index],alternatives=glossAlternatives(segment);
+   const classified=alternatives.map((value,alternativeIndex)=>{
+    const bucketKeys=[...new Set(mappings.filter(mapping=>mapping.exact?clean(value)===clean(mapping.own):alternativeKey(value)===alternativeKey(mapping.own)).map(mapping=>mapping.key))];
+    return {text:contextualAlternative(value,segment),bucketKeys,alternativeIndex};
+   });
+   if(!classified.some(item=>item.bucketKeys.length)){
+    buckets.push({text:segment,bucketKeys:[],bucketId:'unmatched-segment:'+ref+':'+clean(meaning.label)+':'+index});
+    continue;
+   }
+   // A comma-delimited source gloss can contain several distinct senses.
+   // Isolate each reviewed alternative so one approved match cannot pull its
+   // neighboring, unmatched alternatives into the other dictionary's sense.
+   for(const item of classified.filter(item=>item.bucketKeys.length)){
+    buckets.push({text:item.text,bucketKeys:item.bucketKeys,bucketId:'reviewed-alternative-segment:'+ref+':'+clean(meaning.label)+':'+index+':'+item.alternativeIndex});
+   }
+   const unmatched=classified.filter(item=>!item.bucketKeys.length).map(item=>item.text);
+   if(unmatched.length)buckets.push({text:unmatched.join(', '),bucketKeys:[],bucketId:'unmatched-alternatives:'+ref+':'+clean(meaning.label)+':'+index});
+  }
+  return buckets.length?buckets:[{text:meaning.text,bucketKeys:[],bucketId:null}];
  }
  function reviewedEquivalent(source,item){
   if(!compatibleEntries(source.entry,item.entry))return false;
