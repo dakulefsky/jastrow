@@ -2887,6 +2887,12 @@
  };
  function meaningBuckets(ref,meaning,dynamicPairsByRef){
   const segments=senseSegments(meaning.text),reviewedMappings=alternativePairsByRef.get(ref)||[],dynamicMappings=dynamicPairsByRef?.get(ref)||[],mappings=[...reviewedMappings,...dynamicMappings],buckets=[];
+  // An explicitly reviewed complete source phrase may itself contain a semicolon.
+  // Honor that source-scoped decision before treating semicolons as sense boundaries.
+  const fullMeaningMatches=reviewedMappings.filter(mapping=>mapping.exact?clean(meaning.text)===clean(mapping.own):alternativeKey(meaning.text)===alternativeKey(mapping.own));
+  if(fullMeaningMatches.length){
+   return [{text:meaning.text,bucketKeys:[...new Set(fullMeaningMatches.map(mapping=>mapping.key))],bucketId:'reviewed-whole-meaning:'+ref+':'+clean(meaning.label)}];
+  }
   for(let index=0;index<segments.length;index++){
    const segment=segments[index],alternatives=glossAlternatives(segment);
    const fullSegmentMatches=reviewedMappings.filter(mapping=>mapping.exact?clean(segment)===clean(mapping.own):alternativeKey(segment)===alternativeKey(mapping.own));
