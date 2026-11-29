@@ -2066,6 +2066,10 @@
   ["KRU14662","P00972","to fast","to cause privation; to cause to fast","Rejected: Jastrow's causative is to make someone fast; Krupnik's gloss is the intransitive act of fasting."],
   ["KRU14634","P00903","to be made dim","to be dim","Rejected: Jastrow's Qal is intransitive 'to be dim'; Krupnik's Hifil is causative 'to make dim'. Different valencies."],
   ["KRU14634","P00904","to be made dim","to be dim","Rejected: Jastrow's Qal is intransitive 'to be dim'; Krupnik's Hifil is causative 'to make dim'. Different valencies."],
+  ["KRU14842","P01338","to denude oneself","to strip, denude","Rejected: Jastrow's gloss is transitive stripping/denuding; Krupnik's reflexive gloss is to denude oneself. Different valencies."],
+  ["KRU15002","Q00076","deterioration","indemnity for deterioration","Rejected: Jastrow's gloss is compensation/indemnity for deterioration; Krupnik's gloss is the deterioration itself."],
+  ["KRU15169","Q00380","purple purple cloak","purple","Rejected: Jastrow's phrase denotes a purple cloak/garment; Krupnik's gloss is the color purple. Object and color are distinct."],
+  ["KRU15533","Q00991","to work","to make work, to subject, rule","Rejected: Jastrow's gloss is causative 'to make work/subject'; Krupnik's gloss is the base 'to work'."],
   ["KRU12805","N00917","to take","to cause to take","Rejected: Jastrow's causative 'to cause to take' is transitive; Krupnik's base gloss is 'to take'. The stems/valencies differ."],
   ["KRU12967","N01191","to hold","to cause to hold, to give, hand","Rejected: Jastrow's causative 'to cause to hold/give' differs from Krupnik's base 'to hold'."],
   ["KRU13282","O00335","to grow blind","to blind","Rejected: Jastrow's Pael is causative 'to blind'; Krupnik's gloss is inchoative 'to grow blind'. Different direction of action."],
@@ -2250,6 +2254,17 @@
   ["KRU14444","P00629","dough","started dough","Deferred: Jastrow specifies dough that has started fermenting, while Krupnik gives the general dough term; the fermentation stage is not yet resolved."],
   ["KRU14593","P00867","jet of urine","continuous flow, jet","Deferred: Jastrow's entry covers continuous flow/jet generally; Krupnik's phrase specifies urine. The bodily-fluid subtype needs separate confirmation."],
   ["KRU14772","P01188","undoing of a prohibition","uprooting, undoing","Deferred: Jastrow's gloss combines uprooting and undoing, while Krupnik's phrase is the technical undoing of a prohibition. The legal sense is narrower."],
+  ["KRU14103","P00071","the Hebrew language","Hebrew","Deferred: Jastrow's entry includes Hebrew language, Hebrew character/type, and Hebrew person; the reader's short 'Hebrew' phrase is ambiguous without isolating the exact source sense."],
+  ["KRU14196","P00079","to draw a circle","to draw","Deferred: Krupnik's phrase specifies drawing a circle, while Jastrow's candidate is the broader 'to draw'; no exact shared passage has been established."],
+  ["KRU14118","P00089","to circle","to draw a circle","Deferred: the two glosses are related but belong to different stems (Qal circle vs Pi'el draw a circle); preserve the grammatical distinction."],
+  ["KRU14289","P00380","old wine","old","Deferred: Jastrow's phrase may denote old wine specifically while Krupnik gives the general adjective old."],
+  ["KRU14945","P01515","bar, ball","glass ball, crystal, reflector, lantern","Deferred: the candidate overlaps only on 'ball'; Jastrow's glass/crystal/lantern senses and Krupnik's bar/ball sense need homonym-level review."],
+  ["KRU15038","Q00151","madder","puah, Rubia Tinctorum, dyer's madder","Deferred: both identify madder but Jastrow's phrase includes a Latin species identification and multiple botanical references; the source-backed alternative mapping is limited to the exact madder phrase."],
+  ["KRU15005","Q00079","to cry","to entreat, cry for help","Deferred: Jastrow's phrase adds the purposive 'for help' nuance; Krupnik gives the general act of crying and the source contexts differ."],
+  ["KRU15194","Q00419","bread","a piece of bread","Deferred: Jastrow specifies a piece/portion of bread while Krupnik gives the general bread category; the part/whole distinction needs source review."],
+  ["KRU15426","Q00796","spinner's coil","coil","Deferred: Jastrow's entry contains several numbered senses (cartilage, fruit protuberance, spinner's coil, whorl, stopper); the reader's short 'coil' gloss is ambiguous and the candidate source sense is not yet isolated."],
+  ["KRU15616","Q01136","a candlestick","a shaft with a receptacle for a lamp, a plain candlestick","Deferred: Jastrow's phrase describes a plain candlestick while Krupnik's gloss is general; although both cite Shabbat 44a, retain the detailed construction until the reader can isolate the exact object."],
+  ["KRU15739","Q01339","to distribute with the shovel","to distribute, spread","Deferred: Krupnik specifies distribution with a shovel while Jastrow gives the broader distribute/spread gloss; the tool-specific action needs a source-level match."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2710,6 +2725,16 @@
   ["KRU14506","P00717","a species of thistles","thistles"],
   // Both cite Beitzah 15a for felt-soled footwear.
   ["KRU14820","P01299","felt-soles","felt-soles with heels"],
+  // Both cite Sheviit V:4 for dyer's madder (Rubia tinctorum).
+  ["KRU15038","Q00151","madder","dyer's madder"],
+  // Both cite Targum Yerushalmi II Numbers 19:15 for the close-fitting lid.
+  ["KRU15146","Q00352","lid","lid with rims"],
+  // Both cite Targum Yerushalmi I Numbers 7:13 for the bowl.
+  ["KRU15342","Q00649","bowl","flat bowl"],
+  // Both cite Shabbat 44a for the plain candlestick.
+  ["KRU15616","Q01136","a candlestick","a plain candlestick"],
+  // Both cite Yerushalmi Beitzah I:60d for the inferior bean species.
+  ["KRU15715","Q01292","a species of beans","beans"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
