@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,345,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,341,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3474,30 +3474,10 @@ const carryGroup=carrySense.find(group=>group.sources.some(source=>source.entry.
 assert(carryGroup&&carryGroup.sources.some(source=>source.entry.r==='KRU05472'&&source.meaning.label==='1'),'Jastrow carry away must pair specifically with Krupnik sense 1');
 assert(!carryGroup.sources.some(source=>source.entry.r==='KRU05472'&&source.meaning.label==='2'),'the carry mapping must not absorb the separate winnow/scatter sense');
 
-assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU03793','C00356','laughter','laughter')),'the Proverbs 14:13 laughter sense must be source-scoped');
-assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU03793','C00356','sneer','sneer')),'the Psalms 79:4 sneer sense must be source-scoped');
-const laughterAndSneer=U.merge([
- {id:3793,entry:sourceByRef.get('KRU03793'),meanings:[{text:'laughter',label:'1'},{text:'sneer',label:'2'}]},
- {id:356,entry:sourceByRef.get('C00356'),meanings:[{text:'laughter, sneer',label:'',section:''}]}
-],S.normalize(sourceByRef.get('C00356').h));
-assert.equal(laughterAndSneer.length,2,'the shared gloss must preserve laughter and sneer as separate numbered meanings');
-const laughterGroup=laughterAndSneer.find(group=>group.text.toLowerCase().includes('laughter'));
-const sneerGroup=laughterAndSneer.find(group=>group.text.toLowerCase().includes('sneer'));
-assert(laughterGroup&&laughterGroup.sources.some(source=>source.entry.r==='C00356')&&laughterGroup.sources.some(source=>source.entry.r==='KRU03793'&&source.meaning.label==='1'),'Proverbs 14:13 laughter must pair only with Krupnik sense 1');
-assert(sneerGroup&&sneerGroup.sources.some(source=>source.entry.r==='C00356')&&sneerGroup.sources.some(source=>source.entry.r==='KRU03793'&&source.meaning.label==='2'),'Psalms 79:4 sneer must pair only with Krupnik sense 2');
-
-assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU04973','D00389','to tread','to tread')),'the tread alternative must map to Krupnik numbered sense 1');
-assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU04973','D00389','to thresh','thresh')),'the thresh alternative must map to Krupnik numbered sense 2');
-const treadAndThresh=U.merge([
- {id:4973,entry:sourceByRef.get('KRU04973'),meanings:[{text:'to tread',label:'1'},{text:'to thresh',label:'2'}]},
- {id:389,entry:sourceByRef.get('D00389'),meanings:[{text:'to tread, trample, thresh',label:'',section:''}]}
-],S.normalize(sourceByRef.get('D00389').h));
-assert.equal(treadAndThresh.length,2,'the combined Jastrow gloss must remain separated into Krupnik tread and thresh senses');
-const treadGroup=treadAndThresh.find(group=>group.text.toLowerCase().includes('tread'));
-const threshGroup=treadAndThresh.find(group=>group.text.toLowerCase().includes('thresh'));
-assert(treadGroup&&treadGroup.sources.some(source=>source.entry.r==='D00389')&&treadGroup.sources.some(source=>source.entry.r==='KRU04973'&&source.meaning.label==='1'),'tread must pair only with Krupnik sense 1');
-assert(threshGroup&&threshGroup.sources.some(source=>source.entry.r==='D00389')&&threshGroup.sources.some(source=>source.entry.r==='KRU04973'&&source.meaning.label==='2'),'thresh must pair only with Krupnik sense 2');
-
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU03793','C00356','laughter','laughter, sneer')),'the combined laughter/sneer gloss must stay deferred');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU03793','C00356','sneer','laughter, sneer')),'the combined laughter/sneer gloss must not be split across numbered meanings');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU04973','D00389','to tread','to tread, trample, thresh')),'the combined tread/thresh gloss must stay deferred');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU04973','D00389','to thresh','to tread, trample, thresh')),'the combined tread/thresh gloss must not bridge numbered meanings');
 
 
 
