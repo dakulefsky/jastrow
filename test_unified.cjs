@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,413,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,421,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3430,6 +3430,14 @@ const smallFishMeaning=U.merge([
 assert(smallFishMeaning.some(group=>group.sources.some(source=>source.entry.r==='K00554')&&group.sources.some(source=>source.entry.r==='KRU09329')),'the same Tosefta Abodah Zarah IV fish term must consolidate while preserving the source wording');
 
 const reviewedSemanticPairs=[
+ ['KRU02321','B00154','to search','to search','the Pesachim search alternative must consolidate separately'],
+ ['KRU02321','B00154','to examine','examine','the examination alternative must consolidate separately'],
+ ['KRU02523','B00518','vanity','vanity','the vanity alternative must consolidate separately'],
+ ['KRU02523','B00518','idleness','idleness','the idleness alternative must consolidate separately'],
+ ['KRU03793','C00356','laughter','laughter','the Proverbs laughter sense must consolidate separately'],
+ ['KRU03793','C00356','sneer','sneer','the Psalms sneer sense must consolidate separately'],
+ ['KRU05598','E00035','assurance','assurance','the assurance sense must consolidate with Krupnik sense 1'],
+ ['KRU05598','E00035','faith','faith','the faith sense must consolidate with Krupnik sense 3'],
  ['KRU11006','M00801','destroyer (demon)','destroyer','the Numbers Rabbah XIV destroyer/demon sense must consolidate'],
  ['KRU12604','N00572','to wash','to wash the hands','the shared Yerushalmi Berakhot VIII:12a hand-washing sense must consolidate'],
  ['KRU12184','M02891','to conduct water','to conduct','the shared Yerushalmi Moed Katan I:80b water-channel sense must consolidate'],
@@ -3450,6 +3458,37 @@ for(const [kr,jr,kg,jg,reason] of reviewedSemanticPairs){
  assert(merged.some(group=>group.sources.some(source=>source.entry.r===jr)&&group.sources.some(source=>source.entry.r===kr)),reason);
 }
 
+const searchExamineGroups=U.merge([
+ {id:154,entry:sourceByRef.get('B00154'),meanings:[{text:'to search, examine, investigate, try',label:''}]},
+ {id:2321,entry:sourceByRef.get('KRU02321'),meanings:[{text:'to search',label:'1'},{text:'to examine',label:'2'}]}
+],S.normalize(sourceByRef.get('B00154').h));
+const searchSense=searchExamineGroups.find(group=>group.sources.some(source=>source.entry.r==='KRU02321'&&source.meaning.label==='1'));
+const examineSense=searchExamineGroups.find(group=>group.sources.some(source=>source.entry.r==='KRU02321'&&source.meaning.label==='2'));
+assert(searchSense&&searchSense.sources.some(source=>source.entry.r==='B00154'),'the search alternative must merge with Krupnik sense 1');
+assert(examineSense&&examineSense.sources.some(source=>source.entry.r==='B00154'),'the examine alternative must merge with Krupnik sense 2');
+assert(searchSense!==examineSense&&!searchSense.text.includes('examine')&&!examineSense.text.includes('search'),'search and examine must not bridge their numbered senses');
+assert(searchExamineGroups.some(group=>group.sources.length===1&&group.sources[0].entry.r==='B00154'&&group.text.includes('investigate')&&group.text.includes('try')),'unmatched Jastrow alternatives must remain separate from reviewed senses');
+
+const vanityIdlenessGroups=U.merge([
+ {id:518,entry:sourceByRef.get('B00518'),meanings:[{text:'vanity, idleness',label:''}]},
+ {id:2523,entry:sourceByRef.get('KRU02523'),meanings:[{text:'vanity',label:'1'},{text:'idleness',label:'2'}]}
+],S.normalize(sourceByRef.get('B00518').h));
+const vanitySense=vanityIdlenessGroups.find(group=>group.sources.some(source=>source.entry.r==='KRU02523'&&source.meaning.label==='1'));
+const idlenessSense=vanityIdlenessGroups.find(group=>group.sources.some(source=>source.entry.r==='KRU02523'&&source.meaning.label==='2'));
+assert(vanitySense&&vanitySense.sources.some(source=>source.entry.r==='B00518'),'vanity must map to Krupnik sense 1');
+assert(idlenessSense&&idlenessSense.sources.some(source=>source.entry.r==='B00518'),'idleness must map to Krupnik sense 2');
+assert(vanitySense!==idlenessSense,'vanity and idleness must remain distinct numbered results');
+
+const laughterSneerGroups=U.merge([
+ {id:356,entry:sourceByRef.get('C00356'),meanings:[{text:'laughter, sneer',label:''}]},
+ {id:3793,entry:sourceByRef.get('KRU03793'),meanings:[{text:'laughter',label:'1'},{text:'sneer',label:'2'}]}
+],S.normalize(sourceByRef.get('C00356').h));
+const laughterSense=laughterSneerGroups.find(group=>group.sources.some(source=>source.entry.r==='KRU03793'&&source.meaning.label==='1'));
+const sneerSense=laughterSneerGroups.find(group=>group.sources.some(source=>source.entry.r==='KRU03793'&&source.meaning.label==='2'));
+assert(laughterSense&&laughterSense.sources.some(source=>source.entry.r==='C00356'),'laughter must map to Krupnik sense 1');
+assert(sneerSense&&sneerSense.sources.some(source=>source.entry.r==='C00356'),'sneer must map to Krupnik sense 2');
+assert(laughterSense!==sneerSense,'laughter and sneer must remain separate numbered results');
+
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17612','S01806','to set aside','to set aside')),'the matching Afel set-aside sense must be source-scoped');
 const akzayMeaning=U.merge([
  {id:1806,entry:sourceByRef.get('S01806'),meanings:[{text:'to set aside, make unavailable for any other purpose',label:'Af. אַקְצֵי'}]},
@@ -3466,7 +3505,8 @@ const commonerMeaning=U.merge([
 ],S.normalize(sourceByRef.get('E00117').h));
 assert(commonerMeaning.some(group=>group.sources.some(source=>source.entry.r==='E00117')&&group.sources.some(source=>source.entry.r==='KRU05647')),'Jastrow private man and Krupnik common/private sense must consolidate without merging unrelated meanings');
 
-assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU05598','E00035','promise','divine promise')),'the shared divine-promise sense must have a source-scoped mapping');
+for(const [kg,jg] of [['assurance','assurance'],['promise','divine promise'],['faith','faith']])
+ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU05598','E00035',kg,jg)),'each assurance/promise/faith alternative must have its own source-scoped mapping');
 const assuranceFaithPromise=U.merge([
  {id:35598,entry:sourceByRef.get('E00035'),meanings:[{text:'assurance, divine promise, faith',label:'',section:''}]},
  {id:5598,entry:sourceByRef.get('KRU05598'),meanings:[
@@ -3475,9 +3515,16 @@ const assuranceFaithPromise=U.merge([
   {text:'faith',label:'3'}
  ]}
 ],S.normalize(sourceByRef.get('E00035').h));
-const divinePromise=assuranceFaithPromise.find(group=>group.text.toLowerCase().includes('promise'));
-assert(divinePromise&&divinePromise.sources.some(source=>source.entry.r==='E00035')&&divinePromise.sources.some(source=>source.entry.r==='KRU05598'&&source.meaning.label==='2'),'divine promise must consolidate specifically with Krupnik sense 2');
-assert(!divinePromise.sources.some(source=>source.entry.r==='KRU05598'&&source.meaning.label!=='2'),'the divine-promise mapping must not collapse assurance or faith into the promise sense');
+const assuranceSense=assuranceFaithPromise.find(group=>group.sources.some(source=>source.entry.r==='KRU05598'&&source.meaning.label==='1'));
+const divinePromise=assuranceFaithPromise.find(group=>group.sources.some(source=>source.entry.r==='KRU05598'&&source.meaning.label==='2'));
+const faithSense=assuranceFaithPromise.find(group=>group.sources.some(source=>source.entry.r==='KRU05598'&&source.meaning.label==='3'));
+assert(assuranceSense&&assuranceSense.sources.some(source=>source.entry.r==='E00035'),'assurance must consolidate specifically with Krupnik sense 1');
+assert(divinePromise&&divinePromise.sources.some(source=>source.entry.r==='E00035'),'divine promise must consolidate specifically with Krupnik sense 2');
+assert(faithSense&&faithSense.sources.some(source=>source.entry.r==='E00035'),'faith must consolidate specifically with Krupnik sense 3');
+assert(assuranceSense!==divinePromise&&divinePromise!==faithSense&&assuranceSense!==faithSense,'the three meanings must remain in separate result groups');
+assert(!divinePromise.text.toLowerCase().includes('assurance')&&!divinePromise.text.toLowerCase().includes('faith'),'assurance and faith must not leak into the promise result');
+assert(!assuranceSense.text.toLowerCase().includes('promise')&&!assuranceSense.text.toLowerCase().includes('faith'),'promise and faith must not leak into the assurance result');
+assert(!faithSense.text.toLowerCase().includes('promise')&&!faithSense.text.toLowerCase().includes('assurance'),'promise and assurance must not leak into the faith result');
 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU19845','V00552','band','band of demons')),'the Berakhot 51a band-of-demons sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU06892','H00561','to turn back','to turn')),'the shared Targum Psalm 114:3 turn-back sense must be source-scoped');
@@ -4129,8 +4176,6 @@ assert(!possessionGroup.sources.some(source=>source.entry.r==='G00455'&&source.m
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU05647','E00117','untrained man, commoner, ignorant','private man')),'the private-man phrase must not also be assigned to Krupnik sense 2');
 
 
-assert(U.deferredSourceGlossPairs.has(decisionKey('KRU03793','C00356','laughter','laughter, sneer')),'the combined laughter/sneer gloss must stay deferred');
-assert(U.deferredSourceGlossPairs.has(decisionKey('KRU03793','C00356','sneer','laughter, sneer')),'the combined laughter/sneer gloss must not be split across numbered meanings');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU04973','D00389','to tread','to tread, trample, thresh')),'the combined tread/thresh gloss must stay deferred');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU04973','D00389','to thresh','to tread, trample, thresh')),'the combined tread/thresh gloss must not bridge numbered meanings');
 
