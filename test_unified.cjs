@@ -294,6 +294,7 @@ const legalPermission=U.merge([
  {id:5853,entry:{h:'הֶיתֵּר',r:'KRU05853',source:'krupnik'},meanings:[{text:'permission',label:''}]}
 ],'היתר');
 assert(legalPermission.some(group=>group.sources.some(source=>source.entry.r==='E00495')&&group.sources.some(source=>source.entry.r==='KRU05853')),'the legal-permission alternative should consolidate');
+console.log('DEBUG_LEGAL',JSON.stringify(legalPermission.map(g=>({text:g.text,keys:g.bucketKeys,sources:g.sources.map(s=>s.entry.r)}))));
 assert(legalPermission.some(group=>group.text.includes('release')&&group.text.includes('permitted object')&&group.text.includes('legitimate action')),'the complete Jastrow legal-permission gloss must remain visible');
 
 const witnessExamination=U.merge([
