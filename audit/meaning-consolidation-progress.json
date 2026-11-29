@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "ec07dc0319fe4ef782195679c0ba06330586a53d",
-    "latestGeneratedFromCommit": "ec07dc0319fe4ef782195679c0ba06330586a53d",
+    "generatedFromCommit": "64ae6ef2351d4a297666a822b22e525d75b00aab",
+    "latestGeneratedFromCommit": "64ae6ef2351d4a297666a822b22e525d75b00aab",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,13 +72,13 @@
     "exactAlternativeCandidates": 2918,
     "runtimeRuleHandledCandidates": 2439,
     "ambiguityFlaggedExactCandidates": 479,
-    "nonExactSemanticCandidates": 747,
+    "nonExactSemanticCandidates": 744,
     "rejectedKnownCandidates": 157,
-    "deferredKnownCandidates": 173,
-    "candidates": 3665,
+    "deferredKnownCandidates": 176,
+    "candidates": 3662,
     "reviewedSourceAlternativePairCount": 426,
     "reviewedSourceGlossPairCount": 1500,
-    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit ec07dc0. It contains 3,665 rows: 2,439 guarded runtime exact-alternative matches, 479 ambiguity-flagged exact matches, and 747 non-exact semantic candidates. 157 known false positives are rejected and 173 uncertain or sense-boundary cases are deferred. This is a discovery/review inventory, not an approval list."
+    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 64ae6ef. It contains 3,662 rows: 2,439 guarded runtime exact-alternative matches, 479 ambiguity-flagged exact matches, and 744 non-exact semantic candidates. 157 known false positives are rejected and 176 uncertain or sense-boundary cases are deferred. This is a discovery/review inventory, not an approval list."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -12331,5 +12331,33 @@
         "A complete reviewed source phrase is honored before semicolon splitting when the actual reader extractor emits it as one phrase."
       ]
     }
-  ]
+  ],
+  "fourteenthReviewTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "64ae6ef2351d4a297666a822b22e525d75b00aab",
+    "deferred": [
+      {
+        "krupnik": "KRU09223",
+        "jastrow": "K00407",
+        "krupnikGloss": "sexual fitness",
+        "jastrowGloss": "fitness, legitimacy, being",
+        "reason": "Jastrow's broad gloss and examples span general fitness and a sexual-fitness context, while Krupnik separates sexual fitness as numbered sense 2."
+      },
+      {
+        "krupnik": "KRU08937",
+        "jastrow": "J00751",
+        "krupnikGloss": "cord",
+        "jastrowGloss": "the cord of the bow",
+        "reason": "Jastrow's candidate is specifically a bow cord; Krupnik's cited example concerns catapult cords, so the phrase-level referent is not one-to-one."
+      },
+      {
+        "krupnik": "KRU11553",
+        "jastrow": "M01684",
+        "krupnikGloss": "something real",
+        "jastrowGloss": "substance; substantial, real",
+        "reason": "Jastrow's noun/adjective wording spans distinct senses that Krupnik separately numbers."
+      }
+    ],
+    "policy": "Defer broad, cross-numbered, or contextually narrower glosses until the exact reader phrase and cited referent can be isolated without bridging neighboring senses."
+  }
 }
