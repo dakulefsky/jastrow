@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,429,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,428,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3425,7 +3425,7 @@ assert(waspMeaning.some(group=>group.sources.some(source=>source.entry.r==='I008
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU09329','K00554','a fish','small fish')),'the fish-name variant must be recorded as a source-scoped alternative mapping');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU06980','H00701','thorn','knotty thorn.')),'the Nedarim thorn sense must be source-mapped without dropping Jastrow detail');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU07725','I00069','tablet','tablet for writing')),'the writing-tablet alternative must be mapped without merging the other numbered senses');
-assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU09798','K01181','cutting','cutting of genitals')),'the Yevamot genital-cutting phrase must map without absorbing Jastrow’s other alternatives');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU09798','K01181','cutting','cutting of genitals, mutilation')),'the bundled cutting/mutilation phrase must remain deferred rather than absorb a distinct sense');
 
 const turningInside=U.merge([
  {id:96895,entry:{h:'חֲזָרָה',r:'KRU06895',source:'krupnik'},meanings:[{text:'turning',label:'5'}]},
