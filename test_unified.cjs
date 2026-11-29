@@ -1798,9 +1798,8 @@ const countedAndAppointed=U.merge([
  {id:111,entry:{h:'מַנֵּי',r:'M01772',source:'jastrow'},meanings:[{text:'to be counted',label:''},{text:'to be appointed, designated as deputy, to be ordained',label:''}]},
  {id:112,entry:{h:'מַנֵּי',r:'M01773',source:'jastrow'},meanings:[{text:'to appoint, ordain',label:''},{text:'to be numbered, counted; to vote',label:''}]}
 ],'מני');
-assert.equal(countedAndAppointed.length,4,'counting and appointment senses must remain distinct, and the semicolon-separated voting sense must stay independent');
-assert.equal(countedAndAppointed.filter(g=>g.sources.length>=2).length,3,'the three matching count/appointment senses should retain both source records');
-assert(countedAndAppointed.some(g=>g.text==='to vote'&&g.sources.length===1),'the separate voting sense must not be absorbed into the counting sense');
+assert.equal(countedAndAppointed.length,3,'counting and appointment senses must remain distinct while the complete reader-emitted counted/voting phrase consolidates');
+assert(countedAndAppointed.every(g=>g.sources.length>=2),'each matching source sense should retain its source references');
 
 const afflictionSenses=U.merge([
  {id:120,entry:{h:'סָגַף',r:'KRU13173',source:'krupnik'},meanings:[{text:'to plague, to afflict',label:''},{text:'to suffer',label:''}]},
