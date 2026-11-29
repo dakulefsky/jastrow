@@ -160,6 +160,10 @@ const partiallyReviewedAlternatives=filterUnreviewedAlternativeMatches('C00536|K
  {jastrow:'circumcision',krupnik:'a distinct unmatched gloss'}
 ]);
 assert.equal(partiallyReviewedAlternatives.length,1,'a new alternative without an approved counterpart must remain reviewable');
+const alreadyReviewedOfficialDocument=filterUnreviewedAlternativeMatches('D00656|KRU05399',[
+ {jastrow:'official document',krupnik:'document'}
+]);
+assert.equal(alreadyReviewedOfficialDocument.length,0,'the approved official-document/document alternative mapping must not reappear as a pending candidate');
 
 if(samePartOfSpeech('to lament','lament'))throw new Error('Candidate queue must preserve verb/noun distinctions');
 if(!samePartOfSpeech('to lament','to mourn'))throw new Error('Same-part-of-speech synonyms should remain reviewable');
