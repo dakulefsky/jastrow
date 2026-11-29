@@ -2738,18 +2738,18 @@
       "פנים הגרון"
     ],
     "candidateQueue": {
-      "candidates": 395,
+      "candidates": 388,
       "evidenceCounts": {
         "exact-gloss": 1,
         "shared-content-terms": 0,
-        "different-glosses": 112,
+        "different-glosses": 105,
         "missing-gloss": 282
       },
       "runtimeRuleHandledCandidates": 1,
-      "manualReviewCandidates": 394,
+      "manualReviewCandidates": 387,
       "reviewedNonSynonymPairs": 166,
       "deferredSynonymPairs": 12,
-      "generatedFromCommit": "2d720ff44cdeda3bcf45d6df4a6f0e07ab5e8542",
+      "generatedFromCommit": "d6c5b961327f2badd0a323429bf4e05c3363cf44",
       "ranking": "Exact English glosses and exact shared Hebrew alternatives prioritize review only; English evidence never approves Hebrew synonym merges."
     },
     "note": "The Hebrew candidate inventory remains dominated by homonym/different-gloss and missing-gloss rows. Sixteen additional exact candidate rows have now been screened across two batches and rejected as distinct grammatical senses, entities, actions, objects, or unrelated meanings; no new Hebrew synonym merge was added.",
@@ -11053,33 +11053,38 @@
     ]
   },
   "latestValidation": {
-    "commit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
+    "commit": "d6c5b961327f2badd0a323429bf4e05c3363cf44",
     "date": "2026-11-29",
     "counts": {
-      "sourceScopedWholeGlossMappings": 1496,
-      "sourceScopedAlternativeMappings": 334,
+      "sourceScopedWholeGlossMappings": 1500,
+      "sourceScopedAlternativeMappings": 452,
       "curatedSynonymFamilies": 23,
-      "readerVerifiedJastrowPhrases": 1830,
-      "remainingCandidateRows": 3961,
-      "runtimeRuleHandledExactAlternatives": 2443,
-      "ambiguityFlaggedExactCandidates": 500,
-      "nonExactSemanticCandidates": 1018,
-      "rejectedKnownCandidates": 63,
-      "deferredKnownCandidates": 73
+      "readerVerifiedJastrowPhrases": 1943,
+      "remainingCandidateRows": 3591,
+      "runtimeRuleHandledExactAlternatives": 2440,
+      "ambiguityFlaggedExactCandidates": 475,
+      "nonExactSemanticCandidates": 676,
+      "rejectedKnownCandidates": 175,
+      "deferredKnownCandidates": 204,
+      "hebrewReviewedSynonymPairs": 12,
+      "hebrewReviewedNonSynonymPairs": 166,
+      "hebrewDeferredPairs": 12,
+      "hebrewRemainingCandidateRows": 388,
+      "hebrewManualReviewCandidates": 387
     },
     "checks": {
-      "unifiedMeaningTests": "passed, including causative-versus-intransitive weeping regression",
+      "unifiedMeaningTests": "passed",
       "communityDictionary": "passed",
-      "phraseExtractorAudit": "passed: all 1,830 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
-      "hebrewConsolidation": "passed, including source/grouping tests, Hebrew UI/offline checks, and review-queue build",
-      "candidateInventory": "passed: rebuilt from all 47,919 original source entries; 3,961 rows remain after recorded decisions",
+      "phraseExtractorAudit": "passed: all 1,943 reviewed Jastrow phrases emitted by JastrowReadingView.phrases",
+      "hebrewConsolidation": "passed: source/grouping tests, Hebrew UI/offline checks, and review-queue build",
+      "candidateInventory": "passed: rebuilt from all 47,919 original source entries",
       "englishOfflineBavliBuild": "passed",
+      "englishDictionaryLookup": "passed",
       "hebrewOfflineSteinsaltzBavliBuild": "passed",
-      "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start submenu",
       "hebrewChromiumAndOfflineBehavior": "passed",
-      "releaseWorkflow": "passed validation and both offline builds; English and Hebrew store publishing, store-card updates, and installable release steps skipped because PR #48 remains open"
+      "releaseWorkflow": "in progress: complete offline builds and Chromium regressions running; publishing is gated to main and will not run from this PR branch"
     },
-    "regressionCoverage": "The inventory builder suppresses off-diagonal cross-pairs after approved source-scoped alternative mappings. Tests cover causative/intransitive weeping, numbered-sense separation, English/Hebrew stem normalization, valid same-stem consolidation, and source-backed mappings."
+    "regressionCoverage": "Source-specific phrase mappings, unreviewed lookalike safeguards, hyphenation-specific target groups, exact reader phrase audit, separate numbered-sense buckets, and Hebrew homonym/non-synonym registry coverage."
   },
   "eightyNinthReviewedTranche": {
     "attemptedCandidates": 3,
@@ -12394,8 +12399,8 @@
     "policy": "A single headword may have several adjacent lexical senses; approve only the exact source-backed referent and preserve related liturgical, specific, and broad senses separately."
   },
   "inventory": {
-    "generatedFromCommit": "2d720ff44cdeda3bcf45d6df4a6f0e07ab5e8542",
-    "latestGeneratedFromCommit": "2d720ff44cdeda3bcf45d6df4a6f0e07ab5e8542",
+    "generatedFromCommit": "d6c5b961327f2badd0a323429bf4e05c3363cf44",
+    "latestGeneratedFromCommit": "d6c5b961327f2badd0a323429bf4e05c3363cf44",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -12413,7 +12418,7 @@
     "reviewedSourceGlossPairCount": 1500,
     "curatedSynonymFamilies": 23,
     "manualReviewCandidates": 1151,
-    "note": "Candidate inventory regenerated from all 47,919 original source entries at commit 2d720ff. It contains 3,591 rows: 2,440 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 676 non-exact semantic candidates. 175 known false positives are rejected and 204 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,151 candidates (475 ambiguity-flagged exact plus 676 non-exact). This is a review inventory, not an approval list."
+    "note": "Candidate inventory regenerated from all 47,919 original source entries at commit d6c5b96. It contains 3,591 rows: 2,440 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 676 non-exact semantic candidates. 175 known false positives are rejected and 204 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,151 candidates (475 ambiguity-flagged exact plus 676 non-exact). This is a review inventory, not an approval list."
   },
   "fourteenthSemanticTranche": {
     "date": "2026-11-29",
