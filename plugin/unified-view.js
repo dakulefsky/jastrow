@@ -2259,11 +2259,11 @@
   ["KRU14118","P00089","to circle","to draw a circle","Deferred: the two glosses are related but belong to different stems (Qal circle vs Pi'el draw a circle); preserve the grammatical distinction."],
   ["KRU14289","P00380","old wine","old","Deferred: Jastrow's phrase may denote old wine specifically while Krupnik gives the general adjective old."],
   ["KRU14945","P01515","bar, ball","glass ball, crystal, reflector, lantern","Deferred: the candidate overlaps only on 'ball'; Jastrow's glass/crystal/lantern senses and Krupnik's bar/ball sense need homonym-level review."],
-  ["KRU15038","Q00151","madder","puah, Rubia Tinctorum, dyer's madder","Deferred: both identify madder but Jastrow's phrase includes a Latin species identification and multiple botanical references; the source-backed alternative mapping is limited to the exact madder phrase."],
+
   ["KRU15005","Q00079","to cry","to entreat, cry for help","Deferred: Jastrow's phrase adds the purposive 'for help' nuance; Krupnik gives the general act of crying and the source contexts differ."],
   ["KRU15194","Q00419","bread","a piece of bread","Deferred: Jastrow specifies a piece/portion of bread while Krupnik gives the general bread category; the part/whole distinction needs source review."],
   ["KRU15426","Q00796","spinner's coil","coil","Deferred: Jastrow's entry contains several numbered senses (cartilage, fruit protuberance, spinner's coil, whorl, stopper); the reader's short 'coil' gloss is ambiguous and the candidate source sense is not yet isolated."],
-  ["KRU15616","Q01136","a candlestick","a shaft with a receptacle for a lamp, a plain candlestick","Deferred: Jastrow's phrase describes a plain candlestick while Krupnik's gloss is general; although both cite Shabbat 44a, retain the detailed construction until the reader can isolate the exact object."],
+
   ["KRU15739","Q01339","to distribute with the shovel","to distribute, spread","Deferred: Krupnik specifies distribution with a shovel while Jastrow gives the broader distribute/spread gloss; the tool-specific action needs a source-level match."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
