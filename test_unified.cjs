@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,357,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,361,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3471,6 +3471,35 @@ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU10157','L00349','lap
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU10733','M00368','to dilute the wine','dilute')),'the Yalkut Isaiah wine-diluting sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11029','M00833','white colour','white')),'the Targum Leviticus white-colour sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11147','M01022','treasure','treasure in charge')),'the Sanhedrin 100b treasure sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11303','M01243','course at dinner','course')),'the Tanhuma B'reshit course sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11643','M01858','guest','invited guest')),'the Genesis Rabbah 71 invited-guest sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11680','M01906','slap','slap in the face')),'the Exodus Rabbah 15 slap sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU12135','M02817','fire signal','signal')),'the Rosh Hashanah II:2 fire-signal sense must be source-scoped');
+
+const courseDinnerMeaning=U.merge([
+ {id:1243,entry:sourceByRef.get('M01243'),meanings:[{text:'course',label:''}]},
+ {id:11303,entry:sourceByRef.get('KRU11303'),meanings:[{text:'course at dinner',label:''}]}
+],S.normalize(sourceByRef.get('M01243').h));
+assert(courseDinnerMeaning.some(group=>group.sources.some(source=>source.entry.r==='M01243')&&group.sources.some(source=>source.entry.r==='KRU11303')),'the dinner-course glosses must merge on Tanhuma Breshit 2');
+
+const invitedGuestMeaning=U.merge([
+ {id:1858,entry:sourceByRef.get('M01858'),meanings:[{text:'reclining; invited guest',label:''}]},
+ {id:11643,entry:sourceByRef.get('KRU11643'),meanings:[{text:'reclining on the dining couch; guest',label:''}]}
+],S.normalize(sourceByRef.get('M01858').h));
+assert(invitedGuestMeaning.some(group=>group.sources.some(source=>source.entry.r==='M01858')&&group.sources.some(source=>source.entry.r==='KRU11643')&&group.text.includes('guest')),'the invited-guest segment must merge on Genesis Rabbah 71');
+assert(invitedGuestMeaning.some(group=>group.sources.some(source=>source.entry.r==='M01858')&&!group.sources.some(source=>source.entry.r==='KRU11643')&&group.text.includes('reclining')),'the separate reclining segment must remain independent');
+
+const slapMeaning=U.merge([
+ {id:1906,entry:sourceByRef.get('M01906'),meanings:[{text:'slap in the face',label:''}]},
+ {id:11680,entry:sourceByRef.get('KRU11680'),meanings:[{text:'blow, slap',label:''}]}
+],S.normalize(sourceByRef.get('M01906').h));
+assert(slapMeaning.some(group=>group.sources.some(source=>source.entry.r==='M01906')&&group.sources.some(source=>source.entry.r==='KRU11680')),'the slap-in-the-face glosses must merge on Exodus Rabbah 15');
+
+const fireSignalMeaning=U.merge([
+ {id:2817,entry:sourceByRef.get('M02817'),meanings:[{text:'signal',label:''}]},
+ {id:12135,entry:sourceByRef.get('KRU12135'),meanings:[{text:'fire signal',label:''}]}
+],S.normalize(sourceByRef.get('M02817').h));
+assert(fireSignalMeaning.some(group=>group.sources.some(source=>source.entry.r==='M02817')&&group.sources.some(source=>source.entry.r==='KRU12135')),'the new-moon fire-signal glosses must merge on Rosh Hashanah II:2');
 
 const lappingMeaning=U.merge([
  {id:349,entry:sourceByRef.get('L00349'),meanings:[{text:'licking, lapping',label:''}]},
@@ -3554,7 +3583,14 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU09927','K01392','to be aff
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU10800','M00471','to let sink','to decline, sink')),'causative letting-sink must remain distinct from intransitive sinking');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU10904','M00637','bald-headed','bald-headed person')),'the adjective must remain distinct from the person noun');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU11090','M00938','burn (wound)','singe, burn')),'the burn wound noun must remain distinct from the act of burning');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12112','M02786','blow with the fist','fist')),'the fist object must remain distinct from the blow');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12112','M02786','fist','a blow with the fist')),'the blow must remain distinct from the fist object');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU11379','M01366','hammer','striking with the hammer')),'the hammer instrument must remain distinct from the act of striking');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU11593','M01759','afternoon prayer','afternoon')),'the afternoon prayer must remain distinct from the time of day');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12052','M02669','haughty','a haughty man')),'the adjective must remain distinct from the person noun');
 for(const [kr,jr,kg,jg] of [
+ ['KRU11421','M01463','a full month, of thirty days','full.'],
+ ['KRU12042','M02645','garment','a garment made of'],
  ['KRU10029','L00133','a small vessel','bottle, a vessel'],
  ['KRU10109','L00271','branch of the palm-tree','palm-branch, palm-tree'],
  ['KRU10378','L00627','pap of figs','pap'],
