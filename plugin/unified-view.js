@@ -2949,8 +2949,8 @@
    // exact alternative match cannot decide which source entry is intended.
    // Only an explicitly reviewed source-scoped mapping may bridge that form.
    const stripHomonym=value=>String(value||'').replace(/\s+(?:\d+|[IVXLCDM]+)$/i,'');
-   const lookupBase=stripHomonym(word);
-   const hasLookupForm=entry=>[entry.h,...(entry.alt||[])].filter(Boolean).some(form=>compatible(stripHomonym(form),lookupBase,lookupBase));
+   const lookupBase=S.normalize(stripHomonym(word));
+   const hasLookupForm=entry=>[entry.h,...(entry.alt||[])].filter(Boolean).some(form=>S.normalize(stripHomonym(form))===lookupBase);
    if(prepared.some(record=>record.entry.source!=='krupnik'&&record.entry.r!==jastrow.entry.r&&hasLookupForm(record.entry)))continue;
    if(!compatibleEntries(k.entry,jastrow.entry,word))continue;
    for(const jm of jastrow.meanings)for(const km of k.meanings){
