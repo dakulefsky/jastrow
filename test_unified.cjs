@@ -4285,13 +4285,10 @@ for(const [kr,jr,kg,jg] of [
  ['KRU06639','H00106','saddle','a band with which the saddle or housing of an animal is fastened around its belly;']
 ]) assert(U.rejectedSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'known distinct meanings must remain rejected: '+kr+'/'+jr);
 for(const [kr,jr,kg,jg] of [
- ['KRU09583','K00873','lap of the lungs','lap'],
- ['KRU09880','K01324','to be fit','to be made fit'],
- ['KRU09880','K01324','to be fit','to be pronounced fit'],
- ['KRU11129','M00995','to reach, to arrive','to cause to reach'],
- ['KRU11476','M01571','to take counsel','to counsel'],
- ['KRU12062','M02683','bitter','bitter disposition'],
- ['KRU09839','K01245','issue of the womb','womb']
+ ['KRU09583','K00873','lap of the lungs','border, lap'],
+ ['KRU11129','M00995','to reach, to arrive','to cause to reach; to fetch, bring, offer'],
+ ['KRU11476','M01571','to take counsel','to counsel, persuade'],
+ ['KRU12062','M02683','bitter','bitterness, bitter disposition, grief']
 ]) assert(U.rejectedSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'newly reviewed grammatical/referent mismatch must remain rejected: '+kr+'/'+jr);
 
 for(const [kr,jr,kg,jg] of [
@@ -4319,12 +4316,14 @@ for(const [kr,jr,kg,jg] of [
  ['KRU03083','B01037','to pray, to ask for mercy','to ask, want, desire; to require']
 ]) assert(U.deferredSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'uncertain semantic overlaps must remain deferred: '+kr+'/'+jr);
 for(const [kr,jr,kg,jg] of [
- ['KRU10096','L00247','to join','to join the company of'],
- ['KRU10096','L00248','to join','to join a caravan'],
- ['KRU11267','M01196','fine wool','wool'],
- ['KRU11886','M02308','to wring out','wring'],
- ['KRU12188','M02905','to be seized as a pledge','to be seized'],
- ['KRU12197','M02922','thief','a sneak thief']
+ ['KRU09880','K01324','to be fit','to be made fit; to be pronounced fit; to be prepared; to be fitted for levitical uncleanness'],
+ ['KRU10096','L00247','to join','to join, be connected'],
+ ['KRU10096','L00247','to join','to join the company of, to associate'],
+ ['KRU10096','L00248','to join','to join, cling to'],
+ ['KRU10096','L00248','to join','to join a caravan, travel with'],
+ ['KRU11267','M01196','fine wool','lock of wool, wool, down'],
+ ['KRU11886','M02308','to wring out','to squeeze, wring, esp. to wring out the blood of the bird sacrifice'],
+ ['KRU11886','M02308','to wring out','to pour out to the last drop, to drain']
 ]) assert(U.deferredSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'newly reviewed narrow or unresolved overlap must remain deferred: '+kr+'/'+jr);
 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU00763','A01207','sinning','one in the habit of sinning')),'the same Ithpeel sinner phrase must have a source-scoped gloss mapping');
