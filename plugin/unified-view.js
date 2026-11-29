@@ -2720,6 +2720,10 @@
   ["KRU06924","H00617","sin","unexpiated sin"],
   // Both cite Numbers Rabbah XIV for the same destroyer/demon figure.
   ["KRU11006","M00801","destroyer (demon)","destroyer"],
+  // Both cite Yerushalmi Berakhot VIII:12a for washing the hands.
+  ["KRU12604","N00572","to wash","to wash the hands"],
+  // Both cite Yerushalmi Moed Katan I:80b for conducting spring water into a channel.
+  ["KRU12184","M02891","to conduct water","to conduct"],
   // Both entries cite Yerushalmi Avodah Zarah I:39d for the same species of dates.
   ["KRU07445","H01493","a species of dates","dates"],
   // Jastrow's alternate חֲצָד entry and Krupnik cite the same Yerushalmi passage and identify the same date species.
