@@ -170,6 +170,7 @@ const alreadyReviewedFishName=filterUnreviewedAlternativeMatches('K00554|KRU0932
 assert.equal(alreadyReviewedFishName.length,0,'the source-reviewed fish-name mapping must not reappear in the semantic review queue');
 const alreadyReviewedSemanticMappings=[
  ['H01493|KRU07441','dates','a species of dates'],
+ ['H00617|KRU06924','unexpiated sin','sin'],
  ['H01497|KRU07445','dates','a species of dates'],
  ['KRU11321|M01273','the joint','joint of plants'],
  ['KRU11070|M00902','a pile of debris','debris'],
