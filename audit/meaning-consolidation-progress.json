@@ -61,25 +61,25 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "67e6b6607a78609e955881e3115a393464ab3046",
-    "latestGeneratedFromCommit": "67e6b6607a78609e955881e3115a393464ab3046",
+    "generatedFromCommit": "1fe9a35ba4a77d7c9aef46225d9c34cc77604bef",
+    "latestGeneratedFromCommit": "1fe9a35ba4a77d7c9aef46225d9c34cc77604bef",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
     "jastrowEntriesWithReaderPhrases": 19341,
     "sharedHeadwordRecordPairs": 16731,
     "jastrowHeadwordIndexAssociations": 43604,
-    "exactAlternativeCandidates": 2918,
+    "exactAlternativeCandidates": 2916,
     "runtimeRuleHandledCandidates": 2439,
-    "ambiguityFlaggedExactCandidates": 479,
-    "nonExactSemanticCandidates": 742,
-    "rejectedKnownCandidates": 157,
-    "deferredKnownCandidates": 176,
-    "candidates": 3660,
+    "ambiguityFlaggedExactCandidates": 477,
+    "nonExactSemanticCandidates": 728,
+    "rejectedKnownCandidates": 162,
+    "deferredKnownCandidates": 187,
+    "candidates": 3644,
     "reviewedSourceAlternativePairCount": 428,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1221,
-    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 67e6b66. It contains 3,660 rows: 2,439 guarded runtime exact-alternative matches, 479 ambiguity-flagged exact matches, and 742 non-exact semantic candidates. 157 known false positives are rejected and 176 uncertain or sense-boundary cases are deferred. Manual review remains 1,221 candidates. This is a discovery/review inventory, not an approval list."
+    "manualReviewCandidates": 1205,
+    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 1fe9a35. It contains 3,644 rows: 2,439 guarded runtime exact-alternative matches, 477 ambiguity-flagged exact matches, and 728 non-exact semantic candidates. 162 known false positives are rejected and 187 uncertain or sense-boundary cases are deferred. Manual review remains 1,205 candidates. This is a discovery/review inventory, not an approval list."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -12261,25 +12261,25 @@
     "policy": "A single headword may have several adjacent lexical senses; approve only the exact source-backed referent and preserve related liturgical, specific, and broad senses separately."
   },
   "inventory": {
-    "generatedFromCommit": "67e6b6607a78609e955881e3115a393464ab3046",
-    "latestGeneratedFromCommit": "67e6b6607a78609e955881e3115a393464ab3046",
+    "generatedFromCommit": "1fe9a35ba4a77d7c9aef46225d9c34cc77604bef",
+    "latestGeneratedFromCommit": "1fe9a35ba4a77d7c9aef46225d9c34cc77604bef",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
     "jastrowEntriesWithReaderPhrases": 19341,
     "sharedHeadwordRecordPairs": 16731,
     "jastrowHeadwordIndexAssociations": 43604,
-    "exactAlternativeCandidates": 2918,
+    "exactAlternativeCandidates": 2916,
     "runtimeRuleHandledCandidates": 2439,
-    "ambiguityFlaggedExactCandidates": 479,
-    "nonExactSemanticCandidates": 742,
-    "rejectedKnownCandidates": 157,
-    "deferredKnownCandidates": 176,
-    "candidates": 3660,
+    "ambiguityFlaggedExactCandidates": 477,
+    "nonExactSemanticCandidates": 728,
+    "rejectedKnownCandidates": 162,
+    "deferredKnownCandidates": 187,
+    "candidates": 3644,
     "reviewedSourceAlternativePairCount": 428,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1221,
-    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 67e6b66. It contains 3,660 rows: 2,439 guarded runtime exact-alternative matches, 479 ambiguity-flagged exact matches, and 742 non-exact semantic candidates. 157 known false positives are rejected and 176 uncertain or sense-boundary cases are deferred. Manual review remains 1,221 candidates. This is a discovery/review inventory, not an approval list."
+    "manualReviewCandidates": 1205,
+    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 1fe9a35. It contains 3,644 rows: 2,439 guarded runtime exact-alternative matches, 477 ambiguity-flagged exact matches, and 728 non-exact semantic candidates. 162 known false positives are rejected and 187 uncertain or sense-boundary cases are deferred. Manual review remains 1,205 candidates. This is a discovery/review inventory, not an approval list."
   },
   "fourteenthSemanticTranche": {
     "date": "2026-11-29",
@@ -12460,43 +12460,29 @@
         "krupnik": "KRU09583",
         "jastrow": "K00873",
         "krupnikGloss": "lap of the lungs",
-        "jastrowGloss": "lap",
-        "reason": "Anatomical lung lobe versus border/fold."
-      },
-      {
-        "krupnik": "KRU09880",
-        "jastrow": "K01324",
-        "krupnikGloss": "to be fit",
-        "jastrowGloss": "to be made fit",
-        "reason": "Passive/causative Hofal versus base-form state."
-      },
-      {
-        "krupnik": "KRU09880",
-        "jastrow": "K01324",
-        "krupnikGloss": "to be fit",
-        "jastrowGloss": "to be pronounced fit",
-        "reason": "Ritual/judicial determination versus state of being fit."
+        "jastrowGloss": "border, lap",
+        "reason": "The Jastrow gloss is a border/lap; Krupnik's sense is the anatomical lap/lobe of the lungs."
       },
       {
         "krupnik": "KRU11129",
         "jastrow": "M00995",
         "krupnikGloss": "to reach, to arrive",
-        "jastrowGloss": "to cause to reach",
+        "jastrowGloss": "to cause to reach; to fetch, bring, offer",
         "reason": "Intransitive Qal versus causative Afel."
       },
       {
         "krupnik": "KRU11476",
         "jastrow": "M01571",
         "krupnikGloss": "to take counsel",
-        "jastrowGloss": "to counsel",
-        "reason": "Consulting versus advising another; different action direction."
+        "jastrowGloss": "to counsel, persuade",
+        "reason": "Consulting versus advising another; different direction of action."
       },
       {
         "krupnik": "KRU12062",
         "jastrow": "M02683",
         "krupnikGloss": "bitter",
-        "jastrowGloss": "bitter disposition",
-        "reason": "Adjectival quality versus noun denoting temperament."
+        "jastrowGloss": "bitterness, bitter disposition, grief",
+        "reason": "Adjectival quality versus noun denoting bitterness, temperament, or grief."
       },
       {
         "krupnik": "KRU09839",
@@ -12508,32 +12494,67 @@
     ],
     "deferred": [
       {
+        "krupnik": "KRU09880",
+        "jastrow": "K01324",
+        "krupnikGloss": "to be fit",
+        "jastrowGloss": "to be made fit; to be pronounced fit; to be prepared; to be fitted for levitical uncleanness",
+        "reason": "The complete Jastrow record bundles Hofal passive/causative forms and several senses; do not isolate one phrase from the whole reader gloss."
+      },
+      {
         "krupnik": "KRU10096",
         "jastrow": "L00247",
         "krupnikGloss": "to join",
-        "jastrowGloss": "to join the company of",
-        "reason": "Different verbal stem/valency and a broader Krupnik gloss."
+        "jastrowGloss": "to join, be connected",
+        "reason": "Multiple related Jastrow senses and one Krupnik sense; exact Qal/Nithpael boundaries require review."
+      },
+      {
+        "krupnik": "KRU10096",
+        "jastrow": "L00247",
+        "krupnikGloss": "to join",
+        "jastrowGloss": "to join the company of, to associate",
+        "reason": "Nithpael company-joining phrase versus broader/unlabelled Krupnik entry."
       },
       {
         "krupnik": "KRU10096",
         "jastrow": "L00248",
         "krupnikGloss": "to join",
-        "jastrowGloss": "to join a caravan",
+        "jastrowGloss": "to join, cling to",
+        "reason": "The Jastrow record has multiple related senses under one headword; the broad Krupnik gloss may bridge them."
+      },
+      {
+        "krupnik": "KRU10096",
+        "jastrow": "L00248",
+        "krupnikGloss": "to join",
+        "jastrowGloss": "to join a caravan, travel with",
         "reason": "Specific travel sense not established by Krupnik's different cited example."
       },
       {
         "krupnik": "KRU11267",
         "jastrow": "M01196",
         "krupnikGloss": "fine wool",
-        "jastrowGloss": "wool",
-        "reason": "Quality distinction and differing source contexts."
+        "jastrowGloss": "lock of wool, wool, down",
+        "reason": "Jastrow includes wool/down and an anatomical lining; Krupnik specifies fine wool."
       },
       {
         "krupnik": "KRU11886",
         "jastrow": "M02308",
         "krupnikGloss": "to wring out",
-        "jastrowGloss": "wring",
-        "reason": "Related sacrificial action, but reader phrase and exact action scope do not align."
+        "jastrowGloss": "to squeeze, wring, esp. to wring out the blood of the bird sacrifice",
+        "reason": "The complete Jastrow gloss bundles several actions and does not isolate the exact Krupnik phrase."
+      },
+      {
+        "krupnik": "KRU11886",
+        "jastrow": "M02308",
+        "krupnikGloss": "to wring out",
+        "jastrowGloss": "to pour out to the last drop, to drain",
+        "reason": "Related draining action, but the precise action and citation need further review."
+      },
+      {
+        "krupnik": "KRU09798",
+        "jastrow": "K01181",
+        "krupnikGloss": "cutting",
+        "jastrowGloss": "cutting of genitals, mutilation",
+        "reason": "The complete reader phrase bundles cutting of genitals with mutilation; mapping one alternative would merge the whole phrase and absorb the distinct mutilation sense."
       },
       {
         "krupnik": "KRU12188",
@@ -12548,13 +12569,6 @@
         "krupnikGloss": "thief",
         "jastrowGloss": "a sneak thief",
         "reason": "Specific subtype versus general category."
-      },
-      {
-        "krupnik": "KRU09798",
-        "jastrow": "K01181",
-        "krupnikGloss": "cutting",
-        "jastrowGloss": "cutting of genitals, mutilation",
-        "reason": "The complete reader phrase bundles cutting of genitals with mutilation; mapping one alternative would merge the whole phrase and absorb the separate mutilation sense."
       }
     ],
     "policy": "Keep grammatical voice, direction of action, referent, and specificity intact. Do not split a complete reader phrase when the actual extractor emits it as a bundled phrase; defer rather than absorb neighboring senses."
