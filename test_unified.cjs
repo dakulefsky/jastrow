@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,408,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,409,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3430,6 +3430,7 @@ const smallFishMeaning=U.merge([
 assert(smallFishMeaning.some(group=>group.sources.some(source=>source.entry.r==='K00554')&&group.sources.some(source=>source.entry.r==='KRU09329')),'the same Tosefta Abodah Zarah IV fish term must consolidate while preserving the source wording');
 
 const reviewedSemanticPairs=[
+ ['KRU07441','H01493','a species of dates','dates','the Mishnah Avodah Zarah I:5 date-species sense must consolidate'],
  ['KRU07445','H01497','a species of dates','dates','the alternate חֲצָד entry must join the same Yerushalmi date-species sense'],
  ['KRU11321','M01273','joint of plants','the joint','the Kelim IX:8 plant-joint sense must consolidate'],
  ['KRU11070','M00902','debris','a pile of debris','the Targum Isaiah XVII:1 ruined-place debris sense must consolidate'],
