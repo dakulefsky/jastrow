@@ -2696,6 +2696,8 @@
   // The exact Afel sense is supported by the same Sukkah 37b passage; do not map the separate base-form Jastrow sense.
   ["KRU17612","S01806","to set aside","to set aside"],
   // Both entries cite Ex. R. 38 for the fulfillment of the divine promise; keep this separate from assurance and faith.
+  ["KRU05598","E00035","assurance","assurance"],
+  ["KRU05598","E00035","faith","faith"],
   ["KRU05598","E00035","promise","divine promise"],
   // Both dictionaries cite the same Berakhot 51a phrase about a band of destructive angels.
   ["KRU19845","V00552","band","band of demons"],
