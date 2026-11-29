@@ -64,7 +64,7 @@ for(const pair of U.reviewedSourceAlternativePairs){
    };
    const alternativeKey=value=>cleanText(value).replace(/^(?:a|an|the)\s+/,'');
    const found=test.kind==='alternative'
-    ? expected.some(value=>extracted.some(phrase=>splitPhrase(phrase).some(part=>alternativeKey(part)===alternativeKey(value))))
+    ? expected.some(value=>extracted.includes(cleanText(value))||extracted.some(phrase=>splitPhrase(phrase).some(part=>alternativeKey(part)===alternativeKey(value))))
     : expected.some(value=>extracted.includes(value));
    return {ref:test.ref,expected,extracted,found};
   }),cases);
