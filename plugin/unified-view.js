@@ -2054,6 +2054,9 @@
   ["KRU12574","N00534","to go down","to put down","Rejected: Jastrow's gloss is transitive 'to put down'; Krupnik's gloss is intransitive 'to go down'. Different direction and valency."],
   ["KRU12574","N00534","to go down","to put down, rest; to let come down","Rejected: Jastrow's compound gloss includes transitive putting/letting down; Krupnik's candidate is intransitive going down."],
   ["KRU12604","N00572","to move","to cause to move","Rejected: Jastrow's causative phrase 'to cause to move' differs from Krupnik's intransitive 'to move'."],
+  ["KRU12805","N00917","to take","to cause to take","Rejected: Jastrow's causative 'to cause to take' is transitive; Krupnik's base gloss is 'to take'. The stems/valencies differ."],
+  ["KRU12967","N01191","to hold","to cause to hold, to give, hand","Rejected: Jastrow's causative 'to cause to hold/give' differs from Krupnik's base 'to hold'."],
+  ["KRU13282","O00335","to grow blind","to blind","Rejected: Jastrow's Pael is causative 'to blind'; Krupnik's gloss is inchoative 'to grow blind'. Different direction of action."],
   ["KRU03339","B01267","bending the knee","knee, young shoot.","Rejected: Jastrow's 'knee, young shoot' is its separately numbered young-shoot sense; Krupnik's candidate is sense 1, bending the knee. The same headword does not make these senses equivalent."],
   ["KRU08594","J00294","to be warm, hot","to be in hot passion","Rejected: Jastrow describes ordinary warmth/heat and heating a flock; Krupnik's reflexive stem is specifically to become heated with passion. The shared root and word 'hot' do not establish the same verbal sense."],
   ["KRU04257","C00872","wheel","the wheel of) fortune","Rejected: Jastrow's candidate is the physical wheel, while Krupnik's numbered sense is the figurative wheel of fortune. They are distinct senses under the same headword."],
@@ -2218,6 +2221,8 @@
   ["KRU11421","M01463","a full month, of thirty days","full.","Deferred: Jastrow's phrase is a specific thirty-day month; Krupnik's gloss is the broader adjective 'full'. The source usage needs narrower sense isolation."],
   ["KRU12042","M02645","garment","a garment made of","Deferred: Jastrow's entry names a garment made of an unspecified material; Krupnik's gloss is a generic garment. The shared noun does not establish the same specific referent."],
   ["KRU12299","M03110","contempt","subject for self-elevation, object of contempt","Deferred: Jastrow combines two interpretive glosses in one reader phrase, while Krupnik's gloss is simply contempt. The source supports the contempt alternative but does not safely isolate the other interpretation."],
+  ["KRU12818","N00926","to test","to put up a sign; to ask for a test","Deferred: Jastrow combines the sign/test interpretation with the general act of trying/testing; Krupnik's entry's test sense cites a different usage. The shared word test does not isolate the same sense."],
+  ["KRU13281","O00330","a fish","a small fish","Deferred: Jastrow specifies a small fish species while Krupnik gives the generic fish gloss. The shared Hullin context is relevant but does not establish exact species equivalence."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2656,6 +2661,12 @@
   ["KRU12508","N00403","of Nazareth (in Galilaea)","of Nazareth"],
   // Both cite Tosefta Challah I:7 for the professional baker.
   ["KRU12578","N00536","baker","professional baker"],
+  // Both cite Gittin 19b for the violet-colored liquid used to test writing.
+  ["KRU13004","N01256","violet colour","violet"],
+  // Both cite Sanhedrin 6a for the general practice.
+  ["KRU13236","O00251","the general practice","practice"],
+  // Both cite Ta'anit 21a for becoming blind.
+  ["KRU13282","O00334","to grow blind","to be blind"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
