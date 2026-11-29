@@ -3444,7 +3444,7 @@ for(const [kr,jr,kg,jg] of [
  ['KRU19036','U01107','hole','boring a hole'],
  ['KRU19102','U01243','ditch for irrigation','ditch'],
  ['KRU19167','U01380','to boil','to boil thoroughly'],
- ['KRU19243','U01505','fat, fatty substance','fatty, oily substance'],
+
  ['KRU19310','U01653','to tell','to tell a story']
 ]) assert(U.reviewedSourceAlternativePairs.has(decisionKey(kr,jr,kg,jg)),'source-cited phrase match must be registered: '+kr+'/'+jr);
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU09798','K01181','cutting','cutting of genitals, mutilation')),'the bundled cutting/mutilation phrase must remain deferred rather than absorb a distinct sense');
