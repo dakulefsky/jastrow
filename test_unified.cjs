@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,340,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,341,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3465,6 +3465,16 @@ const demonBand=U.merge([
 ],S.normalize(sourceByRef.get('V00552').h));
 assert(demonBand.some(group=>group.sources.some(source=>source.entry.r==='V00552')&&group.sources.some(source=>source.entry.r==='KRU19845')),'the exact band of demons reading from Berakhot 51a must consolidate');
 
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU05472','D01079','to carry','to carry away')),'the shared transitive carry sense must have a source-scoped mapping');
+const carrySense=U.merge([
+ {id:5472,entry:sourceByRef.get('KRU05472'),meanings:[{text:'to carry',label:'1'},{text:'to winnow, to scatter',label:'2'}]},
+ {id:1079,entry:sourceByRef.get('D01079'),meanings:[{text:'to carry away, to lift, bear, sustain',label:'',section:''}]}
+],S.normalize(sourceByRef.get('D01079').h));
+const carryGroup=carrySense.find(group=>group.sources.some(source=>source.entry.r==='D01079'));
+assert(carryGroup&&carryGroup.sources.some(source=>source.entry.r==='KRU05472'&&source.meaning.label==='1'),'Jastrow carry away must pair specifically with Krupnik sense 1');
+assert(!carryGroup.sources.some(source=>source.entry.r==='KRU05472'&&source.meaning.label==='2'),'the carry mapping must not absorb the separate winnow/scatter sense');
+
+
 
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU06997','H00736','necessaries of life','life, support; health')),'a compound חיי נפש expression must not be equated with the general headword life');
 assertNoCrossSourceMerge('KRU06997','H00736','necessaries of life','life, support; health','חיים','the compound necessaries-of-life phrase must remain distinct from the general life sense');
@@ -3474,7 +3484,13 @@ for(const [kr,jr,kg,jg] of [
  ['KRU10778','M00434','Persian festivals','a Persian'],
  ['KRU04257','C00871','the wheel of) fortune','wheel'],
  ['KRU06229','G00040','purchase','purchase money'],
- ['KRU09417','K00677','a mad dog','dog']
+ ['KRU09417','K00677','a mad dog','dog'],
+ ['KRU08594','J00294','to be warm, hot','to be in hot passion'],
+ ['KRU04257','C00872','wheel','the wheel of) fortune'],
+ ['KRU04361','C00995','the shape of a Gamma','Gamma, the third letter of the Greek alphabet'],
+ ['KRU04383','C01035','entirely burnt','entirely'],
+ ['KRU05283','D00793','the male of the flock, ram','male offspring'],
+ ['KRU05607','E00048','fire','the kindling of fire']
 ]) assert(U.rejectedSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'known distinct meanings must remain rejected: '+kr+'/'+jr);
 
 for(const [kr,jr,kg,jg] of [
@@ -3483,7 +3499,11 @@ for(const [kr,jr,kg,jg] of [
  ['KRU09493','K00279','papaver','Papaver Spinosum'],
  ['KRU09231','K00420','dry date','date'],
  ['KRU09061','K00156','to dim','to make dim'],
- ['KRU05685','E00196','camel','young camel,']
+ ['KRU05685','E00196','camel','young camel,'],
+ ['KRU13079','N01382','to give','to give answer, teach'],
+ ['KRU05337','D00864','a frameless door','door'],
+ ['KRU05677','E00183','a species of thorn','thorn'],
+ ['KRU04632','C01373','to grind into grits','grind']
 ]) assert(U.deferredSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'uncertain semantic overlaps must remain deferred: '+kr+'/'+jr);
 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU00763','A01207','sinning','one in the habit of sinning')),'the same Ithpeel sinner phrase must have a source-scoped gloss mapping');
