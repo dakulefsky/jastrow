@@ -2121,6 +2121,9 @@
   ["KRU08593","J00288","single, lonely","single authority, opinion of one","Rejected: Krupnik describes an individual/solitary state, while Jastrow's phrase means a single authority or the opinion of one person. The shared word 'single' does not make the institutional/opinion sense equivalent."],
   ["KRU06924","H00617","sin","unexpiated sin, consequence of sin","Rejected: Jastrow's phrase specifies unexpiated sin or its consequence, while Krupnik gives the general category 'sin'. The source glosses do not establish the same individual sense."],
 
+
+  ["KRU08919","J00720","an orphan Amen, the responder not having heard the benediction to which the Amen refers","fatherless, orphan, public charge","Rejected: Krupnik's phrase denotes an 'orphan Amen' (a response said without hearing the benediction), not an orphaned child or person supported by the community. The shared word 'orphan' is incidental."],
+  ["KRU09356","K00599","precious stone","rock, stone, ball","Rejected: Krupnik's numbered sense is specifically a precious stone, while the candidate Jastrow phrase is the general rock/stone/ball sense. Jastrow's separate jewel/pearl example is not the same reader-extracted gloss."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU05897","E00566","rule, tradional law","traditional law, tradition, custom.","Deferred: Krupnik sense 1 combines 'rule' and 'traditional law', while Jastrow separates 'practice/adopted opinion/rule' (sense 1) from 'traditional law/tradition/custom' (sense 2). The exact 'rule' alternative is already handled; mapping the second Jastrow sense to the same Krupnik numbered sense could collapse distinct Jastrow senses, so retain for later source review."],
@@ -2317,6 +2320,9 @@
 
   ["KRU08816","J00581","to make a present","to offer, present","Deferred: Jastrow's Pael phrase 'to offer, present' and Krupnik's Afel 'to make a present' are close but use different derived stems and cite different passages. Preserve the form distinction until the cited examples establish equivalence."],
   ["KRU07166","H01018","to penetrate","to penetrate into cavities; to perforate","Deferred: Jastrow specifies penetration into cavities/perforation, while Krupnik's phrase is broader. Their cited passages differ, so the shared verb alone is insufficient to establish a one-to-one sense."],
+
+  ["KRU11593","M01758","rest","going to rest, decline","Deferred: Jastrow's phrase is a specific verbal/temporal sense ('going to rest, decline'), while Krupnik's gloss is the noun 'rest' and cites a different passage. Keep separate pending source-level sense verification."],
+  ["KRU11594","M01759","afternoon prayer","afternoon","Deferred: Jastrow's phrase denotes the time of afternoon and may also name the Minḥah prayer by extension; Krupnik defines the liturgical afternoon prayer specifically. The citations differ, so the relation is not yet a demonstrated one-to-one equivalence."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2353,6 +2359,10 @@
   ["KRU08712","J00442","young man","young"],
   // Both cite Sifra, Vayikra, Parashah 8 for the witness's statement/testimony.
   ["KRU08747","J00483","statement","statement of facts"],
+  // Jastrow and Krupnik cite the same Mekhilta Bo 16 phrase for "forsaken".
+  ["KRU08919","J00720","forsaken","forsaken"],
+  // Both entries cite Moed Katan 25b for hail-stones.
+  ["KRU09356","K00599","stone","stone"],
   ["KRU09482","K00755","to raise a crown of hair","to raise a crown of hair"],
   ["KRU10756","M00401","spices put on coals","spices put on coals"],
   ["KRU11222","M01119","vessel for heating water","vessel for heating water"],
