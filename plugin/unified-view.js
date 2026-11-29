@@ -2172,6 +2172,8 @@
   ["KRU05607","E00048","the kindling of fire","heating, fire","Deferred: Jastrow's entry contains several numbered senses, including the Sabbath law and destruction; its broad 'heating, fire' phrase should not be collapsed into Krupnik's specific 'kindling of fire' sense without isolating the exact numbered meaning."],
   ["KRU06546","G00652","to be dependent","to be made dependent on, to obligate one’s self, to be obliged to regard","Deferred: Krupnik's candidate is a Nifal/reflexive 'to be dependent' sense; Jastrow's participle-passive phrase includes causative/obligatory meanings. The shared dependent wording does not establish matching voice and valency."],
   ["KRU06892","H00561","to turn back","to turn around, twist","Deferred: the exact phrase 'to turn' is mapped to 'to turn back' only for the shared Targum Psalms 114:3 passage. The broader 'turn around, twist' phrase also covers other senses and must not be linked wholesale."],
+  ["KRU04857","D00220","course","ordinary course, habit","Deferred: Jastrow combines 'ordinary course' and 'habit' in one reader phrase, while Krupnik separates course (sense 2) and habit (sense 3). The current grouping would merge both Jastrow alternatives with course; preserve the distinction until a finer reader boundary exists."],
+  ["KRU07644","H01864","to press together","to press, tie, surround","Deferred: Jastrow combines 'to press, tie, surround' in one reader phrase, while Krupnik's sense is only pressing together. The current grouping would absorb the other Jastrow alternatives into that narrower sense."],
   ["KRU07231","H01123","to cast in","to cast a lot; to assign","Rejected: Krupnik's gloss means casting/depositing money into a treasury; Jastrow's numbered sense is casting lots and assigning by lot. The shared verb 'cast' is not a shared meaning."],
   ["KRU07429","H01472","a kind of peas","of peas.","Deferred: both identify a kind of legume, but the cited Ḥullin passages differ and the exact species equivalence is not established from the source records."],
   ["KRU07497","H01583","eruption","dry eruption","Deferred: Jastrow identifies a dry eruption while Krupnik's gloss is the broader eruption; the subtype relation should not be collapsed without confirming the source usage."],
@@ -2578,14 +2580,10 @@
   ["KRU05087","D00542","lodger","lodger"],
   // The same Targum Psalm 114:3 passage defines the turn-back sense in both dictionaries.
   ["KRU06892","H00561","to turn back","to turn"],
-  // Both cite Bava Kamma 116b for the boatman's ordinary course.
-  ["KRU04857","D00220","course","ordinary course"],
   // Both entries cite Targum Leviticus 11:33 for the same clay-vessel material.
   ["KRU07397","H01406","clay","rough clay"],
   // Both entries cite Yerushalmi Avodah Zarah I:39d for the same species of dates.
   ["KRU07445","H01493","a species of dates","dates"],
-  // Both entries cite Avodah Zarah 35a for pressing the lips together.
-  ["KRU07644","H01864","to press together","to press"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
