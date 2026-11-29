@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,411,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,413,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3431,6 +3431,8 @@ assert(smallFishMeaning.some(group=>group.sources.some(source=>source.entry.r===
 
 const reviewedSemanticPairs=[
  ['KRU11006','M00801','destroyer (demon)','destroyer','the Numbers Rabbah XIV destroyer/demon sense must consolidate'],
+ ['KRU12604','N00572','to wash','to wash the hands','the shared Yerushalmi Berakhot VIII:12a hand-washing sense must consolidate'],
+ ['KRU12184','M02891','to conduct water','to conduct','the shared Yerushalmi Moed Katan I:80b water-channel sense must consolidate'],
  ['KRU07441','H01493','a species of dates','dates','the Mishnah Avodah Zarah I:5 date-species sense must consolidate'],
  ['KRU06924','H00617','sin','unexpiated sin','the shared Yerushalmi Ta\'anit IV:68c sin-of-the-calf sense must consolidate'],
 
