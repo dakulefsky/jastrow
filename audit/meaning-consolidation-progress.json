@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 426 retained alternative-level mappings (1,926 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 428 retained alternative-level mappings (1,928 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 426,
+    "reviewedSourceAlternativePairCount": 428,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -12359,5 +12359,94 @@
       }
     ],
     "policy": "Defer broad, cross-numbered, or contextually narrower glosses until the exact reader phrase and cited referent can be isolated without bridging neighboring senses."
+  },
+  "fifteenthSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "1198074fd803f5be951f2512be523ab32ed9d6ea",
+    "accepted": [
+      {
+        "krupnik": "KRU06980",
+        "jastrow": "H00701",
+        "krupnikGloss": "thorn",
+        "jastrowGloss": "knotty thorn.",
+        "evidence": "Both numbered sense 1 entries cite Nedarim 41b for the thorn used as a hedge/protective prickly branch; Jastrow supplies the fuller physical description.",
+        "safeguard": "Only the exact thorn phrase is mapped; Jastrow's separate reed/bamboo sense and Krupnik's separate reed/bran senses remain distinct."
+      },
+      {
+        "krupnik": "KRU07725",
+        "jastrow": "I00069",
+        "krupnikGloss": "tablet",
+        "jastrowGloss": "tablet for writing",
+        "evidence": "Both entries use the lexical item for a writing tablet; Jastrow's source cites the square tablet and writing on a tablet, while Krupnik's numbered tablet sense is separately identified.",
+        "safeguard": "Only the writing-tablet alternative is mapped; other Jastrow senses (account book, list, will) and Krupnik senses (table, garment, vessel, soil, instrument, personal name) remain separate."
+      }
+    ],
+    "rejected": [],
+    "deferred": [
+      {
+        "krupnik": "KRU04632",
+        "jastrow": "C01373",
+        "krupnikGloss": "to grind into grits",
+        "jastrowGloss": "to crush, split, grind",
+        "reason": "The Krupnik sense is a specific preparation/grinding into grits; the Jastrow gloss bundles several actions and does not isolate that exact narrower operation."
+      },
+      {
+        "krupnik": "KRU06226",
+        "jastrow": "G00034",
+        "krupnikGloss": "slaughtering",
+        "jastrowGloss": "slaughtering ceremony",
+        "reason": "The Jastrow gloss adds the ritual/ceremonial dimension; related but not yet proven identical in every usage."
+      },
+      {
+        "krupnik": "KRU06792",
+        "jastrow": "H00390",
+        "krupnikGloss": "severity, restriction",
+        "jastrowGloss": "ritual restriction; great importance",
+        "reason": "The broad gloss and numbered sense overlap, but Jastrow's examples distinguish ritual restrictions and general importance; defer to avoid flattening."
+      },
+      {
+        "krupnik": "KRU07997",
+        "jastrow": "I00424",
+        "krupnikGloss": "arrangement",
+        "jastrowGloss": "banner, arrangement of troops, standard, division belonging to one standard",
+        "reason": "The Jastrow gloss bundles banner/standard and arrangement; the broad Krupnik gloss may map to more than one distinct referent."
+      },
+      {
+        "krupnik": "KRU08170",
+        "jastrow": "I00637",
+        "krupnikGloss": "to strike",
+        "jastrowGloss": "to slap, strike with hand, stamp with foot",
+        "reason": "The Jastrow gloss bundles several physical actions and Krupnik's example is the sun beating down; a direct merge would be too broad."
+      },
+      {
+        "krupnik": "KRU08873",
+        "jastrow": "J00666",
+        "krupnikGloss": "a bird",
+        "jastrowGloss": "unclean bird",
+        "reason": "The same Targum passage is cited, but Jastrow supplies a taxonomic qualifier absent from Krupnik; retain pending exact referent verification."
+      },
+      {
+        "krupnik": "KRU09105",
+        "jastrow": "K00216",
+        "krupnikGloss": "fish",
+        "jastrowGloss": "fish in the cauf",
+        "reason": "Jastrow explicitly says 'in general, fish' but its reader phrase combines the container phrase; defer until the generic alternative is confirmed as reader-emitted."
+      },
+      {
+        "krupnik": "KRU09128",
+        "jastrow": "K00249",
+        "krupnikGloss": "the planet Mercury",
+        "jastrowGloss": "star, planet",
+        "reason": "Krupnik identifies a specific planet while Jastrow's gloss is generic; a subtype must not be treated as interchangeable with the category."
+      },
+      {
+        "krupnik": "KRU09443",
+        "jastrow": "K00708",
+        "krupnikGloss": "beam, pole",
+        "jastrowGloss": "beam of the loom",
+        "reason": "The loom beam is a specific implement; Jastrow also gives a generic beam/pole gloss, so the reader phrase needs separate verification."
+      }
+    ],
+    "policy": "Approve a source-scoped phrase only when the cited source and referent align; retain broader glosses, qualifiers, and other numbered senses rather than flattening them."
   }
 }
