@@ -3430,6 +3430,7 @@ const smallFishMeaning=U.merge([
 assert(smallFishMeaning.some(group=>group.sources.some(source=>source.entry.r==='K00554')&&group.sources.some(source=>source.entry.r==='KRU09329')),'the same Tosefta Abodah Zarah IV fish term must consolidate while preserving the source wording');
 
 const reviewedSemanticPairs=[
+ ['KRU11006','M00801','destroyer (demon)','destroyer','the Numbers Rabbah XIV destroyer/demon sense must consolidate'],
  ['KRU07441','H01493','a species of dates','dates','the Mishnah Avodah Zarah I:5 date-species sense must consolidate'],
  ['KRU06924','H00617','sin','unexpiated sin','the shared Yerushalmi Ta\'anit IV:68c sin-of-the-calf sense must consolidate'],
  ['KRU11006','M00801','destroyer (demon)','destroyer','the Numbers Rabbah XIV destroyer/demon sense must consolidate'],
