@@ -2354,6 +2354,10 @@
   ["KRU06756","H00319","to rest upon one as a duty","to rest upon one as a duty"],
   // Both entries cite Moed Katan 24a for turning the mourner's garment inside.
   ["KRU06895","H00565","turning","turning inside"],
+  // Both entries cite Nedarim 41b for the same thorn; preserve Jastrow's fuller descriptor.
+  ["KRU06980","H00701","thorn","knotty thorn."],
+  // Both entries use the word for a writing tablet; this maps only that precise alternative.
+  ["KRU07725","I00069","tablet","tablet for writing"],
   ["KRU07294","H01218","to pass a restrictive law","to pass a restrictive law"],
   ["KRU07811","I00178","one whose sex is unknown","one whose sex is unknown"],
   ["KRU08096","I00556","to hide one’s self","to hide one’s self"],
