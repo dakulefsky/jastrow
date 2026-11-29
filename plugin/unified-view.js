@@ -2036,6 +2036,10 @@
   ["KRU08746","J00482","to take counsel","to counsel","Rejected: Jastrow's base-form 'to counsel' is transitive, while Krupnik's Ithpael 'to take counsel' is reflexive/reciprocal. The stems and valencies differ."],
   ["KRU08746","J00482","to counsel","to take counsel, to deliberate, plan.","Rejected: Jastrow's Ithpael 'to take counsel' is reflexive/reciprocal, while Krupnik's base-form 'to counsel' is transitive. The stems and valencies differ."],
   ["KRU08801","J00556","to set on fire","to burn; to be on fire","Rejected: Jastrow's Qal is intransitive 'to burn/be on fire'; Krupnik's Hifil is causative 'to set on fire'. Different voice and valency."],
+  ["KRU09509","J00789","how! how many! how much!","how many, many","Rejected: Jastrow's 'many' is its third numbered sense, while Krupnik's candidate is the interrogative 'how many' sense. The shared words cross numbered senses."],
+  ["KRU09880","K01324","to be proper, to be fit","to be made fit; to be pronounced fit; to be prepared; to be fitted for levitical uncleanness","Rejected: Jastrow's candidate is Hifil causative/ritual qualification; Krupnik's gloss is the base Qal 'to be fit'. Different stems and valencies."],
+  ["KRU09469","K00734","coronation","coronation tax","Rejected: Krupnik's gloss is the tax/levy associated with coronation; Jastrow's gloss is the coronation itself. The event and its tax are distinct."],
+  ["KRU09927","K01392","to be afflicted with leprosy","to be smitten, afflicted","Rejected: Krupnik's Ithpael is the specific condition of being afflicted with leprosy; Jastrow's Qal sense is to touch/strike/afflict more generally. Different stems and meanings."],
   ["KRU03339","B01267","bending the knee","knee, young shoot.","Rejected: Jastrow's 'knee, young shoot' is its separately numbered young-shoot sense; Krupnik's candidate is sense 1, bending the knee. The same headword does not make these senses equivalent."],
   ["KRU08594","J00294","to be warm, hot","to be in hot passion","Rejected: Jastrow describes ordinary warmth/heat and heating a flock; Krupnik's reflexive stem is specifically to become heated with passion. The shared root and word 'hot' do not establish the same verbal sense."],
   ["KRU04257","C00872","wheel","the wheel of) fortune","Rejected: Jastrow's candidate is the physical wheel, while Krupnik's numbered sense is the figurative wheel of fortune. They are distinct senses under the same headword."],
@@ -2188,6 +2192,9 @@
   ["KRU08993","K00081","to press, to squeeze","to press the face","Deferred: Jastrow's phrase is the idiom of pressing one's face to the ground/hiding in fear or shame; Krupnik's sense is ordinary physical pressing/squeezing."],
   ["KRU08993","K00081","to press, to squeeze","to press down, make even, grade","Deferred: Jastrow's Pi'el sense of grading/leveling is distinct from Krupnik's Qal pressing/squeezing sense."],
   ["KRU08318","I00849","weaver","weaver of metallic thread, artistic weaver","Deferred: Jastrow combines metallic-thread and artistic weaving in one reader phrase; Krupnik's broad 'weaver' sense is not narrow enough to merge that entire phrase without isolating the shared artistic-weaver alternative."],
+  ["KRU09646","K00981","branch","top branch","Deferred: Jastrow specifies a top branch while Krupnik gives a broader branch sense; the cited passages do not yet establish an identical referent."],
+  ["KRU09914","K01372","stain","dark-red stain","Deferred: Jastrow's entry defines the technical menstrual stain (ketem), while Krupnik's source gloss is a general stain; preserve the narrower legal sense until the usage is verified."],
+  ["KRU09825","K01224","rectum","large intestines, great-gut and rectum","Deferred: Jastrow combines the large intestine and rectum in one phrase; Krupnik identifies only the rectum. The broader combined phrase should not be merged wholesale."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2598,6 +2605,12 @@
   ["KRU08401","J00041","a sort of gnat","gnat"],
   // Both cite Hullin III:3 for the bird being cast/knocked against the wall.
   ["KRU08324","I00859","to cast","to cast about"],
+  // Both cite Bava Kamma VI:1 for bringing the flock into the stall.
+  ["KRU09573","K00860","to bring in","bring home"],
+  // Both cite Shabbat 110b for the rooster's crest.
+  ["KRU09746","K01086","the crest of the cock","crest"],
+  // Jastrow's Roman legion and Krupnik's legion are the same military unit.
+  ["KRU10025","L00127","legion","Roman legion"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
