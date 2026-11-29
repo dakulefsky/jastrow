@@ -2230,6 +2230,7 @@
   ["KRU11886","M02308","to wring out","wring","Deferred: the sources overlap in the sacrificial squeezing/draining context, but Jastrow's reader phrase and Krupnik's numbered gloss do not isolate the same exact action wording."],
   ["KRU12188","M02905","to be seized as a pledge","to be seized","Deferred: both involve seizure, but Krupnik specifies seizure as a pledge and the sources cite different contexts; do not broaden the specific legal sense."],
   ["KRU12197","M02922","thief","a sneak thief","Deferred: Jastrow identifies a particular kind of thief, while Krupnik gives the general category; the subtype relation is not enough to establish synonymy."],
+  ["KRU09798","K01181","cutting","cutting of genitals, mutilation","Deferred: Jastrow's complete reader phrase bundles 'cutting of genitals' with 'mutilation'. Mapping only the first alternative would merge the whole source phrase and incorrectly absorb the distinct mutilation sense."],
   ["KRU05685","E00196","camel","young camel,","Deferred: Jastrow specifies a young camel/dromedary while Krupnik gives the general animal category. The age/species distinction needs source-level reconciliation before merging."],
   ["KRU11429","M01482","square frame; square","press, frame, mould","Deferred: the shared Peah III:1 citation belongs to Jastrow's separate numbered sense 2, 'a small garden-bed, a plot'. The candidate Jastrow phrase 'frame' comes from sense 1, which describes brick, window, bedstead, and other frames. Mapping the record-level glosses would collapse distinct numbered senses; keep them separate."],
   ["KRU13282","O00334","to grow blind","to blind; to be blind","Deferred: Krupnik's gloss is supported by the shared Ta'anit 21a citation for Jastrow's separate Nif. sense 'to be blinded'; the candidate phrase comes from Jastrow's base-form sense 'to blind; to be blind'. Keep the derived-stem boundary until the reader can isolate the matching Nif. phrase."],
@@ -2369,8 +2370,6 @@
   ["KRU06895","H00565","turning","turning inside"],
   // Both entries cite Nedarim 41b for the same thorn; preserve Jastrow's fuller descriptor.
   ["KRU06980","H00701","thorn","knotty thorn."],
-  // Both entries cite Yevamot 75b for the genital-mutilation cutting sense.
-  ["KRU09798","K01181","cutting","cutting of genitals"],
   // Both entries use the word for a writing tablet; this maps only that precise alternative.
   ["KRU07725","I00069","tablet","tablet for writing"],
   ["KRU07294","H01218","to pass a restrictive law","to pass a restrictive law"],
