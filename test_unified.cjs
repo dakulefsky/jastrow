@@ -3469,7 +3469,10 @@ for(const [kr,jr,kg,jg] of [
 
 for(const [kr,jr,kg,jg] of [
  ['KRU11593','M01758','rest','going to rest, decline'],
- ['KRU11594','M01759','afternoon prayer','afternoon']
+ ['KRU11594','M01759','afternoon prayer','afternoon'],
+ ['KRU09223','K00407','sexual fitness','fitness, legitimacy, being'],
+ ['KRU08937','J00751','cord','the cord of the bow'],
+ ['KRU11553','M01684','something real','substance; substantial, real']
 ]) assert(U.deferredSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'related but unverified senses must remain deferred: '+kr+'/'+jr);
 
 
