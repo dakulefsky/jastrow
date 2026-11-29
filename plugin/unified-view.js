@@ -2054,6 +2054,12 @@
   ["KRU12574","N00534","to go down","to put down","Rejected: Jastrow's gloss is transitive 'to put down'; Krupnik's gloss is intransitive 'to go down'. Different direction and valency."],
   ["KRU12574","N00534","to go down","to put down, rest; to let come down","Rejected: Jastrow's compound gloss includes transitive putting/letting down; Krupnik's candidate is intransitive going down."],
   ["KRU12604","N00572","to move","to cause to move","Rejected: Jastrow's causative phrase 'to cause to move' differs from Krupnik's intransitive 'to move'."],
+  ["KRU13714","O01078","to get blind","to blind","Rejected: Jastrow's gloss is causative 'to blind'; Krupnik's gloss is inchoative 'to get blind'. Different direction of action."],
+  ["KRU13498","O00698","red, reddish","red meat","Rejected: Jastrow's gloss is the color red; Krupnik's gloss is red meat. Color and substance are distinct meanings."],
+  ["KRU14003","O01598","putrid substance","putrid","Rejected: Jastrow's gloss is an adjective describing a state; Krupnik's gloss is a noun denoting a substance."],
+  ["KRU13028","N01300","to cause to forget","to forget","Rejected: Jastrow's base form 'to forget' differs from Krupnik's causative 'to cause to forget'."],
+  ["KRU13028","N01301","to cause to forget","to forget","Rejected: Krupnik's causative form 'to cause to forget' differs from Jastrow's base 'to forget'."],
+  ["KRU13065","N01356","to cause to blow","to blow","Rejected: Jastrow's causative form 'to cause to blow' differs from Krupnik's base 'to blow'."],
   ["KRU12805","N00917","to take","to cause to take","Rejected: Jastrow's causative 'to cause to take' is transitive; Krupnik's base gloss is 'to take'. The stems/valencies differ."],
   ["KRU12967","N01191","to hold","to cause to hold, to give, hand","Rejected: Jastrow's causative 'to cause to hold/give' differs from Krupnik's base 'to hold'."],
   ["KRU13282","O00335","to grow blind","to blind","Rejected: Jastrow's Pael is causative 'to blind'; Krupnik's gloss is inchoative 'to grow blind'. Different direction of action."],
@@ -2223,6 +2229,15 @@
   ["KRU12299","M03110","contempt","subject for self-elevation, object of contempt","Deferred: Jastrow combines two interpretive glosses in one reader phrase, while Krupnik's gloss is simply contempt. The source supports the contempt alternative but does not safely isolate the other interpretation."],
   ["KRU12818","N00926","to test","to put up a sign; to ask for a test","Deferred: Jastrow combines the sign/test interpretation with the general act of trying/testing; Krupnik's entry's test sense cites a different usage. The shared word test does not isolate the same sense."],
   ["KRU13281","O00330","a fish","a small fish","Deferred: Jastrow specifies a small fish species while Krupnik gives the generic fish gloss. The shared Hullin context is relevant but does not establish exact species equivalence."],
+  ["KRU12710","N00746","song of glory","glory; use of the stem","Deferred: Jastrow's phrase combines glory and a song/use of the stem; Krupnik's gloss is the song of glory. The compound meaning needs a narrower source segment."],
+  ["KRU12841","N00985","ditch","a wedge-like ditch","Deferred: Jastrow specifies a wedge-like ditch while Krupnik gives a general ditch; the cited source usage does not establish the same exact referent."],
+  ["KRU13013","N01284","to pass (a knife)","to move, remove, pass","Deferred: Krupnik's phrase is the specific passing of a knife, while Jastrow combines moving, removing, and passing; preserve the broader list until the exact usage is isolated."],
+  ["KRU13319","O00403","teacher","school teacher, primary teacher","Deferred: Jastrow specifies a school/primary teacher while Krupnik gives the broader teacher category; no exact cited passage yet establishes identity."],
+  ["KRU13421","O00567","sign, ensign, banner","sign in the heavens, constellation; v.","Deferred: Jastrow's phrase is a celestial sign/constellation, while Krupnik's gloss includes sign/ensign/banner. The celestial and ordinary-sign senses need separate source review."],
+  ["KRU13539","O00771","company","travelling company, escort","Deferred: Jastrow's phrase is a travelling company/escort while Krupnik's gloss is the broader company; the subtype relation is not an exact synonym."],
+  ["KRU13680","O01015","a weight and a coin","a weight","Deferred: Jastrow's entry defines a Sela as a weight, while Krupnik's gloss adds a coin value; the metrological and monetary senses need separate review."],
+  ["KRU13729","O01097","to lean against","to lean, to rely","Deferred: Jastrow's entry has several senses (pack, support, rely); Krupnik's Hithpael is 'to lean against'. The exact stem/sense match is not established."],
+  ["KRU13841","O01294","to visit","to visit upon","Deferred: Jastrow's phrase is 'visit upon' while Krupnik gives 'visit'; the source citations differ and the object/valency nuance remains unresolved."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2667,6 +2682,16 @@
   ["KRU13236","O00251","the general practice","practice"],
   // Both cite Ta'anit 21a for becoming blind.
   ["KRU13282","O00334","to grow blind","to be blind"],
+  // Both cite Shabbat 110a for putting a basket over the head.
+  ["KRU13354","O00463","to cover","to put on as a cover"],
+  // Both cite Zevachim I:4 and its Tosefta parallel for drying after immersion.
+  ["KRU13544","O00783","drying after a bath","drying"],
+  // Both cite Leviticus Rabbah 34 for looking/observing.
+  ["KRU13614","O00893","to look","to look out"],
+  // Both cite Megillah 22a for reading from a Biblical book.
+  ["KRU13911","O01426","book","Biblical book"],
+  // Both cite Bekhorot IX:7 for marking the tenth lamb with red.
+  ["KRU13949","O01497","to paint red","to paint"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
