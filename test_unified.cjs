@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,428,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,433,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3425,6 +3425,13 @@ assert(waspMeaning.some(group=>group.sources.some(source=>source.entry.r==='I008
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU09329','K00554','a fish','small fish')),'the fish-name variant must be recorded as a source-scoped alternative mapping');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU06980','H00701','thorn','knotty thorn.')),'the Nedarim thorn sense must be source-mapped without dropping Jastrow detail');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU07725','I00069','tablet','tablet for writing')),'the writing-tablet alternative must be mapped without merging the other numbered senses');
+for(const [kr,jr,kg,jg] of [
+ ['KRU14052','O01713','to loosen the hair','to loosen'],
+ ['KRU13718','O01084','rope of a yoke','rope'],
+ ['KRU14085','P00046','basket','a large basket'],
+ ['KRU15132','Q00319','lantern','Punic lantern'],
+ ['KRU15727','Q01319','agreement','agreement to pay']
+]) assert(U.reviewedSourceAlternativePairs.has(decisionKey(kr,jr,kg,jg)),'source-cited phrase match must be registered: '+kr+'/'+jr);
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU09798','K01181','cutting','cutting of genitals, mutilation')),'the bundled cutting/mutilation phrase must remain deferred rather than absorb a distinct sense');
 
 const turningInside=U.merge([
@@ -4288,7 +4295,9 @@ for(const [kr,jr,kg,jg] of [
  ['KRU09583','K00873','lap of the lungs','border, lap'],
  ['KRU11129','M00995','to reach, to arrive','to cause to reach; to fetch, bring, offer'],
  ['KRU11476','M01571','to take counsel','to counsel, persuade'],
- ['KRU12062','M02683','bitter','bitterness, bitter disposition, grief']
+ ['KRU12062','M02683','bitter','bitterness, bitter disposition, grief'],
+ ['KRU13714','O01078','to get blind','to blind, make blind'],
+ ['KRU14945','P01516','bar, ball','crystal, glass ball']
 ]) assert(U.rejectedSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'newly reviewed grammatical/referent mismatch must remain rejected: '+kr+'/'+jr);
 
 for(const [kr,jr,kg,jg] of [
@@ -4323,7 +4332,12 @@ for(const [kr,jr,kg,jg] of [
  ['KRU10096','L00248','to join','to join a caravan, travel with'],
  ['KRU11267','M01196','fine wool','lock of wool, wool, down'],
  ['KRU11886','M02308','to wring out','to squeeze, wring, esp. to wring out the blood of the bird sacrifice'],
- ['KRU11886','M02308','to wring out','to pour out to the last drop, to drain']
+ ['KRU11886','M02308','to wring out','to pour out to the last drop, to drain'],
+ ['KRU13680','O01015','a weight and a coin','Sela, a weight'],
+ ['KRU14906','P00363','the hollow of the knee','knee'],
+ ['KRU14593','P00839','to change off, to take turns','to turn, change'],
+ ['KRU14977','Q00029','bran','coarse bran'],
+ ['KRU15540','Q01010','street','wide street, highway; open place']
 ]) assert(U.deferredSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'newly reviewed narrow or unresolved overlap must remain deferred: '+kr+'/'+jr);
 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU00763','A01207','sinning','one in the habit of sinning')),'the same Ithpeel sinner phrase must have a source-scoped gloss mapping');
