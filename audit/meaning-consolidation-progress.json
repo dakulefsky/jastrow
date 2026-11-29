@@ -61,24 +61,24 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "5f02802d4f52fe15162c032c54f38ac467be379a",
-    "latestGeneratedFromCommit": "5f02802d4f52fe15162c032c54f38ac467be379a",
+    "generatedFromCommit": "e88ef14cf5ad1cec3e82a88c4ef5544e4122f552",
+    "latestGeneratedFromCommit": "e88ef14cf5ad1cec3e82a88c4ef5544e4122f552",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
     "jastrowEntriesWithReaderPhrases": 19341,
     "sharedHeadwordRecordPairs": 16731,
     "jastrowHeadwordIndexAssociations": 43604,
-    "exactAlternativeCandidates": 2931,
-    "runtimeRuleHandledCandidates": 2442,
-    "ambiguityFlaggedExactCandidates": 489,
-    "nonExactSemanticCandidates": 939,
-    "rejectedKnownCandidates": 95,
-    "deferredKnownCandidates": 111,
-    "candidates": 3870,
-    "reviewedSourceAlternativePairCount": 348,
+    "exactAlternativeCandidates": 2920,
+    "runtimeRuleHandledCandidates": 2441,
+    "ambiguityFlaggedExactCandidates": 479,
+    "nonExactSemanticCandidates": 758,
+    "rejectedKnownCandidates": 152,
+    "deferredKnownCandidates": 169,
+    "candidates": 3678,
+    "reviewedSourceAlternativePairCount": 408,
     "reviewedSourceGlossPairCount": 1500,
-    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 5f02802. It contains 3,870 rows: 2,442 guarded runtime exact-alternative matches, 489 ambiguity-flagged exact candidates, and 939 non-exact semantic candidates. Ninety-five known false positives are rejected and 111 uncertain or sense-boundary cases are deferred. This is a review inventory, not an approval list."
+    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit e88ef14. It contains 3,678 rows: 2,441 guarded runtime exact-alternative matches, 479 ambiguity-flagged exact matches, and 758 non-exact semantic candidates. 152 known false positives are rejected and 169 uncertain or sense-boundary cases are deferred. This is a discovery/review inventory, not an approval list."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -12505,5 +12505,17 @@
     "rejected": [],
     "deferred": [],
     "policy": "Approve only source-scoped phrase equivalences supported by the same cited passage and matching referent; retain the complete original dictionary wording and all unmatched senses."
-  }
+  },
+  "validationNotes": [
+    {
+      "date": "2026-11-29",
+      "commit": "e88ef14cf5ad1cec3e82a88c4ef5544e4122f552",
+      "notes": [
+        "Fixed reviewed-alternative bucket emission order so unmatched comma alternatives appended to a sole reviewed target are included in the actual displayed text.",
+        "Explicit shared target groups now preserve single source-sense identity when several individually reviewed alternatives map to the same numbered sense (rough-stone, bubble/burst, talk verbs, press/wring, old-age/grey-head, numerical sense).",
+        "Dynamic test fixtures use isolated source refs where a real reviewed mapping already occupies the original ref; this prevents test-only homonym collisions.",
+        "A complete reviewed source phrase is honored before semicolon splitting when the actual reader extractor emits it as one phrase."
+      ]
+    }
+  ]
 }
