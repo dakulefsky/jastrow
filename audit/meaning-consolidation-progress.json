@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 408 retained alternative-level mappings (1,908 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 424 retained alternative-level mappings (1,924 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 408,
+    "reviewedSourceAlternativePairCount": 424,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "e88ef14cf5ad1cec3e82a88c4ef5544e4122f552",
-    "latestGeneratedFromCommit": "e88ef14cf5ad1cec3e82a88c4ef5544e4122f552",
+    "generatedFromCommit": "c492bd1ff43548197d5f2b16fbba640eb764e4c6",
+    "latestGeneratedFromCommit": "c492bd1ff43548197d5f2b16fbba640eb764e4c6",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,13 +72,13 @@
     "exactAlternativeCandidates": 2920,
     "runtimeRuleHandledCandidates": 2441,
     "ambiguityFlaggedExactCandidates": 479,
-    "nonExactSemanticCandidates": 758,
-    "rejectedKnownCandidates": 152,
-    "deferredKnownCandidates": 169,
-    "candidates": 3678,
-    "reviewedSourceAlternativePairCount": 408,
+    "nonExactSemanticCandidates": 751,
+    "rejectedKnownCandidates": 155,
+    "deferredKnownCandidates": 171,
+    "candidates": 3671,
+    "reviewedSourceAlternativePairCount": 424,
     "reviewedSourceGlossPairCount": 1500,
-    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit e88ef14. It contains 3,678 rows: 2,441 guarded runtime exact-alternative matches, 479 ambiguity-flagged exact matches, and 758 non-exact semantic candidates. 152 known false positives are rejected and 169 uncertain or sense-boundary cases are deferred. This is a discovery/review inventory, not an approval list."
+    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit c492bd1. It contains 3,671 rows: 2,441 guarded runtime exact-alternative matches, 479 ambiguity-flagged exact matches, and 751 non-exact semantic candidates. 155 known false positives are rejected and 171 uncertain or sense-boundary cases are deferred. This is a discovery/review inventory, not an approval list."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -12109,242 +12109,70 @@
   },
   "eleventhSemanticTranche": {
     "date": "2026-11-29",
-    "reviewedFromInventoryCommit": "11d56c6a4a45cdd112a5109541f5fb94c077dd3e",
+    "reviewedFromInventoryCommit": "e88ef14cf5ad1cec3e82a88c4ef5544e4122f552",
     "accepted": [
       {
-        "krupnik": "KRU09329",
-        "jastrow": "K00554",
-        "krupnikAlternative": "a fish",
-        "jastrowAlternative": "small fish",
-        "evidence": "Both entries identify the same fish name and cite Tosefta Avodah Zarah IV (V), 11; the Jastrow phrase is reader-emitted."
+        "krupnik": "KRU06895",
+        "jastrow": "H00565",
+        "krupnikGloss": "turning",
+        "jastrowGloss": "turning inside",
+        "evidence": "Both source entries cite Moed Katan 24a for turning the mourner's garment inside; the complete Jastrow reader phrase is retained, including the associated 'turning backward' wording."
       },
       {
-        "krupnik": "KRU05647",
-        "jastrow": "E00117",
-        "krupnikAlternative": "private",
-        "jastrowAlternative": "private man",
-        "evidence": "The original definitions and shared Yevamot 59a, Genesis Rabbah 96, and Ruth Rabbah 1:19 contexts support the private/commoner sense; mapped only to Krupnik sense 1."
+        "krupnik": "KRU08712",
+        "jastrow": "J00442",
+        "krupnikGloss": "young man",
+        "jastrowGloss": "young",
+        "evidence": "Both cite Kiddushin 32b (יניק וחכים, 'young but wise'); this maps the Jastrow 'young' alternative to Krupnik's separate young-man sense while keeping the suckling and twig senses separate."
       },
       {
-        "krupnik": "KRU05598",
-        "jastrow": "E00035",
-        "krupnikAlternative": "promise",
-        "jastrowAlternative": "divine promise",
-        "evidence": "Both entries cite Exodus Rabbah 38 for the fulfillment of the divine promise; the mapping is limited to Krupnik sense 2, separate from assurance and faith."
-      },
-      {
-        "krupnik": "KRU19845",
-        "jastrow": "V00552",
-        "krupnikAlternative": "band",
-        "jastrowAlternative": "band of demons",
-        "evidence": "Both definitions cite the same Berakhot 51a phrase about a band of destructive angels."
-      },
-      {
-        "krupnik": "KRU05472",
-        "jastrow": "D01079",
-        "krupnikAlternative": "to carry",
-        "jastrowAlternative": "to carry away",
-        "evidence": "Both define the same transitive carrying action; the mapping is limited to Krupnik sense 1 and does not absorb the separate winnow/scatter sense."
-      },
-      {
-        "krupnik": "KRU05087",
-        "jastrow": "D00542",
-        "krupnikAlternative": "lodger",
-        "jastrowAlternative": "lodger",
-        "evidence": "The headword form matches exactly (דַּיּוֹר) and the source definitions identify a lodger; the differently pointed KRU05113 spelling is not included."
-      },
-      {
-        "mappingType": "whole-gloss",
-        "krupnik": "KRU06087",
-        "jastrow": "E00881",
-        "krupnikGloss": "permission, appointment",
-        "jastrowGloss": "appointment to office, authority, royal patent",
-        "evidence": "Both original entries cite Berakhot 58a for the king's royal authorization/appointment."
-      },
-      {
-        "mappingType": "alternative",
-        "krupnik": "KRU06436",
-        "jastrow": "G00455",
-        "krupnikAlternative": "to be worthy",
-        "jastrowAlternative": "to be found worthy of",
-        "evidence": "Jastrow Qal sense 2 and Krupnik Qal sense 1 both cite Ta'anit 30b; the mapping does not absorb the separate possession sense."
-      },
-      {
-        "mappingType": "alternative",
-        "krupnik": "KRU06436",
-        "jastrow": "G00455",
-        "krupnikAlternative": "to be entitled, to take possession",
-        "jastrowAlternative": "to take possession",
-        "evidence": "Jastrow Qal sense 3 and Krupnik Qal sense 2 align on the Bava Metzia I:3-4 possession passages; each numbered sense is kept separate."
-      },
-      {
-        "mappingType": "alternative",
-        "krupnik": "KRU01486",
-        "jastrow": "A02261",
-        "krupnikAlternative": "violent",
-        "jastrowAlternative": "a violent man",
-        "evidence": "Both entries cite the same Sanhedrin 45a statement describing the violent person."
-      },
-      {
-        "mappingType": "whole-gloss",
-        "krupnik": "KRU03083",
-        "jastrow": "B01037",
-        "krupnikGloss": "to inquire, to ask",
-        "jastrowGloss": "to search, inquire, ask, examine",
-        "sensePair": "Krupnik 1 ↔ Jastrow 1",
-        "evidence": "The numbered inquiry/search senses share Berakhot 2b and Bava Kamma 33a source contexts."
-      },
-      {
-        "mappingType": "whole-gloss",
-        "krupnik": "KRU03083",
-        "jastrow": "B01037",
-        "krupnikGloss": "to pray, to ask for mercy",
-        "jastrowGloss": "to ask, pray",
-        "sensePair": "Krupnik 2 ↔ Jastrow 2",
-        "evidence": "The numbered prayer sense is supported by the shared Berakhot 8a context."
-      },
-      {
-        "mappingType": "whole-gloss",
-        "krupnik": "KRU03083",
-        "jastrow": "B01037",
-        "krupnikGloss": "to desire, to require, to want",
-        "jastrowGloss": "to ask, want, desire; to require",
-        "sensePair": "Krupnik 3 ↔ Jastrow 3",
-        "evidence": "The numbered desire/require sense shares Pesachim 9a, Ketubot 39b, and Bava Kamma 102b contexts."
-      },
-      {
-        "mappingType": "whole-gloss",
-        "krupnik": "KRU07217",
-        "jastrow": "H01099",
-        "krupnikGloss": "to pass by",
-        "jastrowGloss": "to pass by, be gone",
-        "evidence": "Both entries cite Targum Canticles II:11 and Job IX:11 for the base-form pass-by sense."
+        "krupnik": "KRU08747",
+        "jastrow": "J00483",
+        "krupnikGloss": "statement",
+        "jastrowGloss": "statement of facts",
+        "evidence": "Both cite Sifra, Vayikra, Parashah 8, for the statement of one witness/two witnesses; the separate appointment/divine-call sense remains separate."
       }
     ],
     "rejected": [
       {
-        "krupnik": "KRU08594",
-        "jastrow": "J00294",
-        "krupnikGloss": "to be in hot passion",
-        "jastrowGloss": "to be warm, hot",
-        "reason": "Ordinary warmth/heat versus the reflexive passionate sense."
+        "krupnik": "KRU08535",
+        "jastrow": "J00206",
+        "krupnikGloss": "Greek (language)",
+        "jastrowGloss": "Grecian, Greek",
+        "reason": "language noun versus Grecian adjective/person sense"
       },
       {
-        "krupnik": "KRU04257",
-        "jastrow": "C00872",
-        "krupnikGloss": "the wheel of) fortune",
-        "jastrowGloss": "wheel",
-        "reason": "Figurative fortune versus physical wheel."
+        "krupnik": "KRU08593",
+        "jastrow": "J00288",
+        "krupnikGloss": "single, lonely",
+        "jastrowGloss": "single authority, opinion of one",
+        "reason": "solitary/individual versus a single authority or opinion"
       },
       {
-        "krupnik": "KRU04361",
-        "jastrow": "C00995",
-        "krupnikGloss": "Gamma, the third letter of the Greek alphabet",
-        "jastrowGloss": "the shape of a Gamma",
-        "reason": "The shape of a letter versus the letter itself."
-      },
-      {
-        "krupnik": "KRU04383",
-        "jastrow": "C01035",
-        "krupnikGloss": "entirely",
-        "jastrowGloss": "entirely burnt",
-        "reason": "Adverb versus adjectival/passive description."
-      },
-      {
-        "krupnik": "KRU05283",
-        "jastrow": "D00793",
-        "krupnikGloss": "male offspring",
-        "jastrowGloss": "the male of the flock, ram",
-        "reason": "General male offspring versus the specific animal ram."
-      },
-      {
-        "krupnik": "KRU05607",
-        "jastrow": "E00048",
-        "krupnikGloss": "the kindling of fire",
-        "jastrowGloss": "fire",
-        "reason": "Act of kindling versus fire/fuel."
-      },
-      {
-        "krupnik": "KRU06639",
-        "jastrow": "H00106",
-        "krupnikGloss": "saddle",
-        "jastrowGloss": "a band with which the saddle or housing of an animal is fastened around its belly;",
-        "reason": "Jastrow's gloss names the strap/band that fastens the saddle, while Krupnik's gloss names the saddle itself."
+        "krupnik": "KRU06924",
+        "jastrow": "H00617",
+        "krupnikGloss": "sin",
+        "jastrowGloss": "unexpiated sin, consequence of sin",
+        "reason": "general category versus specific unexpiated sin/consequence"
       }
     ],
     "deferred": [
       {
-        "krupnik": "KRU03793",
-        "jastrow": "C00356",
-        "krupnikAlternative": "laughter",
-        "jastrowGloss": "laughter, sneer",
-        "reason": "Jastrow combines the alternatives in one comma-delimited sense; Krupnik separates numbered senses 1 and 2, and the current reader grouping would bridge them."
+        "krupnik": "KRU08816",
+        "jastrow": "J00581",
+        "krupnikGloss": "to make a present",
+        "jastrowGloss": "to offer, present",
+        "reason": "different derived stems and different cited passages"
       },
       {
-        "krupnik": "KRU03793",
-        "jastrow": "C00356",
-        "krupnikAlternative": "sneer",
-        "jastrowGloss": "laughter, sneer",
-        "reason": "Same combined-Jastrow/separate-Krupnik ambiguity."
-      },
-      {
-        "krupnik": "KRU04973",
-        "jastrow": "D00389",
-        "krupnikAlternative": "to tread",
-        "jastrowGloss": "to tread, trample, thresh",
-        "reason": "Jastrow combines tread/trample/thresh in one comma-delimited sense; Krupnik separates tread and thresh into numbered senses."
-      },
-      {
-        "krupnik": "KRU04973",
-        "jastrow": "D00389",
-        "krupnikAlternative": "to thresh",
-        "jastrowGloss": "to tread, trample, thresh",
-        "reason": "Same combined-Jastrow/separate-Krupnik ambiguity."
-      },
-      {
-        "krupnik": "KRU05647",
-        "jastrow": "E00117",
-        "krupnikGloss": "untrained man, commoner, ignorant",
-        "jastrowGloss": "private man",
-        "reason": "The accepted mapping assigns the phrase only to the commoner/private sense 1; do not also attach it to untrained/ignorant sense 2 without a finer reader phrase boundary."
-      },
-      {
-        "krupnik": "KRU05113",
-        "jastrow": "D00542",
-        "krupnikGloss": "lodger",
-        "jastrowGloss": "inhabitant, lodger, tenant",
-        "reason": "The KRU headword spelling differs from the exact-form KRU05087 match; keep it separate pending verification."
-      },
-      {
-        "krupnik": "KRU03083",
-        "jastrow": "B01037",
-        "krupnikGloss": "to inquire, to ask",
-        "jastrowGloss": "to ask, pray",
-        "reason": "Jastrow's numbered prayer sense is mapped to Krupnik sense 2; the shared 'ask' word must not cross-link to Krupnik inquiry sense 1."
-      },
-      {
-        "krupnik": "KRU03083",
-        "jastrow": "B01037",
-        "krupnikGloss": "to inquire, to ask",
-        "jastrowGloss": "to ask, want, desire; to require",
-        "reason": "Jastrow's numbered desire/require sense is mapped to Krupnik sense 3; the shared 'ask' word must not cross-link to Krupnik inquiry sense 1."
-      },
-      {
-        "krupnik": "KRU03083",
-        "jastrow": "B01037",
-        "krupnikGloss": "to pray, to ask for mercy",
-        "jastrowGloss": "to search, inquire, ask, examine",
-        "reason": "Jastrow's numbered inquiry sense is mapped to Krupnik sense 1; the shared 'ask' word must not cross-link to Krupnik prayer sense 2."
-      },
-      {
-        "krupnik": "KRU03083",
-        "jastrow": "B01037",
-        "krupnikGloss": "to pray, to ask for mercy",
-        "jastrowGloss": "to ask, want, desire; to require",
-        "reason": "Jastrow's numbered desire/require sense is mapped to Krupnik sense 3; the shared 'ask' word must not cross-link to Krupnik prayer sense 2."
+        "krupnik": "KRU07166",
+        "jastrow": "H01018",
+        "krupnikGloss": "to penetrate",
+        "jastrowGloss": "to penetrate into cavities; to perforate",
+        "reason": "specific versus broad verb gloss; source citations differ"
       }
     ],
-    "policy": "Approve only source-backed whole-gloss or alternative mappings that preserve numbered senses and grammatical forms. Reject clear referential/grammatical mismatches. Defer cross-sense token overlaps when a shared word would create a false match across numbered senses."
+    "policy": "Only accept source-scoped alternatives when the cited passage and reader-emitted phrase support the same referent; keep related-but-not-identical, form-sensitive, and broad/narrow glosses separate."
   },
   "twelfthSemanticTranche": {
     "date": "2026-11-29",
