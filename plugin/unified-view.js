@@ -2275,6 +2275,7 @@
   ["KRU19271","U01585","to study; to teach","to study the Mishnah","Deferred: Jastrow's specific Mishnah-study phrase is narrower than Krupnik's combined 'study/teach' entry and its other senses."],
   ["KRU19298","U01631","hypotecary obligation","pledge, obligation","Deferred: Krupnik specifies a hypotecary lien while Jastrow's numbered sense is broader; preserve the legal specificity."],
   ["KRU19325","U01677","to smooth","to make smooth, flatter","Deferred: the entries use related but distinct glosses and citations; Jastrow also separates smooth/bright senses, so avoid collapsing them."],
+  ["KRU19243","U01505","fat, fatty substance","fatty, oily substance","Deferred: the actual reader extractor emits Jastrow's full phrase 'fatty, oily substance' as one phrase, while the Krupnik wording does not expose a separately emitted 'fatty substance' alternative. Do not split either original gloss to force a match."],
   ["KRU12197","M02922","thief","a sneak thief","Deferred: Jastrow identifies a particular kind of thief, while Krupnik gives the general category; the subtype relation is not enough to establish synonymy."],
   ["KRU09798","K01181","cutting","cutting of genitals, mutilation","Deferred: Jastrow's complete reader phrase bundles 'cutting of genitals' with 'mutilation'. Mapping only the first alternative would merge the whole source phrase and incorrectly absorb the distinct mutilation sense."],
   ["KRU05685","E00196","camel","young camel,","Deferred: Jastrow specifies a young camel/dromedary while Krupnik gives the general animal category. The age/species distinction needs source-level reconciliation before merging."],
@@ -2455,7 +2456,7 @@
   // Both cite Maaserot IV:1 for boiling vegetables/produce.
   ["KRU19167","U01380","to boil","to boil thoroughly"],
   // Both cite Yerushalmi Pesachim II:29c for fatty residue/substance.
-  ["KRU19243","U01505","fatty substance","fatty, oily substance"],
+
   // Both cite Bava Batra 73a for telling a story.
   ["KRU19310","U01653","to tell","to tell a story"],
   ["KRU07294","H01218","to pass a restrictive law","to pass a restrictive law"],
