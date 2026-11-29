@@ -11081,10 +11081,12 @@
       "englishOfflineBavliBuild": "passed",
       "englishDictionaryLookup": "passed",
       "hebrewOfflineSteinsaltzBavliBuild": "passed",
-      "hebrewChromiumAndOfflineBehavior": "passed",
-      "releaseWorkflow": "in progress: complete offline builds and Chromium regressions running; publishing is gated to main and will not run from this PR branch"
+      "hebrewChromiumAndOfflineBehavior": "passed: full offline Hebrew Steinsaltz Bavli build and Hebrew interface in Chromium",
+      "releaseWorkflow": "passed: complete English and Hebrew offline builds, dictionary/selection lookup, phrase audit, and all English/Hebrew Chromium regressions; both English and Hebrew publishing, store-card updates, and installable release steps were skipped because this is an open PR branch.",
+      "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start native submenu"
     },
-    "regressionCoverage": "Source-specific phrase mappings, unreviewed lookalike safeguards, hyphenation-specific target groups, exact reader phrase audit, separate numbered-sense buckets, and Hebrew homonym/non-synonym registry coverage."
+    "regressionCoverage": "Source-specific phrase mappings, unreviewed lookalike safeguards, hyphenation-specific target groups, exact reader phrase audit, separate numbered-sense buckets, and Hebrew homonym/non-synonym registry coverage.",
+    "publishing": "No publishing occurred. English and Hebrew validator/store publishing steps were skipped because the branch is not main; store-card changes and installable release steps were also skipped."
   },
   "eightyNinthReviewedTranche": {
     "attemptedCandidates": 3,
