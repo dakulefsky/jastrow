@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,426,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,428,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3423,6 +3423,8 @@ const waspMeaning=U.merge([
 assert(waspMeaning.some(group=>group.sources.some(source=>source.entry.r==='I00819')&&group.sources.some(source=>source.entry.r==='KRU08302')),'the shared Targum Jonathan Deut. 7:20 wasp sense must consolidate');
 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU09329','K00554','a fish','small fish')),'the fish-name variant must be recorded as a source-scoped alternative mapping');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU06980','H00701','thorn','knotty thorn.')),'the Nedarim thorn sense must be source-mapped without dropping Jastrow detail');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU07725','I00069','tablet','tablet for writing')),'the writing-tablet alternative must be mapped without merging the other numbered senses');
 
 const turningInside=U.merge([
  {id:96895,entry:{h:'חֲזָרָה',r:'KRU06895',source:'krupnik'},meanings:[{text:'turning',label:'5'}]},
