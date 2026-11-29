@@ -2369,6 +2369,8 @@
   ["KRU06895","H00565","turning","turning inside"],
   // Both entries cite Nedarim 41b for the same thorn; preserve Jastrow's fuller descriptor.
   ["KRU06980","H00701","thorn","knotty thorn."],
+  // Both entries cite Yevamot 75b for the genital-mutilation cutting sense.
+  ["KRU09798","K01181","cutting","cutting of genitals"],
   // Both entries use the word for a writing tablet; this maps only that precise alternative.
   ["KRU07725","I00069","tablet","tablet for writing"],
   ["KRU07294","H01218","to pass a restrictive law","to pass a restrictive law"],
