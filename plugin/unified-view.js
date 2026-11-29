@@ -2033,12 +2033,16 @@
   ["KRU04257","C00871","the wheel of) fortune","wheel","Rejected: Krupnik's numbered sense is the figurative wheel of fortune/changes of fortune, while Jastrow's phrase is the physical wheel or wheel-work. These are distinct senses under the same headword."],
   ["KRU06229","G00040","purchase","purchase money","Rejected: Krupnik's 'purchase' denotes the act or transaction of buying; Jastrow's numbered sense is the money paid for a purchase. The transaction and its payment are not synonyms."],
   ["KRU09417","K00677","a mad dog","dog","Rejected: Krupnik defines the specific condition 'mad dog'; Jastrow's candidate is the general animal term 'dog'. A narrower subtype is not interchangeable with the general meaning."],
-  ["KRU09583","K00873","lap of the lungs","lap","Rejected: Jastrow's 'lap' means a border or fold, while Krupnik's 'lap of the lungs' is a specific anatomical lobe. The shared word does not identify the same referent."],
-  ["KRU09880","K01324","to be fit","to be made fit","Rejected: Jastrow's Hofal form is passive/causative 'to be made fit'; Krupnik's base-form gloss 'to be fit' describes a state. The grammatical voice and sense differ."],
-  ["KRU09880","K01324","to be fit","to be pronounced fit","Rejected: Jastrow's Hofal phrase 'to be pronounced fit' is a passive judicial/ritual determination; Krupnik's base-form 'to be fit' is a state. The grammatical form and meaning differ."],
-  ["KRU11129","M00995","to reach, to arrive","to cause to reach","Rejected: Krupnik's Qal 'to reach/arrive' is intransitive; Jastrow's Afel 'to cause to reach' is causative. Krupnik lists the causative 'to bring' separately."],
-  ["KRU11476","M01571","to take counsel","to counsel","Rejected: Krupnik's Ithpael means to take counsel/consult; Jastrow's Afel phrase means to counsel or advise another. The direction of the action differs."],
-  ["KRU12062","M02683","bitter","bitter disposition","Rejected: Krupnik's adjective 'bitter' describes taste or quality; Jastrow's noun phrase 'bitter disposition' denotes a temperament or emotional state."],
+
+
+
+
+
+
+  ["KRU09583","K00873","lap of the lungs","border, lap","Rejected: Jastrow's complete gloss means a border or lap; Krupnik's sense is the anatomical lap/lobe of the lungs. The referents differ."],
+  ["KRU11129","M00995","to reach, to arrive","to cause to reach; to fetch, bring, offer","Rejected: Krupnik's Qal 'to reach/arrive' is intransitive; Jastrow's Afel phrase is causative. Krupnik lists the causative 'to bring' separately."],
+  ["KRU11476","M01571","to take counsel","to counsel, persuade","Rejected: Krupnik's Ithpael means to take counsel/consult; Jastrow's Afel phrase means to counsel or persuade another. The direction of the action differs."],
+  ["KRU12062","M02683","bitter","bitterness, bitter disposition, grief","Rejected: Krupnik's adjective 'bitter' describes a quality; Jastrow's complete noun gloss denotes bitterness, disposition, or grief."],
   ["KRU09839","K01245","issue of the womb","womb","Rejected: Krupnik's numbered sense means offspring/fruit of the womb; Jastrow's gloss denotes the womb itself. The organ and its issue are distinct referents."],
   ["KRU08552","J00234","weight, heaviness","feeling of heaviness;","Rejected: Jastrow's candidate is its separate sense 3, the feeling of heaviness/asthma (Sabbath 140a), while Krupnik's gloss is physical weight/heaviness (Menachot 94b). The shared headword record contains both senses, but the citations belong to different numbered meanings."],
   ["KRU08692","J00409","to cause to swear","to swear","Rejected: Jastrow and Krupnik both distinguish the Qal sense 'to swear' from the Afel sense 'to cause to swear'. This cross-pair reverses the numbered/derived senses and their citations."],
@@ -2224,11 +2228,19 @@
   ["KRU09493","K00279","papaver","Papaver Spinosum","Deferred: Jastrow identifies a particular species (Papaver Spinosum) while Krupnik gives the broader 'papaver'. The shared Pesachim 35a passage suggests a related plant, but does not yet establish exact species equivalence."],
   ["KRU09231","K00420","dry date","date","Deferred: Jastrow identifies a date of a particular species used as a measure, while Krupnik says 'dry date'. The processing/species distinction is not resolved by the shared headword."],
   ["KRU09061","K00156","to dim","to make dim","Deferred: both glosses are causative, but the source records use different derived stems (Krupnik Afel, Jastrow Hifil). Keep separate until the stem and usage equivalence is verified from the cited passages."],
-  ["KRU10096","L00247","to join","to join the company of","Deferred: Jastrow's Nithpael phrase specifies joining a company, while Krupnik's unlabelled entry cites the Qal form; retain until the verbal stem and valency are reconciled."],
-  ["KRU10096","L00248","to join","to join a caravan","Deferred: Jastrow's phrase means travelling with a caravan, while Krupnik's general 'to join' is supported by a different citation; the shared headword is insufficient."],
-  ["KRU11267","M01196","fine wool","wool","Deferred: Jastrow includes wool/down and an anatomical lining; Krupnik's gloss specifies fine wool. The quality distinction is not established as identical."],
-  ["KRU11886","M02308","to wring out","wring","Deferred: the sources overlap in the sacrificial squeezing/draining context, but Jastrow's reader phrase and Krupnik's numbered gloss do not isolate the same exact action wording."],
+
+
+
+
   ["KRU12188","M02905","to be seized as a pledge","to be seized","Deferred: both involve seizure, but Krupnik specifies seizure as a pledge and the sources cite different contexts; do not broaden the specific legal sense."],
+  ["KRU09880","K01324","to be fit","to be made fit; to be pronounced fit; to be prepared; to be fitted for levitical uncleanness","Deferred: the complete Jastrow record bundles Hofal passive/causative forms and several senses, while Krupnik's base gloss 'to be fit' is broader; do not isolate one phrase from the whole reader gloss."],
+  ["KRU10096","L00247","to join","to join, be connected","Deferred: this source pair has multiple related Jastrow senses and one Krupnik sense; the exact Qal/Nithpael boundaries require review before a record-level decision."],
+  ["KRU10096","L00247","to join","to join the company of, to associate","Deferred: Jastrow's Nithpael phrase specifies joining a company, while Krupnik's unlabelled entry cites the Qal form; retain until the verbal stem and valency are reconciled."],
+  ["KRU10096","L00248","to join","to join, cling to","Deferred: the Jastrow record has multiple related senses under one headword; the broad Krupnik gloss may bridge them."],
+  ["KRU10096","L00248","to join","to join a caravan, travel with","Deferred: Jastrow's phrase means travelling with a caravan, while Krupnik's general 'to join' is supported by a different citation; the shared headword is insufficient."],
+  ["KRU11267","M01196","fine wool","lock of wool, wool, down","Deferred: Jastrow includes wool/down and an anatomical lining; Krupnik's gloss specifies fine wool. The quality distinction is not established as identical."],
+  ["KRU11886","M02308","to wring out","to squeeze, wring, esp. to wring out the blood of the bird sacrifice","Deferred: the sources overlap in the sacrificial squeezing/draining context, but Jastrow's complete gloss bundles several actions and does not isolate the exact Krupnik phrase."],
+  ["KRU11886","M02308","to wring out","to pour out to the last drop, to drain","Deferred: both involve draining in a sacrificial context, but the precise action and citation need further review."],
   ["KRU12197","M02922","thief","a sneak thief","Deferred: Jastrow identifies a particular kind of thief, while Krupnik gives the general category; the subtype relation is not enough to establish synonymy."],
   ["KRU09798","K01181","cutting","cutting of genitals, mutilation","Deferred: Jastrow's complete reader phrase bundles 'cutting of genitals' with 'mutilation'. Mapping only the first alternative would merge the whole source phrase and incorrectly absorb the distinct mutilation sense."],
   ["KRU05685","E00196","camel","young camel,","Deferred: Jastrow specifies a young camel/dromedary while Krupnik gives the general animal category. The age/species distinction needs source-level reconciliation before merging."],
