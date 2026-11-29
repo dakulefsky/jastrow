@@ -12920,6 +12920,22 @@
         "jastrowGloss": "bubbling, beginning fermentation",
         "evidence": "Both original entries cite Avodah Zarah 30b for the same wine-fermentation passage asking how long its bubbling/fermentation lasts; the reader phrases describe the same early fermentation process.",
         "safeguard": "Source-scoped to this exact Jastrow/Krupnik pair. Jastrow's fuller wording is retained, and no general bubbling/fermentation synonym rule is introduced."
+      },
+      {
+        "krupnik": "KRU10399",
+        "jastrow": "L00655",
+        "krupnikGloss": "one whose head is turnipshaped",
+        "jastrowGloss": "one whose head is turnip-shaped",
+        "evidence": "Both original entries describe the same turnip-headed person in Bekhorot VII:1; Jastrow cites the Mishnah and its explanation at 43b, and Krupnik quotes that same explanatory passage.",
+        "safeguard": "Exact source-pair mapping only. Hyphenation is retained in each original gloss; no global hyphen-insensitive matching rule is introduced."
+      },
+      {
+        "krupnik": "KRU11916",
+        "jastrow": "M02378",
+        "krupnikGloss": "one whose head is malletshaped",
+        "jastrowGloss": "one whose head is mallet-shaped",
+        "evidence": "Both original entries describe the same mallet-headed person in Bekhorot VI:1 and quote the same Mishnah wording.",
+        "safeguard": "Exact source-pair mapping only. Hyphenation is retained in each original gloss; no global hyphen-insensitive matching rule is introduced."
       }
     ],
     "rejected": [],
