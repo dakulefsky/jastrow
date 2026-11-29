@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,448,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,447,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3444,7 +3444,7 @@ for(const [kr,jr,kg,jg] of [
  ['KRU19036','U01107','hole','boring a hole'],
  ['KRU19102','U01243','ditch for irrigation','ditch'],
  ['KRU19167','U01380','to boil','to boil thoroughly'],
- ['KRU19243','U01505','fatty substance','fatty, oily substance'],
+ ['KRU19243','U01505','fat, fatty substance','fatty, oily substance'],
  ['KRU19310','U01653','to tell','to tell a story']
 ]) assert(U.reviewedSourceAlternativePairs.has(decisionKey(kr,jr,kg,jg)),'source-cited phrase match must be registered: '+kr+'/'+jr);
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU09798','K01181','cutting','cutting of genitals, mutilation')),'the bundled cutting/mutilation phrase must remain deferred rather than absorb a distinct sense');
@@ -4379,7 +4379,8 @@ for(const [kr,jr,kg,jg] of [
  ['KRU19021','U01068','Temple service','service'],
  ['KRU19271','U01585','to study; to teach','to study the Mishnah'],
  ['KRU19298','U01631','hypotecary obligation','pledge, obligation'],
- ['KRU19325','U01677','to smooth','to make smooth, flatter']
+ ['KRU19325','U01677','to smooth','to make smooth, flatter'],
+ ['KRU19243','U01505','fat, fatty substance','fatty, oily substance']
 ]) assert(U.deferredSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'newly reviewed narrow or unresolved overlap must remain deferred: '+kr+'/'+jr);
 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU00763','A01207','sinning','one in the habit of sinning')),'the same Ithpeel sinner phrase must have a source-scoped gloss mapping');
