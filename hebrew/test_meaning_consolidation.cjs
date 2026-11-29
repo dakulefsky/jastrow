@@ -247,7 +247,7 @@ assertDeferredPair("KRU19026","KRU19092","זיבת ליחה","ליחה האדו�
 assertDeferredPair("KRU03025","KRU03026","כתוב׳ ק״ד ע״א: דמדליא ובסים אוירא; ר״ה כ״א ע״א: בסים תבשילא דבבלאי ביומא רבא דמערבא; תרג׳ יב״ע במדבר ל״ג כ״ח: דבסימין.","יין שנחמץ");
 assertDeferredPair("KRU06489","KRU06491","עי׳ זָמַם. תרג׳ יב״ע בר׳ י״ג ז׳: הוון זממין בעירהון; שם דב׳ כ״ה כ׳ (לא תחסום שור): לא תזממון פום תורא. אֵזֵּים אפ׳, עי׳ הֵזִים ( זָמַם ). ב״ק ע״ג: דאפכינהו ואזמינהו. אִתְּזַם, אִתְּזוֹם אתפ׳ עי׳ נִזְדַּמֵּם (זָמַּם). שם: אטבוחה דקא מיתזמי איתזום. אִתְזְמִים אתפ׳ נדהם תרג׳ יש׳ כ״ט ט׳ (השתעשעו): אתזמימו.","כנ״ל 2. תרג׳ יש׳ ל״ז כ״ט (ומתגי בשפתיך): וזמם בשפוותך; שבת קי״א ע״ב: קיטרא דזממא.");
 assertDeferredPair("KRU17544","KRU17546","עי׳ נִכְפָּה 1. (כפה) ירוש׳ נד׳ פ״ח מ׳ ע״ג: דרגש נזקפת ואינה ניקפת.","עי׳ קִיפָה. ספרא שמיני פרק ג׳ פרשה ד׳: צירן ורוטבן ואת הקפה שלהן.");
-assert.equal(ctx.HebrewMeaningConsolidation.deferredSynonymPairs.size,11,'all ambiguous Hebrew source pairs must remain explicitly deferred');
+assert.equal(ctx.HebrewMeaningConsolidation.deferredSynonymPairs.size,12,'all ambiguous Hebrew source pairs must remain explicitly deferred');
 assertDeferredPair('KRU12499','KRU12500',"התרומם","התנופף ברוח");
 assertRejectedPair("KRU04583","KRU04584","שם מקום","מה שנגרד מהכלי");
 assertRejectedPair("KRU04970","KRU04973","נתרגל","1) דרך ודרס");
