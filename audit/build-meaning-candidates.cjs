@@ -171,6 +171,7 @@ assert.equal(alreadyReviewedFishName.length,0,'the source-reviewed fish-name map
 const alreadyReviewedSemanticMappings=[
  ['H01493|KRU07441','dates','a species of dates'],
  ['H00617|KRU06924','unexpiated sin','sin'],
+ ['KRU11006|M00801','destroyer','destroyer (demon)'],
  ['H01497|KRU07445','dates','a species of dates'],
  ['KRU11321|M01273','the joint','joint of plants'],
  ['KRU11070|M00902','a pile of debris','debris'],
