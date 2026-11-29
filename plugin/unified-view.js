@@ -2024,6 +2024,12 @@
   ["KRU04257","C00871","the wheel of) fortune","wheel","Rejected: Krupnik's numbered sense is the figurative wheel of fortune/changes of fortune, while Jastrow's phrase is the physical wheel or wheel-work. These are distinct senses under the same headword."],
   ["KRU06229","G00040","purchase","purchase money","Rejected: Krupnik's 'purchase' denotes the act or transaction of buying; Jastrow's numbered sense is the money paid for a purchase. The transaction and its payment are not synonyms."],
   ["KRU09417","K00677","a mad dog","dog","Rejected: Krupnik defines the specific condition 'mad dog'; Jastrow's candidate is the general animal term 'dog'. A narrower subtype is not interchangeable with the general meaning."],
+  ["KRU08594","J00294","to be warm, hot","to be in hot passion","Rejected: Jastrow describes ordinary warmth/heat and heating a flock; Krupnik's reflexive stem is specifically to become heated with passion. The shared root and word 'hot' do not establish the same verbal sense."],
+  ["KRU04257","C00872","wheel","the wheel of) fortune","Rejected: Jastrow's candidate is the physical wheel, while Krupnik's numbered sense is the figurative wheel of fortune. They are distinct senses under the same headword."],
+  ["KRU04361","C00995","the shape of a Gamma","Gamma, the third letter of the Greek alphabet","Rejected: Jastrow's sense is an object shaped like the Greek letter Gamma; Krupnik defines the letter itself. Shape and letter are related but not synonymous."],
+  ["KRU04383","C01035","entirely burnt","entirely","Rejected: Jastrow's phrase is an adjectival/passive description 'entirely burnt'; Krupnik's gloss is the adverb 'entirely'. The shared word is not the same lexical meaning."],
+  ["KRU05283","D00793","the male of the flock, ram","male offspring","Rejected: Jastrow's phrase is specifically a ram (male sheep); Krupnik's numbered sense is male offspring/issue. These are different referents and numbered senses."],
+  ["KRU05607","E00048","fire","the kindling of fire","Rejected: Jastrow's sense 3 denotes fire/fuel for an altar, while Krupnik's sense 1 denotes the act/law of kindling fire on Shabbat. Substance and action must remain distinct."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU05897","E00566","rule, tradional law","traditional law, tradition, custom.","Deferred: Krupnik sense 1 combines 'rule' and 'traditional law', while Jastrow separates 'practice/adopted opinion/rule' (sense 1) from 'traditional law/tradition/custom' (sense 2). The exact 'rule' alternative is already handled; mapping the second Jastrow sense to the same Krupnik numbered sense could collapse distinct Jastrow senses, so retain for later source review."],
@@ -2122,6 +2128,10 @@
   ["KRU09231","K00420","dry date","date","Deferred: Jastrow identifies a date of a particular species used as a measure, while Krupnik says 'dry date'. The processing/species distinction is not resolved by the shared headword."],
   ["KRU09061","K00156","to dim","to make dim","Deferred: both glosses are causative, but the source records use different derived stems (Krupnik Afel, Jastrow Hifil). Keep separate until the stem and usage equivalence is verified from the cited passages."],
   ["KRU05685","E00196","camel","young camel,","Deferred: Jastrow specifies a young camel/dromedary while Krupnik gives the general animal category. The age/species distinction needs source-level reconciliation before merging."],
+  ["KRU13079","N01382","to give","to give answer, teach","Deferred: Krupnik gives the broad verb 'to give'; Jastrow gives the more specific idiomatic senses 'to give answer, teach'. The shared Targum citation does not establish that the broad gloss and the specific idiom are interchangeable."],
+  ["KRU05337","D00864","a frameless door","door","Deferred: Krupnik defines a particular frameless/sliding door construction, while Jastrow's gloss is the general door/lid. The special subtype should not be merged into the broad sense without checking the source object's construction."],
+  ["KRU05677","E00183","a species of thorn","thorn","Deferred: Jastrow uses 'thorn' broadly among several meanings and cites multiple plant passages; Krupnik identifies a particular thorn species from Job 30:4. The species-level equivalence is not established."],
+  ["KRU04632","C01373","to grind into grits","grind","Deferred: Jastrow's verb includes crushing/splitting/grinding generally; Krupnik specifies grinding into grits. The narrower result may be a subtype of the broader action, but should not be merged without confirming the source usage."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2513,6 +2523,8 @@
   ["KRU05598","E00035","promise","divine promise"],
   // Both dictionaries cite the same Berakhot 51a phrase about a band of destructive angels.
   ["KRU19845","V00552","band","band of demons"],
+  // Jastrow's "carry away" and Krupnik's "carry" describe the same transitive action; keep other senses apart.
+  ["KRU05472","D01079","to carry","to carry away"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
