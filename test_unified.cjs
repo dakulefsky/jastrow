@@ -111,11 +111,10 @@ assert.equal(passiveAlternativeMerge[0].sources.length,2,'passive alternative co
 
 const coordinatedAlternativeMatch=U.merge([
  {id:401,entry:{h:'חוּץ I',r:'H00428'},meanings:[{text:'to wedge in, form a partition; to intervene',label:'',section:'verb'}]},
- {id:402,entry:{h:'חוּץ I',r:'KRU06819',source:'krupnik'},meanings:[{text:'to form a partition',label:''}]}
+ {id:402,entry:{h:'חוּץ I',r:'KRU-COORD',source:'krupnik'},meanings:[{text:'to form a partition',label:''}]}
 ],'חוץ');
-console.log('DEBUG_COORDINATED',JSON.stringify(coordinatedAlternativeMatch.map(g=>({text:g.text,keys:g.bucketKeys,sources:g.sources.map(s=>s.entry.r)}))));
 assert.equal(coordinatedAlternativeMatch.length,2,'an omitted repeated infinitive marker should allow the matching alternative to consolidate while the extra semicolon sense remains separate');
-const coordinatedPartition=coordinatedAlternativeMatch.find(group=>group.sources.some(source=>source.entry.r==='KRU06819'));
+const coordinatedPartition=coordinatedAlternativeMatch.find(group=>group.sources.some(source=>source.entry.r==='KRU-COORD'));
 assert(coordinatedPartition,'the shared partition meaning should be identified');
 assert.equal(coordinatedPartition.sources.length,2,'the coordinated alternative match must preserve both dictionary sources');
 const separateIntervention=coordinatedAlternativeMatch.find(group=>group.text==='to intervene');
