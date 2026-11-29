@@ -168,6 +168,15 @@ const alreadyReviewedFishName=filterUnreviewedAlternativeMatches('K00554|KRU0932
  {jastrow:'small fish',krupnik:'a fish'}
 ]);
 assert.equal(alreadyReviewedFishName.length,0,'the source-reviewed fish-name mapping must not reappear in the semantic review queue');
+const alreadyReviewedSemanticMappings=[
+ ['H01497|KRU07445','dates','a species of dates'],
+ ['M01273|KRU11321','the joint','joint of plants'],
+ ['M00902|KRU11070','a pile of debris','debris'],
+ ['M01711|KRU11570','mechanic contrivance','contrivance']
+];
+for(const [ids,jastrow,krupnik] of alreadyReviewedSemanticMappings){
+ assert.equal(filterUnreviewedAlternativeMatches(ids,[{jastrow,krupnik}]).length,0,'source-reviewed semantic mappings must not reappear in the candidate queue: '+ids);
+}
 const reviewedAfelSetAside=filterUnreviewedAlternativeMatches('KRU17612|S01806',[
  {jastrow:'to set aside',krupnik:'to set aside'}
 ]);
