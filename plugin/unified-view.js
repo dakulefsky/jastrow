@@ -2074,6 +2074,12 @@
   ["KRU15958","Q01754","to fly","to cause to fly; to chase","Rejected: Jastrow's causative 'to cause to fly' differs from Krupnik's intransitive 'to fly'."],
   ["KRU16009","Q01836","wonderful","wonderful deed, wonder.","Rejected: Jastrow's gloss is a noun denoting a deed/wonder; Krupnik's gloss is an adjective 'wonderful'."],
   ["KRU16054","Q01915","Persian","Persian mile.","Rejected: Jastrow's gloss denotes a Persian mile (a measure); Krupnik's gloss is the adjective/ethnonym Persian."],
+  ["KRU16113","Q02021","to separate oneself","to separate","Rejected: Jastrow's Qal is the transitive/base action 'to separate'; Krupnik's Nifal is reflexive 'to separate oneself'. Different valency."],
+  ["KRU16113","Q02021","to separate oneself","to separate, keep off","Rejected: Jastrow's Qal 'to separate/keep off' is transitive; Krupnik's Nifal is reflexive 'to separate oneself'."],
+  ["KRU16113","Q02021","to separate oneself","to separate; to set aside, dedicate","Rejected: Jastrow's base-form separation/dedication differs from Krupnik's reflexive 'to separate oneself'."],
+  ["KRU16515","R00565","to grow","to cause to grow, produce","Rejected: Jastrow's causative 'to cause to grow/produce' differs from Krupnik's intransitive 'to grow'."],
+  ["KRU16626","R00808","to distress","to cause distress","Rejected: Jastrow's causative 'to cause distress' differs from Krupnik's base 'to distress'."],
+  ["KRU16615","R00787","to have a human need","to need, want","Rejected: Jastrow's Qal is general need/want; Krupnik's euphemistic Nifal means to relieve oneself. Different sense and stem."],
   ["KRU12805","N00917","to take","to cause to take","Rejected: Jastrow's causative 'to cause to take' is transitive; Krupnik's base gloss is 'to take'. The stems/valencies differ."],
   ["KRU12967","N01191","to hold","to cause to hold, to give, hand","Rejected: Jastrow's causative 'to cause to hold/give' differs from Krupnik's base 'to hold'."],
   ["KRU13282","O00335","to grow blind","to blind","Rejected: Jastrow's Pael is causative 'to blind'; Krupnik's gloss is inchoative 'to grow blind'. Different direction of action."],
@@ -2273,6 +2279,9 @@
   ["KRU15917","Q01672","first class","first","Deferred: Jastrow gives the ordinal 'first' while Krupnik specifies 'first class'; the class/rank nuance is not established by the source."],
   ["KRU15955","Q01747","barley beer","beer","Deferred: Krupnik specifies barley beer while Jastrow gives beer more generally; the beverage subtype should not be merged without source confirmation."],
   ["KRU16068","Q01943","to pay","to pay a debt","Deferred: the meanings are close, but Jastrow's source gloss is specifically payment of a debt and Krupnik's entry also includes punishment/collection senses; preserve the numbered distinction."],
+  ["KRU16383","R00317","shining","becoming shining","Deferred: Jastrow describes the process of becoming bright while Krupnik gives the resulting shining appearance; the Sifra paragraph references differ and the aspectual distinction needs review."],
+  ["KRU16515","R00567","morbid growth","growth, sprout, plant","Deferred: Jastrow gives the general growth/sprout sense while Krupnik specifies a pathological growth; preserve the medical subtype."],
+  ["KRU16527","R00585","to press","to press against, hide behind","Deferred: Jastrow's phrase combines pressing against and hiding behind; Krupnik's gloss is the narrower press sense and the source passages differ."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2755,6 +2764,22 @@
   ["KRU15986","Q01795","litter","a curtained litter"],
   // Both cite Yoma 22b for the leader of a community.
   ["KRU16041","Q01898","leader","leader of a community"],
+  // Both cite Sanhedrin 37b for a slain person struggling in agony.
+  ["KRU16079","Q01963","to struggle (in agony)","struggle"],
+  // Both cite Shabbat I:1 for stretching the hand forth.
+  ["KRU16134","Q02063","to stretch forth","to stretch"],
+  // Both cite Kelim XXVI:2 for becoming straightened/level.
+  ["KRU16134","Q02063","to be straightened out","to be straightened"],
+  // Both cite Song of Songs I:2 for a lecture's introduction.
+  ["KRU16183","Q02162","introduction","introduction to a lecture"],
+  // Both cite Shabbat VI:6 for a callosity on the foot.
+  ["KRU16422","R00396","callosity on the foot","callosity"],
+  // Both cite Song of Songs VI:8 for a person from Sepphoris.
+  ["KRU16432","R00415","of Sepphoris in Galilee","of Sepphoris"],
+  // Both cite Targum Exodus XXVIII:36 for the high priest's gold plate.
+  ["KRU16448","R00434","plate","gold plate"],
+  // Both cite Yerushalmi Succah V:55c for a clear ringing sound.
+  ["KRU16506","R00543","to ring","to have a clear ring"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
