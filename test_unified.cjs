@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict'),S=require('./plugin/search.js'),U=require('./plugin/unified-view.js'),fs=require('node:fs'),vm=require('node:vm');
 const c={window:{}};vm.createContext(c);for(const n of ['index','attested-forms','ranking','krupnik-index','phrases'])vm.runInContext(fs.readFileSync(__dirname+'/plugin/data/'+n+'.js','utf8'),c);
 const index=c.window.JASTROW_INDEX;
-assert.equal(U.reviewedSourceGlossPairCount,1497,'every reviewed source gloss pair must be loaded; malformed adjacent array entries must not be silently dropped');
+assert.equal(U.reviewedSourceGlossPairCount,1501,'every reviewed source gloss pair must be loaded; malformed adjacent array entries must not be silently dropped');
 
 const dataDir=__dirname+'/plugin/data';
 c.window.JASTROW_CHUNKS={};
@@ -3502,6 +3502,36 @@ const royalPermission=U.merge([
 ],S.normalize(sourceByRef.get('E00881').h));
 assert(royalPermission.some(group=>group.sources.some(source=>source.entry.r==='E00881')&&group.sources.some(source=>source.entry.r==='KRU06087')),'the Berakhot 58a royal appointment and permission definitions must consolidate');
 
+for(const [kg,jg] of [
+ ['to inquire, to ask','to search, inquire, ask, examine'],
+ ['to pray, to ask for mercy','to ask, pray'],
+ ['to desire, to require, to want','to ask, want, desire; to require']
+]) assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU03083','B01037',kg,jg)),'the numbered בעי sense pair must be source-scoped: '+jg);
+const inquirySenses=U.merge([
+ {id:3083,entry:sourceByRef.get('KRU03083'),meanings:[
+  {text:'to inquire, to ask',label:'1'},
+  {text:'to pray, to ask for mercy',label:'2'},
+  {text:'to desire, to require, to want',label:'3'}
+ ]},
+ {id:1037,entry:sourceByRef.get('B01037'),meanings:[
+  {text:'to search, inquire, ask, examine',label:'1'},
+  {text:'to ask, pray',label:'2'},
+  {text:'to ask, want, desire; to require',label:'3'}
+ ]}
+],S.normalize(sourceByRef.get('B01037').h));
+for(const [kl,jl] of [['1','1'],['2','2'],['3','3']]){
+ const group=inquirySenses.find(g=>g.sources.some(source=>source.entry.r==='KRU03083'&&source.meaning.label===kl));
+ assert(group&&group.sources.some(source=>source.entry.r==='B01037'&&source.meaning.label===jl),'the three numbered inquiry senses must pair one-to-one: '+kl+'/'+jl);
+ for(const other of ['1','2','3'].filter(x=>x!==jl))assert(!group.sources.some(source=>source.entry.r==='B01037'&&source.meaning.label===other),'the inquiry senses must not cross-merge: '+kl+'/'+other);
+}
+assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU07217','H01099','to pass by','to pass by, be gone')),'the base-form pass-by sense must be source-scoped');
+const basePassBy=U.merge([
+ {id:7217,entry:sourceByRef.get('KRU07217'),meanings:[{text:'to pass by',label:''}]},
+ {id:1099,entry:sourceByRef.get('H01099'),meanings:[{text:'to pass by, be gone',label:'',section:''}]}
+],S.normalize(sourceByRef.get('H01099').h));
+assert(basePassBy.some(group=>group.sources.some(source=>source.entry.r==='H01099')&&group.sources.some(source=>source.entry.r==='KRU07217')),'the shared base-form pass-by sense must consolidate');
+
+
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU06436','G00455','to be worthy','to be found worthy of')),'the worthy sense must map to Krupnik Qal sense 1');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU06436','G00455','to be entitled, to take possession','to take possession')),'the possession sense must map to Krupnik Qal sense 2');
 const zechaMeanings=U.merge([
@@ -3555,7 +3585,8 @@ for(const [kr,jr,kg,jg] of [
  ['KRU07217','H01099','to pass by','to pass repeatedly, promenade'],
  ['KRU07820','I00190','to fly','to cause to fly'],
  ['KRU08207','I00692','leprosy','white spot, indication of leprosy'],
- ['KRU08228','I00721','troublesome','a troublesome person, bore']
+ ['KRU08228','I00721','troublesome','a troublesome person, bore'],
+ ['KRU06639','H00106','saddle','a band with which the saddle or housing of an animal is fastened around its belly;']
 ]) assert(U.rejectedSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'known distinct meanings must remain rejected: '+kr+'/'+jr);
 
 for(const [kr,jr,kg,jg] of [
@@ -3570,8 +3601,6 @@ for(const [kr,jr,kg,jg] of [
  ['KRU05677','E00183','a species of thorn','desolation, waste; desert plants, thorn'],
  ['KRU04632','C01373','to grind into grits','grind'],
  ['KRU03025','B00991','sour, fermenting','fermenting wine, wine turned into vinegar'],
- ['KRU03083','B01037','to pray, to ask for mercy','to search, inquire, ask, examine'],
- ['KRU03083','B01037','to pray, to ask for mercy','to ask, want, desire; to require'],
  ['KRU04983','D00406','to push','to push away, thrust'],
  ['KRU05897','E00566','rule, tradional law','law'],
  ['KRU05938','E00642','change of religion, apostasy','change'],
