@@ -3446,7 +3446,7 @@ for(const [kr,jr,kg,jg] of [
  ['KRU09493','K00279','papaver','Papaver Spinosum'],
  ['KRU09231','K00420','dry date','date'],
  ['KRU09061','K00156','to dim','to make dim'],
- ['KRU05685','E00196','camel','young camel']
+ ['KRU05685','E00196','camel','young camel,']
 ]) assert(U.deferredSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'uncertain semantic overlaps must remain deferred: '+kr+'/'+jr);
 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU00763','A01207','sinning','one in the habit of sinning')),'the same Ithpeel sinner phrase must have a source-scoped gloss mapping');
