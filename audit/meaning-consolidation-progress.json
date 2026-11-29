@@ -10908,33 +10908,33 @@
     ]
   },
   "latestValidation": {
-    "commit": "bffc84a5c191266bc224caa19913dfe50e839d33",
+    "commit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
     "date": "2026-11-29",
     "counts": {
       "sourceScopedWholeGlossMappings": 1496,
       "sourceScopedAlternativeMappings": 334,
       "curatedSynonymFamilies": 23,
       "readerVerifiedJastrowPhrases": 1830,
-      "remainingCandidateRows": 3942,
+      "remainingCandidateRows": 3961,
       "runtimeRuleHandledExactAlternatives": 2443,
       "ambiguityFlaggedExactCandidates": 500,
-      "nonExactSemanticCandidates": 999,
-      "rejectedKnownCandidates": 75,
-      "deferredKnownCandidates": 75
+      "nonExactSemanticCandidates": 1018,
+      "rejectedKnownCandidates": 63,
+      "deferredKnownCandidates": 73
     },
     "checks": {
-      "unifiedMeaningTests": "passed, including the official-document and loaf-of-bread source mappings, stem normalization, and cross-stem/numbered-sense separation fixtures",
+      "unifiedMeaningTests": "passed, including causative-versus-intransitive weeping regression",
       "communityDictionary": "passed",
       "phraseExtractorAudit": "passed: all 1,830 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
       "hebrewConsolidation": "passed, including source/grouping tests, Hebrew UI/offline checks, and review-queue build",
-      "candidateInventory": "passed: rebuilt from all 47,919 original source entries; 3,942 rows remain after recorded decisions",
+      "candidateInventory": "passed: rebuilt from all 47,919 original source entries; 3,961 rows remain after recorded decisions",
       "englishOfflineBavliBuild": "passed",
       "hebrewOfflineSteinsaltzBavliBuild": "passed",
       "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start submenu",
       "hebrewChromiumAndOfflineBehavior": "passed",
       "releaseWorkflow": "passed validation and both offline builds; English and Hebrew store publishing, store-card updates, and installable release steps skipped because PR #48 remains open"
     },
-    "regressionCoverage": "The inventory builder suppresses off-diagonal cross-pairs after approved source-scoped alternative mappings. Tests cover causative/intransitive and numbered-sense separation; English/Hebrew Hifil, Afel, and Piel label normalization; valid same-stem consolidation; and source-backed cutaneous-eruption, wasp, sinner, loaf, and official-document mappings."
+    "regressionCoverage": "The inventory builder suppresses off-diagonal cross-pairs after approved source-scoped alternative mappings. Tests cover causative/intransitive weeping, numbered-sense separation, English/Hebrew stem normalization, valid same-stem consolidation, and source-backed mappings."
   },
   "eightyNinthReviewedTranche": {
     "attemptedCandidates": 3,
