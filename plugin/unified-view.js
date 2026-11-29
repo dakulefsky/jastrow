@@ -2080,6 +2080,10 @@
   ["KRU16515","R00565","to grow","to cause to grow, produce","Rejected: Jastrow's causative 'to cause to grow/produce' differs from Krupnik's intransitive 'to grow'."],
   ["KRU16626","R00808","to distress","to cause distress","Rejected: Jastrow's causative 'to cause distress' differs from Krupnik's base 'to distress'."],
   ["KRU16615","R00787","to have a human need","to need, want","Rejected: Jastrow's Qal is general need/want; Krupnik's euphemistic Nifal means to relieve oneself. Different sense and stem."],
+  ["KRU16832","S00375","to stand","to cause to stand","Rejected: Jastrow's causative form 'to cause to stand' differs from Krupnik's intransitive 'to stand'."],
+  ["KRU17319","S01318","to consume oneself","to consume, burn; to roast, parch","Rejected: Krupnik's reflexive form means to consume oneself; Jastrow's candidate is the transitive act of consuming/burning."],
+  ["KRU17591","S01764","to cause to leap","to leap","Rejected: Krupnik's causative form 'to cause to leap' differs from Jastrow's intransitive 'to leap'."],
+  ["KRU16731","S00174","the content of a pot, dish","pot.","Rejected: Jastrow's gloss names the vessel (pot); Krupnik's gloss names its contents. Container and content are distinct."],
   ["KRU12805","N00917","to take","to cause to take","Rejected: Jastrow's causative 'to cause to take' is transitive; Krupnik's base gloss is 'to take'. The stems/valencies differ."],
   ["KRU12967","N01191","to hold","to cause to hold, to give, hand","Rejected: Jastrow's causative 'to cause to hold/give' differs from Krupnik's base 'to hold'."],
   ["KRU13282","O00335","to grow blind","to blind","Rejected: Jastrow's Pael is causative 'to blind'; Krupnik's gloss is inchoative 'to grow blind'. Different direction of action."],
@@ -2282,6 +2286,13 @@
   ["KRU16383","R00317","shining","becoming shining","Deferred: Jastrow describes the process of becoming bright while Krupnik gives the resulting shining appearance; the Sifra paragraph references differ and the aspectual distinction needs review."],
   ["KRU16515","R00567","morbid growth","growth, sprout, plant","Deferred: Jastrow gives the general growth/sprout sense while Krupnik specifies a pathological growth; preserve the medical subtype."],
   ["KRU16527","R00585","to press","to press against, hide behind","Deferred: Jastrow's phrase combines pressing against and hiding behind; Krupnik's gloss is the narrower press sense and the source passages differ."],
+  ["KRU16725","S00159","morning","early morning","Deferred: Jastrow specifies early morning while Krupnik gives the broader morning; the temporal boundary is not isolated by the source phrase."],
+  ["KRU16725","S00159","the first time","first, in front","Deferred: Jastrow's gloss may mean first/in front, while Krupnik's phrase is the first time; the ordinal and temporal readings need separate source review."],
+  ["KRU16728","S00168","to cut out","to cut through","Deferred: the glosses overlap in cutting but differ in direction/result; no exact shared cited usage has been identified."],
+  ["KRU16728","S00168","to cut out","to cut through; to penetrate","Deferred: Jastrow's combined phrase includes penetration as well as cutting through; Krupnik's gloss is the narrower cut-out sense."],
+  ["KRU16882","S00450","wife","dear wife","Deferred: Jastrow adds the evaluative 'dear' while Krupnik gives wife; the cited source contexts differ."],
+  ["KRU17088","S00833","commander","commander of a century","Deferred: Jastrow specifies a centurion/commander of a hundred while Krupnik gives the broader commander title; exact rank equivalence is not yet established."],
+  ["KRU17367","S01332","asylum","receiving, offering an asylum","Deferred: Jastrow's gloss is the act of receiving/offering asylum while Krupnik's is the asylum/place itself; process and institution should remain distinct."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2780,6 +2791,22 @@
   ["KRU16448","R00434","plate","gold plate"],
   // Both cite Yerushalmi Succah V:55c for a clear ringing sound.
   ["KRU16506","R00543","to ring","to have a clear ring"],
+  // Both cite Canticles Rabbah I:10 for a pearl-borer/stringer.
+  ["KRU16704","S00115","borer of pearls","borer"],
+  // Both cite Targum Yerushalmi Genesis I:7 for the arched room/store-room.
+  ["KRU16768","S00241","room","arched room"],
+  // Both cite Hullin 63a for the same owl species.
+  ["KRU17231","S01102","a species of owls","owls"],
+  // Both cite Gittin 56a for the light-weight sense.
+  ["KRU17369","S01336","light","light of weight"],
+  // Both cite Hullin 102b for the ḳallanitha bird.
+  ["KRU17392","S01374","a bird","a very lean bird"],
+  // Both cite Yerushalmi Nazir IX:57d for a compressed/doubled body.
+  ["KRU17447","S01490","compressed","compressed condition"],
+  // Both cite Nedarim 48a for a quarrelsome person.
+  ["KRU17481","S01565","quarrelsome","a quarrelsome person"],
+  // Both cite Shabbat 31a for Shammai's impatience/sudden anger.
+  ["KRU17543","S01703","sudden anger","anger"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
