@@ -2461,6 +2461,8 @@
   // alternatives in separate buckets so ulcers/eruptions do not get absorbed.
   ["KRU16515","R00567","morbid growth","morbid growths","morbid growth","morbid growth"],
   ["KRU16515","R00567","swelling","swellings","swelling","swelling"],
+  // Both gloss the same person in Targum Proverbs XXII:10 as quarrelsome.
+  ["KRU19588","V00100","quarrelsome","quarrelsome man","quarrelsome person","quarrelsome person"],
   // Both cite Avodah Zarah 69b for the stopper-hole in the wine vessel.
   ["KRU19036","U01107","hole","boring a hole"],
   // Both identify the irrigation ditch of a field.
