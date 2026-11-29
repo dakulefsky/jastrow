@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,375,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,380,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3489,6 +3489,41 @@ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13949','O01497','to 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU14313','P00432','Temple court','court')),'the Targum Isaiah X:32 Temple-court sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU14506','P00717','a species of thistles','thistles')),'the Genesis Rabbah 20 cardoon sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU14820','P01299','felt-soles','felt-soles with heels')),'the Beitzah 15a felt-footwear sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15038','Q00151','madder','dyer\'s madder')),'the Sheviit V:4 madder sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15146','Q00352','lid','lid with rims')),'the Targum Yerushalmi Numbers 19:15 lid sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15342','Q00649','bowl','flat bowl')),'the Targum Yerushalmi Numbers 7:13 bowl sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15616','Q01136','a candlestick','a plain candlestick')),'the Shabbat 44a candlestick sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15715','Q01292','a species of beans','beans')),'the Yerushalmi Beitzah bean-species sense must be source-scoped');
+
+const madderMeaning=U.merge([
+ {id:151,entry:sourceByRef.get('Q00151'),meanings:[{text:'dyer\'s madder',label:''}]},
+ {id:15038,entry:sourceByRef.get('KRU15038'),meanings:[{text:'madder',label:''}]}
+],S.normalize(sourceByRef.get('Q00151').h));
+assert(madderMeaning.some(group=>group.sources.some(source=>source.entry.r==='Q00151')&&group.sources.some(source=>source.entry.r==='KRU15038')),'the madder glosses must merge on Sheviit V:4');
+
+const lidMeaning=U.merge([
+ {id:352,entry:sourceByRef.get('Q00352'),meanings:[{text:'lid with rims, close-fitting cover',label:''}]},
+ {id:15146,entry:sourceByRef.get('KRU15146'),meanings:[{text:'lid',label:'2'}]}
+],S.normalize(sourceByRef.get('Q00352').h));
+assert(lidMeaning.some(group=>group.sources.some(source=>source.entry.r==='Q00352')&&group.sources.some(source=>source.entry.r==='KRU15146')),'the close-fitting lid glosses must merge on Targum Yerushalmi Numbers 19:15');
+
+const bowlMeaning=U.merge([
+ {id:649,entry:sourceByRef.get('Q00649'),meanings:[{text:'a broad, flat bowl',label:''}]},
+ {id:15342,entry:sourceByRef.get('KRU15342'),meanings:[{text:'cup, bowl',label:''}]}
+],S.normalize(sourceByRef.get('Q00649').h));
+assert(bowlMeaning.some(group=>group.sources.some(source=>source.entry.r==='Q00649')&&group.sources.some(source=>source.entry.r==='KRU15342')),'the bowl glosses must merge on Targum Yerushalmi Numbers 7:13');
+
+const candlestickMeaning=U.merge([
+ {id:1136,entry:sourceByRef.get('Q01136'),meanings:[{text:'a shaft with a receptacle for a lamp, a plain candlestick',label:''}]},
+ {id:15616,entry:sourceByRef.get('KRU15616'),meanings:[{text:'a candlestick',label:''}]}
+],S.normalize(sourceByRef.get('Q01136').h));
+assert(candlestickMeaning.some(group=>group.sources.some(source=>source.entry.r==='Q01136')&&group.sources.some(source=>source.entry.r==='KRU15616')),'the candlestick glosses must merge on Shabbat 44a');
+
+const beanMeaning=U.merge([
+ {id:1292,entry:sourceByRef.get('Q01292'),meanings:[{text:'beans',label:''}]},
+ {id:15715,entry:sourceByRef.get('KRU15715'),meanings:[{text:'a species of beans',label:''}]}
+],S.normalize(sourceByRef.get('Q01292').h));
+assert(beanMeaning.some(group=>group.sources.some(source=>source.entry.r==='Q01292')&&group.sources.some(source=>source.entry.r==='KRU15715')),'the inferior-bean glosses must merge on Yerushalmi Beitzah I:60d');
 
 const templeCourtMeaning=U.merge([
  {id:432,entry:sourceByRef.get('P00432'),meanings:[{text:'court',label:''}]},
@@ -3712,7 +3747,20 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU14686','P01052','to keep e
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU14662','P00972','to fast','to cause privation; to cause to fast')),'causing a fast must remain distinct from fasting');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU14634','P00903','to be made dim','to be dim')),'causative dimming must remain distinct from being dim');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU14634','P00904','to be made dim','to be dim')),'causative dimming must remain distinct in the alternate entry');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU14842','P01338','to denude oneself','to strip, denude')),'reflexive denuding must remain distinct from transitive stripping');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU15002','Q00076','deterioration','indemnity for deterioration')),'deterioration must remain distinct from indemnity for deterioration');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU15169','Q00380','purple purple cloak','purple')),'a purple cloak must remain distinct from the color purple');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU15533','Q00991','to work','to make work, to subject, rule')),'causative making-work must remain distinct from working');
 for(const [kr,jr,kg,jg] of [
+ ['KRU14103','P00071','the Hebrew language','Hebrew'],
+ ['KRU14196','P00079','to draw a circle','to draw'],
+ ['KRU14289','P00380','old wine','old'],
+ ['KRU14945','P01515','bar, ball','glass ball, crystal, reflector, lantern'],
+ ['KRU15005','Q00079','to cry','to entreat, cry for help'],
+ ['KRU15194','Q00419','bread','a piece of bread'],
+ ['KRU15426','Q00796','spinner\'s coil','coil'],
+ ['KRU15616','Q01136','a candlestick','a shaft with a receptacle for a lamp, a plain candlestick'],
+ ['KRU15739','Q01339','to distribute with the shovel','to distribute, spread'],
  ['KRU14085','P00046','basket','a large basket'],
  ['KRU14246','P00279','standing','standing at meetings, attendance while standing'],
  ['KRU14289','P00380','old wine','old'],
