@@ -2882,6 +2882,12 @@
   const segments=senseSegments(meaning.text),reviewedMappings=alternativePairsByRef.get(ref)||[],dynamicMappings=dynamicPairsByRef?.get(ref)||[],mappings=[...reviewedMappings,...dynamicMappings],buckets=[];
   for(let index=0;index<segments.length;index++){
    const segment=segments[index],alternatives=glossAlternatives(segment);
+   const fullSegmentMatches=reviewedMappings.filter(mapping=>mapping.exact?clean(segment)===clean(mapping.own):alternativeKey(segment)===alternativeKey(mapping.own));
+   if(fullSegmentMatches.length){
+    const bucketKeys=[...new Set(fullSegmentMatches.map(mapping=>mapping.key))];
+    buckets.push({text:segment,bucketKeys,bucketId:'reviewed-whole-segment:'+ref+':'+clean(meaning.label)+':'+index});
+    continue;
+   }
    const hasReviewedMatch=alternatives.some(value=>reviewedMappings.some(mapping=>mapping.exact?clean(value)===clean(mapping.own):alternativeKey(value)===alternativeKey(mapping.own)));
    if(!hasReviewedMatch){
     const bucketKeys=[...new Set(dynamicMappings.filter(mapping=>alternatives.some(value=>mapping.exact?clean(value)===clean(mapping.own):alternativeKey(value)===alternativeKey(mapping.own))).map(mapping=>mapping.key))];
