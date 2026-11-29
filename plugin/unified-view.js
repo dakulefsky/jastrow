@@ -2160,6 +2160,10 @@
   ["KRU05897","E00566","rule, tradional law","law","Deferred: Jastrow's broad 'law' gloss and Krupnik's rule/traditional-law gloss overlap, but the numbered Jastrow senses distinguish practice/adopted opinion from traditional law; do not collapse them."],
   ["KRU05938","E00642","change of religion, apostasy","change","Deferred: Krupnik specifies religious conversion/apostasy, while Jastrow gives the broader change; the narrower sense is not automatically interchangeable."],
   ["KRU07570","H01717","oppressor","confiscator, official oppressor","Deferred: Jastrow specifies a confiscator/official oppressor in legal contexts, while Krupnik's gloss is broader; source equivalence is not established."],
+  ["KRU03083","B01037","to inquire, to ask","to ask, pray","Deferred: Jastrow's numbered sense 2 is prayer, and it is already source-mapped to Krupnik sense 2. The shared word 'ask' must not cross-link it to Krupnik's inquiry sense 1."],
+  ["KRU03083","B01037","to inquire, to ask","to ask, want, desire; to require","Deferred: Jastrow's numbered sense 3 is desire/require, and it is already source-mapped to Krupnik sense 3. The shared word 'ask' must not cross-link it to Krupnik's inquiry sense 1."],
+  ["KRU03083","B01037","to pray, to ask for mercy","to search, inquire, ask, examine","Deferred: Jastrow's numbered sense 1 is inquiry/search, and it is already source-mapped to Krupnik sense 1. The shared word 'ask' must not cross-link it to Krupnik's prayer sense 2."],
+  ["KRU03083","B01037","to pray, to ask for mercy","to ask, want, desire; to require","Deferred: Jastrow's numbered sense 3 is desire/require, and it is already source-mapped to Krupnik sense 3. The shared word 'ask' must not cross-link it to Krupnik's prayer sense 2."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
