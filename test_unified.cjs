@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,410,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,411,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3432,6 +3432,7 @@ assert(smallFishMeaning.some(group=>group.sources.some(source=>source.entry.r===
 const reviewedSemanticPairs=[
  ['KRU07441','H01493','a species of dates','dates','the Mishnah Avodah Zarah I:5 date-species sense must consolidate'],
  ['KRU06924','H00617','sin','unexpiated sin','the shared Yerushalmi Ta\'anit IV:68c sin-of-the-calf sense must consolidate'],
+ ['KRU11006','M00801','destroyer (demon)','destroyer','the Numbers Rabbah XIV destroyer/demon sense must consolidate'],
  ['KRU07445','H01497','a species of dates','dates','the alternate חֲצָד entry must join the same Yerushalmi date-species sense'],
  ['KRU11321','M01273','joint of plants','the joint','the Kelim IX:8 plant-joint sense must consolidate'],
  ['KRU11070','M00902','debris','a pile of debris','the Targum Isaiah XVII:1 ruined-place debris sense must consolidate'],
@@ -4143,6 +4144,13 @@ for(const [kr,jr,kg,jg] of [
  ['KRU06229','G00040','purchase','purchase money'],
  ['KRU09417','K00677','a mad dog','dog'],
  ['KRU08552','J00234','weight, heaviness','feeling of heaviness;'],
+ ['KRU08692','J00409','to cause to swear','to swear'],
+ ['KRU08692','J00409','to swear','to cause to swear'],
+ ['KRU11076','M00913','product of the mine','mine'],
+ ['KRU11076','M00913','mine','product of the mine'],
+ ['KRU09280','K00005','to ache, to pain','to cause pain, wound, grieve'],
+ ['KRU09019','K00103','to be proved false','to be false'],
+ ['KRU09621','K00950','to give to chew','to cut, chew'],
  ['KRU08594','J00294','to be warm, hot','to be in hot passion'],
  ['KRU04257','C00872','wheel','the wheel of) fortune'],
  ['KRU04361','C00995','the shape of a Gamma','Gamma, the third letter of the Greek alphabet'],
