@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,402,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,404,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3516,6 +3516,20 @@ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17392','S01374','a b
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17447','S01490','compressed','compressed condition')),'the Yerushalmi Nazir IX:57d compressed-body sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17481','S01565','quarrelsome','a quarrelsome person')),'the Nedarim 48a quarrelsome-person sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17543','S01703','sudden anger','anger')),'the Shabbat 31a sudden-anger sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17814','S02229','to shoot','to shoot forth')),'the Numbers Rabbah 12 shoot-forth sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17890','T00054','to pile up','to pile up promiscuously')),'the Sifra Vayikra pile-up sense must be source-scoped');
+
+const shootForthMeaning=U.merge([
+ {id:2229,entry:sourceByRef.get('S02229'),meanings:[{text:'to go in a straight line, to shoot forth',label:'1'}]},
+ {id:17814,entry:sourceByRef.get('KRU17814'),meanings:[{text:'to shoot',label:'1'}]}
+],S.normalize(sourceByRef.get('S02229').h));
+assert(shootForthMeaning.some(group=>group.sources.some(source=>source.entry.r==='S02229')&&group.sources.some(source=>source.entry.r==='KRU17814')),'the shoot-forth glosses must merge on Numbers Rabbah 12');
+
+const pileUpMeaning=U.merge([
+ {id:54,entry:sourceByRef.get('T00054'),meanings:[{text:'to pile up promiscuously',label:''}]},
+ {id:17890,entry:sourceByRef.get('KRU17890'),meanings:[{text:'to pile up',label:''}]}
+],S.normalize(sourceByRef.get('T00054').h));
+assert(pileUpMeaning.some(group=>group.sources.some(source=>source.entry.r==='T00054')&&group.sources.some(source=>source.entry.r==='KRU17890')),'the pile-up glosses must merge on Sifra Vayikra N\'dab IV:4');
 
 const borerMeaning=U.merge([
  {id:115,entry:sourceByRef.get('S00115'),meanings:[{text:'borer',label:''}]},
@@ -3919,7 +3933,15 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16832','S00375','to stand'
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU17319','S01318','to consume oneself','to consume, burn; to roast, parch')),'reflexive consuming must remain distinct from consuming');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU17591','S01764','to cause to leap','to leap')),'causing a leap must remain distinct from leaping');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16731','S00174','the content of a pot, dish','pot.')),'the contents of a pot must remain distinct from the pot itself');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU17802','S02199','to cause to congeal','to become solid, congeal, contract')),'causing congealment must remain distinct from congealing');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU18011','T00306','young','youth, young man')),'the adjective young must remain distinct from the young-man noun');
 for(const [kr,jr,kg,jg] of [
+ ['KRU17767','S02125','to bite, to trim','to nibble, bite off'],
+ ['KRU17864','T00015','attack of pollution, menstruation','feeling, affection, attack'],
+ ['KRU17967','T00217','to move (from place to place)','to move, swing; to balance'],
+ ['KRU18039','T00357','grumbling woman','grumbling, discontented'],
+ ['KRU17690','S01959','an insect','biting insect.'],
+ ['KRU17719','S02025','pollution','nocturnal pollution'],
  ['KRU16725','S00159','morning','early morning'],
  ['KRU16725','S00159','the first time','first, in front'],
  ['KRU16728','S00168','to cut out','to cut through'],
