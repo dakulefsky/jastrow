@@ -12936,6 +12936,22 @@
         "jastrowGloss": "one whose head is mallet-shaped",
         "evidence": "Both original entries describe the same mallet-headed person in Bekhorot VI:1 and quote the same Mishnah wording.",
         "safeguard": "Exact source-pair mapping only. Hyphenation is retained in each original gloss; no global hyphen-insensitive matching rule is introduced."
+      },
+      {
+        "krupnik": "KRU16515",
+        "jastrow": "R00567",
+        "krupnikGloss": "morbid growth",
+        "jastrowGloss": "morbid growths",
+        "evidence": "Both original entries cite Bava Kama 85a for the pathological growth caused by an injury; Jastrow explicitly labels the transferred sense as morbid growths and Krupnik gives morbid growth.",
+        "safeguard": "Only the exact morbid-growth alternatives are paired; this is one of two separate mappings from the same source records."
+      },
+      {
+        "krupnik": "KRU16515",
+        "jastrow": "R00567",
+        "krupnikGloss": "swelling",
+        "jastrowGloss": "swellings",
+        "evidence": "Both original entries cite Bava Kama 85a for pathological swellings resulting from an injury; the plural/singular forms refer to the same medical sense.",
+        "safeguard": "Kept in a separate alternative bucket from morbid growth; Jastrow's neighboring ulcers and eruptions alternatives are deliberately left unpaired."
       }
     ],
     "rejected": [],
