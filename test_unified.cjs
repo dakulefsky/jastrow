@@ -3422,6 +3422,13 @@ const waspMeaning=U.merge([
 ],S.normalize(sourceByRef.get('I00819').h));
 assert(waspMeaning.some(group=>group.sources.some(source=>source.entry.r==='I00819')&&group.sources.some(source=>source.entry.r==='KRU08302')),'the shared Targum Jonathan Deut. 7:20 wasp sense must consolidate');
 
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU09329','K00554','a fish','small fish')),'the fish-name variant must be recorded as a source-scoped alternative mapping');
+const smallFishMeaning=U.merge([
+ {id:9554,entry:sourceByRef.get('K00554'),meanings:[{text:'small fish',label:''}]},
+ {id:9329,entry:sourceByRef.get('KRU09329'),meanings:[{text:'a fish',label:''}]}
+],S.normalize(sourceByRef.get('K00554').h));
+assert(smallFishMeaning.some(group=>group.sources.some(source=>source.entry.r==='K00554')&&group.sources.some(source=>source.entry.r==='KRU09329')),'the same Tosefta Abodah Zarah IV fish term must consolidate while preserving the source wording');
+
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU06997','H00736','necessaries of life','life, support; health')),'a compound חיי נפש expression must not be equated with the general headword life');
 assertNoCrossSourceMerge('KRU06997','H00736','necessaries of life','life, support; health','חיים','the compound necessaries-of-life phrase must remain distinct from the general life sense');
 
