@@ -2478,8 +2478,9 @@
   ["KRU10087","L00229","to talk disrespectfully","talk disrespectfully"],
   ["KRU10173","L00376","to loll the tongue","to loll the tongue"],
   ["KRU10213","L00438","evil talk","evil talk"],
-  ["KRU10334","L00577","to talk against","to talk against"],
-  ["KRU10334","L00577","to murmur","murmur"],
+  // Both individually reviewed verb alternatives belong to the same source sense.
+  ["KRU10334","L00577","to talk against","to talk against","talk-verb-sense","talk-verb-sense"],
+  ["KRU10334","L00577","to murmur","murmur","talk-verb-sense","talk-verb-sense"],
   ["KRU10364","L00604","foreign tongue","foreign tongue"],
   ["KRU10364","L00604","evil talk","evil talk"],
   ["KRU10363","L00603","to talk against","to talk against"],
