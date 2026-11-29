@@ -470,8 +470,8 @@
   ['KRU11599','M01772','to be appointed','to be appointed, designated as deputy, to be ordained'],
   ['KRU11599','M01773','to appoint, to ordain','to appoint, ordain'],
   ['KRU11599','M01773','to designate for a share','to register, enter, designate for a share'],
-  // Map only the counted alternative; the semicolon-separated voting sense stays independent.
-  ['KRU11599','M01773','to be counted','to be numbered, counted'],
+  // The real reader extractor emits this complete source phrase as one meaning.
+  ['KRU11599','M01773','to be counted','to be numbered, counted; to vote'],
   ['KRU11617','M01800','to withhold','to withhold, refuse, refrain'],
   ['KRU11617','M01800','to shrink from','to restrain one’s self; to shrink.'],
   ['KRU11617','M01801','to withhold','to diminish; to withhold'],
