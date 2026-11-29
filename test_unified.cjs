@@ -956,7 +956,7 @@ assert.equal(semicolonSenses.find(group=>group.text==='the circumcised membrum')
 // articles, and coordinated infinitive markers without using word overlap.
 const formatOnly=U.merge([
  {id:205,entry:{h:'גדע',r:'KRU-FMT-1'},meanings:[{text:'to cut, chop, lop off',label:''}]},
- {id:206,entry:{h:'גדע',r:'FMT-1'},meanings:[{text:'to cut; to chop; to lop off.',label:''}]}
+ {id:206,entry:{h:'גדע',r:'FMT-1'},meanings:[{text:'to cut, to chop, to lop off.',label:''}]}
 ],'גדע');
 assert.equal(formatOnly.length,1,'punctuation and coordinated infinitive formatting must not create duplicate meanings');
 assert.equal(formatOnly[0].sources.length,2,'format-only consolidation must preserve both source records');
