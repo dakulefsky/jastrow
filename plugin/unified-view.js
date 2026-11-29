@@ -2084,6 +2084,8 @@
   ["KRU17319","S01318","to consume oneself","to consume, burn; to roast, parch","Rejected: Krupnik's reflexive form means to consume oneself; Jastrow's candidate is the transitive act of consuming/burning."],
   ["KRU17591","S01764","to cause to leap","to leap","Rejected: Krupnik's causative form 'to cause to leap' differs from Jastrow's intransitive 'to leap'."],
   ["KRU16731","S00174","the content of a pot, dish","pot.","Rejected: Jastrow's gloss names the vessel (pot); Krupnik's gloss names its contents. Container and content are distinct."],
+  ["KRU17802","S02199","to cause to congeal","to become solid, congeal, contract","Rejected: Jastrow's gloss is intransitive 'to become solid/congeal'; Krupnik's gloss is causative 'to cause to congeal'."],
+  ["KRU18011","T00306","young","youth, young man","Rejected: Jastrow's gloss is an adjective 'young'; Krupnik's gloss is a noun denoting a young man."],
   ["KRU12805","N00917","to take","to cause to take","Rejected: Jastrow's causative 'to cause to take' is transitive; Krupnik's base gloss is 'to take'. The stems/valencies differ."],
   ["KRU12967","N01191","to hold","to cause to hold, to give, hand","Rejected: Jastrow's causative 'to cause to hold/give' differs from Krupnik's base 'to hold'."],
   ["KRU13282","O00335","to grow blind","to blind","Rejected: Jastrow's Pael is causative 'to blind'; Krupnik's gloss is inchoative 'to grow blind'. Different direction of action."],
@@ -2293,6 +2295,12 @@
   ["KRU16882","S00450","wife","dear wife","Deferred: Jastrow adds the evaluative 'dear' while Krupnik gives wife; the cited source contexts differ."],
   ["KRU17088","S00833","commander","commander of a century","Deferred: Jastrow specifies a centurion/commander of a hundred while Krupnik gives the broader commander title; exact rank equivalence is not yet established."],
   ["KRU17367","S01332","asylum","receiving, offering an asylum","Deferred: Jastrow's gloss is the act of receiving/offering asylum while Krupnik's is the asylum/place itself; process and institution should remain distinct."],
+  ["KRU17767","S02125","to bite, to trim","to nibble, bite off","Deferred: Krupnik combines the bite and trim senses in one gloss; Jastrow's candidate is the insect-nibbling sense. Mapping the whole Krupnik phrase would absorb the separate tree-trimming sense."],
+  ["KRU17864","T00015","attack of pollution, menstruation","feeling, affection, attack","Deferred: Jastrow combines feeling/affection with the technical 'attack' sense in one phrase; Krupnik's gloss is the specific menstruation/pollution attack. Preserve the separate alternatives."],
+  ["KRU17967","T00217","to move (from place to place)","to move, swing; to balance","Deferred: Jastrow's phrase contains move/swing/balance senses, while Krupnik's Pi'el is movement from place to place. The stem and sense boundary are not isolated."],
+  ["KRU18039","T00357","grumbling woman","grumbling, discontented","Deferred: Krupnik's gloss is a feminine noun ('grumbling woman'), while Jastrow's gloss is adjectival ('grumbling, discontented'). The shared Num. Rabbah context is relevant but the grammatical usage differs."],
+  ["KRU17690","S01959","an insect","biting insect.","Deferred: Jastrow specifies a biting insect while Krupnik gives the general insect category; the source usage does not yet establish the same species."],
+  ["KRU17719","S02025","pollution","nocturnal pollution","Deferred: Jastrow specifies nocturnal pollution while Krupnik gives the broader pollution sense; preserve the time-specific subtype pending source review."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2807,6 +2815,10 @@
   ["KRU17481","S01565","quarrelsome","a quarrelsome person"],
   // Both cite Shabbat 31a for Shammai's impatience/sudden anger.
   ["KRU17543","S01703","sudden anger","anger"],
+  // Both cite Numbers Rabbah 12 for shooting through the air like an arrow.
+  ["KRU17814","S02229","to shoot","to shoot forth"],
+  // Both cite Sifra Vayikra N'dab IV:4 for piling pieces of flesh on the altar.
+  ["KRU17890","T00054","to pile up","to pile up promiscuously"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
