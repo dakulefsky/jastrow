@@ -244,7 +244,9 @@
  // senses remain independent and the original full part stays attached.
  const reviewedSenseSegmentPairRecords=[
   {a:'KRU17474',b:'KRU17475',aMeaning:'הִקְנִיט הרגיז',bPrefix:'כנ״ל',display:'הִקְנִיט הרגיז'},
-  {a:'KRU20037',b:'KRU20038',aMeaning:'הִתְקִיל נכשל',bPrefix:'נכשל',bSenseIndex:1,useFullText:true,display:'הִתְקִיל נכשל'}
+  {a:'KRU20037',b:'KRU20038',aMeaning:'הִתְקִיל נכשל',bPrefix:'נכשל',bSenseIndex:1,useFullText:true,display:'הִתְקִיל נכשל'},
+  // KRU04418 is an explicit see-reference to KRU04454; both cite the same Gittin 68a phrase.
+  {a:'KRU04454',b:'KRU04418',aMeaning:'הסיב לסעודה, שכב, ישן',bExactPrefix:'ע״י גְּנֵי',display:'הסיב לסעודה, שכב, ישן'}
  ];
  const reviewedSenseSegmentPairRefs=new Set(reviewedSenseSegmentPairRecords.map(pair=>[pair.a,pair.b].sort().join('|')));
  const splitNumberedSenseSegments=value=>{
@@ -273,7 +275,9 @@
    if(!normalize(text))continue;
    const segments=segmentPair?splitNumberedSenseSegments(text):null;
    const targetIndex=segmentPair?.bSenseIndex??0;
-   if(segmentPair&&segments?.length>targetIndex&&normalize(segments[targetIndex]).startsWith(normalize(segmentPair.bPrefix))){
+   if(segmentPair?.bExactPrefix&&normalize(text).startsWith(normalize(segmentPair.bExactPrefix))){
+    prepared.push({source,entry,part,text:segmentPair.display,label,scope,homonym,alternatives:splitAlternatives(segmentPair.display)});
+   }else if(segmentPair&&segments?.length>targetIndex&&normalize(segments[targetIndex]).startsWith(normalize(segmentPair.bPrefix))){
     if(segmentPair.useFullText){
      const originalMeaning=part.meaning||'';
      if(normalize(originalMeaning)&&normalize(originalMeaning)!==normalize(segmentPair.display))prepared.push({source,entry,part,text:originalMeaning,label,scope,homonym,alternatives:splitAlternatives(originalMeaning)});
