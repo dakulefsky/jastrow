@@ -2419,8 +2419,9 @@
   ["KRU05981","E00709","funeral address","funeral address"],
   ["KRU06071","E00854","precautionary measure","a precautionary measure"],
   ["KRU02786","B00752","to pass the night","pass the night."],
-  ["KRU03169","B01075","to bubble forth","bubble forth"],
-  ["KRU03169","B01075","to burst forth","burst forth"],
+  // Both alternatives belong to one source sense describing bubbling/bursting forth.
+  ["KRU03169","B01075","to bubble forth","bubble forth","bubble-burst-sense","bubble-burst-sense"],
+  ["KRU03169","B01075","to burst forth","burst forth","bubble-burst-sense","bubble-burst-sense"],
   ["KRU03223","B01137","to leave unclaimed","leave unclaimed"],
   ["KRU04602","C01321","to thrust","thrust"],
   ["KRU05484","D01043","to remove ashes","remove ashes"],
