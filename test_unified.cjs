@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,347,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,350,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3461,6 +3461,27 @@ assert(!divinePromise.sources.some(source=>source.entry.r==='KRU05598'&&source.m
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU19845','V00552','band','band of demons')),'the Berakhot 51a band-of-demons sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU06892','H00561','to turn back','to turn')),'the shared Targum Psalm 114:3 turn-back sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU04857','D00220','course','ordinary course')),'the shared Bava Kamma 116b ordinary-course sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU07397','H01406','clay','rough clay')),'the Targum Leviticus 11:33 clay sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU07445','H01493','a species of dates','dates')),'the Yerushalmi Avodah Zarah I:39d date-species sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU07644','H01864','to press together','to press')),'the Avodah Zarah 35a pressing sense must be source-scoped');
+
+const clayMeaning=U.merge([
+ {id:1406,entry:sourceByRef.get('H01406'),meanings:[{text:'rough clay',label:'1'}]},
+ {id:7397,entry:sourceByRef.get('KRU07397'),meanings:[{text:'clay',label:'2'}]}
+],S.normalize(sourceByRef.get('H01406').h));
+assert(clayMeaning.some(group=>group.sources.some(source=>source.entry.r==='H01406')&&group.sources.some(source=>source.entry.r==='KRU07397')),'the rough-clay/clay alternative must merge on Targum Leviticus 11:33');
+
+const dateSpeciesMeaning=U.merge([
+ {id:1493,entry:sourceByRef.get('H01493'),meanings:[{text:'dates',label:''}]},
+ {id:7445,entry:sourceByRef.get('KRU07445'),meanings:[{text:'a species of dates',label:'1'}]}
+],S.normalize(sourceByRef.get('H01493').h));
+assert(dateSpeciesMeaning.some(group=>group.sources.some(source=>source.entry.r==='H01493')&&group.sources.some(source=>source.entry.r==='KRU07445')),'the date-species alternative must merge on the shared Yerushalmi citation');
+
+const pressTogetherMeaning=U.merge([
+ {id:1864,entry:sourceByRef.get('H01864'),meanings:[{text:'to press, tie, surround',label:''}]},
+ {id:7644,entry:sourceByRef.get('KRU07644'),meanings:[{text:'to press together',label:''}]}
+],S.normalize(sourceByRef.get('H01864').h));
+assert(pressTogetherMeaning.some(group=>group.sources.some(source=>source.entry.r==='H01864')&&group.sources.some(source=>source.entry.r==='KRU07644')),'the press-lips-together alternative must merge on Avodah Zarah 35a');
 
 const ordinaryCourseMeaning=U.merge([
  {id:220,entry:sourceByRef.get('D00220'),meanings:[{text:'ordinary course, habit',label:''}]},
@@ -3474,7 +3495,12 @@ const turnBackMeaning=U.merge([
  {id:6892,entry:sourceByRef.get('KRU06892'),meanings:[{text:'to turn back',label:'2'}]}
 ],S.normalize(sourceByRef.get('H00561').h));
 assert(turnBackMeaning.some(group=>group.sources.some(source=>source.entry.r==='H00561')&&group.sources.some(source=>source.entry.r==='KRU06892')),'the turn-back alternative must merge on the shared Targum Psalms 114:3 sense');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU07231','H01123','to cast in','to cast a lot; to assign')),'casting money into a treasury must remain distinct from casting lots');
 for(const [kr,jr,kg,jg] of [
+ ['KRU06892','H00561','to turn back','to turn around, twist'],
+ ['KRU07429','H01472','a kind of peas','of peas.'],
+ ['KRU07497','H01583','eruption','dry eruption'],
+ ['KRU07668','H01896','to be cut','to be cut off, severed; to be cut into'],
  ['KRU04383','C01035','entirely','holocaust, entirely burnt'],
  ['KRU05283','D00793','male offspring','male, man'],
  ['KRU05283','D00793','male','the male of the flock, ram'],
