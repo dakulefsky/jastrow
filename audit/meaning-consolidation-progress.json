@@ -2738,16 +2738,21 @@
       "פנים הגרון"
     ],
     "candidateQueue": {
-      "candidates": 569,
+      "candidates": 404,
       "evidenceCounts": {
         "exact-gloss": 1,
-        "shared-content-terms": 8,
-        "different-glosses": 269,
-        "missing-gloss": 291
+        "shared-content-terms": 0,
+        "different-glosses": 121,
+        "missing-gloss": 282
       },
-      "ranking": "Exact English glosses and exact shared Hebrew alternatives first; English evidence only prioritizes candidates and never approves Hebrew synonym merges."
+      "runtimeRuleHandledCandidates": 1,
+      "manualReviewCandidates": 403,
+      "reviewedNonSynonymPairs": 150,
+      "deferredSynonymPairs": 12,
+      "generatedFromCommit": "c097ad7307464f3f6c8560fa76eeef9de7146b34",
+      "ranking": "Exact English glosses and exact shared Hebrew alternatives prioritize review only; English evidence never approves Hebrew synonym merges."
     },
-    "note": "All nine prioritized candidates (one exact-English-gloss and eight shared-content-term pairs) were screened. One source-scoped synonym was accepted, two multi-sense records were deferred rather than over-merged, five were rejected as distinct meanings/entities/actions, and one exact shared Hebrew alternative is handled by the runtime rule.",
+    "note": "The Hebrew candidate inventory is still dominated by different-gloss and missing-gloss homonym candidates. Nine additional exact source-pair rows were screened and rejected as distinct grammatical senses, entities, actions, or objects; no Hebrew synonym merge was added in this tranche.",
     "latestApprovedPair": [
       "KRU09162",
       "KRU09163",
@@ -2826,6 +2831,78 @@
         ],
         "decision": "handled-by-exact-alternative-rule",
         "reason": "The shared Hebrew alternative 'בתנאי' is consolidated while the additional 'בכוונה' alternative is retained."
+      },
+      {
+        "records": [
+          "KRU04988",
+          "KRU04989"
+        ],
+        "decision": "rejected-distinct-grammatical-sense",
+        "reason": "נורא describes something awe-inspiring; מורא ופחד is the noun fear. Shared root does not make adjective and noun glosses synonymous."
+      },
+      {
+        "records": [
+          "KRU04995",
+          "KRU04996"
+        ],
+        "decision": "rejected-distinct-grammatical-sense",
+        "reason": "ירא is the participial/adjectival sense 'fearing'; מורא ופחד is the noun 'fear'. The related concepts remain distinct."
+      },
+      {
+        "records": [
+          "KRU07107",
+          "KRU07108"
+        ],
+        "decision": "rejected-homonym",
+        "reason": "Snake versus nickname/by-name; unrelated lexical meanings."
+      },
+      {
+        "records": [
+          "KRU07811",
+          "KRU07812"
+        ],
+        "decision": "rejected-distinct-definition",
+        "reason": "A person whose sex cannot be determined versus a self-moving body; no semantic equivalence."
+      },
+      {
+        "records": [
+          "KRU08011",
+          "KRU08012"
+        ],
+        "decision": "rejected-distinct-entity",
+        "reason": "Guard/watch versus the Roman emperor Trajan; distinct lexical/entity senses."
+      },
+      {
+        "records": [
+          "KRU08391",
+          "KRU08392"
+        ],
+        "decision": "rejected-distinct-action",
+        "reason": "To lament versus to sound an alarm/shout; different vocal actions."
+      },
+      {
+        "records": [
+          "KRU09012",
+          "KRU09013"
+        ],
+        "decision": "rejected-homonym",
+        "reason": "The conjunction 'when/as' versus a round earthenware vessel; unrelated meanings."
+      },
+      {
+        "records": [
+          "KRU09355",
+          "KRU09356"
+        ],
+        "decision": "rejected-distinct-object-sense",
+        "reason": "An architectural arch/vault versus a stone; distinct concrete meanings."
+      },
+      {
+        "records": [
+          "KRU09623",
+          "KRU09624"
+        ],
+        "decision": "rejected-distinct-state",
+        "reason": "To grow pale versus to feel ashamed; potentially related reactions but not interchangeable meanings."
       }
     ]
   },
