@@ -11059,7 +11059,7 @@
       "sourceScopedWholeGlossMappings": 1500,
       "sourceScopedAlternativeMappings": 452,
       "curatedSynonymFamilies": 23,
-      "readerVerifiedJastrowPhrases": 1943,
+      "readerVerifiedJastrowPhrases": 1952,
       "remainingCandidateRows": 3591,
       "runtimeRuleHandledExactAlternatives": 2440,
       "ambiguityFlaggedExactCandidates": 475,
@@ -11075,7 +11075,7 @@
     "checks": {
       "unifiedMeaningTests": "passed",
       "communityDictionary": "passed",
-      "phraseExtractorAudit": "passed: all 1,943 reviewed Jastrow phrases emitted by JastrowReadingView.phrases",
+      "phraseExtractorAudit": "passed: all 1,952 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
       "hebrewConsolidation": "passed: source/grouping tests, Hebrew UI/offline checks, and review-queue build",
       "candidateInventory": "passed: rebuilt from all 47,919 original source entries",
       "englishOfflineBavliBuild": "passed",
