@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,337,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,338,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3435,6 +3435,19 @@ const commonerMeaning=U.merge([
  {id:5647,entry:sourceByRef.get('KRU05647'),meanings:[{text:'common, popular, private',label:'1'}]}
 ],S.normalize(sourceByRef.get('E00117').h));
 assert(commonerMeaning.some(group=>group.sources.some(source=>source.entry.r==='E00117')&&group.sources.some(source=>source.entry.r==='KRU05647')),'Jastrow private man and Krupnik common/private sense must consolidate without merging unrelated meanings');
+
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU05598','E00035','promise','divine promise')),'the shared divine-promise sense must have a source-scoped mapping');
+const assuranceFaithPromise=U.merge([
+ {id:35598,entry:sourceByRef.get('E00035'),meanings:[{text:'assurance, divine promise, faith',label:'',section:''}]},
+ {id:5598,entry:sourceByRef.get('KRU05598'),meanings:[
+  {text:'assurance, confidence',label:'1'},
+  {text:'promise',label:'2'},
+  {text:'faith',label:'3'}
+ ]}
+],S.normalize(sourceByRef.get('E00035').h));
+const divinePromise=assuranceFaithPromise.find(group=>group.text.toLowerCase().includes('promise'));
+assert(divinePromise&&divinePromise.sources.some(source=>source.entry.r==='E00035')&&divinePromise.sources.some(source=>source.entry.r==='KRU05598'&&source.meaning.label==='2'),'divine promise must consolidate specifically with Krupnik sense 2');
+assert(!divinePromise.sources.some(source=>source.entry.r==='KRU05598'&&source.meaning.label!=='2'),'the divine-promise mapping must not collapse assurance or faith into the promise sense');
 
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU06997','H00736','necessaries of life','life, support; health')),'a compound חיי נפש expression must not be equated with the general headword life');
 assertNoCrossSourceMerge('KRU06997','H00736','necessaries of life','life, support; health','חיים','the compound necessaries-of-life phrase must remain distinct from the general life sense');
