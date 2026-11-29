@@ -2510,10 +2510,12 @@
   ["KRU12984","N01216","underground passage","underground passage"],
   ["KRU13000","N01251","to strike against","to strike against"],
   ["KRU13204","O00208","systematic scholar","systematic scholar"],
-  ["KRU13347","O00452","to press out","to press out"],
-  ["KRU13347","O00452","to wring","wring"],
-  ["KRU13399","O00530","old age","old age"],
-  ["KRU13404","O00530","gray head","gray head"],
+  // Both verb alternatives are one source sense; preserve their common sense identity.
+  ["KRU13347","O00452","to press out","to press out","press-wring-sense","press-wring-sense"],
+  ["KRU13347","O00452","to wring","wring","press-wring-sense","press-wring-sense"],
+  // Jastrow's single combined gloss maps to two Krupnik records but one shared sense.
+  ["KRU13399","O00530","old age","old age","old-greyhead-sense","old-greyhead-sense"],
+  ["KRU13404","O00530","gray head","gray head","old-greyhead-sense","old-greyhead-sense"],
   ["KRU13453","O00619","lime-burner","lime-burner"],
   ["KRU13453","O00619","worker in lime","worker in lime"],
   ["KRU13548","O00789","adequate power","adequate power"],
