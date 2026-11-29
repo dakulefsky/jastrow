@@ -2505,6 +2505,8 @@
   ["KRU08324","I00859","to cast","to cast with force"],
   // Both entries cite the same Tosefta passage for the same fish name; retain Jastrow species detail.
   ["KRU09329","K00554","a fish","small fish"],
+  // Jastrow defines the term as a private/common man; Krupnik's same lemma gives "common, popular, private".
+  ["KRU05647","E00117","private","private man"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
