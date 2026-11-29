@@ -2455,7 +2455,7 @@
   // Both cite Maaserot IV:1 for boiling vegetables/produce.
   ["KRU19167","U01380","to boil","to boil thoroughly"],
   // Both cite Yerushalmi Pesachim II:29c for fatty residue/substance.
-  ["KRU19243","U01505","fat, fatty substance","fatty, oily substance"],
+  ["KRU19243","U01505","fatty substance","fatty, oily substance"],
   // Both cite Bava Batra 73a for telling a story.
   ["KRU19310","U01653","to tell","to tell a story"],
   ["KRU07294","H01218","to pass a restrictive law","to pass a restrictive law"],
