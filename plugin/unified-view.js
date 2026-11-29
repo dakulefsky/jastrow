@@ -1922,6 +1922,8 @@
   // E00194 explicitly cross-refers to A00544 and repeats its border/rim gloss.
   ["KRU05683","A00544","rim","border of a vessel, rim"],
   ["KRU05683","E00194","rim","border, rim"],
+  // Both entries cite Berakhot 58a for royal appointment/permission.
+  ["KRU06087","E00881","permission, appointment","appointment to office, authority, royal patent"],
  ].filter(pair=>Array.isArray(pair)&&pair.length===4).map(pair=>{const [a,b,x,y]=pair;return [a,b].sort().join('|')+'::'+[clean(x),clean(y)].sort().join(' | ');}));
  // Alternative-level matches are narrower than whole-gloss matches:
  // one shared sense can consolidate without absorbing neighboring meanings.
