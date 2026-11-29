@@ -12900,5 +12900,22 @@
       }
     ],
     "policy": "Use exact citations and reader phrases; reject mismatched verbal stems and actions, and defer category/subtype or bundled-gloss cases."
+  },
+  "twentiethSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "2f9ec0725c65625d16d9f88e130007c03feb67e9",
+    "accepted": [
+      {
+        "krupnik": "KRU12697",
+        "jastrow": "N00722",
+        "krupnikGloss": "shaking of a garment",
+        "jastrowGloss": "shaking",
+        "evidence": "Both original records cite Bava Metzia 29b for the act of shaking a garment; Jastrow's reader-emitted phrase is the shorter 'shaking', and Krupnik states 'shaking of a garment'.",
+        "safeguard": "Source-scoped to this exact Jastrow/Krupnik pair. The shared wording is not added to a global synonym family, and unreviewed lookalike records remain separate."
+      }
+    ],
+    "rejected": [],
+    "deferred": [],
+    "policy": "Approve phrase-level overlap only when the original citation and referent agree; retain the mapping at exact source-record granularity."
   }
 }
