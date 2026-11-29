@@ -2528,6 +2528,9 @@
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   ["KRU03793","C00356","laughter","laughter"],
   ["KRU03793","C00356","sneer","sneer"],
+  // Jastrow combines both actions in one sense; Krupnik numbers them separately.
+  ["KRU04973","D00389","to tread","to tread"],
+  ["KRU04973","D00389","to thresh","thresh"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
