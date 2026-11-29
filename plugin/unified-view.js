@@ -2707,6 +2707,14 @@
   ["KRU07397","H01406","clay","rough clay"],
   // Both entries cite Yerushalmi Avodah Zarah I:39d for the same species of dates.
   ["KRU07445","H01493","a species of dates","dates"],
+  // Jastrow's alternate חֲצָד entry and Krupnik cite the same Yerushalmi passage and identify the same date species.
+  ["KRU07445","H01497","a species of dates","dates"],
+  // Both cite Kelim IX:8 for the joint/collar of reeds and stalks.
+  ["KRU11321","M01273","joint of plants","the joint"],
+  // Both cite Targum Isaiah XVII:1 for debris of a ruined place.
+  ["KRU11070","M00902","debris","a pile of debris"],
+  // Both cite Pesikta Aḥăré p. 168a for the mechanism of Solomon's throne.
+  ["KRU11570","M01711","contrivance","mechanic contrivance"],
   // Both cite Hullin 67a for the same gnat/insect.
   ["KRU08401","J00041","a sort of gnat","gnat"],
   // Both cite Hullin III:3 for the bird being cast/knocked against the wall.
