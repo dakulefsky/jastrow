@@ -3471,7 +3471,7 @@ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU10157','L00349','lap
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU10733','M00368','to dilute the wine','dilute')),'the Yalkut Isaiah wine-diluting sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11029','M00833','white colour','white')),'the Targum Leviticus white-colour sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11147','M01022','treasure','treasure in charge')),'the Sanhedrin 100b treasure sense must be source-scoped');
-assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11303','M01243','course at dinner','course')),'the Tanhuma B'reshit course sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11303','M01243','course at dinner','course')),'the Tanhuma Bereshit 2 course sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11643','M01858','guest','invited guest')),'the Genesis Rabbah 71 invited-guest sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11680','M01906','slap','slap in the face')),'the Exodus Rabbah 15 slap sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU12135','M02817','fire signal','signal')),'the Rosh Hashanah II:2 fire-signal sense must be source-scoped');
