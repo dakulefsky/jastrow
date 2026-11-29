@@ -1385,8 +1385,8 @@ assert.equal(labelBridge[0].sources.length,2,'both source records must remain av
 assert.equal(labelBridge[0].form,'ithpe','retain the normalized explicit grammatical label when the other source omits one');
 
 const exactAlternativeBridge=U.merge([
- {id:110,entry:{h:'בְּרִי I',r:'KRU03319',source:'krupnik'},meanings:[{text:'to get well',label:''}]},
- {id:111,entry:{h:'בְּרִי I',r:'B01236',source:'jastrow'},meanings:[{text:'to get well, recover',label:'Hif.'},{text:'to be strong',label:'Hif.'}]}
+ {id:110,entry:{h:'בְּרִי I',r:'KRU-EXACT',source:'krupnik'},meanings:[{text:'to get well',label:''}]},
+ {id:111,entry:{h:'בְּרִי I',r:'B-EXACT',source:'jastrow'},meanings:[{text:'to get well, recover',label:'Hif.'},{text:'to be strong',label:'Hif.'}]}
 ],'ברי');
 assert.equal(exactAlternativeBridge.length,2,'an unambiguous exact alternative should merge without absorbing a separate semicolon-delimited sense');
 const exactAlternativeShared=exactAlternativeBridge.find(group=>group.sources.length===2);
