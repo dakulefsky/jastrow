@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,350,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,353,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3464,6 +3464,27 @@ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU07397','H01406','cla
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU07445','H01493','a species of dates','dates')),'the Yerushalmi Avodah Zarah I:39d date-species sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU08401','J00041','a sort of gnat','gnat')),'the Hullin 67a gnat sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU08324','I00859','to cast','to cast about')),'the Hullin III:3 cast/knock sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU09573','K00860','to bring in','bring home')),'the Bava Kamma VI:1 bring-in sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU09746','K01086','the crest of the cock','crest')),'the Shabbat 110b cock-crest sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU10025','L00127','legion','Roman legion')),'the Roman legion sense must be source-scoped');
+
+const bringInMeaning=U.merge([
+ {id:860,entry:sourceByRef.get('K00860'),meanings:[{text:'to collect, gather; to cover, shelter, bring home',label:'1'}]},
+ {id:9573,entry:sourceByRef.get('KRU09573'),meanings:[{text:'to bring in, to shelter',label:'1'}]}
+],S.normalize(sourceByRef.get('K00860').h));
+assert(bringInMeaning.some(group=>group.sources.some(source=>source.entry.r==='K00860')&&group.sources.some(source=>source.entry.r==='KRU09573')),'the bring-home/bring-in sense must merge on Bava Kamma VI:1');
+
+const crestMeaning=U.merge([
+ {id:1086,entry:sourceByRef.get('K01086'),meanings:[{text:'crown, crest',label:''}]},
+ {id:9746,entry:sourceByRef.get('KRU09746'),meanings:[{text:'the crest of the cock',label:''}]}
+],S.normalize(sourceByRef.get('K01086').h));
+assert(crestMeaning.some(group=>group.sources.some(source=>source.entry.r==='K01086')&&group.sources.some(source=>source.entry.r==='KRU09746')),'the rooster crest sense must merge on Shabbat 110b');
+
+const legionMeaning=U.merge([
+ {id:127,entry:sourceByRef.get('L00127'),meanings:[{text:'Roman legion',label:''}]},
+ {id:10025,entry:sourceByRef.get('KRU10025'),meanings:[{text:'legion',label:''}]}
+],S.normalize(sourceByRef.get('L00127').h));
+assert(legionMeaning.some(group=>group.sources.some(source=>source.entry.r==='L00127')&&group.sources.some(source=>source.entry.r==='KRU10025')),'the Roman legion/legion glosses must consolidate');
 
 const gnatMeaning=U.merge([
  {id:41,entry:sourceByRef.get('J00041'),meanings:[{text:'gnat, a',label:''}]},
@@ -3498,7 +3519,14 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU07231','H01123','to cast i
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU08746','J00482','to take counsel','to counsel')),'the reflexive take-counsel form must remain distinct from base-form counsel');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU08746','J00482','to counsel','to take counsel, to deliberate, plan.')),'the base-form counsel sense must remain distinct from reflexive take-counsel');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU08801','J00556','to set on fire','to burn; to be on fire')),'the causative set-on-fire form must remain distinct from intransitive burning');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU09509','J00789','how! how many! how much!','how many, many')),'the many/interrogative numbered senses must remain distinct');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU09880','K01324','to be proper, to be fit','to be made fit; to be pronounced fit; to be prepared; to be fitted for levitical uncleanness')),'the Qal fit sense must remain distinct from the Hifil qualification sense');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU09469','K00734','coronation','coronation tax')),'coronation must remain distinct from the coronation tax');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU09927','K01392','to be afflicted with leprosy','to be smitten, afflicted')),'the specific leprosy sense must remain distinct from general affliction');
 for(const [kr,jr,kg,jg] of [
+ ['KRU09646','K00981','branch','top branch'],
+ ['KRU09914','K01372','stain','dark-red stain'],
+ ['KRU09825','K01224','rectum','large intestines, great-gut and rectum'],
  ['KRU08326','I00860','to knock','to throw, strike, knock down'],
  ['KRU08840','J00609','a species of fish','fish'],
  ['KRU08937','J00751','cord','strong cord'],
