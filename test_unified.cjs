@@ -4142,6 +4142,7 @@ for(const [kr,jr,kg,jg] of [
  ['KRU04257','C00871','the wheel of) fortune','wheel'],
  ['KRU06229','G00040','purchase','purchase money'],
  ['KRU09417','K00677','a mad dog','dog'],
+ ['KRU08552','J00234','weight, heaviness','feeling of heaviness;'],
  ['KRU08594','J00294','to be warm, hot','to be in hot passion'],
  ['KRU04257','C00872','wheel','the wheel of) fortune'],
  ['KRU04361','C00995','the shape of a Gamma','Gamma, the third letter of the Greek alphabet'],
