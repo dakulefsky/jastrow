@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 348 retained alternative-level mappings (1,848 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 408 retained alternative-level mappings (1,908 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 348,
+    "reviewedSourceAlternativePairCount": 408,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -12444,5 +12444,66 @@
       }
     ],
     "policy": "Use exact cited context for accepted partial mappings; defer any candidate where comma-separated alternatives would be absorbed into one result or where grammar, specificity, or source citation remains uncertain."
+  },
+  "inventory": {
+    "generatedFromCommit": "9916d3a42ab9f13383adbb84f588f2406d3bb5e4",
+    "latestGeneratedFromCommit": "9916d3a42ab9f13383adbb84f588f2406d3bb5e4",
+    "sourceEntries": 47919,
+    "jastrowEntries": 32508,
+    "krupnikEntries": 15407,
+    "jastrowEntriesWithReaderPhrases": 19341,
+    "sharedHeadwordRecordPairs": 16731,
+    "jastrowHeadwordIndexAssociations": 43604,
+    "exactAlternativeCandidates": 2926,
+    "runtimeRuleHandledCandidates": 2441,
+    "ambiguityFlaggedExactCandidates": 485,
+    "nonExactSemanticCandidates": 775,
+    "rejectedKnownCandidates": 144,
+    "deferredKnownCandidates": 168,
+    "candidates": 3701,
+    "reviewedSourceAlternativePairCount": 408,
+    "reviewedSourceGlossPairCount": 1500,
+    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 9916d3a. It contains 3,701 rows: 2,441 guarded runtime exact-alternative matches, 485 ambiguity-flagged exact candidates, and 775 non-exact semantic candidates. 144 known false positives are rejected and 168 uncertain or sense-boundary cases are deferred. Manual review remains 1,260 candidates (485 ambiguity-flagged exact matches plus 775 non-exact semantic candidates). This is a review inventory, not an approval list."
+  },
+  "fourteenthSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "9916d3a42ab9f13383adbb84f588f2406d3bb5e4",
+    "accepted": [
+      {
+        "krupnik": "KRU07445",
+        "jastrow": "H01497",
+        "krupnikGloss": "a species of dates",
+        "jastrowGloss": "dates",
+        "evidence": "Both source records identify חֲצָד as a species of dates and cite the same Yerushalmi Avodah Zarah I:39d passage. Jastrow explicitly cross-references its parallel חֲצָב entry.",
+        "safeguard": "Source-scoped to H01497/KRU07445; original glosses remain intact."
+      },
+      {
+        "krupnik": "KRU11321",
+        "jastrow": "M01273",
+        "krupnikGloss": "joint of plants",
+        "jastrowGloss": "the joint",
+        "evidence": "Both cite Kelim IX:8 and describe the joint/collar of reeds or stalks (including the second joint of a stalk).",
+        "safeguard": "Source-scoped to the plant-joint phrase only; no other senses of מִיצָה are merged."
+      },
+      {
+        "krupnik": "KRU11070",
+        "jastrow": "M00902",
+        "krupnikGloss": "debris",
+        "jastrowGloss": "a pile of debris",
+        "evidence": "Both cite Targum Isaiah XVII:1 for the ruined-place phrase כרך מחמרא; Jastrow defines it as a pile or mound of debris and Krupnik as debris/ruin.",
+        "safeguard": "Source-scoped to the Targum Isaiah phrase; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU11570",
+        "jastrow": "M01711",
+        "krupnikGloss": "contrivance",
+        "jastrowGloss": "mechanic contrivance",
+        "evidence": "Both source records cite Pesikta Aḥăré p. 168a in the account of the mechanism of Solomon's throne; the lexical item denotes the mechanical device/contrivance.",
+        "safeguard": "Source-scoped to the mechanism sense; no general 'art/charm' meanings are globally collapsed."
+      }
+    ],
+    "rejected": [],
+    "deferred": [],
+    "policy": "Approve only source-scoped phrase equivalences supported by the same cited passage and matching referent; retain the complete original dictionary wording and all unmatched senses."
   }
 }
