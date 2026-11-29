@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,451,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,453,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -179,6 +179,20 @@ const malletHead=U.merge([
 const reviewedMalletHead=malletHead.find(group=>group.sources.some(source=>source.entry.r==='M02378'));
 assert(reviewedMalletHead&&reviewedMalletHead.sources.some(source=>source.entry.r==='KRU11916'),'the Bekhorot mallet-head sense should consolidate despite source hyphenation');
 assert.equal(reviewedMalletHead.sources.length,2,'the mallet-head mapping should join exactly the reviewed pair');
+
+// Jastrow and Krupnik both cite Bava Kama 85a for pathological growths.
+// Match "morbid growths" and "swellings" separately; do not absorb the
+// neighboring "ulcers" and "eruptions" alternatives into either result.
+const pathologicalGrowth=U.merge([
+ {id:99041,entry:{h:'צֶמַח',r:'R00567'},meanings:[{text:'morbid growths, swellings, ulcers, eruptions',label:''}]},
+ {id:99042,entry:{h:'צֶמַח',r:'KRU16515',source:'krupnik'},meanings:[{text:'swelling, morbid growth',label:''}]}
+],'צמח');
+const morbidGrowth=pathologicalGrowth.find(group=>group.sources.some(source=>source.entry.r==='R00567'&&source.meaning.text.includes('morbid growths')));
+const swelling=pathologicalGrowth.find(group=>group.sources.some(source=>source.entry.r==='R00567'&&source.meaning.text.includes('swellings')));
+assert(morbidGrowth&&morbidGrowth.sources.some(source=>source.entry.r==='KRU16515'&&source.meaning.text.includes('morbid growth')),'the morbid-growth alternatives should pair');
+assert(swelling&&swelling.sources.some(source=>source.entry.r==='KRU16515'&&source.meaning.text.includes('swelling')),'the swelling alternatives should pair');
+assert.notEqual(morbidGrowth,swelling,'the two distinct source alternatives must remain separate');
+assert(!morbidGrowth.sources.some(source=>/ulcers|eruptions/.test(source.meaning.text))&&!swelling.sources.some(source=>/ulcers|eruptions/.test(source.meaning.text)),'unmapped ulcers and eruptions must not be absorbed into the reviewed alternatives');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
