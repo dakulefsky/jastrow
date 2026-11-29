@@ -2032,6 +2032,7 @@
   ["KRU04257","C00871","the wheel of) fortune","wheel","Rejected: Krupnik's numbered sense is the figurative wheel of fortune/changes of fortune, while Jastrow's phrase is the physical wheel or wheel-work. These are distinct senses under the same headword."],
   ["KRU06229","G00040","purchase","purchase money","Rejected: Krupnik's 'purchase' denotes the act or transaction of buying; Jastrow's numbered sense is the money paid for a purchase. The transaction and its payment are not synonyms."],
   ["KRU09417","K00677","a mad dog","dog","Rejected: Krupnik defines the specific condition 'mad dog'; Jastrow's candidate is the general animal term 'dog'. A narrower subtype is not interchangeable with the general meaning."],
+  ["KRU03339","B01267","bending the knee","knee, young shoot.","Rejected: Jastrow's 'knee, young shoot' is its separately numbered young-shoot sense; Krupnik's candidate is sense 1, bending the knee. The same headword does not make these senses equivalent."],
   ["KRU08594","J00294","to be warm, hot","to be in hot passion","Rejected: Jastrow describes ordinary warmth/heat and heating a flock; Krupnik's reflexive stem is specifically to become heated with passion. The shared root and word 'hot' do not establish the same verbal sense."],
   ["KRU04257","C00872","wheel","the wheel of) fortune","Rejected: Jastrow's candidate is the physical wheel, while Krupnik's numbered sense is the figurative wheel of fortune. They are distinct senses under the same headword."],
   ["KRU04361","C00995","the shape of a Gamma","Gamma, the third letter of the Greek alphabet","Rejected: Jastrow's sense is an object shaped like the Greek letter Gamma; Krupnik defines the letter itself. Shape and letter are related but not synonymous."],
@@ -2164,6 +2165,12 @@
   ["KRU03083","B01037","to inquire, to ask","to ask, want, desire; to require","Deferred: Jastrow's numbered sense 3 is desire/require, and it is already source-mapped to Krupnik sense 3. The shared word 'ask' must not cross-link it to Krupnik's inquiry sense 1."],
   ["KRU03083","B01037","to pray, to ask for mercy","to search, inquire, ask, examine","Deferred: Jastrow's numbered sense 1 is inquiry/search, and it is already source-mapped to Krupnik sense 1. The shared word 'ask' must not cross-link it to Krupnik's prayer sense 2."],
   ["KRU03083","B01037","to pray, to ask for mercy","to ask, want, desire; to require","Deferred: Jastrow's numbered sense 3 is desire/require, and it is already source-mapped to Krupnik sense 3. The shared word 'ask' must not cross-link it to Krupnik's prayer sense 2."],
+  ["KRU19845","V00552","band","band of oppressors, band of demons","Deferred: the exact alternative 'band of demons' is already mapped from the shared Berakhot 51a passage. The remaining 'band of oppressors' wording is broader and is not independently supported by the cited passage; do not let it create a second, broader match."],
+  ["KRU04383","C01035","entirely","holocaust, entirely burnt","Deferred: Jastrow's numbered sense is the noun/adjectival phrase 'holocaust, entirely burnt', while Krupnik's numbered gloss is the adverb 'entirely'. The shared Targum passage is relevant, but the grammatical and semantic boundary needs source-level review."],
+  ["KRU05283","D00793","male offspring","male, man","Deferred: Krupnik's fifth numbered sense is 'male offspring'; Jastrow's candidate is its broader first sense 'male, man'. The example phrase in Jastrow does not prove the dictionary senses are identical."],
+  ["KRU05283","D00793","male","the male of the flock, ram","Deferred: Krupnik's first sense 'male' and Jastrow's contextual phrase 'male of the flock, ram' are not a safe one-to-one match; Krupnik separately lists 'ram' as sense 2."],
+  ["KRU05607","E00048","the kindling of fire","heating, fire","Deferred: Jastrow's entry contains several numbered senses, including the Sabbath law and destruction; its broad 'heating, fire' phrase should not be collapsed into Krupnik's specific 'kindling of fire' sense without isolating the exact numbered meaning."],
+  ["KRU06546","G00652","to be dependent","to be made dependent on, to obligate one’s self, to be obliged to regard","Deferred: Krupnik's candidate is a Nifal/reflexive 'to be dependent' sense; Jastrow's participle-passive phrase includes causative/obligatory meanings. The shared dependent wording does not establish matching voice and valency."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2564,6 +2571,10 @@
   ["KRU06436","G00455","to be entitled, to take possession","to take possession"],
   // Both Krupnik spellings mean lodger; Jastrow cites the same commoner/dweller usage.
   ["KRU05087","D00542","lodger","lodger"],
+  // The same Targum Psalm 114:3 passage defines the turn-back sense in both dictionaries.
+  ["KRU06892","H00561","to turn back","to turn"],
+  // Both cite Bava Kamma 116b for the boatman's ordinary course.
+  ["KRU04857","D00220","course","ordinary course"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
