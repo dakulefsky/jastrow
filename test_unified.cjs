@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,372,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,375,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3486,6 +3486,27 @@ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13544','O00783','dry
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13614','O00893','to look','to look out')),'the Leviticus Rabbah 34 looking sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13911','O01426','book','Biblical book')),'the Megillah 22a Biblical-book sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13949','O01497','to paint red','to paint')),'the Bekhorot IX:7 red-painting sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU14313','P00432','Temple court','court')),'the Targum Isaiah X:32 Temple-court sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU14506','P00717','a species of thistles','thistles')),'the Genesis Rabbah 20 cardoon sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU14820','P01299','felt-soles','felt-soles with heels')),'the Beitzah 15a felt-footwear sense must be source-scoped');
+
+const templeCourtMeaning=U.merge([
+ {id:432,entry:sourceByRef.get('P00432'),meanings:[{text:'court',label:''}]},
+ {id:14313,entry:sourceByRef.get('KRU14313'),meanings:[{text:'Temple court',label:''}]}
+],S.normalize(sourceByRef.get('P00432').h));
+assert(templeCourtMeaning.some(group=>group.sources.some(source=>source.entry.r==='P00432')&&group.sources.some(source=>source.entry.r==='KRU14313')),'the Temple-court glosses must merge on Targum Isaiah X:32');
+
+const cardoonMeaning=U.merge([
+ {id:717,entry:sourceByRef.get('P00717'),meanings:[{text:'thistles, cardoon',label:''}]},
+ {id:14506,entry:sourceByRef.get('KRU14506'),meanings:[{text:'a species of thistles',label:''}]}
+],S.normalize(sourceByRef.get('P00717').h));
+assert(cardoonMeaning.some(group=>group.sources.some(source=>source.entry.r==='P00717')&&group.sources.some(source=>source.entry.r==='KRU14506')),'the cardoon/thistle glosses must merge on Genesis Rabbah 20');
+
+const feltSolesMeaning=U.merge([
+ {id:1299,entry:sourceByRef.get('P01299'),meanings:[{text:'felt-soles with heels',label:''}]},
+ {id:14820,entry:sourceByRef.get('KRU14820'),meanings:[{text:'felt-soles',label:''}]}
+],S.normalize(sourceByRef.get('P01299').h));
+assert(feltSolesMeaning.some(group=>group.sources.some(source=>source.entry.r==='P01299')&&group.sources.some(source=>source.entry.r==='KRU14820')),'the felt-sole glosses must merge on Beitzah 15a');
 
 const coverMeaning=U.merge([
  {id:463,entry:sourceByRef.get('O00463'),meanings:[{text:'to put on as a cover; to tilt over, invert',label:''}]},
@@ -3685,7 +3706,19 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU14003','O01598','putrid su
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13028','N01300','to cause to forget','to forget')),'causative forgetting must remain distinct from forgetting');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13028','N01301','to cause to forget','to forget')),'causative forgetting must remain distinct from forgetting in the alternate form');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13065','N01356','to cause to blow','to blow')),'causative blowing must remain distinct from blowing');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU14050','O01705','to stop speaking','to stop up, close, shut')),'stopping speech must remain distinct from stopping up an object');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU14118','P00089','to circle','to draw a circle')),'circling must remain distinct from drawing a circle');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU14686','P01052','to keep engaged','to work at, be engaged in')),'causative keeping-engaged must remain distinct from working at');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU14662','P00972','to fast','to cause privation; to cause to fast')),'causing a fast must remain distinct from fasting');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU14634','P00903','to be made dim','to be dim')),'causative dimming must remain distinct from being dim');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU14634','P00904','to be made dim','to be dim')),'causative dimming must remain distinct in the alternate entry');
 for(const [kr,jr,kg,jg] of [
+ ['KRU14085','P00046','basket','a large basket'],
+ ['KRU14246','P00279','standing','standing at meetings, attendance while standing'],
+ ['KRU14289','P00380','old wine','old'],
+ ['KRU14444','P00629','dough','started dough'],
+ ['KRU14593','P00867','jet of urine','continuous flow, jet'],
+ ['KRU14772','P01188','undoing of a prohibition','uprooting, undoing'],
  ['KRU12710','N00746','song of glory','glory; use of the stem'],
  ['KRU12841','N00985','ditch','a wedge-like ditch'],
  ['KRU13013','N01284','to pass (a knife)','to move, remove, pass'],
