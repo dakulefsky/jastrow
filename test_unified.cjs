@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,361,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,364,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3475,6 +3475,28 @@ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11303','M01243','cou
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11643','M01858','guest','invited guest')),'the Genesis Rabbah 71 invited-guest sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU11680','M01906','slap','slap in the face')),'the Exodus Rabbah 15 slap sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU12135','M02817','fire signal','signal')),'the Rosh Hashanah II:2 fire-signal sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU12230','M02992','wedding) feast','feast')),'the Lamentations Rabbah I:7 wedding-feast sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU12508','N00403','of Nazareth (in Galilaea)','of Nazareth')),'the Sanhedrin 43a Nazareth sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU12578','N00536','baker','professional baker')),'the Tosefta Challah I:7 baker sense must be source-scoped');
+
+const weddingFeastMeaning=U.merge([
+ {id:2992,entry:sourceByRef.get('M02992'),meanings:[{text:'drinking; feast',label:''}]},
+ {id:12230,entry:sourceByRef.get('KRU12230'),meanings:[{text:'wedding) feast',label:''}]}
+],S.normalize(sourceByRef.get('M02992').h));
+assert(weddingFeastMeaning.some(group=>group.sources.some(source=>source.entry.r==='M02992')&&group.sources.some(source=>source.entry.r==='KRU12230')&&group.text.includes('feast')),'the wedding-feast segment must merge on Lamentations Rabbah I:7');
+assert(weddingFeastMeaning.some(group=>group.sources.some(source=>source.entry.r==='M02992')&&!group.sources.some(source=>source.entry.r==='KRU12230')&&group.text.includes('drinking')),'the separate drinking segment must remain independent');
+
+const nazarethMeaning=U.merge([
+ {id:403,entry:sourceByRef.get('N00403'),meanings:[{text:'Nazarene, of Nazareth',label:''}]},
+ {id:12508,entry:sourceByRef.get('KRU12508'),meanings:[{text:'of Nazareth (in Galilaea)',label:'1'}]}
+],S.normalize(sourceByRef.get('N00403').h));
+assert(nazarethMeaning.some(group=>group.sources.some(source=>source.entry.r==='N00403')&&group.sources.some(source=>source.entry.r==='KRU12508')),'the Nazareth designation must merge on Sanhedrin 43a');
+
+const bakerMeaning=U.merge([
+ {id:536,entry:sourceByRef.get('N00536'),meanings:[{text:'baker of bread in moulds, professional baker',label:''}]},
+ {id:12578,entry:sourceByRef.get('KRU12578'),meanings:[{text:'baker',label:''}]}
+],S.normalize(sourceByRef.get('N00536').h));
+assert(bakerMeaning.some(group=>group.sources.some(source=>source.entry.r==='N00536')&&group.sources.some(source=>source.entry.r==='KRU12578')),'the professional-baker glosses must merge on Tosefta Challah I:7');
 
 const courseDinnerMeaning=U.merge([
  {id:1243,entry:sourceByRef.get('M01243'),meanings:[{text:'course',label:''}]},
@@ -3588,7 +3610,14 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12112','M02786','fist','a 
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU11379','M01366','hammer','striking with the hammer')),'the hammer instrument must remain distinct from the act of striking');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU11593','M01759','afternoon prayer','afternoon')),'the afternoon prayer must remain distinct from the time of day');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12052','M02669','haughty','a haughty man')),'the adjective must remain distinct from the person noun');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12466','N00340','to rest','to set at rest; to set down, place')),'the transitive setting-at-rest sense must remain distinct from intransitive rest');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12466','N00340','to rest','to wish rest')),'wishing rest must remain distinct from resting');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12466','N00341','to rest','to give rest, to assuage')),'the causative giving-rest sense must remain distinct from intransitive rest');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12574','N00534','to go down','to put down')),'transitive putting down must remain distinct from intransitive going down');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12574','N00534','to go down','to put down, rest; to let come down')),'letting down must remain distinct from going down');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12604','N00572','to move','to cause to move')),'causing movement must remain distinct from moving');
 for(const [kr,jr,kg,jg] of [
+ ['KRU12299','M03110','contempt','subject for self-elevation, object of contempt'],
  ['KRU11421','M01463','a full month, of thirty days','full.'],
  ['KRU12042','M02645','garment','a garment made of'],
  ['KRU10029','L00133','a small vessel','bottle, a vessel'],
