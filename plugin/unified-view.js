@@ -2323,6 +2323,10 @@
 
   ["KRU11593","M01758","rest","going to rest, decline","Deferred: Jastrow's phrase is a specific verbal/temporal sense ('going to rest, decline'), while Krupnik's gloss is the noun 'rest' and cites a different passage. Keep separate pending source-level sense verification."],
   ["KRU11594","M01759","afternoon prayer","afternoon","Deferred: Jastrow's phrase denotes the time of afternoon and may also name the Minḥah prayer by extension; Krupnik defines the liturgical afternoon prayer specifically. The citations differ, so the relation is not yet a demonstrated one-to-one equivalence."],
+
+  ["KRU09223","K00407","sexual fitness","fitness, legitimacy, being","Deferred: Jastrow's gloss is broad ('fitness, legitimacy, being') and the source entry also uses 'fitness' in a sexual context, while Krupnik explicitly separates 'sexual fitness' as numbered sense 2 from general fitness sense 1. Do not bridge those numbered senses without a finer Jastrow phrase boundary."],
+  ["KRU08937","J00751","cord","the cord of the bow","Deferred: Jastrow's phrase specifies a bowstring, while Krupnik's 'cord' sense is illustrated by catapult cords in Moed Katan 26a; the same entry has other rope senses, so this candidate is not yet a one-to-one source match."],
+  ["KRU11553","M01684","something real","substance; substantial, real","Deferred: Jastrow combines a noun sense ('substance') with adjectival wording ('substantial, real'), while Krupnik distinguishes 'something real' from separate numbered senses of substance and substantial contents. The shared concept needs a narrower reader phrase before mapping."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
