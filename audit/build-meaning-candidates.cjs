@@ -164,6 +164,10 @@ const alreadyReviewedOfficialDocument=filterUnreviewedAlternativeMatches('D00656
  {jastrow:'official document',krupnik:'document'}
 ]);
 assert.equal(alreadyReviewedOfficialDocument.length,0,'the approved official-document/document alternative mapping must not reappear as a pending candidate');
+const alreadyReviewedFishName=filterUnreviewedAlternativeMatches('K00554|KRU09329',[
+ {jastrow:'small fish',krupnik:'a fish'}
+]);
+assert.equal(alreadyReviewedFishName.length,0,'the source-reviewed fish-name mapping must not reappear in the semantic review queue');
 
 if(samePartOfSpeech('to lament','lament'))throw new Error('Candidate queue must preserve verb/noun distinctions');
 if(!samePartOfSpeech('to lament','to mourn'))throw new Error('Same-part-of-speech synonyms should remain reviewable');
