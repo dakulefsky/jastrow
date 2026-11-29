@@ -2889,9 +2889,10 @@
     continue;
    }
    const classified=alternatives.map((value,alternativeIndex)=>{
-    const matches=mappings.filter(mapping=>mapping.exact?clean(value)===clean(mapping.own):alternativeKey(value)===alternativeKey(mapping.own));
-    const bucketKeys=[...new Set(matches.map(mapping=>mapping.key))];
-    const groupKey=[...new Set(matches.map(mapping=>mapping.targetGroup||mapping.key))].sort().join('||')||bucketKeys.slice().sort().join('||');
+    const matches=mapping=>mapping.exact?clean(value)===clean(mapping.own):alternativeKey(value)===alternativeKey(mapping.own);
+    const reviewedMatches=reviewedMappings.filter(matches),dynamicMatches=dynamicMappings.filter(matches),allMatches=[...reviewedMatches,...dynamicMatches];
+    const bucketKeys=[...new Set(allMatches.map(mapping=>mapping.key))];
+    const groupKey=reviewedMatches.length?[...new Set(reviewedMatches.map(mapping=>mapping.targetGroup||mapping.key))].sort().join('||'):[...new Set(dynamicMatches.map(mapping=>mapping.key))].sort().join('||');
     return {text:contextualAlternative(value,segment),bucketKeys,groupKey,alternativeIndex};
    });
    // Alternatives that point to the same reviewed source pair stay together;
