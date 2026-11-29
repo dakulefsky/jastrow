@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,449,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,451,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -158,6 +158,27 @@ const reviewedWineFermentation=wineFermentation.find(group=>group.sources.some(s
 assert(reviewedWineFermentation&&reviewedWineFermentation.sources.some(source=>source.entry.r==='KRU19967'),'the Avodah Zarah 30b fermentation phrase should consolidate');
 assert.equal(reviewedWineFermentation.sources.length,2,'only the reviewed fermentation source pair should consolidate');
 assert(wineFermentation.some(group=>group.sources.length===1&&group.sources[0].entry.r==='KRU-UNREVIEWED'),'an unreviewed fermentation lookalike must remain separate');
+
+// Both dictionaries describe the same turnip-headed person in Bekhorot
+// VII:1 (43b); preserve each source's spelling while joining the same sense.
+const turnipHead=U.merge([
+ {id:99021,entry:{h:'לִפְתָּם',r:'L00655'},meanings:[{text:'one whose head is turnip-shaped',label:''}]},
+ {id:99022,entry:{h:'לִפְתָּם',r:'KRU10399',source:'krupnik'},meanings:[{text:'one whose head is turnipshaped',label:'2'}]},
+ {id:99023,entry:{h:'לִפְתָּם',r:'KRU-UNREVIEWED',source:'krupnik'},meanings:[{text:'one whose head is turnip-shaped',label:''}]}
+],'לפתם');
+const reviewedTurnipHead=turnipHead.find(group=>group.sources.some(source=>source.entry.r==='L00655'));
+assert(reviewedTurnipHead&&reviewedTurnipHead.sources.some(source=>source.entry.r==='KRU10399'),'the Bekhorot turnip-head sense should consolidate despite source hyphenation');
+assert.equal(reviewedTurnipHead.sources.length,2,'only the reviewed turnip-head source pair should consolidate');
+assert(turnipHead.some(group=>group.sources.length===1&&group.sources[0].entry.r==='KRU-UNREVIEWED'),'an unreviewed turnip-head lookalike must remain separate');
+
+// Both entries identify the mallet-headed person in Bekhorot VI:1.
+const malletHead=U.merge([
+ {id:99031,entry:{h:'מַקָּבָן',r:'M02378'},meanings:[{text:'one whose head is mallet-shaped',label:''}]},
+ {id:99032,entry:{h:'מַקָּבָן',r:'KRU11916',source:'krupnik'},meanings:[{text:'one whose head is malletshaped',label:''}]}
+],'מקבן');
+const reviewedMalletHead=malletHead.find(group=>group.sources.some(source=>source.entry.r==='M02378'));
+assert(reviewedMalletHead&&reviewedMalletHead.sources.some(source=>source.entry.r==='KRU11916'),'the Bekhorot mallet-head sense should consolidate despite source hyphenation');
+assert.equal(reviewedMalletHead.sources.length,2,'the mallet-head mapping should join exactly the reviewed pair');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
