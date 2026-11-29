@@ -2121,8 +2121,6 @@
   ["KRU08593","J00288","single, lonely","single authority, opinion of one","Rejected: Krupnik describes an individual/solitary state, while Jastrow's phrase means a single authority or the opinion of one person. The shared word 'single' does not make the institutional/opinion sense equivalent."],
   ["KRU06924","H00617","sin","unexpiated sin, consequence of sin","Rejected: Jastrow's phrase specifies unexpiated sin or its consequence, while Krupnik gives the general category 'sin'. The source glosses do not establish the same individual sense."],
 
-  ["KRU08816","J00581","to make a present","to offer, present","Deferred: Jastrow's Pael phrase 'to offer, present' and Krupnik's Afel 'to make a present' are close but use different derived stems and cite different passages. Preserve the form distinction until the cited examples establish equivalence."],
-  ["KRU07166","H01018","to penetrate","to penetrate into cavities; to perforate","Deferred: Jastrow specifies penetration into cavities/perforation, while Krupnik's phrase is broader. Their cited passages differ, so the shared verb alone is insufficient to establish a one-to-one sense."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU05897","E00566","rule, tradional law","traditional law, tradition, custom.","Deferred: Krupnik sense 1 combines 'rule' and 'traditional law', while Jastrow separates 'practice/adopted opinion/rule' (sense 1) from 'traditional law/tradition/custom' (sense 2). The exact 'rule' alternative is already handled; mapping the second Jastrow sense to the same Krupnik numbered sense could collapse distinct Jastrow senses, so retain for later source review."],
@@ -2316,6 +2314,9 @@
   ["KRU18039","T00357","grumbling woman","grumbling, discontented","Deferred: Krupnik's gloss is a feminine noun ('grumbling woman'), while Jastrow's gloss is adjectival ('grumbling, discontented'). The shared Num. Rabbah context is relevant but the grammatical usage differs."],
   ["KRU17690","S01959","an insect","biting insect.","Deferred: Jastrow specifies a biting insect while Krupnik gives the general insect category; the source usage does not yet establish the same species."],
   ["KRU17719","S02025","pollution","nocturnal pollution","Deferred: Jastrow specifies nocturnal pollution while Krupnik gives the broader pollution sense; preserve the time-specific subtype pending source review."],
+
+  ["KRU08816","J00581","to make a present","to offer, present","Deferred: Jastrow's Pael phrase 'to offer, present' and Krupnik's Afel 'to make a present' are close but use different derived stems and cite different passages. Preserve the form distinction until the cited examples establish equivalence."],
+  ["KRU07166","H01018","to penetrate","to penetrate into cavities; to perforate","Deferred: Jastrow specifies penetration into cavities/perforation, while Krupnik's phrase is broader. Their cited passages differ, so the shared verb alone is insufficient to establish a one-to-one sense."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
