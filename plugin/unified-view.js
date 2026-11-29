@@ -2525,6 +2525,9 @@
   ["KRU19845","V00552","band","band of demons"],
   // Jastrow's "carry away" and Krupnik's "carry" describe the same transitive action; keep other senses apart.
   ["KRU05472","D01079","to carry","to carry away"],
+  // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
+  ["KRU03793","C00356","laughter","laughter"],
+  ["KRU03793","C00356","sneer","sneer"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
