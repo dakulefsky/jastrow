@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "bffc84a5c191266bc224caa19913dfe50e839d33",
-    "latestGeneratedFromCommit": "bffc84a5c191266bc224caa19913dfe50e839d33",
+    "generatedFromCommit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
+    "latestGeneratedFromCommit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,11 +72,11 @@
     "exactAlternativeCandidates": 2943,
     "runtimeRuleHandledCandidates": 2443,
     "ambiguityFlaggedExactCandidates": 500,
-    "nonExactSemanticCandidates": 999,
-    "rejectedKnownCandidates": 75,
-    "deferredKnownCandidates": 75,
-    "candidates": 3942,
-    "note": "Latest inventory regenerated from branch commit bffc84a: 3,942 candidate rows, 2,443 guarded runtime exact-alternative matches, 500 exact-but-ambiguous candidates, and 999 non-exact semantic candidates. Seventy-five known false positives are rejected and 75 uncertain or numbered-sense/extractor-limited cases deferred. The latest review added source-scoped mappings for cutaneous eruption, wasps, sinner, loaf of bread, and official document; earlier source-scoped mappings include the Hifil give-to-taste sense. Both English and Hebrew inventories were regenerated from original sources."
+    "nonExactSemanticCandidates": 1018,
+    "rejectedKnownCandidates": 63,
+    "deferredKnownCandidates": 73,
+    "candidates": 3961,
+    "note": "Latest candidate artifact regenerated from original dictionary data at commit 77a148fc. It contains 3,961 candidate rows: 2,443 guarded runtime exact-alternative matches, 500 ambiguity-flagged exact candidates, and 1,018 non-exact semantic candidates. Sixty-three known false positives are rejected and 73 uncertain/extractor-limited cases deferred. This is a review inventory, not an approval list."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -378,7 +378,7 @@
       }
     ],
     "candidateInventory": {
-      "generatedFromCommit": "976f90a191709d9284a25692c86845a92dc8e6f0",
+      "generatedFromCommit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
       "sourceRecords": 20177,
       "uniqueHeadwordForms": 20104,
       "repeatedHeadwordForms": 1726,
@@ -394,8 +394,8 @@
       "rawCandidates": 567,
       "reviewedNonSynonymPairs": 150,
       "deferredSynonymPairs": 11,
-      "latestGeneratedFromCommit": "976f90a191709d9284a25692c86845a92dc8e6f0",
-      "note": "The source-reviewed Hebrew non-synonym register covers 150 pairs. The regenerated inventory from commit 976f90a contains 407 rows: 1 guarded exact-alternative runtime match and 406 candidates still requiring manual semantic review. Evidence counts: 1 exact-gloss, 0 shared-content-term, 123 different-gloss, 283 missing-gloss. Eleven ambiguous pairs remain deferred; do not infer that every remaining candidate is a synonym.",
+      "latestGeneratedFromCommit": "77a148fc4a392eb6d19f08929d4a9c8add258743",
+      "note": "Latest Hebrew review inventory regenerated from original Krupnik and Silbermann source records at commit 77a148fc. It contains 407 candidate rows: 1 guarded exact-alternative runtime match and 406 candidates for manual semantic review. The source-reviewed Hebrew non-synonym register covers 150 pairs; 11 ambiguous pairs remain deferred. English gloss overlap is only a clue, not approval to merge Hebrew definitions.",
       "reviewedSenseSegmentPairs": 2,
       "partialHebrewOverlap": 1
     },
