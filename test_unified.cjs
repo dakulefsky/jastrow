@@ -3475,7 +3475,7 @@ assert(carryGroup&&carryGroup.sources.some(source=>source.entry.r==='KRU05472'&&
 assert(!carryGroup.sources.some(source=>source.entry.r==='KRU05472'&&source.meaning.label==='2'),'the carry mapping must not absorb the separate winnow/scatter sense');
 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU05087','D00542','lodger','lodger')),'the first Krupnik lodger form must map to the Jastrow lodger sense');
-assert(U.deferredSourceGlossPairs.has(decisionKey('KRU05113','D00542','lodger','lodger')),'the alternate lodger spelling must stay deferred pending source-form verification');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU05113','D00542','lodger','inhabitant, lodger, tenant')),'the alternate lodger spelling must stay deferred pending source-form verification');
 const lodgerMeaning=U.merge([
  {id:5087,entry:sourceByRef.get('KRU05087'),meanings:[{text:'lodger',label:''}]},
  {id:5113,entry:sourceByRef.get('KRU05113'),meanings:[{text:'lodger',label:''}]},
