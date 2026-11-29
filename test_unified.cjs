@@ -3432,6 +3432,23 @@ assert(smallFishMeaning.some(group=>group.sources.some(source=>source.entry.r===
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU06997','H00736','necessaries of life','life, support; health')),'a compound חיי נפש expression must not be equated with the general headword life');
 assertNoCrossSourceMerge('KRU06997','H00736','necessaries of life','life, support; health','חיים','the compound necessaries-of-life phrase must remain distinct from the general life sense');
 
+for(const [kr,jr,kg,jg] of [
+ ['KRU02359','B00227','bright','bright spot'],
+ ['KRU10778','M00434','Persian festivals','a Persian'],
+ ['KRU04257','C00871','the wheel of) fortune','wheel'],
+ ['KRU06229','G00040','purchase','purchase money'],
+ ['KRU09417','K00677','a mad dog','dog']
+]) assert(U.rejectedSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'known distinct meanings must remain rejected: '+kr+'/'+jr);
+
+for(const [kr,jr,kg,jg] of [
+ ['KRU15955','Q01747','barley beer','the second run of barley beer'],
+ ['KRU05448','D01002','twenty','twenty beams'],
+ ['KRU09493','K00279','papaver','Papaver Spinosum'],
+ ['KRU09231','K00420','dry date','date'],
+ ['KRU09061','K00156','to dim','to make dim'],
+ ['KRU05685','E00196','camel','young camel']
+]) assert(U.deferredSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'uncertain semantic overlaps must remain deferred: '+kr+'/'+jr);
+
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU00763','A01207','sinning','one in the habit of sinning')),'the same Ithpeel sinner phrase must have a source-scoped gloss mapping');
 const sinnerMeaning=U.merge([
  {id:7851,entry:sourceByRef.get('A01207'),meanings:[{text:'one in the habit of sinning',label:''}]},
