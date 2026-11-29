@@ -168,6 +168,14 @@ const alreadyReviewedFishName=filterUnreviewedAlternativeMatches('K00554|KRU0932
  {jastrow:'small fish',krupnik:'a fish'}
 ]);
 assert.equal(alreadyReviewedFishName.length,0,'the source-reviewed fish-name mapping must not reappear in the semantic review queue');
+const reviewedAfelSetAside=filterUnreviewedAlternativeMatches('KRU17612|S01806',[
+ {jastrow:'to set aside',krupnik:'to set aside'}
+]);
+assert.equal(reviewedAfelSetAside.length,0,'the source-reviewed Afel set-aside mapping must not reappear in the candidate queue');
+const unreviewedBaseSetAside=filterUnreviewedAlternativeMatches('KRU17612|S01805',[
+ {jastrow:'set aside',krupnik:'to set aside'}
+]);
+assert.equal(unreviewedBaseSetAside.length,1,'the separate base-form set-aside candidate must remain available for review');
 
 if(samePartOfSpeech('to lament','lament'))throw new Error('Candidate queue must preserve verb/noun distinctions');
 if(!samePartOfSpeech('to lament','to mourn'))throw new Error('Same-part-of-speech synonyms should remain reviewable');
