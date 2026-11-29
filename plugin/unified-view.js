@@ -2858,11 +2858,11 @@
   ["KRU02523","B00518","idleness","idleness"],
  ];
  const alternativePairsByRef=new Map();
- for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
+ for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
   const key=[kr,jr].sort().join('|')+'::'+[clean(kg),clean(jg)].sort().join(' | ');
-  for(const [ref,own] of [[kr,kg],[jr,jg]]){
+  for(const [ref,own,targetGroup] of [[kr,kg,jMeaning],[jr,jg,kMeaning]]){
    if(!alternativePairsByRef.has(ref))alternativePairsByRef.set(ref,[ ]);
-   alternativePairsByRef.get(ref).push({key,own});
+   alternativePairsByRef.get(ref).push({key,own,targetGroup});
   }
  }
  const reviewedSourceAlternativePairs=new Set(reviewedSourceAlternativePairRecords.map(([kr,jr,kg,jg])=>
@@ -2889,19 +2889,21 @@
     continue;
    }
    const classified=alternatives.map((value,alternativeIndex)=>{
-    const bucketKeys=[...new Set(mappings.filter(mapping=>mapping.exact?clean(value)===clean(mapping.own):alternativeKey(value)===alternativeKey(mapping.own)).map(mapping=>mapping.key))];
-    return {text:contextualAlternative(value,segment),bucketKeys,alternativeIndex};
+    const matches=mappings.filter(mapping=>mapping.exact?clean(value)===clean(mapping.own):alternativeKey(value)===alternativeKey(mapping.own));
+    const bucketKeys=[...new Set(matches.map(mapping=>mapping.key))];
+    const groupKey=[...new Set(matches.map(mapping=>mapping.targetGroup||mapping.key))].sort().join('||')||bucketKeys.slice().sort().join('||');
+    return {text:contextualAlternative(value,segment),bucketKeys,groupKey,alternativeIndex};
    });
    // Alternatives that point to the same reviewed source pair stay together;
    // alternatives pointing to different numbered senses get separate buckets.
    const matchedGroups=new Map();
    for(const item of classified.filter(item=>item.bucketKeys.length)){
-    const key=[...item.bucketKeys].sort().join('||');
-    if(!matchedGroups.has(key))matchedGroups.set(key,{keys:item.bucketKeys,texts:[],indices:[]});
-    const group=matchedGroups.get(key);group.texts.push(item.text);group.indices.push(item.alternativeIndex);
+    const key=item.groupKey;
+    if(!matchedGroups.has(key))matchedGroups.set(key,{keys:[],texts:[],indices:[]});
+    const group=matchedGroups.get(key);group.keys.push(...item.bucketKeys);group.texts.push(item.text);group.indices.push(item.alternativeIndex);
    }
    for(const [key,group] of matchedGroups){
-    buckets.push({text:group.texts.join(', '),bucketKeys:group.keys,bucketId:'reviewed-alternative-segment:'+ref+':'+clean(meaning.label)+':'+index+':'+key});
+    buckets.push({text:group.texts.join(', '),bucketKeys:[...new Set(group.keys)],bucketId:'reviewed-alternative-segment:'+ref+':'+clean(meaning.label)+':'+index+':'+key});
    }
    const unmatched=classified.filter(item=>!item.bucketKeys.length).map(item=>item.text);
    if(unmatched.length)buckets.push({text:unmatched.join(', '),bucketKeys:[],bucketId:'unmatched-alternatives:'+ref+':'+clean(meaning.label)+':'+index});
