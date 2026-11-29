@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,343,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,345,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3485,6 +3485,19 @@ const laughterGroup=laughterAndSneer.find(group=>group.text.toLowerCase().includ
 const sneerGroup=laughterAndSneer.find(group=>group.text.toLowerCase().includes('sneer'));
 assert(laughterGroup&&laughterGroup.sources.some(source=>source.entry.r==='C00356')&&laughterGroup.sources.some(source=>source.entry.r==='KRU03793'&&source.meaning.label==='1'),'Proverbs 14:13 laughter must pair only with Krupnik sense 1');
 assert(sneerGroup&&sneerGroup.sources.some(source=>source.entry.r==='C00356')&&sneerGroup.sources.some(source=>source.entry.r==='KRU03793'&&source.meaning.label==='2'),'Psalms 79:4 sneer must pair only with Krupnik sense 2');
+
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU04973','D00389','to tread','to tread')),'the tread alternative must map to Krupnik numbered sense 1');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU04973','D00389','to thresh','thresh')),'the thresh alternative must map to Krupnik numbered sense 2');
+const treadAndThresh=U.merge([
+ {id:4973,entry:sourceByRef.get('KRU04973'),meanings:[{text:'to tread',label:'1'},{text:'to thresh',label:'2'}]},
+ {id:389,entry:sourceByRef.get('D00389'),meanings:[{text:'to tread, trample, thresh',label:'',section:''}]}
+],S.normalize(sourceByRef.get('D00389').h));
+assert.equal(treadAndThresh.length,2,'the combined Jastrow gloss must remain separated into Krupnik tread and thresh senses');
+const treadGroup=treadAndThresh.find(group=>group.text.toLowerCase().includes('tread'));
+const threshGroup=treadAndThresh.find(group=>group.text.toLowerCase().includes('thresh'));
+assert(treadGroup&&treadGroup.sources.some(source=>source.entry.r==='D00389')&&treadGroup.sources.some(source=>source.entry.r==='KRU04973'&&source.meaning.label==='1'),'tread must pair only with Krupnik sense 1');
+assert(threshGroup&&threshGroup.sources.some(source=>source.entry.r==='D00389')&&threshGroup.sources.some(source=>source.entry.r==='KRU04973'&&source.meaning.label==='2'),'thresh must pair only with Krupnik sense 2');
+
 
 
 
