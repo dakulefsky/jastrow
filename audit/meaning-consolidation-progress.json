@@ -2747,12 +2747,12 @@
       },
       "runtimeRuleHandledCandidates": 1,
       "manualReviewCandidates": 394,
-      "reviewedNonSynonymPairs": 159,
+      "reviewedNonSynonymPairs": 166,
       "deferredSynonymPairs": 12,
       "generatedFromCommit": "2d720ff44cdeda3bcf45d6df4a6f0e07ab5e8542",
       "ranking": "Exact English glosses and exact shared Hebrew alternatives prioritize review only; English evidence never approves Hebrew synonym merges."
     },
-    "note": "The Hebrew candidate inventory is still dominated by different-gloss and missing-gloss homonym candidates. Nine additional exact source-pair rows were screened and rejected as distinct grammatical senses, entities, actions, or objects; no Hebrew synonym merge was added in this tranche.",
+    "note": "The Hebrew candidate inventory remains dominated by homonym/different-gloss and missing-gloss rows. Sixteen additional exact candidate rows have now been screened across two batches and rejected as distinct grammatical senses, entities, actions, objects, or unrelated meanings; no new Hebrew synonym merge was added.",
     "latestApprovedPair": [
       "KRU09162",
       "KRU09163",
@@ -2903,6 +2903,62 @@
         ],
         "decision": "rejected-distinct-state",
         "reason": "To grow pale versus to feel ashamed; potentially related reactions but not interchangeable meanings."
+      },
+      {
+        "records": [
+          "KRU10892",
+          "KRU10893"
+        ],
+        "decision": "rejected-unrelated-lexical-senses",
+        "reason": "Fear of the Lord versus the Greek-derived sense 'stupid'; unrelated meanings."
+      },
+      {
+        "records": [
+          "KRU11989",
+          "KRU11990"
+        ],
+        "decision": "rejected-verb-versus-object",
+        "reason": "'He used to say' versus pearl/jewel; a verbal expression versus an object."
+      },
+      {
+        "records": [
+          "KRU12328",
+          "KRU12329"
+        ],
+        "decision": "rejected-distinct-action",
+        "reason": "To look/shine/illuminate versus to float and sprout/grow; distinct actions."
+      },
+      {
+        "records": [
+          "KRU12489",
+          "KRU12490"
+        ],
+        "decision": "rejected-unrelated-verbs",
+        "reason": "To say/speak versus to sleep/slumber; unrelated verbal meanings."
+      },
+      {
+        "records": [
+          "KRU13083",
+          "KRU13084"
+        ],
+        "decision": "rejected-legal-versus-physical-sense",
+        "reason": "To become permitted versus to fall off/drop; distinct legal and physical meanings."
+      },
+      {
+        "records": [
+          "KRU13253",
+          "KRU13254"
+        ],
+        "decision": "rejected-distinct-action",
+        "reason": "To shake/swing versus to go astray; different actions."
+      },
+      {
+        "records": [
+          "KRU05469",
+          "KRU05471"
+        ],
+        "decision": "rejected-distinct-noun-senses",
+        "reason": "A row/line versus the court/yard in the Esther passage; distinct senses."
       }
     ]
   },
