@@ -2381,8 +2381,8 @@
   ["KRU03884","C00456","to commit adultery with","to commit adultery with"],
   ["KRU03920","C00498","threshing floor","threshing floor"],
   ["KRU03920","C00498","harvesting season","harvesting season"],
-  ["KRU03954","C00536","feast of circumcision","feast of circumcision"],
-  ["KRU03954","C00536","circumcision","circumcision"],
+  ["KRU03954","C00536","feast of circumcision","feast of circumcision","circumcision, feast of circumcision","circumcision, feast of circumcision"],
+  ["KRU03954","C00536","circumcision","circumcision","circumcision, feast of circumcision","circumcision, feast of circumcision"],
   ["KRU03954","C00536","the circumcised membrum","the circumcised membrum"],
   ["KRU04009","C00598","a legal document","a legal document"],
   ["KRU04060","C00651","calendering clothes","calendering clothes"],
@@ -2696,9 +2696,9 @@
   // The exact Afel sense is supported by the same Sukkah 37b passage; do not map the separate base-form Jastrow sense.
   ["KRU17612","S01806","to set aside","to set aside"],
   // Both entries cite Ex. R. 38 for the fulfillment of the divine promise; keep this separate from assurance and faith.
-  ["KRU05598","E00035","assurance","assurance"],
-  ["KRU05598","E00035","faith","faith"],
-  ["KRU05598","E00035","promise","divine promise"],
+  ["KRU05598","E00035","assurance","assurance","assurance, confidence","assurance, divine promise, faith"],
+  ["KRU05598","E00035","faith","faith","faith","assurance, divine promise, faith"],
+  ["KRU05598","E00035","promise","divine promise","promise","assurance, divine promise, faith"],
   // Both dictionaries cite the same Berakhot 51a phrase about a band of destructive angels.
   ["KRU19845","V00552","band","band of demons"],
   // Jastrow's "carry away" and Krupnik's "carry" describe the same transitive action; keep other senses apart.
@@ -2848,14 +2848,14 @@
   ["KRU17890","T00054","to pile up","to pile up promiscuously"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Reviewed comma alternatives are now isolated into separate reader buckets.
-  ["KRU03793","C00356","laughter","laughter"],
-  ["KRU03793","C00356","sneer","sneer"],
+  ["KRU03793","C00356","laughter","laughter","laughter","laughter, sneer"],
+  ["KRU03793","C00356","sneer","sneer","sneer","laughter, sneer"],
   // Jastrow's combined gloss maps to Krupnik's numbered search and examine senses separately.
-  ["KRU02321","B00154","to search","to search"],
-  ["KRU02321","B00154","to examine","examine"],
+  ["KRU02321","B00154","to search","to search","to search","to search, examine, investigate, try"],
+  ["KRU02321","B00154","to examine","examine","to examine","to search, examine, investigate, try"],
   // Jastrow's combined vanity/idleness gloss maps to the corresponding Krupnik senses separately.
-  ["KRU02523","B00518","vanity","vanity"],
-  ["KRU02523","B00518","idleness","idleness"],
+  ["KRU02523","B00518","vanity","vanity","vanity","vanity, idleness"],
+  ["KRU02523","B00518","idleness","idleness","idleness","vanity, idleness"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
