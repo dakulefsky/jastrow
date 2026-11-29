@@ -2457,6 +2457,10 @@
   ["KRU10399","L00655","one whose head is turnipshaped","one whose head is turnip-shaped","turnip-shaped head","turnip-shaped head"],
   // Both identify the mallet-headed person in Bekhorot VI:1.
   ["KRU11916","M02378","one whose head is malletshaped","one whose head is mallet-shaped","mallet-shaped head","mallet-shaped head"],
+  // Both cite Bava Kama 85a for pathological growths; keep the two matched
+  // alternatives in separate buckets so ulcers/eruptions do not get absorbed.
+  ["KRU16515","R00567","morbid growth","morbid growths","morbid growth","morbid growth"],
+  ["KRU16515","R00567","swelling","swellings","swelling","swelling"],
   // Both cite Avodah Zarah 69b for the stopper-hole in the wine vessel.
   ["KRU19036","U01107","hole","boring a hole"],
   // Both identify the irrigation ditch of a field.
