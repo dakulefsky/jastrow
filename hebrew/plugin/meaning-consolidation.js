@@ -217,6 +217,15 @@
   ["KRU07219","KRU07220","גומא","הפך","A reed versus reversal/turning back; distinct meanings."],
   ["KRU07568","KRU07569","הכריז חרם ונדוי","הקדיש","To proclaim a ban/excommunication versus to consecrate/dedicate; distinct legal actions."],
   ["KRU07568","KRU07569","פרס רשת","הקדיש","To spread a net versus to consecrate/dedicate; unrelated actions."],
+  ["KRU04988","KRU04989","נורא","מורא ופחד","Adjective describing something awe-inspiring versus the noun fear; related root, distinct grammatical meaning."],
+  ["KRU04995","KRU04996","ירא","מורא ופחד","The participial/adjectival sense 'fearing' is not the noun 'fear'; preserve the grammatical distinction."],
+  ["KRU07107","KRU07108","נחש","כנוי","Snake versus nickname/by-name; unrelated lexical meanings despite similar consonants."],
+  ["KRU07811","KRU07812","אדם שאין להבחין בו אם זכר הוא או נקבה","גוף מתנועע מעצמו","A person of indeterminate sex versus a self-moving body; distinct definitions."],
+  ["KRU08011","KRU08012","משמר, מצפה","טריינוס קיסר רומי","Guard/watch versus the Roman emperor Trajan; distinct lexical/entity senses."],
+  ["KRU08391","KRU08392","הספיד","תקע והריע","To lament versus to sound an alarm/shout; different vocal actions."],
+  ["KRU09012","KRU09013","כאשר","כלי חרס עגול","The conjunction 'when/as' versus a round earthenware vessel; unrelated homonymous senses."],
+  ["KRU09355","KRU09356","כפה בבנין","אבן","An architectural arch/vault versus a stone; distinct concrete meanings."],
+  ["KRU09623","KRU09624","נעשה חוור","התבייש","To grow pale versus to feel ashamed; related possible reactions but not equivalent meanings."],
 ].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];
