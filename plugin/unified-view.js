@@ -2708,6 +2708,8 @@
   ["KRU07397","H01406","clay","rough clay"],
   // Both entries cite Mishnah Avodah Zarah I:5 for the same date species.
   ["KRU07441","H01493","a species of dates","dates"],
+  // Both entries cite the same Yerushalmi Ta'anit IV:68c passage for the sin of the golden calf.
+  ["KRU06924","H00617","sin","unexpiated sin"],
   // Both entries cite Yerushalmi Avodah Zarah I:39d for the same species of dates.
   ["KRU07445","H01493","a species of dates","dates"],
   // Jastrow's alternate חֲצָד entry and Krupnik cite the same Yerushalmi passage and identify the same date species.
