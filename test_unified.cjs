@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,348,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,350,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3462,6 +3462,20 @@ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU19845','V00552','ban
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU06892','H00561','to turn back','to turn')),'the shared Targum Psalm 114:3 turn-back sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU07397','H01406','clay','rough clay')),'the Targum Leviticus 11:33 clay sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU07445','H01493','a species of dates','dates')),'the Yerushalmi Avodah Zarah I:39d date-species sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU08401','J00041','a sort of gnat','gnat')),'the Hullin 67a gnat sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU08324','I00859','to cast','to cast about')),'the Hullin III:3 cast/knock sense must be source-scoped');
+
+const gnatMeaning=U.merge([
+ {id:41,entry:sourceByRef.get('J00041'),meanings:[{text:'gnat, a',label:''}]},
+ {id:8401,entry:sourceByRef.get('KRU08401'),meanings:[{text:'a sort of gnat',label:''}]}
+],S.normalize(sourceByRef.get('J00041').h));
+assert(gnatMeaning.some(group=>group.sources.some(source=>source.entry.r==='J00041')&&group.sources.some(source=>source.entry.r==='KRU08401')),'the gnat definition must consolidate on Hullin 67a');
+
+const castAboutMeaning=U.merge([
+ {id:859,entry:sourceByRef.get('I00859'),meanings:[{text:'to cast about',label:'2'}]},
+ {id:8324,entry:sourceByRef.get('KRU08324'),meanings:[{text:'to cast, to knock, to strike against',label:'4'}]}
+],S.normalize(sourceByRef.get('I00859').h));
+assert(castAboutMeaning.some(group=>group.sources.some(source=>source.entry.r==='I00859')&&group.sources.some(source=>source.entry.r==='KRU08324')),'the cast/knock phrase must consolidate on the shared Hullin III:3 passage');
 
 const clayMeaning=U.merge([
  {id:1406,entry:sourceByRef.get('H01406'),meanings:[{text:'rough clay',label:'1'}]},
@@ -3481,7 +3495,16 @@ const turnBackMeaning=U.merge([
 ],S.normalize(sourceByRef.get('H00561').h));
 assert(turnBackMeaning.some(group=>group.sources.some(source=>source.entry.r==='H00561')&&group.sources.some(source=>source.entry.r==='KRU06892')),'the turn-back alternative must merge on the shared Targum Psalms 114:3 sense');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU07231','H01123','to cast in','to cast a lot; to assign')),'casting money into a treasury must remain distinct from casting lots');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU08746','J00482','to take counsel','to counsel')),'the reflexive take-counsel form must remain distinct from base-form counsel');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU08746','J00482','to counsel','to take counsel, to deliberate, plan.')),'the base-form counsel sense must remain distinct from reflexive take-counsel');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU08801','J00556','to set on fire','to burn; to be on fire')),'the causative set-on-fire form must remain distinct from intransitive burning');
 for(const [kr,jr,kg,jg] of [
+ ['KRU08326','I00860','to knock','to throw, strike, knock down'],
+ ['KRU08840','J00609','a species of fish','fish'],
+ ['KRU08937','J00751','cord','strong cord'],
+ ['KRU08993','K00081','to press, to squeeze','to press the face'],
+ ['KRU08993','K00081','to press, to squeeze','to press down, make even, grade'],
+ ['KRU08318','I00849','weaver','weaver of metallic thread, artistic weaver'],
  ['KRU04857','D00220','course','ordinary course, habit'],
  ['KRU07644','H01864','to press together','to press, tie, surround'],
  ['KRU06892','H00561','to turn back','to turn around, twist'],
