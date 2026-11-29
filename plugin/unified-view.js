@@ -2171,6 +2171,11 @@
   ["KRU05283","D00793","male","the male of the flock, ram","Deferred: Krupnik's first sense 'male' and Jastrow's contextual phrase 'male of the flock, ram' are not a safe one-to-one match; Krupnik separately lists 'ram' as sense 2."],
   ["KRU05607","E00048","the kindling of fire","heating, fire","Deferred: Jastrow's entry contains several numbered senses, including the Sabbath law and destruction; its broad 'heating, fire' phrase should not be collapsed into Krupnik's specific 'kindling of fire' sense without isolating the exact numbered meaning."],
   ["KRU06546","G00652","to be dependent","to be made dependent on, to obligate one’s self, to be obliged to regard","Deferred: Krupnik's candidate is a Nifal/reflexive 'to be dependent' sense; Jastrow's participle-passive phrase includes causative/obligatory meanings. The shared dependent wording does not establish matching voice and valency."],
+  ["KRU06892","H00561","to turn back","to turn around, twist","Deferred: the exact phrase 'to turn' is mapped to 'to turn back' only for the shared Targum Psalms 114:3 passage. The broader 'turn around, twist' phrase also covers other senses and must not be linked wholesale."],
+  ["KRU07231","H01123","to cast in","to cast a lot; to assign","Rejected: Krupnik's gloss means casting/depositing money into a treasury; Jastrow's numbered sense is casting lots and assigning by lot. The shared verb 'cast' is not a shared meaning."],
+  ["KRU07429","H01472","a kind of peas","of peas.","Deferred: both identify a kind of legume, but the cited Ḥullin passages differ and the exact species equivalence is not established from the source records."],
+  ["KRU07497","H01583","eruption","dry eruption","Deferred: Jastrow identifies a dry eruption while Krupnik's gloss is the broader eruption; the subtype relation should not be collapsed without confirming the source usage."],
+  ["KRU07668","H01896","to be cut","to be cut off, severed; to be cut into","Deferred: the Jastrow phrase combines active cutting and passive/severed meanings, while Krupnik's candidate is a specific Niphal passive form. Preserve the voice and sense boundary."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2575,6 +2580,12 @@
   ["KRU06892","H00561","to turn back","to turn"],
   // Both cite Bava Kamma 116b for the boatman's ordinary course.
   ["KRU04857","D00220","course","ordinary course"],
+  // Both entries cite Targum Leviticus 11:33 for the same clay-vessel material.
+  ["KRU07397","H01406","clay","rough clay"],
+  // Both entries cite Yerushalmi Avodah Zarah I:39d for the same species of dates.
+  ["KRU07445","H01493","a species of dates","dates"],
+  // Both entries cite Avodah Zarah 35a for pressing the lips together.
+  ["KRU07644","H01864","to press together","to press"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
