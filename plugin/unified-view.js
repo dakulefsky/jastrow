@@ -2940,20 +2940,15 @@
    const lookupWord=record.lookupWord||word;
    return {...record,spelling:S.displayHeadword(record.entry,lookupWord)};
   });
-  const jastrowRefsBySpelling=new Map();
-  for(const record of prepared)if(record.entry.source!=='krupnik'){
-   if(!jastrowRefsBySpelling.has(record.spelling))jastrowRefsBySpelling.set(record.spelling,new Set());
-   jastrowRefsBySpelling.get(record.spelling).add(record.entry.r);
-  }
   for(let i=0;i<prepared.length;i++)for(let j=i+1;j<prepared.length;j++){
    const first=prepared[i],second=prepared[j];
    const firstIsK=first.entry.source==='krupnik',secondIsK=second.entry.source==='krupnik';
    if(firstIsK===secondIsK)continue;
    const k=firstIsK?first:second,jastrow=firstIsK?second:first;
-   // If multiple Jastrow records share the lookup spelling, an automatic
+   // If multiple Jastrow records have compatible display forms, an automatic
    // exact alternative match cannot decide which source entry is intended.
    // Only an explicitly reviewed source-scoped mapping may bridge that form.
-   if((jastrowRefsBySpelling.get(jastrow.spelling)?.size||0)>1)continue;
+   if(prepared.some(record=>record.entry.source!=='krupnik'&&record.entry.r!==jastrow.entry.r&&S.compatible(record.spelling,jastrow.spelling,word)))continue;
    if(!compatibleEntries(k.entry,jastrow.entry,word))continue;
    for(const jm of jastrow.meanings)for(const km of k.meanings){
     if(!compatibleForm(stem(jm.label),stem(km.label)))continue;
