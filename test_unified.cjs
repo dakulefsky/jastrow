@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,342,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,344,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3493,6 +3493,26 @@ const royalPermission=U.merge([
  {id:881,entry:sourceByRef.get('E00881'),meanings:[{text:'appointment to office, authority, royal patent',label:'',section:''}]}
 ],S.normalize(sourceByRef.get('E00881').h));
 assert(royalPermission.some(group=>group.sources.some(source=>source.entry.r==='E00881')&&group.sources.some(source=>source.entry.r==='KRU06087')),'the Berakhot 58a royal appointment and permission definitions must consolidate');
+
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU06436','G00455','to be worthy','to be found worthy of')),'the worthy sense must map to Krupnik Qal sense 1');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU06436','G00455','to be entitled, to take possession','to take possession')),'the possession sense must map to Krupnik Qal sense 2');
+const zechaMeanings=U.merge([
+ {id:6436,entry:sourceByRef.get('KRU06436'),meanings:[
+  {text:'to be worthy',label:'1'},
+  {text:'to be entitled, to take possession',label:'2'}
+ ]},
+ {id:455,entry:sourceByRef.get('G00455'),meanings:[
+  {text:'to be found worthy of, to be privileged, to succeed',label:'2',section:'—2)'},
+  {text:'to take possession, have authority; to own; to gain, obtain a privilege',label:'3',section:'—3)'}
+ ]}
+],S.normalize(sourceByRef.get('G00455').h));
+const worthyGroup=zechaMeanings.find(group=>group.sources.some(source=>source.entry.r==='KRU06436'&&source.meaning.label==='1'));
+const possessionGroup=zechaMeanings.find(group=>group.sources.some(source=>source.entry.r==='KRU06436'&&source.meaning.label==='2'));
+assert(worthyGroup&&worthyGroup.sources.some(source=>source.entry.r==='G00455'&&source.meaning.label==='2'),'Jastrow Qal sense 2 must map to Krupnik Qal sense 1');
+assert(!worthyGroup.sources.some(source=>source.entry.r==='G00455'&&source.meaning.label==='3'),'the worthy mapping must not absorb Jastrow possession sense 3');
+assert(possessionGroup&&possessionGroup.sources.some(source=>source.entry.r==='G00455'&&source.meaning.label==='3'),'Jastrow Qal sense 3 must map to Krupnik Qal sense 2');
+assert(!possessionGroup.sources.some(source=>source.entry.r==='G00455'&&source.meaning.label==='2'),'the possession mapping must not absorb Jastrow worthy sense 2');
+
 
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU05647','E00117','untrained man, commoner, ignorant','private man')),'the private-man phrase must not also be assigned to Krupnik sense 2');
 
