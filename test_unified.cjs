@@ -205,6 +205,7 @@ const ambiguousAtaForm=U.merge([
   {text:'letter',label:'2'}
  ]}
 ],'אָתָא');
+console.log('AMBIGUOUS_FORM_DEBUG',JSON.stringify(ambiguousAtaForm.map(group=>({text:group.text,sources:group.sources.map(source=>({ref:source.entry.r,gloss:source.meaning.text,label:source.meaning.label}))}))));
 assert(!ambiguousAtaForm.some(group=>group.sources.some(source=>source.entry.r==='KRU02199')&&group.sources.some(source=>['A03394','A03396'].includes(source.entry.r))),'the shared alternate form must not force an ambiguous cross-dictionary merge');
 assert.equal(ambiguousAtaForm.filter(group=>group.sources.some(source=>source.entry.r==='KRU02199')).length,2,'ambiguous alternate-form matching must keep Krupnik sign and letter senses separate');
 
