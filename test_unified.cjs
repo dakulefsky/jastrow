@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,367,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,372,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3481,6 +3481,43 @@ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU12578','N00536','bak
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13004','N01256','violet colour','violet')),'the Gittin 19b violet sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13236','O00251','the general practice','practice')),'the Sanhedrin 6a general-practice sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13282','O00334','to grow blind','to be blind')),'the Ta\'anit 21a passive-blind sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13354','O00463','to cover','to put on as a cover')),'the Shabbat 110a cover sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13544','O00783','drying after a bath','drying')),'the Zevachim drying-after-immersion sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13614','O00893','to look','to look out')),'the Leviticus Rabbah 34 looking sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13911','O01426','book','Biblical book')),'the Megillah 22a Biblical-book sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13949','O01497','to paint red','to paint')),'the Bekhorot IX:7 red-painting sense must be source-scoped');
+
+const coverMeaning=U.merge([
+ {id:463,entry:sourceByRef.get('O00463'),meanings:[{text:'to put on as a cover; to tilt over, invert',label:''}]},
+ {id:13354,entry:sourceByRef.get('KRU13354'),meanings:[{text:'to cover',label:'1'}]}
+],S.normalize(sourceByRef.get('O00463').h));
+assert(coverMeaning.some(group=>group.sources.some(source=>source.entry.r==='O00463')&&group.sources.some(source=>source.entry.r==='KRU13354')&&group.text.includes('cover')),'the cover segment must merge on Shabbat 110a');
+assert(coverMeaning.some(group=>group.sources.some(source=>source.entry.r==='O00463')&&!group.sources.some(source=>source.entry.r==='KRU13354')&&group.text.includes('invert')),'the separate invert segment must remain independent');
+
+const dryingMeaning=U.merge([
+ {id:783,entry:sourceByRef.get('O00783'),meanings:[{text:'absorption, drying',label:''}]},
+ {id:13544,entry:sourceByRef.get('KRU13544'),meanings:[{text:'drying after a bath',label:''}]}
+],S.normalize(sourceByRef.get('O00783').h));
+assert(dryingMeaning.some(group=>group.sources.some(source=>source.entry.r==='O00783')&&group.sources.some(source=>source.entry.r==='KRU13544')),'the drying-after-immersion glosses must merge');
+
+const lookMeaning=U.merge([
+ {id:893,entry:sourceByRef.get('O00893'),meanings:[{text:'to look out; to hope',label:''}]},
+ {id:13614,entry:sourceByRef.get('KRU13614'),meanings:[{text:'to look',label:'1'}]}
+],S.normalize(sourceByRef.get('O00893').h));
+assert(lookMeaning.some(group=>group.sources.some(source=>source.entry.r==='O00893')&&group.sources.some(source=>source.entry.r==='KRU13614')&&group.text.includes('look')),'the looking segment must merge on Leviticus Rabbah 34');
+assert(lookMeaning.some(group=>group.sources.some(source=>source.entry.r==='O00893')&&!group.sources.some(source=>source.entry.r==='KRU13614')&&group.text.includes('hope')),'the separate hope segment must remain independent');
+
+const biblicalBookMeaning=U.merge([
+ {id:1426,entry:sourceByRef.get('O01426'),meanings:[{text:'Biblical book; Pentateuch',label:'1'}]},
+ {id:13911,entry:sourceByRef.get('KRU13911'),meanings:[{text:'book',label:'1'}]}
+],S.normalize(sourceByRef.get('O01426').h));
+assert(biblicalBookMeaning.some(group=>group.sources.some(source=>source.entry.r==='O01426')&&group.sources.some(source=>source.entry.r==='KRU13911')),'the Biblical-book glosses must merge on Megillah 22a');
+
+const redPaintingMeaning=U.merge([
+ {id:1497,entry:sourceByRef.get('O01497'),meanings:[{text:'to paint',label:'2'}]},
+ {id:13949,entry:sourceByRef.get('KRU13949'),meanings:[{text:'to paint red',label:'2'}]}
+],S.normalize(sourceByRef.get('O01497').h));
+assert(redPaintingMeaning.some(group=>group.sources.some(source=>source.entry.r==='O01497')&&group.sources.some(source=>source.entry.r==='KRU13949')),'the red-painting glosses must merge on Bekhorot IX:7');
 
 const violetMeaning=U.merge([
  {id:1256,entry:sourceByRef.get('N01256'),meanings:[{text:'violet',label:''}]},
@@ -3642,7 +3679,22 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12604','N00572','to move',
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12805','N00917','to take','to cause to take')),'causative take must remain distinct from base take');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12967','N01191','to hold','to cause to hold, to give, hand')),'causative hold must remain distinct from base hold');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13282','O00335','to grow blind','to blind')),'causative blinding must remain distinct from growing blind');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13714','O01078','to get blind','to blind')),'causative blinding must remain distinct from inchoative blindness');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13498','O00698','red, reddish','red meat')),'the color red must remain distinct from red meat');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU14003','O01598','putrid substance','putrid')),'putrid substance must remain distinct from the adjective putrid');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13028','N01300','to cause to forget','to forget')),'causative forgetting must remain distinct from forgetting');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13028','N01301','to cause to forget','to forget')),'causative forgetting must remain distinct from forgetting in the alternate form');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13065','N01356','to cause to blow','to blow')),'causative blowing must remain distinct from blowing');
 for(const [kr,jr,kg,jg] of [
+ ['KRU12710','N00746','song of glory','glory; use of the stem'],
+ ['KRU12841','N00985','ditch','a wedge-like ditch'],
+ ['KRU13013','N01284','to pass (a knife)','to move, remove, pass'],
+ ['KRU13319','O00403','teacher','school teacher, primary teacher'],
+ ['KRU13421','O00567','sign, ensign, banner','sign in the heavens, constellation; v.'],
+ ['KRU13539','O00771','company','travelling company, escort'],
+ ['KRU13680','O01015','a weight and a coin','a weight'],
+ ['KRU13729','O01097','to lean against','to lean, to rely'],
+ ['KRU13841','O01294','to visit','to visit upon'],
  ['KRU12818','N00926','to test','to put up a sign; to ask for a test'],
  ['KRU13281','O00330','a fish','a small fish'],
  ['KRU12299','M03110','contempt','subject for self-elevation, object of contempt'],
