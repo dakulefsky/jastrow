@@ -3429,6 +3429,15 @@ const smallFishMeaning=U.merge([
 ],S.normalize(sourceByRef.get('K00554').h));
 assert(smallFishMeaning.some(group=>group.sources.some(source=>source.entry.r==='K00554')&&group.sources.some(source=>source.entry.r==='KRU09329')),'the same Tosefta Abodah Zarah IV fish term must consolidate while preserving the source wording');
 
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17612','S01806','to set aside','to set aside')),'the matching Afel set-aside sense must be source-scoped');
+const akzayMeaning=U.merge([
+ {id:1806,entry:sourceByRef.get('S01806'),meanings:[{text:'to set aside, make unavailable for any other purpose',label:'Af. אַקְצֵי'}]},
+ {id:1805,entry:sourceByRef.get('S01805'),meanings:[{text:'to separate, set aside',label:''}]},
+ {id:17612,entry:sourceByRef.get('KRU17612'),meanings:[{text:'to set aside',label:''}]}
+],S.normalize(sourceByRef.get('S01806').h));
+assert(akzayMeaning.some(group=>group.sources.some(source=>source.entry.r==='S01806')&&group.sources.some(source=>source.entry.r==='KRU17612')),'Jastrow Afel and Krupnik Afel set-aside senses must consolidate');
+assert(akzayMeaning.some(group=>group.sources.length===1&&group.sources[0].entry.r==='S01805'),'the separate base-form Jastrow set-aside sense must remain unmerged');
+
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU05647','E00117','private','private man')),'the private/commoner sense must be recorded as a source-scoped alternative mapping');
 const commonerMeaning=U.merge([
  {id:5617,entry:sourceByRef.get('E00117'),meanings:[{text:'private man',label:'',section:''}]},
