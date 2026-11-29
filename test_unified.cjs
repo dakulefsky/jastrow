@@ -140,7 +140,7 @@ assert.equal(U.reviewedSourceAlternativePairs.size,448,'every source-scoped alte
 const garmentShaking=U.merge([
  {id:99001,entry:{h:'נִיעוּר',r:'N00722'},meanings:[{text:'shaking',label:''}]},
  {id:99002,entry:{h:'נִיעוּר',r:'KRU12697',source:'krupnik'},meanings:[{text:'shaking of a garment',label:''}]},
- {id:99003,entry:{h:'נִיעוּר',r:'KRU-UNREVIEWED',source:'krupnik'},meanings:[{text:'shaking of a garment',label:''}]}
+ {id:99003,entry:{h:'נִיעוּר',r:'KRU-UNREVIEWED',source:'krupnik'},meanings:[{text:'shaking of clothing',label:''}]}
 ],'ניעור');
 const reviewedGarmentShaking=garmentShaking.find(group=>group.sources.some(source=>source.entry.r==='N00722'));
 assert(reviewedGarmentShaking&&reviewedGarmentShaking.sources.some(source=>source.entry.r==='KRU12697'),'the Bava Metzia 29b garment-shaking phrase should consolidate');
