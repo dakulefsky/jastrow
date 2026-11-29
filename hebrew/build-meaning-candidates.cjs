@@ -138,6 +138,17 @@ for(const candidate of list)if(candidate.partialHebrewOverlap){
  candidate.reviewStatus='handled-by-runtime-exact-Hebrew-alternative-rule';
  candidate.reviewReason='The Hebrew merger already splits and consolidates exact shared alternatives while retaining unmatched wording.';
 }
+
+const deferredQueueRegressionPairs=[
+ {a:'KRU19026',b:'KRU19092',meanings:['זיבת ליחה','ליחה האדוקה במעיים'],reason:'the source-reviewed Pesachim mucus pair must stay deferred'},
+ {a:'KRU03025',b:'KRU03026',meanings:['כתוב׳ ק״ד ע״א: דמדליא ובסים אוירא; ר״ה כ״א ע״א: בסים תבשילא דבבלאי ביומא רבא דמערבא; תרג׳ יב״ע במדבר ל״ג כ״ח: דבסימין.','יין שנחמץ'],reason:'a citation-only sweet/fermenting candidate must not be mistaken for an approved Hebrew synonym'}
+];
+for(const pair of deferredQueueRegressionPairs){
+ const refs=[pair.a,pair.b].sort(),glosses=pair.meanings.map(normalize).sort();
+ const decisionKey=refs.join('|')+'::'+glosses.join(' | ');
+ if(!context.HebrewMeaningConsolidation.deferredSynonymPairs.has(decisionKey))throw new Error('Missing source-reviewed Hebrew deferral: '+pair.a+'/'+pair.b);
+ if(list.some(candidate=>[candidate.sourceA.rid,candidate.sourceB.rid].sort().join('|')===refs.join('|')&&[normalize(candidate.sourceA.hebrew),normalize(candidate.sourceB.hebrew)].sort().join(' | ')===glosses.join(' | ')))throw new Error('A source-reviewed deferred Hebrew pair re-entered the candidate queue: '+pair.a+'/'+pair.b);
+}
 list.sort((a,b)=>b.hebrewEvidenceScore-a.hebrewEvidenceScore||b.englishEvidenceScore-a.englishEvidenceScore||b.jaccard-a.jaccard||b.sharedEnglishTerms.length-a.sharedEnglishTerms.length||a.headword.localeCompare(b.headword));
 const report={
  purpose:'Review queue only. No Hebrew definitions are automatically merged or rewritten.',
