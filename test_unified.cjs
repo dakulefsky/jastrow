@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,386,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,394,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3500,6 +3500,62 @@ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15959','Q01756','chi
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15961','Q01757','a species of locusts','locusts')),'the Targum Joel I:4 locust sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15986','Q01795','litter','a curtained litter')),'the Numbers Rabbah 12 litter sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16041','Q01898','leader','leader of a community')),'the Yoma 22b community-leader sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16079','Q01963','to struggle (in agony)','struggle')),'the Sanhedrin 37b struggle sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16134','Q02063','to stretch forth','to stretch')),'the Shabbat I:1 stretching sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16134','Q02063','to be straightened out','to be straightened')),'the Kelim XXVI:2 straightening sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16183','Q02162','introduction','introduction to a lecture')),'the Song of Songs I:2 introduction sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16422','R00396','callosity on the foot','callosity')),'the Shabbat VI:6 callosity sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16432','R00415','of Sepphoris in Galilee','of Sepphoris')),'the Song of Songs VI:8 Sepphoris sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16448','R00434','plate','gold plate')),'the Targum Exodus XXVIII:36 gold-plate sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16506','R00543','to ring','to have a clear ring')),'the Yerushalmi Succah V:55c clear-ring sense must be source-scoped');
+
+const struggleMeaning=U.merge([
+ {id:1963,entry:sourceByRef.get('Q01963'),meanings:[{text:'to move convulsively, struggle',label:''}]},
+ {id:16079,entry:sourceByRef.get('KRU16079'),meanings:[{text:'to struggle (in agony)',label:'2'}]}
+],S.normalize(sourceByRef.get('Q01963').h));
+assert(struggleMeaning.some(group=>group.sources.some(source=>source.entry.r==='Q01963')&&group.sources.some(source=>source.entry.r==='KRU16079')),'the struggle-in-agony glosses must merge on Sanhedrin 37b');
+
+const stretchMeaning=U.merge([
+ {id:2063,entry:sourceByRef.get('Q02063'),meanings:[{text:'to stretch, straighten',label:'1'}]},
+ {id:16134,entry:sourceByRef.get('KRU16134'),meanings:[{text:'to stretch forth',label:'1'}]}
+],S.normalize(sourceByRef.get('Q02063').h));
+assert(stretchMeaning.some(group=>group.sources.some(source=>source.entry.r==='Q02063')&&group.sources.some(source=>source.entry.r==='KRU16134')),'the stretch-forth glosses must merge on Shabbat I:1');
+
+const straightenedMeaning=U.merge([
+ {id:2063,entry:sourceByRef.get('Q02063'),meanings:[{text:'to be straightened, become even; to flatten',label:'Nif.'}]},
+ {id:16134,entry:sourceByRef.get('KRU16134'),meanings:[{text:'to be straightened out',label:'Nif.'}]}
+],S.normalize(sourceByRef.get('Q02063').h));
+assert(straightenedMeaning.some(group=>group.sources.some(source=>source.entry.r==='Q02063')&&group.sources.some(source=>source.entry.r==='KRU16134')),'the passive straightening glosses must merge on Kelim XXVI:2');
+
+const introductionMeaning=U.merge([
+ {id:2162,entry:sourceByRef.get('Q02162'),meanings:[{text:'introduction to a lecture, text',label:'2'}]},
+ {id:16183,entry:sourceByRef.get('KRU16183'),meanings:[{text:'introduction',label:'2'}]}
+],S.normalize(sourceByRef.get('Q02162').h));
+assert(introductionMeaning.some(group=>group.sources.some(source=>source.entry.r==='Q02162')&&group.sources.some(source=>source.entry.r==='KRU16183')),'the lecture-introduction glosses must merge on Song of Songs I:2');
+
+const callosityMeaning=U.merge([
+ {id:396,entry:sourceByRef.get('R00396'),meanings:[{text:'callosity, callus',label:''}]},
+ {id:16422,entry:sourceByRef.get('KRU16422'),meanings:[{text:'callosity on the foot',label:'2'}]}
+],S.normalize(sourceByRef.get('R00396').h));
+assert(callosityMeaning.some(group=>group.sources.some(source=>source.entry.r==='R00396')&&group.sources.some(source=>source.entry.r==='KRU16422')),'the foot-callosity glosses must merge on Shabbat VI:6');
+
+const sepphorisMeaning=U.merge([
+ {id:415,entry:sourceByRef.get('R00415'),meanings:[{text:'Sepphorite, of Sepphoris',label:''}]},
+ {id:16432,entry:sourceByRef.get('KRU16432'),meanings:[{text:'of Sepphoris in Galilee',label:''}]}
+],S.normalize(sourceByRef.get('R00415').h));
+assert(sepphorisMeaning.some(group=>group.sources.some(source=>source.entry.r==='R00415')&&group.sources.some(source=>source.entry.r==='KRU16432')),'the Sepphoris demonym glosses must merge on Song of Songs VI:8');
+
+const goldPlateMeaning=U.merge([
+ {id:434,entry:sourceByRef.get('R00434'),meanings:[{text:'gold plate',label:'1'}]},
+ {id:16448,entry:sourceByRef.get('KRU16448'),meanings:[{text:'plate',label:'1'}]}
+],S.normalize(sourceByRef.get('R00434').h));
+assert(goldPlateMeaning.some(group=>group.sources.some(source=>source.entry.r==='R00434')&&group.sources.some(source=>source.entry.r==='KRU16448')),'the high-priest gold-plate glosses must merge on Targum Exodus XXVIII:36');
+
+const clearRingMeaning=U.merge([
+ {id:543,entry:sourceByRef.get('R00543'),meanings:[{text:'to vibrate; to have a clear ring',label:'1'}]},
+ {id:16506,entry:sourceByRef.get('KRU16506'),meanings:[{text:'to sound, to ring',label:'1'}]}
+],S.normalize(sourceByRef.get('R00543').h));
+assert(clearRingMeaning.some(group=>group.sources.some(source=>source.entry.r==='R00543')&&group.sources.some(source=>source.entry.r==='KRU16506')),'the clear-ringing glosses must merge on Yerushalmi Succah V:55c');
 
 const columnMeaning=U.merge([
  {id:1433,entry:sourceByRef.get('Q01433'),meanings:[{text:'column, page',label:''}]},
@@ -3797,7 +3853,16 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU15769','Q01943','to uncove
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU15958','Q01754','to fly','to cause to fly; to chase')),'causing flight must remain distinct from flying');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16009','Q01836','wonderful','wonderful deed, wonder.')),'the adjective wonderful must remain distinct from a wonderful deed');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16054','Q01915','Persian','Persian mile.')),'Persian identity must remain distinct from a Persian mile');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16113','Q02021','to separate oneself','to separate')),'reflexive separating must remain distinct from transitive separating');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16113','Q02021','to separate oneself','to separate, keep off')),'reflexive separating must remain distinct from keeping off');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16113','Q02021','to separate oneself','to separate; to set aside, dedicate')),'reflexive separating must remain distinct from setting aside');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16515','R00565','to grow','to cause to grow, produce')),'causing growth must remain distinct from growing');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16626','R00808','to distress','to cause distress')),'causing distress must remain distinct from distressing');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16615','R00787','to have a human need','to need, want')),'the euphemistic human need must remain distinct from general need');
 for(const [kr,jr,kg,jg] of [
+ ['KRU16383','R00317','shining','becoming shining'],
+ ['KRU16515','R00567','morbid growth','growth, sprout, plant'],
+ ['KRU16527','R00585','to press','to press against, hide behind'],
  ['KRU15889','Q01613','sheep','flock of sheep'],
  ['KRU15917','Q01672','first class','first'],
  ['KRU15955','Q01747','barley beer','beer'],
