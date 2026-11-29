@@ -2033,6 +2033,9 @@
   ["KRU06229","G00040","purchase","purchase money","Rejected: Krupnik's 'purchase' denotes the act or transaction of buying; Jastrow's numbered sense is the money paid for a purchase. The transaction and its payment are not synonyms."],
   ["KRU09417","K00677","a mad dog","dog","Rejected: Krupnik defines the specific condition 'mad dog'; Jastrow's candidate is the general animal term 'dog'. A narrower subtype is not interchangeable with the general meaning."],
   ["KRU07231","H01123","to cast in","to cast a lot; to assign","Rejected: Krupnik's gloss means casting/depositing money into a treasury; Jastrow's numbered sense is casting lots and assigning by lot. The shared verb 'cast' is not a shared meaning."],
+  ["KRU08746","J00482","to take counsel","to counsel","Rejected: Jastrow's base-form 'to counsel' is transitive, while Krupnik's Ithpael 'to take counsel' is reflexive/reciprocal. The stems and valencies differ."],
+  ["KRU08746","J00482","to counsel","to take counsel, to deliberate, plan.","Rejected: Jastrow's Ithpael 'to take counsel' is reflexive/reciprocal, while Krupnik's base-form 'to counsel' is transitive. The stems and valencies differ."],
+  ["KRU08801","J00556","to set on fire","to burn; to be on fire","Rejected: Jastrow's Qal is intransitive 'to burn/be on fire'; Krupnik's Hifil is causative 'to set on fire'. Different voice and valency."],
   ["KRU03339","B01267","bending the knee","knee, young shoot.","Rejected: Jastrow's 'knee, young shoot' is its separately numbered young-shoot sense; Krupnik's candidate is sense 1, bending the knee. The same headword does not make these senses equivalent."],
   ["KRU08594","J00294","to be warm, hot","to be in hot passion","Rejected: Jastrow describes ordinary warmth/heat and heating a flock; Krupnik's reflexive stem is specifically to become heated with passion. The shared root and word 'hot' do not establish the same verbal sense."],
   ["KRU04257","C00872","wheel","the wheel of) fortune","Rejected: Jastrow's candidate is the physical wheel, while Krupnik's numbered sense is the figurative wheel of fortune. They are distinct senses under the same headword."],
@@ -2179,6 +2182,12 @@
   ["KRU07429","H01472","a kind of peas","of peas.","Deferred: both identify a kind of legume, but the cited Ḥullin passages differ and the exact species equivalence is not established from the source records."],
   ["KRU07497","H01583","eruption","dry eruption","Deferred: Jastrow identifies a dry eruption while Krupnik's gloss is the broader eruption; the subtype relation should not be collapsed without confirming the source usage."],
   ["KRU07668","H01896","to be cut","to be cut off, severed; to be cut into","Deferred: the Jastrow phrase combines active cutting and passive/severed meanings, while Krupnik's candidate is a specific Niphal passive form. Preserve the voice and sense boundary."],
+  ["KRU08326","I00860","to knock","to throw, strike, knock down","Deferred: Jastrow's broad phrase covers throwing and knocking down, while Krupnik's candidate is the specific knock sense; the matching headword alone does not isolate the same usage."],
+  ["KRU08840","J00609","a species of fish","fish","Deferred: Krupnik identifies a specific fish species, while the Jastrow entry is primarily the color term ירוק; the source contexts do not yet establish that the reader's 'fish' phrase is the same lexical sense."],
+  ["KRU08937","J00751","cord","strong cord","Deferred: Jastrow's entry includes several cord-related senses (bowstring, rope, and anatomical structure); Krupnik's cord gloss cites a different passage. Preserve the source distinctions pending a narrower match."],
+  ["KRU08993","K00081","to press, to squeeze","to press the face","Deferred: Jastrow's phrase is the idiom of pressing one's face to the ground/hiding in fear or shame; Krupnik's sense is ordinary physical pressing/squeezing."],
+  ["KRU08993","K00081","to press, to squeeze","to press down, make even, grade","Deferred: Jastrow's Pi'el sense of grading/leveling is distinct from Krupnik's Qal pressing/squeezing sense."],
+  ["KRU08318","I00849","weaver","weaver of metallic thread, artistic weaver","Deferred: Jastrow combines metallic-thread and artistic weaving in one reader phrase; Krupnik's broad 'weaver' sense is not narrow enough to merge that entire phrase without isolating the shared artistic-weaver alternative."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2585,6 +2594,10 @@
   ["KRU07397","H01406","clay","rough clay"],
   // Both entries cite Yerushalmi Avodah Zarah I:39d for the same species of dates.
   ["KRU07445","H01493","a species of dates","dates"],
+  // Both cite Hullin 67a for the same gnat/insect.
+  ["KRU08401","J00041","a sort of gnat","gnat"],
+  // Both cite Hullin III:3 for the bird being cast/knocked against the wall.
+  ["KRU08324","I00859","to cast","to cast about"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
