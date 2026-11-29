@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 424 retained alternative-level mappings (1,924 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 426 retained alternative-level mappings (1,926 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 424,
+    "reviewedSourceAlternativePairCount": 426,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -61,24 +61,24 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "c492bd1ff43548197d5f2b16fbba640eb764e4c6",
-    "latestGeneratedFromCommit": "c492bd1ff43548197d5f2b16fbba640eb764e4c6",
+    "generatedFromCommit": "ec07dc0319fe4ef782195679c0ba06330586a53d",
+    "latestGeneratedFromCommit": "ec07dc0319fe4ef782195679c0ba06330586a53d",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
     "jastrowEntriesWithReaderPhrases": 19341,
     "sharedHeadwordRecordPairs": 16731,
     "jastrowHeadwordIndexAssociations": 43604,
-    "exactAlternativeCandidates": 2920,
-    "runtimeRuleHandledCandidates": 2441,
+    "exactAlternativeCandidates": 2918,
+    "runtimeRuleHandledCandidates": 2439,
     "ambiguityFlaggedExactCandidates": 479,
-    "nonExactSemanticCandidates": 751,
-    "rejectedKnownCandidates": 155,
-    "deferredKnownCandidates": 171,
-    "candidates": 3671,
-    "reviewedSourceAlternativePairCount": 424,
+    "nonExactSemanticCandidates": 747,
+    "rejectedKnownCandidates": 157,
+    "deferredKnownCandidates": 173,
+    "candidates": 3665,
+    "reviewedSourceAlternativePairCount": 426,
     "reviewedSourceGlossPairCount": 1500,
-    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit c492bd1. It contains 3,671 rows: 2,441 guarded runtime exact-alternative matches, 479 ambiguity-flagged exact matches, and 751 non-exact semantic candidates. 155 known false positives are rejected and 171 uncertain or sense-boundary cases are deferred. This is a discovery/review inventory, not an approval list."
+    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit ec07dc0. It contains 3,665 rows: 2,439 guarded runtime exact-alternative matches, 479 ambiguity-flagged exact matches, and 747 non-exact semantic candidates. 157 known false positives are rejected and 173 uncertain or sense-boundary cases are deferred. This is a discovery/review inventory, not an approval list."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -12208,70 +12208,56 @@
   },
   "thirteenthSemanticTranche": {
     "date": "2026-11-29",
-    "reviewedFromInventoryCommit": "5f02802d4f52fe15162c032c54f38ac467be379a",
+    "reviewedFromInventoryCommit": "ec07dc0319fe4ef782195679c0ba06330586a53d",
     "accepted": [
       {
-        "krupnik": "KRU07397",
-        "jastrow": "H01406",
-        "krupnikAlternative": "clay",
-        "jastrowAlternative": "rough clay",
-        "evidence": "Both entries cite Targum Leviticus 11:33 for the same clay-vessel material; Jastrow's more specific 'rough' descriptor is retained."
+        "krupnik": "KRU08919",
+        "jastrow": "J00720",
+        "krupnikGloss": "forsaken",
+        "jastrowGloss": "forsaken",
+        "evidence": "Both source entries cite Mekhilta Bo 16 for אין הדור יתום; the reader-emitted 'forsaken' phrase is the same sense. The orphan-person and orphan-Amen senses remain separate."
       },
       {
-        "krupnik": "KRU07445",
-        "jastrow": "H01493",
-        "krupnikAlternative": "a species of dates",
-        "jastrowAlternative": "dates",
-        "evidence": "Both entries cite Yerushalmi Avodah Zarah I:39d for the same species of dates; the mapping is limited to the exact reader phrase."
+        "krupnik": "KRU09356",
+        "jastrow": "K00599",
+        "krupnikGloss": "stone",
+        "jastrowGloss": "stone",
+        "evidence": "Both entries cite Moed Katan 25b for כיפי דברדא, hail-stones; only the general stone sense is mapped, not Krupnik's separate precious-stone sense."
       }
     ],
     "rejected": [
       {
-        "krupnik": "KRU07231",
-        "jastrow": "H01123",
-        "krupnikGloss": "to cast in",
-        "jastrowGloss": "to cast a lot; to assign",
-        "reason": "Krupnik means casting/depositing money into a treasury; Jastrow's numbered sense is casting lots and assigning by lot. Shared verb 'cast' is not a shared meaning."
+        "krupnik": "KRU08919",
+        "jastrow": "J00720",
+        "krupnikGloss": "an orphan Amen, the responder not having heard the benediction to which the Amen refers",
+        "jastrowGloss": "fatherless, orphan, public charge",
+        "reason": "orphan-Amen is a liturgical response, not an orphaned person"
+      },
+      {
+        "krupnik": "KRU09356",
+        "jastrow": "K00599",
+        "krupnikGloss": "precious stone",
+        "jastrowGloss": "rock, stone, ball",
+        "reason": "specific precious stone versus general rock/stone sense"
       }
     ],
     "deferred": [
       {
-        "krupnik": "KRU07644",
-        "jastrow": "H01864",
-        "krupnikGloss": "to press together",
-        "jastrowGloss": "to press, tie, surround",
-        "reason": "Jastrow combines press/tie/surround in one reader phrase, while Krupnik's sense is only pressing together. The current grouping would absorb the other Jastrow alternatives."
+        "krupnik": "KRU11593",
+        "jastrow": "M01758",
+        "krupnikGloss": "rest",
+        "jastrowGloss": "going to rest, decline",
+        "reason": "noun rest versus a specific going-to-rest/decline phrase, with different citations"
       },
       {
-        "krupnik": "KRU06892",
-        "jastrow": "H00561",
-        "krupnikGloss": "to turn back",
-        "jastrowGloss": "to turn around, twist",
-        "reason": "The exact phrase 'to turn' is mapped only for the shared Targum Psalms 114:3 passage; the broader turn-around/twist phrase includes other senses and remains separate."
-      },
-      {
-        "krupnik": "KRU07429",
-        "jastrow": "H01472",
-        "krupnikGloss": "a kind of peas",
-        "jastrowGloss": "of peas",
-        "reason": "Both identify a legume, but their cited Ḥullin passages differ and the exact species equivalence is not established."
-      },
-      {
-        "krupnik": "KRU07497",
-        "jastrow": "H01583",
-        "krupnikGloss": "eruption",
-        "jastrowGloss": "dry eruption",
-        "reason": "Jastrow specifies a dry eruption while Krupnik gives the broader eruption; do not collapse a subtype into the general gloss without confirming usage."
-      },
-      {
-        "krupnik": "KRU07668",
-        "jastrow": "H01896",
-        "krupnikGloss": "to be cut",
-        "jastrowGloss": "to be cut off, severed; to be cut into",
-        "reason": "Jastrow combines active cutting and passive/severed meanings, while Krupnik's candidate is a specific Niphal passive form."
+        "krupnik": "KRU11594",
+        "jastrow": "M01759",
+        "krupnikGloss": "afternoon prayer",
+        "jastrowGloss": "afternoon",
+        "reason": "time-of-day versus liturgical prayer; related but not established as the same sense"
       }
     ],
-    "policy": "Use exact cited context for accepted partial mappings; defer any candidate where comma-separated alternatives would be absorbed into one result or where grammar, specificity, or source citation remains uncertain."
+    "policy": "A single headword may have several adjacent lexical senses; approve only the exact source-backed referent and preserve related liturgical, specific, and broad senses separately."
   },
   "inventory": {
     "generatedFromCommit": "9916d3a42ab9f13383adbb84f588f2406d3bb5e4",
