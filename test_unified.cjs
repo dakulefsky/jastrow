@@ -4165,6 +4165,7 @@ for(const [kr,jr,kg,jg] of [
  ['KRU09231','K00420','dry date','date'],
  ['KRU09061','K00156','to dim','to make dim'],
  ['KRU05685','E00196','camel','young camel,'],
+ ['KRU11429','M01482','square frame; square','press, frame, mould'],
  ['KRU13079','N01382','to give','to give answer, teach'],
  ['KRU05337','D00864','a frameless door','door, lid'],
  ['KRU05677','E00183','a species of thorn','desolation, waste; desert plants, thorn'],
