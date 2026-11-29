@@ -2043,6 +2043,11 @@
   ["KRU10800","M00471","to let sink","to decline, sink","Rejected: Jastrow's Qal is intransitive 'to decline/sink'; Krupnik's gloss is causative 'to let sink'. Different valencies."],
   ["KRU10904","M00637","bald-headed","bald-headed person","Rejected: Jastrow's gloss is an adjective describing a state; Krupnik's gloss is a noun denoting a person. Different grammatical categories."],
   ["KRU11090","M00938","burn (wound)","singe, burn","Rejected: Krupnik's gloss names a burn/wound (noun), while Jastrow's candidate is the action 'singe/burn'. The shared word does not establish the same part of speech or sense."],
+  ["KRU12112","M02786","blow with the fist","fist","Rejected: Jastrow's gloss names the body part/fist, while Krupnik's gloss names a blow delivered with it. Object and action are distinct."],
+  ["KRU12112","M02786","fist","a blow with the fist","Rejected: Jastrow's gloss names the action, while Krupnik's gloss names the body part. Object and action are distinct."],
+  ["KRU11379","M01366","hammer","striking with the hammer","Rejected: Krupnik's gloss names the instrument (hammer); Jastrow's gloss names the action of striking with it."],
+  ["KRU11593","M01759","afternoon prayer","afternoon","Rejected: the time of day and the prayer performed at that time are related but distinct meanings."],
+  ["KRU12052","M02669","haughty","a haughty man","Rejected: Krupnik's adjective describes a quality, while Jastrow's phrase is a noun denoting a person."],
   ["KRU03339","B01267","bending the knee","knee, young shoot.","Rejected: Jastrow's 'knee, young shoot' is its separately numbered young-shoot sense; Krupnik's candidate is sense 1, bending the knee. The same headword does not make these senses equivalent."],
   ["KRU08594","J00294","to be warm, hot","to be in hot passion","Rejected: Jastrow describes ordinary warmth/heat and heating a flock; Krupnik's reflexive stem is specifically to become heated with passion. The shared root and word 'hot' do not establish the same verbal sense."],
   ["KRU04257","C00872","wheel","the wheel of) fortune","Rejected: Jastrow's candidate is the physical wheel, while Krupnik's numbered sense is the figurative wheel of fortune. They are distinct senses under the same headword."],
@@ -2204,6 +2209,8 @@
   ["KRU10950","M00713","to mix","to mix drugs","Deferred: Jastrow's drug-mixing citations differ from Krupnik's Bava Metzia wine-mixing passage. The shared verb does not yet establish the same usage."],
   ["KRU11047","M00857","to protest","to protest against","Deferred: the glosses are close, but the source citations differ and Jastrow's entry has multiple senses. Preserve until a matching cited use is identified."],
   ["KRU11116","M00982","burden, load","burden of prophecy","Deferred: Jastrow's candidate is the specific prophetic-burden sense, while Krupnik's entry defines general burden/load. The same headword does not establish the same numbered sense."],
+  ["KRU11421","M01463","a full month, of thirty days","full.","Deferred: Jastrow's phrase is a specific thirty-day month; Krupnik's gloss is the broader adjective 'full'. The source usage needs narrower sense isolation."],
+  ["KRU12042","M02645","garment","a garment made of","Deferred: Jastrow's entry names a garment made of an unspecified material; Krupnik's gloss is a generic garment. The shared noun does not establish the same specific referent."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2628,6 +2635,14 @@
   ["KRU11029","M00833","white colour","white"],
   // Both cite Sanhedrin 100b for the false-treasure expression.
   ["KRU11147","M01022","treasure","treasure in charge"],
+  // Both cite Tanhuma B'reshit 2 for a course served at dinner.
+  ["KRU11303","M01243","course at dinner","course"],
+  // Both cite Genesis Rabbah 71 for the invited guests at Boaz's wedding.
+  ["KRU11643","M01858","guest","invited guest"],
+  // Both cite Exodus Rabbah 15 for a slap in the face.
+  ["KRU11680","M01906","slap","slap in the face"],
+  // Both cite Rosh Hashanah II:2 for the fire signals announcing the new moon.
+  ["KRU12135","M02817","fire signal","signal"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
