@@ -2705,6 +2705,8 @@
   ["KRU06892","H00561","to turn back","to turn"],
   // Both entries cite Targum Leviticus 11:33 for the same clay-vessel material.
   ["KRU07397","H01406","clay","rough clay"],
+  // Both entries cite Mishnah Avodah Zarah I:5 for the same date species.
+  ["KRU07441","H01493","a species of dates","dates"],
   // Both entries cite Yerushalmi Avodah Zarah I:39d for the same species of dates.
   ["KRU07445","H01493","a species of dates","dates"],
   // Jastrow's alternate חֲצָד entry and Krupnik cite the same Yerushalmi passage and identify the same date species.
