@@ -3461,6 +3461,19 @@ assert(!divinePromise.sources.some(source=>source.entry.r==='KRU05598'&&source.m
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU19845','V00552','band','band of demons')),'the Berakhot 51a band-of-demons sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU06892','H00561','to turn back','to turn')),'the shared Targum Psalm 114:3 turn-back sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU04857','D00220','course','ordinary course')),'the shared Bava Kamma 116b ordinary-course sense must be source-scoped');
+
+const ordinaryCourseMeaning=U.merge([
+ {id:220,entry:sourceByRef.get('D00220'),meanings:[{text:'ordinary course, habit',label:''}]},
+ {id:4857,entry:sourceByRef.get('KRU04857'),meanings:[{text:'course',label:'2'}]}
+],S.normalize(sourceByRef.get('D00220').h));
+assert(ordinaryCourseMeaning.some(group=>group.sources.some(source=>source.entry.r==='D00220')&&group.sources.some(source=>source.entry.r==='KRU04857')),'the ordinary-course alternative must merge on the shared Bava Kamma 116b sense');
+assert(ordinaryCourseMeaning.some(group=>group.sources.some(source=>source.entry.r==='D00220')&&!group.sources.some(source=>source.entry.r==='KRU04857')&&group.text.includes('habit')),'Jastrow\'s separate habit alternative must remain independent');
+
+const turnBackMeaning=U.merge([
+ {id:5561,entry:sourceByRef.get('H00561'),meanings:[{text:'to turn',label:''}]},
+ {id:6892,entry:sourceByRef.get('KRU06892'),meanings:[{text:'to turn back',label:'2'}]}
+],S.normalize(sourceByRef.get('H00561').h));
+assert(turnBackMeaning.some(group=>group.sources.some(source=>source.entry.r==='H00561')&&group.sources.some(source=>source.entry.r==='KRU06892')),'the turn-back alternative must merge on the shared Targum Psalms 114:3 sense');
 for(const [kr,jr,kg,jg] of [
  ['KRU04383','C01035','entirely','holocaust, entirely burnt'],
  ['KRU05283','D00793','male offspring','male, man'],
