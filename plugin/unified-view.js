@@ -2132,6 +2132,7 @@
   ["KRU03793","C00356","sneer","laughter, sneer","Deferred: same combined-Jastrow/separate-Krupnik ambiguity; do not map this alternative independently while the reader groups the complete comma-delimited Jastrow sense."],
   ["KRU04973","D00389","to tread","to tread, trample, thresh","Deferred: Jastrow combines tread/trample/thresh in one comma-delimited source sense, while Krupnik separates tread and thresh into numbered senses. Current grouping would bridge both numbered targets; preserve them until the reader can isolate alternatives safely."],
   ["KRU04973","D00389","to thresh","to tread, trample, thresh","Deferred: same combined-Jastrow/separate-Krupnik ambiguity; do not map this alternative independently while the reader groups the complete comma-delimited Jastrow sense."],
+  ["KRU05647","E00117","untrained man, commoner, ignorant","private man","Deferred: Jastrow's single reader phrase 'private man' is supported in both commoner/private and untrained/ignorant contexts, while Krupnik separates those into numbered senses 1 and 2. The accepted mapping assigns it only to sense 1; do not also attach it to sense 2 without a finer reader phrase boundary."],
   ["KRU13079","N01382","to give","to give answer, teach","Deferred: Krupnik gives the broad verb 'to give'; Jastrow gives the more specific idiomatic senses 'to give answer, teach'. The shared Targum citation does not establish that the broad gloss and the specific idiom are interchangeable."],
   ["KRU05337","D00864","a frameless door","door","Deferred: Krupnik defines a particular frameless/sliding door construction, while Jastrow's gloss is the general door/lid. The special subtype should not be merged into the broad sense without checking the source object's construction."],
   ["KRU05677","E00183","a species of thorn","thorn","Deferred: Jastrow uses 'thorn' broadly among several meanings and cites multiple plant passages; Krupnik identifies a particular thorn species from Job 30:4. The species-level equivalence is not established."],
@@ -2529,6 +2530,9 @@
   ["KRU19845","V00552","band","band of demons"],
   // Jastrow's "carry away" and Krupnik's "carry" describe the same transitive action; keep other senses apart.
   ["KRU05472","D01079","to carry","to carry away"],
+  // Both Krupnik spellings mean lodger; Jastrow cites the same commoner/dweller usage.
+  ["KRU05087","D00542","lodger","lodger"],
+  ["KRU05113","D00542","lodger","lodger"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
   // Jastrow combines both actions in one sense; Krupnik numbers them separately.
  ];
