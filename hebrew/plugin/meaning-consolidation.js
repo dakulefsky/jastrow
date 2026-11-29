@@ -226,6 +226,13 @@
   ["KRU09012","KRU09013","כאשר","כלי חרס עגול","The conjunction 'when/as' versus a round earthenware vessel; unrelated homonymous senses."],
   ["KRU09355","KRU09356","כפה בבנין","אבן","An architectural arch/vault versus a stone; distinct concrete meanings."],
   ["KRU09623","KRU09624","נעשה חוור","התבייש","To grow pale versus to feel ashamed; related possible reactions but not equivalent meanings."],
+  ["KRU10892","KRU10893","מוֹרָא שָׁמַיִם יראת אלהים","שוטה (בל׳ יונית)","Fear of the Lord versus the Greek-derived sense 'stupid'; unrelated meanings."],
+  ["KRU11989","KRU11990","נוהג היה לומר","פנינה, אבן טובה.","'He used to say' versus pearl/jewel; a verbal expression versus an object."],
+  ["KRU12328","KRU12329","הִבִּיט ·– האיר","צף וצמח","To look/shine/illuminate versus to float and sprout/grow; distinct actions."],
+  ["KRU12489","KRU12490","אמר, דיבר","היה ישן ונרדם","To say/speak versus to sleep/slumber; unrelated verbal meanings."],
+  ["KRU13083","KRU13084","ניטל ממנו האיסור","נשר ונפל","To become permitted versus to fall off/drop; distinct legal and physical meanings."],
+  ["KRU13253","KRU13254","הניע והסיע","שטה מדרך הישר","To shake/swing versus to go astray; different actions."],
+  ["KRU05469","KRU05471","שורה","תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא.","A row/line versus the court/yard in the Esther passage; distinct senses."],
 ].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];
