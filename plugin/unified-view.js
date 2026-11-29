@@ -2879,20 +2879,22 @@
   return out;
  };
  function meaningBuckets(ref,meaning,dynamicPairsByRef){
-  const segments=senseSegments(meaning.text),mappings=[...(alternativePairsByRef.get(ref)||[]),...(dynamicPairsByRef?.get(ref)||[])],buckets=[];
+  const segments=senseSegments(meaning.text),reviewedMappings=alternativePairsByRef.get(ref)||[],dynamicMappings=dynamicPairsByRef?.get(ref)||[],mappings=[...reviewedMappings,...dynamicMappings],buckets=[];
   for(let index=0;index<segments.length;index++){
    const segment=segments[index],alternatives=glossAlternatives(segment);
+   const hasReviewedMatch=alternatives.some(value=>reviewedMappings.some(mapping=>mapping.exact?clean(value)===clean(mapping.own):alternativeKey(value)===alternativeKey(mapping.own)));
+   if(!hasReviewedMatch){
+    const bucketKeys=[...new Set(dynamicMappings.filter(mapping=>alternatives.some(value=>mapping.exact?clean(value)===clean(mapping.own):alternativeKey(value)===alternativeKey(mapping.own))).map(mapping=>mapping.key))];
+    buckets.push({text:segment,bucketKeys,bucketId:bucketKeys.length?'dynamic-alternative-segment':'unmatched-segment:'+ref+':'+clean(meaning.label)+':'+index});
+    continue;
+   }
    const classified=alternatives.map((value,alternativeIndex)=>{
     const bucketKeys=[...new Set(mappings.filter(mapping=>mapping.exact?clean(value)===clean(mapping.own):alternativeKey(value)===alternativeKey(mapping.own)).map(mapping=>mapping.key))];
     return {text:contextualAlternative(value,segment),bucketKeys,alternativeIndex};
    });
-   if(!classified.some(item=>item.bucketKeys.length)){
-    buckets.push({text:segment,bucketKeys:[],bucketId:'unmatched-segment:'+ref+':'+clean(meaning.label)+':'+index});
-    continue;
-   }
    // A comma-delimited source gloss can contain several distinct senses.
-   // Isolate each reviewed alternative so one approved match cannot pull its
-   // neighboring, unmatched alternatives into the other dictionary's sense.
+   // Once one phrase is source-reviewed, isolate each alternative so that
+   // neighboring unmatched phrases cannot leak into that reviewed result.
    for(const item of classified.filter(item=>item.bucketKeys.length)){
     buckets.push({text:item.text,bucketKeys:item.bucketKeys,bucketId:'reviewed-alternative-segment:'+ref+':'+clean(meaning.label)+':'+index+':'+item.alternativeIndex});
    }
