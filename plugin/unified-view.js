@@ -2451,6 +2451,8 @@
   ["KRU18678","U00427","posts of the bedstead","posts"],
   // Both cite Bava Metzia 29b for shaking a garment; map only this phrase.
   ["KRU12697","N00722","shaking of a garment","shaking"],
+  // Both cite Avodah Zarah 30b for the wine's early fermentation/bubbling.
+  ["KRU19967","V00764","fermentation","bubbling, beginning fermentation"],
   // Both cite Avodah Zarah 69b for the stopper-hole in the wine vessel.
   ["KRU19036","U01107","hole","boring a hole"],
   // Both identify the irrigation ditch of a field.
