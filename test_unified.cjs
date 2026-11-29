@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,345,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,347,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3459,6 +3459,16 @@ assert(divinePromise&&divinePromise.sources.some(source=>source.entry.r==='E0003
 assert(!divinePromise.sources.some(source=>source.entry.r==='KRU05598'&&source.meaning.label!=='2'),'the divine-promise mapping must not collapse assurance or faith into the promise sense');
 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU19845','V00552','band','band of demons')),'the Berakhot 51a band-of-demons sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU06892','H00561','to turn back','to turn')),'the shared Targum Psalm 114:3 turn-back sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU04857','D00220','course','ordinary course')),'the shared Bava Kamma 116b ordinary-course sense must be source-scoped');
+for(const [kr,jr,kg,jg] of [
+ ['KRU04383','C01035','entirely','holocaust, entirely burnt'],
+ ['KRU05283','D00793','male offspring','male, man'],
+ ['KRU05283','D00793','male','the male of the flock, ram'],
+ ['KRU05607','E00048','the kindling of fire','heating, fire'],
+ ['KRU06546','G00652','to be dependent','to be made dependent on, to obligate one’s self, to be obliged to regard']
+]) assert(U.deferredSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'ambiguous candidate must remain deferred: '+kr+'/'+jr);
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU03339','B01267','bending the knee','knee, young shoot.')),'the young-shoot sense must remain rejected against bending the knee');
 const demonBand=U.merge([
  {id:19845,entry:sourceByRef.get('V00552'),meanings:[{text:'band of oppressors, band of demons',label:'',section:''}]},
  {id:5452,entry:sourceByRef.get('KRU19845'),meanings:[{text:'band',label:''}]}
