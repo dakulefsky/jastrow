@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,453,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,454,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -193,6 +193,18 @@ assert(morbidGrowth&&morbidGrowth.sources.some(source=>source.entry.r==='KRU1651
 assert(swelling&&swelling.sources.some(source=>source.entry.r==='KRU16515'&&source.meaning.text.includes('swelling')),'the swelling alternatives should pair');
 assert.notEqual(morbidGrowth,swelling,'the two distinct source alternatives must remain separate');
 assert(!/ulcers|eruptions/.test(morbidGrowth.text)&&!/ulcers|eruptions/.test(swelling.text),'unmapped ulcers and eruptions must not be absorbed into the reviewed alternatives');
+
+// Both original entries describe the same quarrelsome person in Targum
+// Proverbs XXII:10; the shorter Krupnik adjective is source-scoped to Jastrow.
+const quarrelsomePerson=U.merge([
+ {id:99051,entry:{h:'תִּגְרָנָא',r:'V00100'},meanings:[{text:'quarrelsome man',label:''}]},
+ {id:99052,entry:{h:'תִּגְרָנָא',r:'KRU19588',source:'krupnik'},meanings:[{text:'quarrelsome',label:''}]},
+ {id:99053,entry:{h:'תִּגְרָנָא',r:'KRU-UNREVIEWED',source:'krupnik'},meanings:[{text:'quarrelsome man',label:''}]}
+],'תגרנא');
+const reviewedQuarrelsome=quarrelsomePerson.find(group=>group.sources.some(source=>source.entry.r==='V00100'));
+assert(reviewedQuarrelsome&&reviewedQuarrelsome.sources.some(source=>source.entry.r==='KRU19588'),'the Targum Proverbs quarrelsome-person sense should consolidate');
+assert.equal(reviewedQuarrelsome.sources.length,2,'only the reviewed quarrelsome-person source pair should consolidate');
+assert(quarrelsomePerson.some(group=>group.sources.length===1&&group.sources[0].entry.r==='KRU-UNREVIEWED'),'an unreviewed lookalike must remain separate');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
