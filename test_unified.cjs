@@ -3429,6 +3429,21 @@ const smallFishMeaning=U.merge([
 ],S.normalize(sourceByRef.get('K00554').h));
 assert(smallFishMeaning.some(group=>group.sources.some(source=>source.entry.r==='K00554')&&group.sources.some(source=>source.entry.r==='KRU09329')),'the same Tosefta Abodah Zarah IV fish term must consolidate while preserving the source wording');
 
+const reviewedSemanticPairs=[
+ ['KRU07445','H01497','a species of dates','dates','the alternate חֲצָד entry must join the same Yerushalmi date-species sense'],
+ ['KRU11321','M01273','joint of plants','the joint','the Kelim IX:8 plant-joint sense must consolidate'],
+ ['KRU11070','M00902','debris','a pile of debris','the Targum Isaiah XVII:1 ruined-place debris sense must consolidate'],
+ ['KRU11570','M01711','contrivance','mechanic contrivance','the Pesikta Aḥăré throne-mechanism sense must consolidate']
+];
+for(const [kr,jr,kg,jg,reason] of reviewedSemanticPairs){
+ assert(U.reviewedSourceAlternativePairs.has(decisionKey(kr,jr,kg,jg)),reason+' mapping must be source-scoped');
+ const merged=U.merge([
+  {id:1,entry:sourceByRef.get(jr),meanings:[{text:jg,label:''}]},
+  {id:2,entry:sourceByRef.get(kr),meanings:[{text:kg,label:''}]}
+ ],S.normalize(sourceByRef.get(jr).h));
+ assert(merged.some(group=>group.sources.some(source=>source.entry.r===jr)&&group.sources.some(source=>source.entry.r===kr)),reason);
+}
+
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17612','S01806','to set aside','to set aside')),'the matching Afel set-aside sense must be source-scoped');
 const akzayMeaning=U.merge([
  {id:1806,entry:sourceByRef.get('S01806'),meanings:[{text:'to set aside, make unavailable for any other purpose',label:'Af. אַקְצֵי'}]},
