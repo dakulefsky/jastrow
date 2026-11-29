@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,364,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,367,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3478,6 +3478,29 @@ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU12135','M02817','fir
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU12230','M02992','wedding) feast','feast')),'the Lamentations Rabbah I:7 wedding-feast sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU12508','N00403','of Nazareth (in Galilaea)','of Nazareth')),'the Sanhedrin 43a Nazareth sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU12578','N00536','baker','professional baker')),'the Tosefta Challah I:7 baker sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13004','N01256','violet colour','violet')),'the Gittin 19b violet sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13236','O00251','the general practice','practice')),'the Sanhedrin 6a general-practice sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13282','O00334','to grow blind','to be blind')),'the Ta\'anit 21a passive-blind sense must be source-scoped');
+
+const violetMeaning=U.merge([
+ {id:1256,entry:sourceByRef.get('N01256'),meanings:[{text:'violet',label:''}]},
+ {id:13004,entry:sourceByRef.get('KRU13004'),meanings:[{text:'violet colour',label:''}]}
+],S.normalize(sourceByRef.get('N01256').h));
+assert(violetMeaning.some(group=>group.sources.some(source=>source.entry.r==='N01256')&&group.sources.some(source=>source.entry.r==='KRU13004')),'the violet glosses must merge on Gittin 19b');
+
+const practiceMeaning=U.merge([
+ {id:251,entry:sourceByRef.get('O00251'),meanings:[{text:'study, lesson, subject; practice, usage',label:'2'}]},
+ {id:13236,entry:sourceByRef.get('KRU13236'),meanings:[{text:'the general practice',label:'3'}]}
+],S.normalize(sourceByRef.get('O00251').h));
+assert(practiceMeaning.some(group=>group.sources.some(source=>source.entry.r==='O00251')&&group.sources.some(source=>source.entry.r==='KRU13236')&&group.text.includes('practice')),'the practice segment must merge on Sanhedrin 6a');
+assert(practiceMeaning.some(group=>group.sources.some(source=>source.entry.r==='O00251')&&!group.sources.some(source=>source.entry.r==='KRU13236')&&group.text.includes('study')),'the separate study/lesson segment must remain independent');
+
+const blindMeaning=U.merge([
+ {id:334,entry:sourceByRef.get('O00334'),meanings:[{text:'to blind; to be blind',label:''}]},
+ {id:13282,entry:sourceByRef.get('KRU13282'),meanings:[{text:'to grow blind',label:'Nif.'}]}
+],S.normalize(sourceByRef.get('O00334').h));
+assert(blindMeaning.some(group=>group.sources.some(source=>source.entry.r==='O00334')&&group.sources.some(source=>source.entry.r==='KRU13282')&&group.text.includes('blind')),'the passive/inchoative blind sense must merge on Ta\'anit 21a');
+assert(blindMeaning.some(group=>group.sources.some(source=>source.entry.r==='O00334')&&!group.sources.some(source=>source.entry.r==='KRU13282')&&group.text==='to blind'),'the separate causative to-blind sense must remain independent');
 
 const weddingFeastMeaning=U.merge([
  {id:2992,entry:sourceByRef.get('M02992'),meanings:[{text:'drinking; feast',label:''}]},
@@ -3616,7 +3639,12 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12466','N00341','to rest',
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12574','N00534','to go down','to put down')),'transitive putting down must remain distinct from intransitive going down');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12574','N00534','to go down','to put down, rest; to let come down')),'letting down must remain distinct from going down');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12604','N00572','to move','to cause to move')),'causing movement must remain distinct from moving');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12805','N00917','to take','to cause to take')),'causative take must remain distinct from base take');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12967','N01191','to hold','to cause to hold, to give, hand')),'causative hold must remain distinct from base hold');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13282','O00335','to grow blind','to blind')),'causative blinding must remain distinct from growing blind');
 for(const [kr,jr,kg,jg] of [
+ ['KRU12818','N00926','to test','to put up a sign; to ask for a test'],
+ ['KRU13281','O00330','a fish','a small fish'],
  ['KRU12299','M03110','contempt','subject for self-elevation, object of contempt'],
  ['KRU11421','M01463','a full month, of thirty days','full.'],
  ['KRU12042','M02645','garment','a garment made of'],
