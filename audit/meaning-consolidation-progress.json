@@ -2738,18 +2738,18 @@
       "פנים הגרון"
     ],
     "candidateQueue": {
-      "candidates": 404,
+      "candidates": 395,
       "evidenceCounts": {
         "exact-gloss": 1,
         "shared-content-terms": 0,
-        "different-glosses": 121,
+        "different-glosses": 112,
         "missing-gloss": 282
       },
       "runtimeRuleHandledCandidates": 1,
-      "manualReviewCandidates": 403,
-      "reviewedNonSynonymPairs": 150,
+      "manualReviewCandidates": 394,
+      "reviewedNonSynonymPairs": 159,
       "deferredSynonymPairs": 12,
-      "generatedFromCommit": "c097ad7307464f3f6c8560fa76eeef9de7146b34",
+      "generatedFromCommit": "2d720ff44cdeda3bcf45d6df4a6f0e07ab5e8542",
       "ranking": "Exact English glosses and exact shared Hebrew alternatives prioritize review only; English evidence never approves Hebrew synonym merges."
     },
     "note": "The Hebrew candidate inventory is still dominated by different-gloss and missing-gloss homonym candidates. Nine additional exact source-pair rows were screened and rejected as distinct grammatical senses, entities, actions, or objects; no Hebrew synonym merge was added in this tranche.",
@@ -12338,8 +12338,8 @@
     "policy": "A single headword may have several adjacent lexical senses; approve only the exact source-backed referent and preserve related liturgical, specific, and broad senses separately."
   },
   "inventory": {
-    "generatedFromCommit": "ec62bf67f780b1f2157cdb9d1e288a1bece09ca3",
-    "latestGeneratedFromCommit": "ec62bf67f780b1f2157cdb9d1e288a1bece09ca3",
+    "generatedFromCommit": "2d720ff44cdeda3bcf45d6df4a6f0e07ab5e8542",
+    "latestGeneratedFromCommit": "2d720ff44cdeda3bcf45d6df4a6f0e07ab5e8542",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -12349,14 +12349,15 @@
     "exactAlternativeCandidates": 2915,
     "runtimeRuleHandledCandidates": 2440,
     "ambiguityFlaggedExactCandidates": 475,
-    "nonExactSemanticCandidates": 693,
-    "rejectedKnownCandidates": 170,
-    "deferredKnownCandidates": 199,
-    "candidates": 3608,
-    "reviewedSourceAlternativePairCount": 443,
+    "nonExactSemanticCandidates": 676,
+    "rejectedKnownCandidates": 175,
+    "deferredKnownCandidates": 204,
+    "candidates": 3591,
+    "reviewedSourceAlternativePairCount": 452,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1168,
-    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit ec62bf6. It contains 3,608 rows: 2,440 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 693 non-exact semantic candidates. 170 known false positives are rejected and 199 uncertain or sense-boundary cases are deferred. Manual review remains 1,168 candidates. This is a discovery/review inventory, not an approval list."
+    "curatedSynonymFamilies": 23,
+    "manualReviewCandidates": 1151,
+    "note": "Candidate inventory regenerated from all 47,919 original source entries at commit 2d720ff. It contains 3,591 rows: 2,440 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 676 non-exact semantic candidates. 175 known false positives are rejected and 204 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,151 candidates (475 ambiguity-flagged exact plus 676 non-exact). This is a review inventory, not an approval list."
   },
   "fourteenthSemanticTranche": {
     "date": "2026-11-29",
