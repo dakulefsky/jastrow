@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,344,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,345,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3487,6 +3487,14 @@ const variantLodger=lodgerMeaning.find(group=>group.sources.some(source=>source.
 assert(exactLodger&&exactLodger.sources.some(source=>source.entry.r==='D00542'),'Jastrow and the exact-form Krupnik lodger entry must consolidate');
 assert(variantLodger&&!variantLodger.sources.some(source=>source.entry.r==='D00542'),'the unverified alternate spelling must remain a separate result');
 
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU01486','A02261','violent','a violent man')),'the Sanhedrin 45a violent-person sense must be source-scoped');
+const violentPerson=U.merge([
+ {id:1486,entry:sourceByRef.get('KRU01486'),meanings:[{text:'violent',label:''}]},
+ {id:2261,entry:sourceByRef.get('A02261'),meanings:[{text:'one who acts violently, a violent man',label:'',section:''}]}
+],S.normalize(sourceByRef.get('A02261').h));
+assert(violentPerson.some(group=>group.sources.some(source=>source.entry.r==='A02261')&&group.sources.some(source=>source.entry.r==='KRU01486')),'the shared Sanhedrin 45a violent-person sense must consolidate');
+
+
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU06087','E00881','permission, appointment','appointment to office, authority, royal patent')),'the shared royal appointment/permission gloss must be source-scoped');
 const royalPermission=U.merge([
  {id:6087,entry:sourceByRef.get('KRU06087'),meanings:[{text:'permission, appointment',label:''}]},
@@ -3539,7 +3547,15 @@ for(const [kr,jr,kg,jg] of [
  ['KRU04361','C00995','the shape of a Gamma','Gamma, the third letter of the Greek alphabet'],
  ['KRU04383','C01035','entirely burnt','entirely'],
  ['KRU05283','D00793','the male of the flock, ram','male offspring'],
- ['KRU05607','E00048','fire','the kindling of fire']
+ ['KRU05607','E00048','fire','the kindling of fire'],
+ ['KRU06229','G00040','purchase','object of purchase, goods'],
+ ['KRU06639','H00106','ankle','loop of ribands on the shoe, ankle loop'],
+ ['KRU06922','H00616','to sin','to cause to sin'],
+ ['KRU07105','H00919','scholar','one pretending to be a scholar'],
+ ['KRU07217','H01099','to pass by','to pass repeatedly, promenade'],
+ ['KRU07820','I00190','to fly','to cause to fly'],
+ ['KRU08207','I00692','leprosy','white spot, indication of leprosy'],
+ ['KRU08228','I00721','troublesome','a troublesome person, bore']
 ]) assert(U.rejectedSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'known distinct meanings must remain rejected: '+kr+'/'+jr);
 
 for(const [kr,jr,kg,jg] of [
@@ -3550,9 +3566,16 @@ for(const [kr,jr,kg,jg] of [
  ['KRU09061','K00156','to dim','to make dim'],
  ['KRU05685','E00196','camel','young camel,'],
  ['KRU13079','N01382','to give','to give answer, teach'],
- ['KRU05337','D00864','a frameless door','door'],
- ['KRU05677','E00183','a species of thorn','thorn'],
- ['KRU04632','C01373','to grind into grits','grind']
+ ['KRU05337','D00864','a frameless door','door, lid'],
+ ['KRU05677','E00183','a species of thorn','desolation, waste; desert plants, thorn'],
+ ['KRU04632','C01373','to grind into grits','grind'],
+ ['KRU03025','B00991','sour, fermenting','fermenting wine, wine turned into vinegar'],
+ ['KRU03083','B01037','to pray, to ask for mercy','to search, inquire, ask, examine'],
+ ['KRU03083','B01037','to pray, to ask for mercy','to ask, want, desire; to require'],
+ ['KRU04983','D00406','to push','to push away, thrust'],
+ ['KRU05897','E00566','rule, tradional law','law'],
+ ['KRU05938','E00642','change of religion, apostasy','change'],
+ ['KRU07570','H01717','oppressor','confiscator, official oppressor']
 ]) assert(U.deferredSourceGlossPairs.has(decisionKey(kr,jr,kg,jg)),'uncertain semantic overlaps must remain deferred: '+kr+'/'+jr);
 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU00763','A01207','sinning','one in the habit of sinning')),'the same Ithpeel sinner phrase must have a source-scoped gloss mapping');
