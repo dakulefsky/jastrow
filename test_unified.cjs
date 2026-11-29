@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,341,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,343,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3473,6 +3473,18 @@ const carrySense=U.merge([
 const carryGroup=carrySense.find(group=>group.sources.some(source=>source.entry.r==='D01079'));
 assert(carryGroup&&carryGroup.sources.some(source=>source.entry.r==='KRU05472'&&source.meaning.label==='1'),'Jastrow carry away must pair specifically with Krupnik sense 1');
 assert(!carryGroup.sources.some(source=>source.entry.r==='KRU05472'&&source.meaning.label==='2'),'the carry mapping must not absorb the separate winnow/scatter sense');
+
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU05087','D00542','lodger','lodger')),'the first Krupnik lodger form must map to the Jastrow lodger sense');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU05113','D00542','lodger','lodger')),'the second Krupnik lodger spelling must map to the same Jastrow sense');
+const lodgerMeaning=U.merge([
+ {id:5087,entry:sourceByRef.get('KRU05087'),meanings:[{text:'lodger',label:''}]},
+ {id:5113,entry:sourceByRef.get('KRU05113'),meanings:[{text:'lodger',label:''}]},
+ {id:542,entry:sourceByRef.get('D00542'),meanings:[{text:'inhabitant, lodger, tenant',label:'',section:''}]}
+],S.normalize(sourceByRef.get('D00542').h));
+assert.equal(lodgerMeaning.length,1,'the two unnumbered Krupnik lodger spellings may consolidate into one shared meaning');
+assert(lodgerMeaning[0].sources.some(source=>source.entry.r==='D00542')&&lodgerMeaning[0].sources.some(source=>source.entry.r==='KRU05087')&&lodgerMeaning[0].sources.some(source=>source.entry.r==='KRU05113'),'the shared lodger group must retain all three original source records');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU05647','E00117','untrained man, commoner, ignorant','private man')),'the private-man phrase must not also be assigned to Krupnik sense 2');
+
 
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU03793','C00356','laughter','laughter, sneer')),'the combined laughter/sneer gloss must stay deferred');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU03793','C00356','sneer','laughter, sneer')),'the combined laughter/sneer gloss must not be split across numbered meanings');
