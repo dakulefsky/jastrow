@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,380,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,386,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3494,6 +3494,48 @@ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15146','Q00352','lid
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15342','Q00649','bowl','flat bowl')),'the Targum Yerushalmi Numbers 7:13 bowl sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15616','Q01136','a candlestick','a plain candlestick')),'the Shabbat 44a candlestick sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15715','Q01292','a species of beans','beans')),'the Yerushalmi Beitzah bean-species sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15794','Q01433','column (of writing)','column')),'the Targum Esther VI:1 written-column sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15872','Q01587','idle man','idle')),'the Bava Batra 55a idle-man sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15959','Q01756','chicken','young chicken.')),'the Yerushalmi Avodah Zarah III:42d young-chicken sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15961','Q01757','a species of locusts','locusts')),'the Targum Joel I:4 locust sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU15986','Q01795','litter','a curtained litter')),'the Numbers Rabbah 12 litter sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16041','Q01898','leader','leader of a community')),'the Yoma 22b community-leader sense must be source-scoped');
+
+const columnMeaning=U.merge([
+ {id:1433,entry:sourceByRef.get('Q01433'),meanings:[{text:'column, page',label:''}]},
+ {id:15794,entry:sourceByRef.get('KRU15794'),meanings:[{text:'column (of writing)',label:'2'}]}
+],S.normalize(sourceByRef.get('Q01433').h));
+assert(columnMeaning.some(group=>group.sources.some(source=>source.entry.r==='Q01433')&&group.sources.some(source=>source.entry.r==='KRU15794')),'the written-column glosses must merge on Targum Esther VI:1');
+
+const idleManMeaning=U.merge([
+ {id:1587,entry:sourceByRef.get('Q01587'),meanings:[{text:'idle, man of leisure, one exempt from state taxes',label:''}]},
+ {id:15872,entry:sourceByRef.get('KRU15872'),meanings:[{text:'idle man',label:''}]}
+],S.normalize(sourceByRef.get('Q01587').h));
+assert(idleManMeaning.some(group=>group.sources.some(source=>source.entry.r==='Q01587')&&group.sources.some(source=>source.entry.r==='KRU15872')),'the idle-man glosses must merge on Bava Batra 55a');
+
+const youngChickenMeaning=U.merge([
+ {id:1756,entry:sourceByRef.get('Q01756'),meanings:[{text:'young chicken.',label:'4'}]},
+ {id:15959,entry:sourceByRef.get('KRU15959'),meanings:[{text:'chicken',label:''}]}
+],S.normalize(sourceByRef.get('Q01756').h));
+assert(youngChickenMeaning.some(group=>group.sources.some(source=>source.entry.r==='Q01756')&&group.sources.some(source=>source.entry.r==='KRU15959')),'the young-chicken glosses must merge on Yerushalmi Avodah Zarah III:42d');
+
+const locustMeaning=U.merge([
+ {id:1757,entry:sourceByRef.get('Q01757'),meanings:[{text:'locusts',label:'2'}]},
+ {id:15961,entry:sourceByRef.get('KRU15961'),meanings:[{text:'a species of locusts',label:'1'}]}
+],S.normalize(sourceByRef.get('Q01757').h));
+assert(locustMeaning.some(group=>group.sources.some(source=>source.entry.r==='Q01757')&&group.sources.some(source=>source.entry.r==='KRU15961')),'the locust glosses must merge on Targum Joel I:4');
+
+const litterMeaning=U.merge([
+ {id:1795,entry:sourceByRef.get('Q01795'),meanings:[{text:'a curtained litter',label:''}]},
+ {id:15986,entry:sourceByRef.get('KRU15986'),meanings:[{text:'litter',label:''}]}
+],S.normalize(sourceByRef.get('Q01795').h));
+assert(litterMeaning.some(group=>group.sources.some(source=>source.entry.r==='Q01795')&&group.sources.some(source=>source.entry.r==='KRU15986')),'the curtained-litter glosses must merge on Numbers Rabbah 12');
+
+const leaderMeaning=U.merge([
+ {id:1898,entry:sourceByRef.get('Q01898'),meanings:[{text:'manager, administrator, leader of a community, chief',label:''}]},
+ {id:16041,entry:sourceByRef.get('KRU16041'),meanings:[{text:'leader',label:''}]}
+],S.normalize(sourceByRef.get('Q01898').h));
+assert(leaderMeaning.some(group=>group.sources.some(source=>source.entry.r==='Q01898')&&group.sources.some(source=>source.entry.r==='KRU16041')),'the community-leader glosses must merge on Yoma 22b');
 
 const madderMeaning=U.merge([
  {id:151,entry:sourceByRef.get('Q00151'),meanings:[{text:'dyer\'s madder',label:''}]},
@@ -3751,7 +3793,15 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU14842','P01338','to denude
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU15002','Q00076','deterioration','indemnity for deterioration')),'deterioration must remain distinct from indemnity for deterioration');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU15169','Q00380','purple purple cloak','purple')),'a purple cloak must remain distinct from the color purple');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU15533','Q00991','to work','to make work, to subject, rule')),'causative making-work must remain distinct from working');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU15769','Q01943','to uncover oneself','to uncover')),'reflexive uncovering must remain distinct from transitive uncovering');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU15958','Q01754','to fly','to cause to fly; to chase')),'causing flight must remain distinct from flying');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16009','Q01836','wonderful','wonderful deed, wonder.')),'the adjective wonderful must remain distinct from a wonderful deed');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16054','Q01915','Persian','Persian mile.')),'Persian identity must remain distinct from a Persian mile');
 for(const [kr,jr,kg,jg] of [
+ ['KRU15889','Q01613','sheep','flock of sheep'],
+ ['KRU15917','Q01672','first class','first'],
+ ['KRU15955','Q01747','barley beer','beer'],
+ ['KRU16068','Q01943','to pay','to pay a debt'],
  ['KRU14103','P00071','the Hebrew language','Hebrew'],
  ['KRU14196','P00079','to draw a circle','to draw'],
  ['KRU14289','P00380','old wine','old'],
