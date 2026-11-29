@@ -2320,8 +2320,9 @@
   ["KRU17193","S01027","warning given to the suspected wife","warning given to the suspected wife"],
   ["KRU03135","B01064","to open the mouth wide","to open the mouth wide"],
   ["KRU08235","I00727","looking out for business","looking out for business"],
-  ["KRU03803","C00364","rough untrimmed stone","rough untrimmed stone"],
-  ["KRU03803","C00364","cobble","cobble"],
+  // These two alternatives belong to the same numbered rough-stone sense on both sides.
+  ["KRU03803","C00364","rough untrimmed stone","rough untrimmed stone","rough-stone-sense","rough-stone-sense"],
+  ["KRU03803","C00364","cobble","cobble","rough-stone-sense","rough-stone-sense"],
   ["KRU03873","C00445","to embolden one's heart","to embolden one’s heart"],
   ["KRU04589","C01299","broken pieces of iron","broken pieces of iron"],
   ["KRU04589","C01299","trumpery","trumpery"],
