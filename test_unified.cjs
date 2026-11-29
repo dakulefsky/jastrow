@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,394,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,402,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3508,6 +3508,62 @@ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16422','R00396','cal
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16432','R00415','of Sepphoris in Galilee','of Sepphoris')),'the Song of Songs VI:8 Sepphoris sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16448','R00434','plate','gold plate')),'the Targum Exodus XXVIII:36 gold-plate sense must be source-scoped');
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16506','R00543','to ring','to have a clear ring')),'the Yerushalmi Succah V:55c clear-ring sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16704','S00115','borer of pearls','borer')),'the Canticles Rabbah I:10 pearl-borer sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU16768','S00241','room','arched room')),'the Targum Yerushalmi Genesis I:7 room sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17231','S01102','a species of owls','owls')),'the Hullin 63a owl species must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17369','S01336','light','light of weight')),'the Gittin 56a light-weight sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17392','S01374','a bird','a very lean bird')),'the Hullin 102b ḳallanitha bird must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17447','S01490','compressed','compressed condition')),'the Yerushalmi Nazir IX:57d compressed-body sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17481','S01565','quarrelsome','a quarrelsome person')),'the Nedarim 48a quarrelsome-person sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU17543','S01703','sudden anger','anger')),'the Shabbat 31a sudden-anger sense must be source-scoped');
+
+const borerMeaning=U.merge([
+ {id:115,entry:sourceByRef.get('S00115'),meanings:[{text:'borer',label:''}]},
+ {id:16704,entry:sourceByRef.get('KRU16704'),meanings:[{text:'borer of pearls',label:''}]}
+],S.normalize(sourceByRef.get('S00115').h));
+assert(borerMeaning.some(group=>group.sources.some(source=>source.entry.r==='S00115')&&group.sources.some(source=>source.entry.r==='KRU16704')),'the pearl-borer glosses must merge on Canticles Rabbah I:10');
+
+const archedRoomMeaning=U.merge([
+ {id:241,entry:sourceByRef.get('S00241'),meanings:[{text:'arched room, store-room',label:'2'}]},
+ {id:16768,entry:sourceByRef.get('KRU16768'),meanings:[{text:'room',label:''}]}
+],S.normalize(sourceByRef.get('S00241').h));
+assert(archedRoomMeaning.some(group=>group.sources.some(source=>source.entry.r==='S00241')&&group.sources.some(source=>source.entry.r==='KRU16768')),'the arched-room glosses must merge on Targum Yerushalmi Genesis I:7');
+
+const owlMeaning=U.merge([
+ {id:1102,entry:sourceByRef.get('S01102'),meanings:[{text:'a species of owls',label:'2'}]},
+ {id:17231,entry:sourceByRef.get('KRU17231'),meanings:[{text:'a species of owls',label:'2'}]}
+],S.normalize(sourceByRef.get('S01102').h));
+assert(owlMeaning.some(group=>group.sources.some(source=>source.entry.r==='S01102')&&group.sources.some(source=>source.entry.r==='KRU17231')),'the owl-species glosses must merge on Hullin 63a');
+
+const lightWeightMeaning=U.merge([
+ {id:1336,entry:sourceByRef.get('S01336'),meanings:[{text:'light of weight; quick',label:'1'}]},
+ {id:17369,entry:sourceByRef.get('KRU17369'),meanings:[{text:'light',label:'2'}]}
+],S.normalize(sourceByRef.get('S01336').h));
+assert(lightWeightMeaning.some(group=>group.sources.some(source=>source.entry.r==='S01336')&&group.sources.some(source=>source.entry.r==='KRU17369')),'the light-weight glosses must merge on Gittin 56a');
+
+const leanBirdMeaning=U.merge([
+ {id:1374,entry:sourceByRef.get('S01374'),meanings:[{text:'a very lean bird, ḳallanitha',label:''}]},
+ {id:17392,entry:sourceByRef.get('KRU17392'),meanings:[{text:'a bird',label:''}]}
+],S.normalize(sourceByRef.get('S01374').h));
+assert(leanBirdMeaning.some(group=>group.sources.some(source=>source.entry.r==='S01374')&&group.sources.some(source=>source.entry.r==='KRU17392')),'the ḳallanitha bird glosses must merge on Hullin 102b');
+
+const compressedMeaning=U.merge([
+ {id:1490,entry:sourceByRef.get('S01490'),meanings:[{text:'compressed condition, bent up, doubled',label:''}]},
+ {id:17447,entry:sourceByRef.get('KRU17447'),meanings:[{text:'compressed',label:''}]}
+],S.normalize(sourceByRef.get('S01490').h));
+assert(compressedMeaning.some(group=>group.sources.some(source=>source.entry.r==='S01490')&&group.sources.some(source=>source.entry.r==='KRU17447')),'the compressed-body glosses must merge on Yerushalmi Nazir IX:57d');
+
+const quarrelsomeMeaning=U.merge([
+ {id:1565,entry:sourceByRef.get('S01565'),meanings:[{text:'a quarrelsome person, disputatious',label:''}]},
+ {id:17481,entry:sourceByRef.get('KRU17481'),meanings:[{text:'quarrelsome',label:'2'}]}
+],S.normalize(sourceByRef.get('S01565').h));
+assert(quarrelsomeMeaning.some(group=>group.sources.some(source=>source.entry.r==='S01565')&&group.sources.some(source=>source.entry.r==='KRU17481')),'the quarrelsome-person glosses must merge on Nedarim 48a');
+
+const suddenAngerMeaning=U.merge([
+ {id:1703,entry:sourceByRef.get('S01703'),meanings:[{text:'impatience, anger, irritability',label:''}]},
+ {id:17543,entry:sourceByRef.get('KRU17543'),meanings:[{text:'sudden anger',label:''}]}
+],S.normalize(sourceByRef.get('S01703').h));
+assert(suddenAngerMeaning.some(group=>group.sources.some(source=>source.entry.r==='S01703')&&group.sources.some(source=>source.entry.r==='KRU17543')),'the impatience/sudden-anger glosses must merge on Shabbat 31a');
 
 const struggleMeaning=U.merge([
  {id:1963,entry:sourceByRef.get('Q01963'),meanings:[{text:'to move convulsively, struggle',label:''}]},
@@ -3859,7 +3915,18 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16113','Q02021','to separa
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16515','R00565','to grow','to cause to grow, produce')),'causing growth must remain distinct from growing');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16626','R00808','to distress','to cause distress')),'causing distress must remain distinct from distressing');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16615','R00787','to have a human need','to need, want')),'the euphemistic human need must remain distinct from general need');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16832','S00375','to stand','to cause to stand')),'causing to stand must remain distinct from standing');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU17319','S01318','to consume oneself','to consume, burn; to roast, parch')),'reflexive consuming must remain distinct from consuming');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU17591','S01764','to cause to leap','to leap')),'causing a leap must remain distinct from leaping');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16731','S00174','the content of a pot, dish','pot.')),'the contents of a pot must remain distinct from the pot itself');
 for(const [kr,jr,kg,jg] of [
+ ['KRU16725','S00159','morning','early morning'],
+ ['KRU16725','S00159','the first time','first, in front'],
+ ['KRU16728','S00168','to cut out','to cut through'],
+ ['KRU16728','S00168','to cut out','to cut through; to penetrate'],
+ ['KRU16882','S00450','wife','dear wife'],
+ ['KRU17088','S00833','commander','commander of a century'],
+ ['KRU17367','S01332','asylum','receiving, offering an asylum'],
  ['KRU16383','R00317','shining','becoming shining'],
  ['KRU16515','R00567','morbid growth','growth, sprout, plant'],
  ['KRU16527','R00585','to press','to press against, hide behind'],
