@@ -2492,6 +2492,8 @@
   ["KRU07803","I00167","loaf of bread","loaf"],
   ["KRU05399","D00656","document","official document"],
   ["KRU08324","I00859","to cast","to cast with force"],
+  // Both entries cite the same Tosefta passage for the same fish name; retain Jastrow species detail.
+  ["KRU09329","K00554","a fish","small fish"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
