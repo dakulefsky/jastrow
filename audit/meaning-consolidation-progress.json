@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 428 retained alternative-level mappings (1,928 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 429 retained alternative-level mappings (1,929 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 428,
+    "reviewedSourceAlternativePairCount": 429,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -12450,5 +12450,115 @@
       }
     ],
     "policy": "Approve a source-scoped phrase only when the cited source and referent align; retain broader glosses, qualifiers, and other numbered senses rather than flattening them."
+  },
+  "sixteenthSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "f8e05c1ca3501ec1c1ec6ba55ac9e002c832c34a",
+    "accepted": [
+      {
+        "krupnik": "KRU09798",
+        "jastrow": "K01181",
+        "krupnikGloss": "cutting",
+        "jastrowGloss": "cutting of genitals",
+        "evidence": "Both entries cite Yevamot 75b for the same cutting/mutilation sense. Jastrow provides the specific referent while Krupnik uses the shorter gloss.",
+        "safeguard": "Only the exact phrase 'cutting of genitals' is linked; Jastrow's divorce and covenant senses remain separate."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU09583",
+        "jastrow": "K00873",
+        "krupnikGloss": "lap of the lungs",
+        "jastrowGloss": "lap",
+        "reason": "Anatomical lung lobe versus border/fold."
+      },
+      {
+        "krupnik": "KRU09880",
+        "jastrow": "K01324",
+        "krupnikGloss": "to be fit",
+        "jastrowGloss": "to be made fit",
+        "reason": "Passive/causative Hofal versus base-form state."
+      },
+      {
+        "krupnik": "KRU09880",
+        "jastrow": "K01324",
+        "krupnikGloss": "to be fit",
+        "jastrowGloss": "to be pronounced fit",
+        "reason": "Ritual/judicial determination versus state of being fit."
+      },
+      {
+        "krupnik": "KRU11129",
+        "jastrow": "M00995",
+        "krupnikGloss": "to reach, to arrive",
+        "jastrowGloss": "to cause to reach",
+        "reason": "Intransitive Qal versus causative Afel."
+      },
+      {
+        "krupnik": "KRU11476",
+        "jastrow": "M01571",
+        "krupnikGloss": "to take counsel",
+        "jastrowGloss": "to counsel",
+        "reason": "Consulting versus advising another; different action direction."
+      },
+      {
+        "krupnik": "KRU12062",
+        "jastrow": "M02683",
+        "krupnikGloss": "bitter",
+        "jastrowGloss": "bitter disposition",
+        "reason": "Adjectival quality versus noun denoting temperament."
+      },
+      {
+        "krupnik": "KRU09839",
+        "jastrow": "K01245",
+        "krupnikGloss": "issue of the womb",
+        "jastrowGloss": "womb",
+        "reason": "Offspring versus the organ itself."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU10096",
+        "jastrow": "L00247",
+        "krupnikGloss": "to join",
+        "jastrowGloss": "to join the company of",
+        "reason": "Different verbal stem/valency and a broader Krupnik gloss."
+      },
+      {
+        "krupnik": "KRU10096",
+        "jastrow": "L00248",
+        "krupnikGloss": "to join",
+        "jastrowGloss": "to join a caravan",
+        "reason": "Specific travel sense not established by Krupnik's different cited example."
+      },
+      {
+        "krupnik": "KRU11267",
+        "jastrow": "M01196",
+        "krupnikGloss": "fine wool",
+        "jastrowGloss": "wool",
+        "reason": "Quality distinction and differing source contexts."
+      },
+      {
+        "krupnik": "KRU11886",
+        "jastrow": "M02308",
+        "krupnikGloss": "to wring out",
+        "jastrowGloss": "wring",
+        "reason": "Related sacrificial action, but reader phrase and exact action scope do not align."
+      },
+      {
+        "krupnik": "KRU12188",
+        "jastrow": "M02905",
+        "krupnikGloss": "to be seized as a pledge",
+        "jastrowGloss": "to be seized",
+        "reason": "Krupnik is narrower and the cited contexts differ."
+      },
+      {
+        "krupnik": "KRU12197",
+        "jastrow": "M02922",
+        "krupnikGloss": "thief",
+        "jastrowGloss": "a sneak thief",
+        "reason": "Specific subtype versus general category."
+      }
+    ],
+    "policy": "Keep grammatical voice, direction of action, referent, and specificity intact. Approve only the precise reader phrase supported by the source; defer related but broader/narrower pairs."
   }
 }
