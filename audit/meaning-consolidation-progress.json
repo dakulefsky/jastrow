@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "2b3d7e2453ad90cb0d2735bbd029da44b02c15c3",
-    "latestGeneratedFromCommit": "2b3d7e2453ad90cb0d2735bbd029da44b02c15c3",
+    "generatedFromCommit": "04aaecc73525796c53c1e9dc2088de07c200731a",
+    "latestGeneratedFromCommit": "04aaecc73525796c53c1e9dc2088de07c200731a",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,11 +72,11 @@
     "exactAlternativeCandidates": 2943,
     "runtimeRuleHandledCandidates": 2443,
     "ambiguityFlaggedExactCandidates": 500,
-    "nonExactSemanticCandidates": 997,
-    "rejectedKnownCandidates": 75,
-    "deferredKnownCandidates": 75,
-    "candidates": 3940,
-    "note": "Latest candidate artifact regenerated from original dictionary data at commit 2b3d7e2453ad90cb0d2735bbd029da44b02c15c3. It contains 3,940 candidate rows: 2,443 guarded runtime exact-alternative matches, 500 ambiguity-flagged exact candidates, and 997 non-exact semantic candidates. Seventy-five known false positives are rejected and 75 uncertain/extractor-limited cases deferred. This is a review inventory, not an approval list.",
+    "nonExactSemanticCandidates": 986,
+    "rejectedKnownCandidates": 80,
+    "deferredKnownCandidates": 81,
+    "candidates": 3929,
+    "note": "Latest candidate artifact regenerated from original dictionary data at commit 04aaecc73525796c53c1e9dc2088de07c200731a. It contains 3,929 candidate rows: 2,443 guarded runtime exact-alternative matches, 500 ambiguity-flagged exact candidates, and 986 non-exact semantic candidates. Eighty known false positives are rejected and 81 uncertain or extractor-limited cases are deferred. This is a review inventory, not an approval list.",
     "reviewedSourceAlternativePairCount": 336
   },
   "reviewedTranche": {
@@ -12096,5 +12096,92 @@
     "rejected": [],
     "deferred": [],
     "policy": "Accept a narrower species gloss only when both original source records identify the same lexical referent in the same cited passage and the complete Jastrow phrase is emitted by the real reader extractor."
+  },
+  "eleventhSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "04aaecc73525796c53c1e9dc2088de07c200731a",
+    "accepted": [],
+    "rejected": [
+      {
+        "krupnik": "KRU02359",
+        "jastrow": "B00227",
+        "krupnikGloss": "bright",
+        "jastrowGloss": "bright spot",
+        "reason": "Noun phrase versus adjective; the Jastrow gloss describes a bright spot in a cloud, while Krupnik gives the adjective bright."
+      },
+      {
+        "krupnik": "KRU10778",
+        "jastrow": "M00434",
+        "krupnikGloss": "Persian festivals",
+        "jastrowGloss": "a Persian",
+        "reason": "Person/ethnonym versus festive season; Jastrow's source record separately describes the seasonal meaning."
+      },
+      {
+        "krupnik": "KRU04257",
+        "jastrow": "C00871",
+        "krupnikGloss": "the wheel of) fortune",
+        "jastrowGloss": "wheel",
+        "reason": "Figurative wheel of fortune versus physical wheel/wheel-work; distinct numbered senses."
+      },
+      {
+        "krupnik": "KRU06229",
+        "jastrow": "G00040",
+        "krupnikGloss": "purchase",
+        "jastrowGloss": "purchase money",
+        "reason": "Act or transaction of buying versus money paid for a purchase."
+      },
+      {
+        "krupnik": "KRU09417",
+        "jastrow": "K00677",
+        "krupnikGloss": "a mad dog",
+        "jastrowGloss": "dog",
+        "reason": "Specific condition/subtype versus general animal term; not interchangeable."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU15955",
+        "jastrow": "Q01747",
+        "krupnikGloss": "barley beer",
+        "jastrowGloss": "the second run of barley beer",
+        "reason": "Specific preparation versus broader gloss; source citations differ."
+      },
+      {
+        "krupnik": "KRU05448",
+        "jastrow": "D01002",
+        "krupnikGloss": "twenty",
+        "jastrowGloss": "twenty beams",
+        "reason": "Same Yerushalmi passage, but it is unclear whether beams are lexical meaning or contextual object counted."
+      },
+      {
+        "krupnik": "KRU09493",
+        "jastrow": "K00279",
+        "krupnikGloss": "papaver",
+        "jastrowGloss": "Papaver Spinosum",
+        "reason": "Species-level identification versus genus-level gloss; shared passage does not yet establish exact species equivalence."
+      },
+      {
+        "krupnik": "KRU09231",
+        "jastrow": "K00420",
+        "krupnikGloss": "dry date",
+        "jastrowGloss": "date",
+        "reason": "Specific date species used as a measure versus dry date; processing/species distinction unresolved."
+      },
+      {
+        "krupnik": "KRU09061",
+        "jastrow": "K00156",
+        "krupnikGloss": "to dim",
+        "jastrowGloss": "to make dim",
+        "reason": "Both causative, but source records use different derived stems (Afel versus Hifil); needs source-level verification."
+      },
+      {
+        "krupnik": "KRU05685",
+        "jastrow": "E00196",
+        "krupnikGloss": "camel",
+        "jastrowGloss": "young camel,",
+        "reason": "Young camel/dromedary versus general animal category; age/species distinction unresolved."
+      }
+    ],
+    "policy": "Record obvious grammatical, referential, and numbered-sense mismatches as rejected. Defer broader/narrower or uncertain species/preparation matches until the cited source text establishes equivalence. Do not approve merges based on shared tokens alone."
   }
 }
