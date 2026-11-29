@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,343,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,342,'every source-scoped alternative match must be loaded');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
@@ -3475,14 +3475,17 @@ assert(carryGroup&&carryGroup.sources.some(source=>source.entry.r==='KRU05472'&&
 assert(!carryGroup.sources.some(source=>source.entry.r==='KRU05472'&&source.meaning.label==='2'),'the carry mapping must not absorb the separate winnow/scatter sense');
 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU05087','D00542','lodger','lodger')),'the first Krupnik lodger form must map to the Jastrow lodger sense');
-assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU05113','D00542','lodger','lodger')),'the second Krupnik lodger spelling must map to the same Jastrow sense');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU05113','D00542','lodger','lodger')),'the alternate lodger spelling must stay deferred pending source-form verification');
 const lodgerMeaning=U.merge([
  {id:5087,entry:sourceByRef.get('KRU05087'),meanings:[{text:'lodger',label:''}]},
  {id:5113,entry:sourceByRef.get('KRU05113'),meanings:[{text:'lodger',label:''}]},
  {id:542,entry:sourceByRef.get('D00542'),meanings:[{text:'inhabitant, lodger, tenant',label:'',section:''}]}
 ],S.normalize(sourceByRef.get('D00542').h));
-assert.equal(lodgerMeaning.length,1,'the two unnumbered Krupnik lodger spellings may consolidate into one shared meaning');
-assert(lodgerMeaning[0].sources.some(source=>source.entry.r==='D00542')&&lodgerMeaning[0].sources.some(source=>source.entry.r==='KRU05087')&&lodgerMeaning[0].sources.some(source=>source.entry.r==='KRU05113'),'the shared lodger group must retain all three original source records');
+assert.equal(lodgerMeaning.length,2,'the exact-form lodger match may consolidate, but the unverified spelling variant remains separate');
+const exactLodger=lodgerMeaning.find(group=>group.sources.some(source=>source.entry.r==='KRU05087'));
+const variantLodger=lodgerMeaning.find(group=>group.sources.some(source=>source.entry.r==='KRU05113'));
+assert(exactLodger&&exactLodger.sources.some(source=>source.entry.r==='D00542'),'Jastrow and the exact-form Krupnik lodger entry must consolidate');
+assert(variantLodger&&!variantLodger.sources.some(source=>source.entry.r==='D00542'),'the unverified alternate spelling must remain a separate result');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU05647','E00117','untrained man, commoner, ignorant','private man')),'the private-man phrase must not also be assigned to Krupnik sense 2');
 
 
