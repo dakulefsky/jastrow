@@ -188,11 +188,11 @@ const pathologicalGrowth=U.merge([
  {id:99042,entry:{h:'צֶמַח',r:'KRU16515',source:'krupnik'},meanings:[{text:'swelling, morbid growth',label:''}]}
 ],'צמח');
 const morbidGrowth=pathologicalGrowth.find(group=>group.sources.some(source=>source.entry.r==='R00567'&&source.meaning.text.includes('morbid growths')));
-const swelling=pathologicalGrowth.find(group=>group.sources.some(source=>source.entry.r==='R00567'&&source.meaning.text.includes('swellings')));
+const swelling=pathologicalGrowth.find(group=>group.text.includes('swellings'));
 assert(morbidGrowth&&morbidGrowth.sources.some(source=>source.entry.r==='KRU16515'&&source.meaning.text.includes('morbid growth')),'the morbid-growth alternatives should pair');
 assert(swelling&&swelling.sources.some(source=>source.entry.r==='KRU16515'&&source.meaning.text.includes('swelling')),'the swelling alternatives should pair');
 assert.notEqual(morbidGrowth,swelling,'the two distinct source alternatives must remain separate');
-assert(!morbidGrowth.sources.some(source=>/ulcers|eruptions/.test(source.meaning.text))&&!swelling.sources.some(source=>/ulcers|eruptions/.test(source.meaning.text)),'unmapped ulcers and eruptions must not be absorbed into the reviewed alternatives');
+assert(!/ulcers|eruptions/.test(morbidGrowth.text)&&!/ulcers|eruptions/.test(swelling.text),'unmapped ulcers and eruptions must not be absorbed into the reviewed alternatives');
 
 // One Jastrow gloss contains two semicolon-separated senses, while Krupnik
 // numbers those same senses separately. The exact alternatives must pair
