@@ -760,7 +760,7 @@ const bubblingForth=U.merge([
 assert.equal(bubblingForth.length,1,'the same bubble/burst-forth verbal sense should consolidate');
 assert.equal(bubblingForth[0].sources.length,2,'both sources citing the same verbal usage should remain available');
 
-assert.equal(U.reviewedSourceGlossPairs.size,1496,'all source-specific whole-gloss mappings must be loaded');
+assert.equal(U.reviewedSourceGlossPairs.size,1497,'all source-specific whole-gloss mappings must be loaded');
 
 const houseAndPlace=U.merge([
  {id:2301,entry:{h:'בֵּי',r:'KRU02534',source:'krupnik'},meanings:[
@@ -3486,6 +3486,14 @@ const exactLodger=lodgerMeaning.find(group=>group.sources.some(source=>source.en
 const variantLodger=lodgerMeaning.find(group=>group.sources.some(source=>source.entry.r==='KRU05113'));
 assert(exactLodger&&exactLodger.sources.some(source=>source.entry.r==='D00542'),'Jastrow and the exact-form Krupnik lodger entry must consolidate');
 assert(variantLodger&&!variantLodger.sources.some(source=>source.entry.r==='D00542'),'the unverified alternate spelling must remain a separate result');
+
+assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU06087','E00881','permission, appointment','appointment to office, authority, royal patent')),'the shared royal appointment/permission gloss must be source-scoped');
+const royalPermission=U.merge([
+ {id:6087,entry:sourceByRef.get('KRU06087'),meanings:[{text:'permission, appointment',label:''}]},
+ {id:881,entry:sourceByRef.get('E00881'),meanings:[{text:'appointment to office, authority, royal patent',label:'',section:''}]}
+],S.normalize(sourceByRef.get('E00881').h));
+assert(royalPermission.some(group=>group.sources.some(source=>source.entry.r==='E00881')&&group.sources.some(source=>source.entry.r==='KRU06087')),'the Berakhot 58a royal appointment and permission definitions must consolidate');
+
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU05647','E00117','untrained man, commoner, ignorant','private man')),'the private-man phrase must not also be assigned to Krupnik sense 2');
 
 
