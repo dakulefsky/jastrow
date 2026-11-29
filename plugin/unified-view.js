@@ -2032,6 +2032,14 @@
   ["KRU04383","C01035","entirely burnt","entirely","Rejected: Jastrow's phrase is an adjectival/passive description 'entirely burnt'; Krupnik's gloss is the adverb 'entirely'. The shared word is not the same lexical meaning."],
   ["KRU05283","D00793","the male of the flock, ram","male offspring","Rejected: Jastrow's phrase is specifically a ram (male sheep); Krupnik's numbered sense is male offspring/issue. These are different referents and numbered senses."],
   ["KRU05607","E00048","fire","the kindling of fire","Rejected: Jastrow's sense 3 denotes fire/fuel for an altar, while Krupnik's sense 1 denotes the act/law of kindling fire on Shabbat. Substance and action must remain distinct."],
+  ["KRU06229","G00040","purchase","object of purchase, goods","Rejected: Krupnik's gloss is the act/transaction of purchasing; Jastrow's phrase names the goods or object acquired. Transaction and object are distinct."],
+  ["KRU06639","H00106","ankle","loop of ribands on the shoe, ankle loop","Rejected: Jastrow defines a decorative loop on a shoe; Krupnik's gloss is the body part ankle. The shared word is part of the compound description, not the lexical meaning."],
+  ["KRU06922","H00616","to sin","to cause to sin","Rejected: Jastrow's causative phrase means to make another person sin; Krupnik's base verb is intransitive. Preserve the causative/base-form distinction."],
+  ["KRU07105","H00919","scholar","one pretending to be a scholar","Rejected: Jastrow defines an impostor/pretender, while Krupnik's gloss is an actual scholar. The referents are opposites, not synonyms."],
+  ["KRU07217","H01099","to pass by","to pass repeatedly, promenade","Rejected: Jastrow's phrase describes repeated passing/promenading; Krupnik's phrase is passing by. The manner and sense are not equivalent."],
+  ["KRU07820","I00190","to fly","to cause to fly","Rejected: Jastrow's phrase is causative; Krupnik's is the intransitive base verb. Preserve the stem distinction."],
+  ["KRU08207","I00692","leprosy","white spot, indication of leprosy","Rejected: Jastrow's phrase is a visible sign/indication of leprosy; Krupnik's gloss names the disease itself."],
+  ["KRU08228","I00721","troublesome","a troublesome person, bore","Rejected: Jastrow names a person who is troublesome; Krupnik's adjective describes a quality. The person and attribute are not the same lexical meaning."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU05897","E00566","rule, tradional law","traditional law, tradition, custom.","Deferred: Krupnik sense 1 combines 'rule' and 'traditional law', while Jastrow separates 'practice/adopted opinion/rule' (sense 1) from 'traditional law/tradition/custom' (sense 2). The exact 'rule' alternative is already handled; mapping the second Jastrow sense to the same Krupnik numbered sense could collapse distinct Jastrow senses, so retain for later source review."],
@@ -2137,9 +2145,16 @@
   ["KRU05647","E00117","untrained man, commoner, ignorant","private man","Deferred: Jastrow's single reader phrase 'private man' is supported in both commoner/private and untrained/ignorant contexts, while Krupnik separates those into numbered senses 1 and 2. The accepted mapping assigns it only to sense 1; do not also attach it to sense 2 without a finer reader phrase boundary."],
   ["KRU05113","D00542","lodger","inhabitant, lodger, tenant","Deferred: this Krupnik entry uses a different headword spelling (דַּיָּיר) from Jastrow's דַּיּוֹר and the exact-form Krupnik entry KRU05087. Do not consolidate the variant spelling until the source form relationship is verified."],
   ["KRU13079","N01382","to give","to give answer, teach","Deferred: Krupnik gives the broad verb 'to give'; Jastrow gives the more specific idiomatic senses 'to give answer, teach'. The shared Targum citation does not establish that the broad gloss and the specific idiom are interchangeable."],
-  ["KRU05337","D00864","a frameless door","door","Deferred: Krupnik defines a particular frameless/sliding door construction, while Jastrow's gloss is the general door/lid. The special subtype should not be merged into the broad sense without checking the source object's construction."],
-  ["KRU05677","E00183","a species of thorn","thorn","Deferred: Jastrow uses 'thorn' broadly among several meanings and cites multiple plant passages; Krupnik identifies a particular thorn species from Job 30:4. The species-level equivalence is not established."],
+  ["KRU05337","D00864","a frameless door","door, lid","Deferred: Krupnik defines a particular frameless/sliding door construction, while Jastrow's full gloss is the general door/lid. The special subtype should not be merged into the broad sense without checking the source object's construction."],
+  ["KRU05677","E00183","a species of thorn","desolation, waste; desert plants, thorn","Deferred: Jastrow's full gloss combines desolation/waste with several desert-plant meanings; Krupnik identifies a particular thorn species from Job 30:4. The species-level equivalence is not established."],
   ["KRU04632","C01373","to grind into grits","grind","Deferred: Jastrow's verb includes crushing/splitting/grinding generally; Krupnik specifies grinding into grits. The narrower result may be a subtype of the broader action, but should not be merged without confirming the source usage."],
+  ["KRU03025","B00991","sour, fermenting","fermenting wine, wine turned into vinegar","Deferred: the wine-specific Jastrow gloss and Krupnik's broader sour/fermenting gloss may be related, but the source citations do not establish an identical sense."],
+  ["KRU03083","B01037","to pray, to ask for mercy","to search, inquire, ask, examine","Deferred: Jastrow's broad search/inquiry gloss and Krupnik's specific prayer for mercy share only the word 'ask'; the source usage is not one-to-one."],
+  ["KRU03083","B01037","to pray, to ask for mercy","to ask, want, desire; to require","Deferred: Jastrow's want/require senses are not equivalent to Krupnik's prayer-for-mercy sense; preserve the distinct usage."],
+  ["KRU04983","D00406","to push","to push away, thrust","Deferred: Jastrow specifies a directional pushing-away/thrusting sense, while Krupnik gives the general verb. The source context needs review before treating them as identical."],
+  ["KRU05897","E00566","rule, tradional law","law","Deferred: Jastrow's broad 'law' gloss and Krupnik's rule/traditional-law gloss overlap, but the numbered Jastrow senses distinguish practice/adopted opinion from traditional law; do not collapse them."],
+  ["KRU05938","E00642","change of religion, apostasy","change","Deferred: Krupnik specifies religious conversion/apostasy, while Jastrow gives the broader change; the narrower sense is not automatically interchangeable."],
+  ["KRU07570","H01717","oppressor","confiscator, official oppressor","Deferred: Jastrow specifies a confiscator/official oppressor in legal contexts, while Krupnik's gloss is broader; source equivalence is not established."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -2533,6 +2548,8 @@
   ["KRU19845","V00552","band","band of demons"],
   // Jastrow's "carry away" and Krupnik's "carry" describe the same transitive action; keep other senses apart.
   ["KRU05472","D01079","to carry","to carry away"],
+  // Both definitions cite the same Sanhedrin 45a statement about a violent person.
+  ["KRU01486","A02261","violent","a violent man"],
   // Jastrow's Qal senses 2 and 3 align with Krupnik's numbered Qal senses 1 and 2.
   ["KRU06436","G00455","to be worthy","to be found worthy of"],
   ["KRU06436","G00455","to be entitled, to take possession","to take possession"],
