@@ -2507,6 +2507,8 @@
   ["KRU09329","K00554","a fish","small fish"],
   // Jastrow defines the term as a private/common man; Krupnik's same lemma gives "common, popular, private".
   ["KRU05647","E00117","private","private man"],
+  // Both entries cite Ex. R. 38 for the fulfillment of the divine promise; keep this separate from assurance and faith.
+  ["KRU05598","E00035","promise","divine promise"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedSourceAlternativePairRecords){
