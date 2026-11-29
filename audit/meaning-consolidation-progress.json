@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 345 retained alternative-level mappings (1,845 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 347 retained alternative-level mappings (1,847 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 345,
+    "reviewedSourceAlternativePairCount": 347,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "11d56c6a4a45cdd112a5109541f5fb94c077dd3e",
-    "latestGeneratedFromCommit": "11d56c6a4a45cdd112a5109541f5fb94c077dd3e",
+    "generatedFromCommit": "84ab72adad8560e9f1b9bdd3f2212646e55532ce",
+    "latestGeneratedFromCommit": "84ab72adad8560e9f1b9bdd3f2212646e55532ce",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,13 +72,13 @@
     "exactAlternativeCandidates": 2931,
     "runtimeRuleHandledCandidates": 2442,
     "ambiguityFlaggedExactCandidates": 489,
-    "nonExactSemanticCandidates": 956,
-    "rejectedKnownCandidates": 93,
-    "deferredKnownCandidates": 99,
-    "candidates": 3887,
-    "note": "Latest candidate artifact regenerated from all 47,919 original source entries at commit 11d56c6. It contains 3,887 pending candidate rows: 2,442 guarded runtime exact-alternative matches, 489 ambiguity-flagged exact candidates, and 956 non-exact semantic candidates. Ninety-three known false positives are rejected and 99 uncertain or sense-boundary cases are deferred. This is a review inventory, not an approval list.",
-    "reviewedSourceAlternativePairCount": 345,
-    "reviewedSourceGlossPairCount": 1500
+    "nonExactSemanticCandidates": 947,
+    "rejectedKnownCandidates": 94,
+    "deferredKnownCandidates": 105,
+    "candidates": 3878,
+    "reviewedSourceAlternativePairCount": 347,
+    "reviewedSourceGlossPairCount": 1500,
+    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit 84ab72a. It contains 3,878 rows: 2,442 guarded runtime exact-alternative matches, 489 ambiguity-flagged exact candidates, and 947 non-exact semantic candidates. Ninety-four known false positives are rejected and 105 uncertain or sense-boundary cases are deferred. This is a review inventory, not an approval list."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -356,7 +356,7 @@
       }
     ],
     "note": "Hebrew consolidation uses original Krupnik/Silbermann Hebrew source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 2 exact partial-sense cross-references, 150 source-reviewed non-synonym candidates excluded from the review queue, and 12 ambiguous pairs explicitly deferred. The candidate builder now regression-checks that the KRU19026/KRU19092 mucus pair and KRU03025/KRU03026 citation-only pair stay out of the queue using exact candidate gloss fields.",
-    "reviewedSenseSegmentPairs": 2,
+    "reviewedSenseSegmentPairs": 3,
     "reviewedSenseSegmentPairDetails": [
       {
         "records": [
@@ -377,29 +377,38 @@
         "display": "הִתְקִיל נכשל",
         "preservedDistinctSense": "KRU20038's first numbered sense 1) שקל (weigh) and its other derived forms remain separate; the full original source part and citations remain attached.",
         "safeguard": "The mapping reads the exact second numbered segment from KRU20038's original fullHebrew text, uses bSenseIndex=1, and only applies when both exact source records and KRU20037's original Hebrew wording are present."
+      },
+      {
+        "records": [
+          "KRU04454",
+          "KRU04418"
+        ],
+        "sharedSense": "KRU04418 is an explicit ע״י גְּנֵי see-reference to KRU04454; both records cite the same Gittin 68a phrase וגנא.",
+        "display": "הסיב לסעודה, שכב, ישן",
+        "preservedDistinctSense": "No additional numbered sense is absorbed; KRU04418's original cross-reference and Gittin citation remain attached to its source record.",
+        "safeguard": "The mapping applies only when the exact KRU04454 meaning and KRU04418 prefix ע״י גְּנֵי are present; the full original source part remains attached."
       }
     ],
     "candidateInventory": {
-      "generatedFromCommit": "11d56c6a4a45cdd112a5109541f5fb94c077dd3e",
+      "generatedFromCommit": "84ab72adad8560e9f1b9bdd3f2212646e55532ce",
+      "latestGeneratedFromCommit": "84ab72adad8560e9f1b9bdd3f2212646e55532ce",
       "sourceRecords": 20177,
       "uniqueHeadwordForms": 20104,
       "repeatedHeadwordForms": 1726,
-      "candidates": 405,
+      "candidates": 404,
       "runtimeRuleHandledCandidates": 1,
-      "manualReviewCandidates": 404,
+      "manualReviewCandidates": 403,
       "evidenceCounts": {
         "exact-gloss": 1,
         "shared-content-terms": 0,
         "different-glosses": 121,
-        "missing-gloss": 283
+        "missing-gloss": 282
       },
-      "rawCandidates": 567,
       "reviewedNonSynonymPairs": 150,
       "deferredSynonymPairs": 12,
-      "latestGeneratedFromCommit": "11d56c6a4a45cdd112a5109541f5fb94c077dd3e",
-      "note": "Latest Hebrew review inventory regenerated from original Krupnik/Silbermann source records at commit 11d56c6. It contains 405 candidate rows: 1 guarded exact-alternative runtime match and 404 candidates for manual semantic review. The source-reviewed Hebrew non-synonym register covers 150 pairs; 12 ambiguous pairs remain deferred. The queue builder regression-checks that source-reviewed deferrals are excluded using exact candidate gloss fields.",
-      "reviewedSenseSegmentPairs": 2,
-      "partialHebrewOverlap": 1
+      "reviewedSenseSegmentPairs": 3,
+      "partialHebrewOverlap": 1,
+      "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at commit 84ab72a. It contains 404 candidate rows: 1 guarded exact-alternative runtime match and 403 manual-review candidates. The explicit KRU04418→KRU04454 Gittin 68a see-reference is resolved as a third exact partial-sense mapping; 150 reviewed non-synonym pairs and 12 ambiguous deferred pairs remain registered."
     },
     "reviewedNonSynonymPairs": [
       {
@@ -12336,5 +12345,79 @@
       }
     ],
     "policy": "Approve only source-backed whole-gloss or alternative mappings that preserve numbered senses and grammatical forms. Reject clear referential/grammatical mismatches. Defer cross-sense token overlaps when a shared word would create a false match across numbered senses."
+  },
+  "twelfthSemanticTranche": {
+    "date": "2026-11-29",
+    "reviewedFromInventoryCommit": "9313a357c8dcd1d7ef5656475a9bc481b1addce1",
+    "accepted": [
+      {
+        "krupnik": "KRU06892",
+        "jastrow": "H00561",
+        "krupnikAlternative": "to turn back",
+        "jastrowAlternative": "to turn",
+        "evidence": "Both dictionaries cite Targum Psalms 114:3 for the sea turning back. The mapping is limited to this exact reader phrase; Jastrow's other return/repent senses and Krupnik's surrounding senses remain separate."
+      },
+      {
+        "krupnik": "KRU04857",
+        "jastrow": "D00220",
+        "krupnikAlternative": "course",
+        "jastrowAlternative": "ordinary course",
+        "evidence": "Both dictionaries cite Bava Kamma 116b for the boatman's ordinary course. The mapping is limited to this exact phrase; Jastrow's separate habit sense remains distinct."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU03339",
+        "jastrow": "B01267",
+        "krupnikGloss": "bending the knee",
+        "jastrowGloss": "knee, young shoot.",
+        "reason": "Jastrow's second numbered sense is knee/young shoot; Krupnik's candidate is sense 1, bending the knee. Same headword does not make these senses equivalent."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU19845",
+        "jastrow": "V00552",
+        "krupnikGloss": "band",
+        "jastrowGloss": "band of oppressors, band of demons",
+        "reason": "The exact alternative 'band of demons' is already mapped from the shared Berakhot 51a passage. The remaining 'band of oppressors' wording is broader and is not independently supported by the cited passage."
+      },
+      {
+        "krupnik": "KRU04383",
+        "jastrow": "C01035",
+        "krupnikGloss": "entirely",
+        "jastrowGloss": "holocaust, entirely burnt",
+        "reason": "Jastrow's numbered sense is the noun/adjectival phrase 'holocaust, entirely burnt', while Krupnik's numbered gloss is the adverb 'entirely'; preserve the grammatical boundary pending review."
+      },
+      {
+        "krupnik": "KRU05283",
+        "jastrow": "D00793",
+        "krupnikGloss": "male offspring",
+        "jastrowGloss": "male, man",
+        "reason": "Krupnik's fifth numbered sense is male offspring; Jastrow's candidate is its broader first sense. Its example phrase does not prove identical dictionary senses."
+      },
+      {
+        "krupnik": "KRU05283",
+        "jastrow": "D00793",
+        "krupnikGloss": "male",
+        "jastrowGloss": "the male of the flock, ram",
+        "reason": "Krupnik's first sense male and Jastrow's contextual phrase male of the flock/ram are not a safe one-to-one match; Krupnik separately lists ram as sense 2."
+      },
+      {
+        "krupnik": "KRU05607",
+        "jastrow": "E00048",
+        "krupnikGloss": "the kindling of fire",
+        "jastrowGloss": "heating, fire",
+        "reason": "Jastrow's entry contains multiple numbered senses; its broad phrase should not be collapsed into Krupnik's specific kindling-of-fire sense without isolating the exact numbered meaning."
+      },
+      {
+        "krupnik": "KRU06546",
+        "jastrow": "G00652",
+        "krupnikGloss": "to be dependent",
+        "jastrowGloss": "to be made dependent on, to obligate one's self, to be obliged to regard",
+        "reason": "Krupnik's candidate is Nifal/reflexive; Jastrow's phrase includes passive/obligatory meanings. Shared dependent wording does not establish matching voice and valency."
+      }
+    ],
+    "policy": "Accept narrow alternatives only when both sources point to the same cited usage. Preserve numbered senses, grammatical voice, and narrower-versus-broader distinctions; defer ambiguous overlaps."
   }
 }
