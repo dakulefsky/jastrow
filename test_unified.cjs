@@ -3759,7 +3759,6 @@ for(const [kr,jr,kg,jg] of [
  ['KRU15005','Q00079','to cry','to entreat, cry for help'],
  ['KRU15194','Q00419','bread','a piece of bread'],
  ['KRU15426','Q00796','spinner\'s coil','coil'],
- ['KRU15616','Q01136','a candlestick','a shaft with a receptacle for a lamp, a plain candlestick'],
  ['KRU15739','Q01339','to distribute with the shovel','to distribute, spread'],
  ['KRU14085','P00046','basket','a large basket'],
  ['KRU14246','P00279','standing','standing at meetings, attendance while standing'],
