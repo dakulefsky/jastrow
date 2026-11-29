@@ -2533,6 +2533,9 @@
   ["KRU19845","V00552","band","band of demons"],
   // Jastrow's "carry away" and Krupnik's "carry" describe the same transitive action; keep other senses apart.
   ["KRU05472","D01079","to carry","to carry away"],
+  // Jastrow's Qal senses 2 and 3 align with Krupnik's numbered Qal senses 1 and 2.
+  ["KRU06436","G00455","to be worthy","to be found worthy of"],
+  ["KRU06436","G00455","to be entitled, to take possession","to take possession"],
   // Both Krupnik spellings mean lodger; Jastrow cites the same commoner/dweller usage.
   ["KRU05087","D00542","lodger","lodger"],
   // The two original citations align exactly: Prov. 14:13 is laughter; Ps. 79:4 is sneer.
