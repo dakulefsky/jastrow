@@ -2925,14 +2925,16 @@
   const first=grammaticalStem(a),second=grammaticalStem(b);
   return !first||!second||first===second;
  }
- function sameMeaning(group,item,word){
+ function sameMeaning(group,item,word,ambiguousJastrowForm=false){
   const itemForm=stem(item.meaning.label);
   if(!compatibleForm(group.form,itemForm)||!group.sources.every(s=>compatibleEntries(s.entry,item.entry,word)))return false;
   if(group.bucketKeys?.some(key=>item.bucketKeys?.includes(key)))return true;
+  const crossSource=group.sources.some(source=>source.entry.source!==item.entry.source);
+  const sourceReviewed=group.sources.some(source=>reviewedEquivalent(source,item)||reviewedGlossEquivalent(source,item));
+  if(ambiguousJastrowForm&&crossSource&&!sourceReviewed)return false;
   return canonicalGlossKey(group.text)===canonicalGlossKey(item.meaning.text)||
    synonymKey(group.text)===synonymKey(item.meaning.text)||
-   sharesReviewedSynonym(group.text,item.meaning.text)||
-   group.sources.some(s=>reviewedEquivalent(s,item)||reviewedGlossEquivalent(s,item));
+   sharesReviewedSynonym(group.text,item.meaning.text)||sourceReviewed;
  }
  function exactAlternativeMappings(records,word){
   const pairs=new Map();
@@ -2996,12 +2998,16 @@
  }
  function merge(records,word){
   const groups=[],dynamicPairsByRef=exactAlternativeMappings(records,word);
+  const stripHomonym=value=>String(value||'').replace(/\s+(?:\d+|[IVXLCDM]+)$/i,'');
+  const lookupBase=S.normalize(stripHomonym(word));
+  const matchingJastrowRefs=new Set(records.filter(record=>record.entry?.source!=='krupnik'&&[record.entry.h,...(record.entry.alt||[])].filter(Boolean).some(form=>S.normalize(stripHomonym(form))===lookupBase)).map(record=>record.entry.r));
+  const ambiguousJastrowForm=matchingJastrowRefs.size>1;
   for(const {id,entry,meanings,lookupWord} of records)for(const meaning of meanings){
    if(!meaning.text?.trim())continue;
    const matchingWord=lookupWord||word,spelling=S.displayHeadword(entry,matchingWord),sourceItem={id,entry,meaning,spelling};
    for(const bucket of meaningBuckets(entry.r,meaning,dynamicPairsByRef)){
     const item={...sourceItem,sourceMeaning:meaning,meaning:{...meaning,text:bucket.text},bucketKeys:bucket.bucketKeys||[]};
-    const matchingGroups=groups.filter(g=>sameMeaning(g,item,word));
+    const matchingGroups=groups.filter(g=>sameMeaning(g,item,word,ambiguousJastrowForm));
     let group=matchingGroups[0];
     if(!group){group={text:bucket.text,form:stem(meaning.label),spelling,sources:[],displayAlternatives:[],bucketKeys:bucket.bucketKeys||[],rank:S.vowelRank(entry,matchingWord)};groups.push(group);}
     else if((item.bucketKeys||[]).length>1&&matchingGroups.length>1){
