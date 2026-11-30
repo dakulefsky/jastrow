@@ -275,6 +275,19 @@
   ["KRU09355","KRU09356","גובה הגל","אבן","The crest/height of a wave is distinct from a stone."],
   ["KRU09355","KRU09356","גובה הגל","אבן טובה","The crest/height of a wave is distinct from a precious stone."],
   ["KRU09355","KRU09356","גובה הגל","חוף","The crest/height of a wave is distinct from a shore/beach."],
+  ["KRU09069","KRU09070","שמות אמוראים","חול׳ מ״ט ע״א; ישמעאל כהנא מסייע כהני.","A list of Amoraim's names is distinct from the priest/כהנא citation; the shared headword is homonymous."],
+  ["KRU09399","KRU09400","שן בכלל","דְאַקְלִידָא שן המפתח","A tooth in general is distinct from the bit/ward of a key; shared tooth imagery does not make the objects synonymous."],
+  ["KRU09623","KRU09624","ירד מערכו","התבייש","To fall in value is distinct from to feel ashamed; these are separate verbal senses."],
+  ["KRU09623","KRU09624","בייש","התבייש","To put someone to shame is causative/transitive, while to feel ashamed is reflexive/intransitive."],
+  ["KRU13083","KRU13084","ביטל את האיסור, לא נהג איסור","נשר ונפל","To annul a prohibition or cease observing it is distinct from falling off."],
+  ["KRU13083","KRU13084","הפקיר","נשר ונפל","To abandon or make ownerless is distinct from falling off."],
+  ["KRU13083","KRU13085","ניטל ממנו האיסור","נתפורר ונפל","Becoming permitted is distinct from crumbling and falling; legal status versus physical change."],
+  ["KRU13083","KRU13085","ביטל את האיסור, לא נהג איסור","נתפורר ונפל","Annulment/non-observance of a prohibition is distinct from crumbling and falling."],
+  ["KRU13083","KRU13085","הפקיר","נתפורר ונפל","Making ownerless is distinct from crumbling and falling."],
+  ["KRU13282","KRU13283","נתעוור, נסתמא","שם","Becoming blind is distinct from putting/placing; distinct homonymous verbal meanings."],
+  ["KRU14548","KRU14549","הכלים, ציער","נכנע","Insulting or vexing is distinct from submitting/yielding."],
+  ["KRU14778","KRU14779","הלך סחור סחור","בא בעלילה","Going around/circumventing is distinct from seeking a pretext against someone."],
+  ["KRU14778","KRU14779","הערים","בא בעלילה","Outwitting is distinct from seeking a pretext against someone; related pragmatic context does not establish synonymy."],
 ].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];
