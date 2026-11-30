@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 518 retained alternative-level mappings (2,018 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 519 retained alternative-level mappings (2,019 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 518,
+    "reviewedSourceAlternativePairCount": 519,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact reader-emitted Jastrow phrase alternative with one alternative embedded in a longer Krupnik gloss. Unmatched alternatives and numbered senses remain separate unless independently reviewed; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -14754,5 +14754,18 @@
       "evidence": "KRU11527 is the prefixed form מִמַּה נַּפְשְׁךָ and explicitly points to מַה נַּפְשְׁךָ, KRU10709. KRU10709 gives the idiom's attested sense 'whichever way you take it / in either case'; KRU11527 contributes a source citation for the same expression. The cross-reference is mapped to that single lexical sense."
     },
     "note": "One exact Hebrew cross-reference expansion accepted for the same idiom. The original two source records and citations remain available; no broad token-overlap rule was added."
+  },
+  "fortyFirstSemanticTranche": {
+    "date": "2026-11-30",
+    "accepted": [
+      {
+        "krupnik": "KRU03807",
+        "jastrow": "C00367",
+        "krupnikGloss": "to roll up a scroll of the Law",
+        "jastrowGloss": "to roll up",
+        "evidence": "Both original entries cite Yerushalmi Megillah IV:75b for rolling the Torah scroll in public. Jastrow's original HTML gloss is 'to roll up a scroll of the Law', but the italic-only reader phrase extractor emits 'to roll up' because the object follows the italic span. A source-specific display correction restores the attested object; the exact alternative mapping joins only these two records, and the unified result displays the full phrase once."
+      }
+    ],
+    "note": "One conservative English alternative mapping accepted after checking the exact original Yerushalmi Megillah citation and the real reader phrase extractor. The display correction repairs the phrase boundary without changing the stored source wording or creating a global synonym rule."
   }
 }
