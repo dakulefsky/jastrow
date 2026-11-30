@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,452,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,453,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4484,3 +4484,10 @@ const yavamMeaning=U.merge([
  {id:7862,entry:sourceByRef.get('KRU08415'),meanings:[{text:'husband’s brother, who in the case of his brother dying without issue marries his wife',label:''}]}
 ],S.normalize(sourceByRef.get('J00058').h));
 assert(yavamMeaning.some(group=>group.sources.some(source=>source.entry.r==='J00058')&&group.sources.some(source=>source.entry.r==='KRU08415')),'the shared levirate-brother meaning must consolidate');
+
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU18930','U00900','belonging to','connected, attached, related belonging to')),'the shared belonging/connection sense must be source-scoped');
+const belongingMeaning=U.merge([
+ {id:7863,entry:sourceByRef.get('U00900'),meanings:[{text:'connected, attached, related belonging to',label:''}]},
+ {id:7864,entry:sourceByRef.get('KRU18930'),meanings:[{text:'belonging to',label:''}]}
+],S.normalize(sourceByRef.get('U00900').h));
+assert(belongingMeaning.some(group=>group.sources.some(source=>source.entry.r==='U00900')&&group.sources.some(source=>source.entry.r==='KRU18930')),'the shared Bava Kamma/Bava Metzia belonging sense must consolidate');
