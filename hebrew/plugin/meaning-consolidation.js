@@ -405,6 +405,7 @@
   ["KRU03716","KRU03718","כנ״ל. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.","בור","The Aphel verbal form in the Berakhot citation is distinct from the noun בור ('pit'); verbal and nominal source senses are unrelated."],
   ["KRU03716","KRU03718","כנ״ל. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.","מקום גבוה, גובה","The Aphel verbal form in the Berakhot citation is distinct from the noun meaning 'height/elevation'."],
   ["KRU03716","KRU03718","כנ״ל. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.","גוף, חתיכה","The Aphel verbal form in the Berakhot citation is distinct from the noun meaning 'body/trunk/piece'."],
+  ["KRU04512","KRU04514","הקיף","עי׳ גִּפֵּף 1. סנה׳ פ״ב ע״ב: גפתה לאמא.","KRU04512 sense 2 means 'to surround/encircle'; KRU04514 explicitly cross-refers to גִּפֵּף 1 and cites Sanhedrin 82b for 'גפתה לאמא', the distinct embrace sense. The separate KRU04512 sense 1 'חיבק' is not rejected."],
 ].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];
