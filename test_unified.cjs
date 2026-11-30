@@ -2793,6 +2793,9 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU18302','T00918',"to be bro
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU20168','V01113',"from below","below")),'reviewed false positive must remain rejected: V01113 / KRU20168');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16710','S00123',"holiness","his holiness")),'reviewed false positive must remain rejected: S00123 / KRU16710');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU11621','M01807','a trader enjoying a monopoly','a trading mart enjoying a monopoly.')),'trader and trading mart must remain distinct');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12265','M03050','college, academy','the proceedings at college, subject of discussions')),'the college institution must remain distinct from proceedings held there');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13570','O00825','the possessor of confiscated property','property confiscated by the Roman government')),'the possessor must remain distinct from confiscated property');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13570','O00825','the law concerning the purchase of confiscated property','property confiscated by the Roman government')),'the law governing confiscated-property purchases must remain distinct from the property itself');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU06892','H00561','to turn back','to cause to turn back, to cause to flee')),'intransitive and causative turn-back senses must remain distinct');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU01358','A02071','night','this evening, last night')),'the noun night and the adverbial time expression must remain distinct');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU07673','H01900','to close, to end','to close up')),'physical closing and liturgical ending must remain distinct senses');
