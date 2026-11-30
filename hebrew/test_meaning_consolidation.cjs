@@ -150,7 +150,7 @@ const weighGroup=stumbleGroups.find(group=>group.items.some(item=>item.e.rid==='
 assert(weighGroup,'KRU20038 sense 1 שקל must remain a separate result');
 assert.equal(weighGroup.items.length,1,'the unrelated weighing sense must not be absorbed into the stumble group');
 assert(ctx.HebrewMeaningConsolidation.reviewedSenseSegmentPairRefs.has(['KRU20037','KRU20038'].sort().join('|')),'the second-numbered-sense mapping must be recorded for candidate discovery');
-assert.equal(ctx.HebrewMeaningConsolidation.reviewedSenseSegmentPairRefs.size,8,'all exact partial-sense and cross-reference mappings must be registered');
+assert.equal(ctx.HebrewMeaningConsolidation.reviewedSenseSegmentPairRefs.size,9,'all exact partial-sense and cross-reference mappings must be registered');
 
 const crossReferenceWithoutTarget=merge([{word:'קנט',records:[crossReferencedSenseRecords.find(entry=>entry.rid==='KRU17475')]}],'קנט');
 assert(!crossReferenceWithoutTarget.some(group=>group.text==='הִקְנִיט הרגיז'),'the shorthand must not be expanded unless its exact referenced source record is present');
