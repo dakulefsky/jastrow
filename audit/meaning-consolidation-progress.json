@@ -14891,5 +14891,18 @@
       }
     ],
     "note": "One conservative source-scoped equivalence accepted from the shared Genesis Rabbah citation and explicit original source wording. Both original records and citations remain attached; no global weasel/ermine synonym rule was added."
+  },
+  "fortySixthSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU16068",
+        "jastrow": "Q01943",
+        "krupnikGloss": "to uncover oneself",
+        "jastrowGloss": "to uncover one’s self",
+        "evidence": "Both records give the same Nifal action and cite Berakhot 62a. Jastrow's Nifal sense 1 says one must not uncover oneself standing, but only after sitting; Krupnik's Nifal sense 2 cites the same passage and says the person must uncover the body only while seated. The mapping is limited to the exact Nifal phrase 'to uncover one’s self'; the separate Jastrow Qal/Piel/Hifil 'to uncover' senses are not mapped to this reflexive Krupnik sense."
+      }
+    ],
+    "note": "One conservative source-scoped Nifal equivalence accepted from the identical Berakhot 62a citation. The apostrophe/wording variant is normalized for display; the distinct transitive 'to uncover' senses remain unmerged."
   }
 }
