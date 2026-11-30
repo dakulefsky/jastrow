@@ -18021,5 +18021,18 @@
       }
     ],
     "note": "Three conservative English source-scoped alternatives accepted after matching the exact original citations and confirming the candidate phrases are emitted by the Jastrow reader extractor. Each mapping is limited to its exact source records; no global synonym rule is added."
+  },
+  "thirtyFifthSemanticTranche": {
+    "date": "2026-11-30",
+    "rejected": [
+      {
+        "krupnik": "KRU15744",
+        "jastrow": "Q01350",
+        "krupnikGloss": "to cease",
+        "jastrowGloss": "to cause to cease",
+        "evidence": "The Krupnik candidate is the Qal/neuter sense 'to cease'; the Jastrow candidate is Hifil 'to cause to cease'. Jastrow separately records the Qal 'to cease' sense citing Sotah IX:9, which is the corresponding match."
+      }
+    ],
+    "note": "One clear cross-binyan false-positive English candidate rejected. This protects the intransitive/causative distinction and leaves the already accepted matching Qal and Hifil source-gloss mappings intact."
   }
 }
