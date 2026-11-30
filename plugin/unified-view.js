@@ -2404,6 +2404,11 @@
   ["KRU16042","Q01901","provision support","provision, maintenance, outfit","Deferred: Jastrow bundles provision, maintenance, and outfit, while Krupnik's support gloss does not isolate which alternative is intended."],
   ["KRU18315","T00944","to loosen","to loosen, let go","Deferred: the candidate glosses arise from different source-form/sense segments and examples; preserve until the stem and phrase boundaries are checked."],
   ["KRU19167","U01380","to boil","to boil thoroughly, boil to a pulp, seethe","Deferred: Jastrow's more intensive seething wording is narrower than Krupnik's generic boil; the entry also distinguishes multiple derived forms."],
+
+  // Broader/narrower or context-specific alternatives held for Phase 2.
+  ["KRU18181","T00655","eye-lid","eye-lid with eye-lashes","Deferred: Krupnik gives the general eyelid while Jastrow specifies the eyelid with eyelashes; preserve the anatomical detail pending source-sense review."],
+  ["KRU18469","U00078","the week of circumcision","a period of seven days, week","Deferred: the week of circumcision is a specific ritual week, while Jastrow gives the general seven-day period."],
+  ["KRU18185","T00660","crumb, piece","piece of a garment","Deferred: the generic crumb/piece gloss and the garment-specific piece may be related but are not proven equivalent by the different citations."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -3048,6 +3053,10 @@
   ["KRU18414","T01139","band (of men)","band"],
   ["KRU18995","U01014","a sort of cakes","cakes"],
   ["KRU12543","N00465","to vow to be a Nazarite","to vow"],
+
+  // Third conservative phase-one batch; exact alternatives only.
+  ["KRU09496","K00775","towards","directed towards"],
+  ["KRU18989","U01002","board","planed board"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){

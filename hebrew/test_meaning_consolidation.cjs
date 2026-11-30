@@ -262,7 +262,7 @@ assertRejectedPair("KRU12489","KRU12490","אמר, דיבר","היה ישן ונ�
 assertRejectedPair("KRU13083","KRU13084","ניטל ממנו האיסור","נשר ונפל");
 assertRejectedPair("KRU13253","KRU13254","הניע והסיע","שטה מדרך הישר");
 assertRejectedPair("KRU05469","KRU05471","שורה","תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא.");
-assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,199,'all source-reviewed Hebrew non-synonym decisions must be registered');
+assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,208,'all source-reviewed Hebrew non-synonym decisions must be registered');
 assertDeferredPair("KRU03032","KRU03041","י׳, כנ״ל. כלי׳ פב״ד מ״ו: שלש בססיות הן; במ״ר י׳: יש להם קופליות מלמעלן ובסיסיות מלמטן.","עי׳ בְּסִיסִית. כלי׳ פכ״ד מ״ו: שלש בססיות הן.");
 assertDeferredPair("KRU03136","KRU03138","בערב שבת.","ב״ה בערב שבת בין השמשות.");
 assertDeferredPair("KRU03979","KRU03980","גזירה לגזירה.","ל״ג גזירה לגזירה לא גזרינן.");
@@ -272,7 +272,7 @@ assertDeferredPair("KRU19026","KRU19092","זיבת ליחה","ליחה האדו�
 assertDeferredPair("KRU03025","KRU03026","כתוב׳ ק״ד ע״א: דמדליא ובסים אוירא; ר״ה כ״א ע״א: בסים תבשילא דבבלאי ביומא רבא דמערבא; תרג׳ יב״ע במדבר ל״ג כ״ח: דבסימין.","יין שנחמץ");
 assertDeferredPair("KRU06489","KRU06491","עי׳ זָמַם. תרג׳ יב״ע בר׳ י״ג ז׳: הוון זממין בעירהון; שם דב׳ כ״ה כ׳ (לא תחסום שור): לא תזממון פום תורא. אֵזֵּים אפ׳, עי׳ הֵזִים ( זָמַם ). ב״ק ע״ג: דאפכינהו ואזמינהו. אִתְּזַם, אִתְּזוֹם אתפ׳ עי׳ נִזְדַּמֵּם (זָמַּם). שם: אטבוחה דקא מיתזמי איתזום. אִתְזְמִים אתפ׳ נדהם תרג׳ יש׳ כ״ט ט׳ (השתעשעו): אתזמימו.","כנ״ל 2. תרג׳ יש׳ ל״ז כ״ט (ומתגי בשפתיך): וזמם בשפוותך; שבת קי״א ע״ב: קיטרא דזממא.");
 assertDeferredPair("KRU17544","KRU17546","עי׳ נִכְפָּה 1. (כפה) ירוש׳ נד׳ פ״ח מ׳ ע״ג: דרגש נזקפת ואינה ניקפת.","עי׳ קִיפָה. ספרא שמיני פרק ג׳ פרשה ד׳: צירן ורוטבן ואת הקפה שלהן.");
-assert.equal(ctx.HebrewMeaningConsolidation.deferredSynonymPairs.size,12,'all ambiguous Hebrew source pairs must remain explicitly deferred');
+assert.equal(ctx.HebrewMeaningConsolidation.deferredSynonymPairs.size,15,'all ambiguous Hebrew source pairs must remain explicitly deferred');
 assertDeferredPair('KRU12499','KRU12500',"התרומם","התנופף ברוח");
 assertRejectedPair("KRU04583","KRU04584","שם מקום","מה שנגרד מהכלי");
 assertRejectedPair("KRU04970","KRU04973","נתרגל","1) דרך ודרס");
@@ -376,4 +376,16 @@ assertRejectedPair("KRU14958","KRU14959","נטלטל ממקום למקום","ב�
 assertRejectedPair("KRU15180","KRU15181","נוח","1) נתרבה");
 assertRejectedPair("KRU15437","KRU15439","בור","פרי");
 assertRejectedPair("KRU15437","KRU15439","בור","תועלת, הנאה, שימוש");
+assertRejectedPair("KRU04995","KRU04996","ירא","אלהות, יראה");
+assertRejectedPair("KRU05469","KRU05471","שורה","פסח׳ כ״ו ע״א: אסא דרא.");
+assertRejectedPair("KRU05469","KRU05471","מדורה","תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא.");
+assertRejectedPair("KRU05469","KRU05471","מדורה","פסח׳ כ״ו ע״א: אסא דרא.");
+assertRejectedPair("KRU09355","KRU09356","כפה בבנין","אבן טובה");
+assertRejectedPair("KRU09355","KRU09356","כפה בבנין","חוף");
+assertRejectedPair("KRU09355","KRU09356","גובה הגל","אבן");
+assertRejectedPair("KRU09355","KRU09356","גובה הגל","אבן טובה");
+assertRejectedPair("KRU09355","KRU09356","גובה הגל","חוף");
+assertDeferredPair("KRU10360","KRU10151","תמיד, בכל אופן","ירוש׳ גיט׳ פ״ד מ״ו ע״ב: לצמיתות – לחולטנית (ובדפוס ויניציא רפ״ג: לחולטנות).");
+assertDeferredPair("KRU10360","KRU10151","עדיין, בכל זאת","ירוש׳ גיט׳ פ״ד מ״ו ע״ב: לצמיתות – לחולטנית (ובדפוס ויניציא רפ״ג: לחולטנות).");
+assertDeferredPair("KRU04997","KRU04995","עי׳ זַחְלָא. פסיק׳ זכור כ״ו ע״א: דחלא.","ירא");
 console.log('PASS: shared Hebrew meaning consolidation preserves exact source wording, labels, source records, and phrase boundaries.');

@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 460 retained alternative-level mappings (1,960 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 465 retained alternative-level mappings (1,965 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 460,
+    "reviewedSourceAlternativePairCount": 465,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact reader-emitted Jastrow phrase alternative with one alternative embedded in a longer Krupnik gloss. Unmatched alternatives and numbered senses remain separate unless independently reviewed; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -61,25 +61,25 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "8c7dfbba7e423ddad5017eab4285427b4a4200e6",
-    "latestGeneratedFromCommit": "8c7dfbba7e423ddad5017eab4285427b4a4200e6",
+    "generatedFromCommit": "29d33f290e8f0a1b140db9056768aef0245a3f4a",
+    "latestGeneratedFromCommit": "29d33f290e8f0a1b140db9056768aef0245a3f4a",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
     "jastrowEntriesWithReaderPhrases": 19341,
     "sharedHeadwordRecordPairs": 16731,
     "jastrowHeadwordIndexAssociations": 43604,
-    "exactAlternativeCandidates": 2915,
-    "runtimeRuleHandledCandidates": 2440,
+    "exactAlternativeCandidates": 2913,
+    "runtimeRuleHandledCandidates": 2438,
     "ambiguityFlaggedExactCandidates": 475,
-    "nonExactSemanticCandidates": 661,
+    "nonExactSemanticCandidates": 654,
     "rejectedKnownCandidates": 177,
-    "deferredKnownCandidates": 210,
-    "candidates": 3576,
-    "reviewedSourceAlternativePairCount": 460,
+    "deferredKnownCandidates": 215,
+    "candidates": 3567,
+    "reviewedSourceAlternativePairCount": 465,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1136,
-    "note": "Candidate inventory regenerated from all 47,919 original source entries at validated commit 8c7dfbba7e423ddad5017eab4285427b4a4200e6. It contains 3,576 rows: 2,440 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 661 non-exact semantic candidates. 177 known false positives are rejected and 210 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,136 candidates (475 ambiguity-flagged exact plus 661 non-exact). This is a review inventory, not an approval list.",
+    "manualReviewCandidates": 1129,
+    "note": "Candidate inventory regenerated from all 47,919 original source entries at validated commit 29d33f290e8f0a1b140db9056768aef0245a3f4a. It contains 3,567 rows: 2,438 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 654 non-exact semantic candidates. 177 known false positives are rejected and 215 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,129 candidates (475 ambiguity-flagged exact plus 654 non-exact). This is a review inventory, not an approval list.",
     "curatedSynonymFamilies": 23
   },
   "reviewedTranche": {
@@ -357,7 +357,7 @@
         "meaning": "gullet"
       }
     ],
-    "note": "Hebrew consolidation uses original Krupnik/Silbermann Hebrew source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 2 exact partial-sense cross-references, 179 source-reviewed non-synonym candidates excluded from the review queue, and 12 ambiguous pairs explicitly deferred. The candidate builder now regression-checks that the KRU19026/KRU19092 mucus pair and KRU03025/KRU03026 citation-only pair stay out of the queue using exact candidate gloss fields.",
+    "note": "Hebrew consolidation uses original Krupnik/Silbermann Hebrew source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 2 exact partial-sense cross-references, 199 source-reviewed non-synonym candidates excluded from the review queue, and 12 ambiguous pairs explicitly deferred. The candidate builder now regression-checks that the KRU19026/KRU19092 mucus pair and KRU03025/KRU03026 citation-only pair stay out of the queue using exact candidate gloss fields.",
     "reviewedSenseSegmentPairs": 3,
     "reviewedSenseSegmentPairDetails": [
       {
@@ -392,25 +392,25 @@
       }
     ],
     "candidateInventory": {
-      "generatedFromCommit": "8c7dfbba7e423ddad5017eab4285427b4a4200e6",
-      "latestGeneratedFromCommit": "8c7dfbba7e423ddad5017eab4285427b4a4200e6",
+      "generatedFromCommit": "29d33f290e8f0a1b140db9056768aef0245a3f4a",
+      "latestGeneratedFromCommit": "29d33f290e8f0a1b140db9056768aef0245a3f4a",
       "sourceRecords": 20177,
       "uniqueHeadwordForms": 20104,
       "repeatedHeadwordForms": 1726,
-      "candidates": 375,
+      "candidates": 355,
       "runtimeRuleHandledCandidates": 1,
-      "manualReviewCandidates": 374,
+      "manualReviewCandidates": 354,
       "evidenceCounts": {
         "exact-gloss": 1,
         "shared-content-terms": 0,
-        "different-glosses": 92,
+        "different-glosses": 72,
         "missing-gloss": 282
       },
-      "reviewedNonSynonymPairs": 179,
+      "reviewedNonSynonymPairs": 199,
       "deferredSynonymPairs": 12,
       "reviewedSenseSegmentPairs": 3,
       "partialHebrewOverlap": 1,
-      "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at validated commit 8c7dfbba7e423ddad5017eab4285427b4a4200e6. It contains 375 candidate rows: 1 guarded exact-alternative runtime match and 374 manual-review candidates. The explicit KRU04418→KRU04454 Gittin 68a see-reference remains resolved as a third exact partial-sense mapping; 179 reviewed non-synonym pairs and 12 ambiguous deferred pairs remain registered."
+      "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at validated commit 29d33f290e8f0a1b140db9056768aef0245a3f4a. It contains 355 candidate rows: 1 guarded exact-alternative runtime match and 354 manual-review candidates. The explicit KRU04418→KRU04454 Gittin 68a see-reference remains resolved as a third exact partial-sense mapping; 199 reviewed non-synonym pairs and 12 ambiguous deferred pairs remain registered."
     },
     "reviewedNonSynonymPairs": [
       {
@@ -2601,9 +2601,108 @@
           "תועלת, הנאה, שימוש"
         ],
         "reason": "A pit/cistern is distinct from usufruct, benefit, or use."
+      },
+      {
+        "records": [
+          "KRU04995",
+          "KRU04996"
+        ],
+        "meanings": [
+          "ירא",
+          "אלהות, יראה"
+        ],
+        "reason": "The first is an adjectival/participial 'fearing' sense; the second is a separate homonymous noun sense ('deity/fear')."
+      },
+      {
+        "records": [
+          "KRU05469",
+          "KRU05471"
+        ],
+        "meanings": [
+          "שורה",
+          "פסח׳ כ״ו ע״א: אסא דרא."
+        ],
+        "reason": "A row/line is distinct from the 'damp' sense in the Pesachim citation."
+      },
+      {
+        "records": [
+          "KRU05469",
+          "KRU05471"
+        ],
+        "meanings": [
+          "מדורה",
+          "תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא."
+        ],
+        "reason": "A pyre/fire is distinct from a court/yard in the Esther citation."
+      },
+      {
+        "records": [
+          "KRU05469",
+          "KRU05471"
+        ],
+        "meanings": [
+          "מדורה",
+          "פסח׳ כ״ו ע״א: אסא דרא."
+        ],
+        "reason": "A pyre/fire is distinct from the dampness sense in the Pesachim citation."
+      },
+      {
+        "records": [
+          "KRU09355",
+          "KRU09356"
+        ],
+        "meanings": [
+          "כפה בבנין",
+          "אבן טובה"
+        ],
+        "reason": "An architectural arch/vault is distinct from a precious stone; these are separately numbered homonymous entries."
+      },
+      {
+        "records": [
+          "KRU09355",
+          "KRU09356"
+        ],
+        "meanings": [
+          "כפה בבנין",
+          "חוף"
+        ],
+        "reason": "An architectural arch/vault is distinct from a shore/beach."
+      },
+      {
+        "records": [
+          "KRU09355",
+          "KRU09356"
+        ],
+        "meanings": [
+          "גובה הגל",
+          "אבן"
+        ],
+        "reason": "The crest/height of a wave is distinct from a stone."
+      },
+      {
+        "records": [
+          "KRU09355",
+          "KRU09356"
+        ],
+        "meanings": [
+          "גובה הגל",
+          "אבן טובה"
+        ],
+        "reason": "The crest/height of a wave is distinct from a precious stone."
+      },
+      {
+        "records": [
+          "KRU09355",
+          "KRU09356"
+        ],
+        "meanings": [
+          "גובה הגל",
+          "חוף"
+        ],
+        "reason": "The crest/height of a wave is distinct from a shore/beach."
       }
     ],
-    "reviewedNonSynonymPairCount": 199,
+    "reviewedNonSynonymPairCount": 208,
     "deferredSynonymPairs": [
       {
         "records": [
@@ -2727,7 +2826,7 @@
         "reason": "Deferred: 'hidden/stored' and 'treasure/storehouse' are related but not demonstrably synonymous; preserve the distinction pending source-context review."
       }
     ],
-    "deferredSynonymPairCount": 11
+    "deferredSynonymPairCount": 15
   },
   "secondReviewedTranche": {
     "attemptedRows": 46,
@@ -11593,35 +11692,35 @@
     ]
   },
   "latestValidation": {
-    "commit": "8c7dfbba7e423ddad5017eab4285427b4a4200e6",
+    "commit": "29d33f290e8f0a1b140db9056768aef0245a3f4a",
     "date": "2026-11-30",
     "counts": {
       "sourceScopedWholeGlossMappings": 1500,
-      "sourceScopedAlternativeMappings": 460,
+      "sourceScopedAlternativeMappings": 465,
       "curatedSynonymFamilies": 23,
-      "readerVerifiedJastrowPhrases": 1960,
-      "remainingCandidateRows": 3576,
-      "runtimeRuleHandledExactAlternatives": 2440,
+      "readerVerifiedJastrowPhrases": 1965,
+      "remainingCandidateRows": 3567,
+      "runtimeRuleHandledExactAlternatives": 2438,
       "ambiguityFlaggedExactCandidates": 475,
-      "nonExactSemanticCandidates": 661,
+      "nonExactSemanticCandidates": 654,
       "rejectedKnownCandidates": 177,
-      "deferredKnownCandidates": 210,
+      "deferredKnownCandidates": 215,
       "hebrewReviewedSynonymPairs": 12,
-      "hebrewReviewedNonSynonymPairs": 179,
+      "hebrewReviewedNonSynonymPairs": 199,
       "hebrewDeferredPairs": 12,
-      "hebrewRemainingCandidateRows": 375,
-      "hebrewManualReviewCandidates": 374
+      "hebrewRemainingCandidateRows": 355,
+      "hebrewManualReviewCandidates": 354
     },
     "checks": {
       "unifiedMeaningTests": "passed: test_unified.cjs, including source-scoped English mappings and rejected/deferred safeguards",
       "communityDictionary": "passed",
-      "phraseExtractorAudit": "passed: all 1,960 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
-      "hebrewConsolidation": "passed: source/grouping tests, 179 reviewed non-synonym decisions, Hebrew UI/offline checks, and review-queue build",
+      "phraseExtractorAudit": "passed: all 1,965 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
+      "hebrewConsolidation": "passed: source/grouping tests, 199 reviewed non-synonym decisions, Hebrew UI/offline checks, and review-queue build",
       "candidateInventory": "passed: rebuilt from all 47,919 original English source entries and all 20,177 Hebrew source records",
       "englishOfflineBavliBuild": "passed",
       "englishDictionaryLookup": "passed",
       "hebrewOfflineSteinsaltzBavliBuild": "passed",
-      "hebrewChromiumAndOfflineBehavior": "passed: full offline Hebrew Steinsaltz Bavli build and Hebrew interface in Chromium",
+      "hebrewChromiumAndOfflineBehavior": "passed",
       "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start native submenu",
       "releaseWorkflow": "passed: complete English and Hebrew offline builds, dictionary/selection lookup, phrase audit, and all English/Hebrew Chromium regressions; English and Hebrew publishing, store-card updates, and installable release steps were skipped because this is an open PR branch."
     },
@@ -13986,7 +14085,13 @@
         "reason": "Jastrow's more intensive seething wording is narrower than Krupnik's generic boil; the entry also distinguishes multiple derived forms."
       }
     ],
-    "policy": "Approve only source-specific, reader-emitted alternatives with matching referents and sense boundaries; defer broader/narrower, stem, and bundled-gloss cases."
+    "policy": "Approve only source-specific, reader-emitted alternatives with matching referents and sense boundaries; defer broader/narrower, stem, and bundled-gloss cases.",
+    "validation": {
+      "commit": "29d33f290e8f0a1b140db9056768aef0245a3f4a",
+      "status": "passed",
+      "readerPhraseCount": 1965,
+      "englishManualCandidates": 1129
+    }
   },
   "hebrewPhaseOneSecondReview": {
     "date": "2026-11-30",
@@ -14216,6 +14321,204 @@
     "addedReviewedNonSynonymPairs": 20,
     "previousReviewedNonSynonymPairs": 179,
     "newReviewedNonSynonymPairs": 199,
-    "note": "Twenty clear false-positive candidate rows were excluded from the Hebrew synonym queue. No new Hebrew synonym merges were inferred from English similarity alone; the twelve approved synonym pairs and twelve ambiguous deferrals remain unchanged. Candidate totals await the next regenerated inventory."
+    "note": "Twenty clear false-positive candidate rows were excluded from the Hebrew synonym queue. No new Hebrew synonym merges were inferred from English similarity alone; the twelve approved synonym pairs and twelve ambiguous deferrals remain unchanged. Candidate totals await the next regenerated inventory.",
+    "validation": {
+      "commit": "29d33f290e8f0a1b140db9056768aef0245a3f4a",
+      "status": "passed",
+      "manualCandidates": 354
+    }
+  },
+  "twentyThirdSemanticTranche": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "29d33f290e8f0a1b140db9056768aef0245a3f4a",
+    "accepted": [
+      {
+        "krupnik": "KRU09496",
+        "jastrow": "K00775",
+        "krupnikGloss": "towards",
+        "jastrowGloss": "directed towards",
+        "evidence": "Both entries share the same headword and directional sense; Jastrow's 'directed towards' is the same use as Krupnik's first numbered 'towards' sense.",
+        "safeguard": "Only the first Krupnik sense is mapped; its separate 'in relation to' sense remains independent."
+      },
+      {
+        "krupnik": "KRU18989",
+        "jastrow": "U01002",
+        "krupnikGloss": "board",
+        "jastrowGloss": "planed board",
+        "evidence": "Both entries cite Eruvin 101a for the same דחד שיפא door-board example; Jastrow's 'planed' detail describes the same board.",
+        "safeguard": "Only Krupnik's first numbered 'board' sense is mapped; its vessel and mat senses remain separate."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU18181",
+        "jastrow": "T00655",
+        "krupnikGloss": "eye-lid",
+        "jastrowGloss": "eye-lid with eye-lashes",
+        "reason": "Krupnik gives the general eyelid while Jastrow specifies the eyelid with eyelashes; preserve the anatomical detail pending source-sense review."
+      },
+      {
+        "krupnik": "KRU18469",
+        "jastrow": "U00078",
+        "krupnikGloss": "the week of circumcision",
+        "jastrowGloss": "a period of seven days, week",
+        "reason": "The week of circumcision is a specific ritual week, while Jastrow gives the general seven-day period."
+      },
+      {
+        "krupnik": "KRU18185",
+        "jastrow": "T00660",
+        "krupnikGloss": "crumb, piece",
+        "jastrowGloss": "piece of a garment",
+        "reason": "The generic crumb/piece gloss and the garment-specific piece may be related but are not proven equivalent by the different citations."
+      }
+    ],
+    "policy": "Use exact source-specific mappings only when the same reader-displayed sense is clear; preserve general/specific distinctions for Phase 2."
+  },
+  "hebrewPhaseOneThirdReview": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "29d33f290e8f0a1b140db9056768aef0245a3f4a",
+    "reviewedNonSynonymPairs": [
+      {
+        "records": [
+          "KRU04995",
+          "KRU04996"
+        ],
+        "meanings": [
+          "ירא",
+          "אלהות, יראה"
+        ],
+        "reason": "The first is an adjectival/participial 'fearing' sense; the second is a separate homonymous noun sense ('deity/fear')."
+      },
+      {
+        "records": [
+          "KRU05469",
+          "KRU05471"
+        ],
+        "meanings": [
+          "שורה",
+          "פסח׳ כ״ו ע״א: אסא דרא."
+        ],
+        "reason": "A row/line is distinct from the 'damp' sense in the Pesachim citation."
+      },
+      {
+        "records": [
+          "KRU05469",
+          "KRU05471"
+        ],
+        "meanings": [
+          "מדורה",
+          "תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא."
+        ],
+        "reason": "A pyre/fire is distinct from a court/yard in the Esther citation."
+      },
+      {
+        "records": [
+          "KRU05469",
+          "KRU05471"
+        ],
+        "meanings": [
+          "מדורה",
+          "פסח׳ כ״ו ע״א: אסא דרא."
+        ],
+        "reason": "A pyre/fire is distinct from the dampness sense in the Pesachim citation."
+      },
+      {
+        "records": [
+          "KRU09355",
+          "KRU09356"
+        ],
+        "meanings": [
+          "כפה בבנין",
+          "אבן טובה"
+        ],
+        "reason": "An architectural arch/vault is distinct from a precious stone; these are separately numbered homonymous entries."
+      },
+      {
+        "records": [
+          "KRU09355",
+          "KRU09356"
+        ],
+        "meanings": [
+          "כפה בבנין",
+          "חוף"
+        ],
+        "reason": "An architectural arch/vault is distinct from a shore/beach."
+      },
+      {
+        "records": [
+          "KRU09355",
+          "KRU09356"
+        ],
+        "meanings": [
+          "גובה הגל",
+          "אבן"
+        ],
+        "reason": "The crest/height of a wave is distinct from a stone."
+      },
+      {
+        "records": [
+          "KRU09355",
+          "KRU09356"
+        ],
+        "meanings": [
+          "גובה הגל",
+          "אבן טובה"
+        ],
+        "reason": "The crest/height of a wave is distinct from a precious stone."
+      },
+      {
+        "records": [
+          "KRU09355",
+          "KRU09356"
+        ],
+        "meanings": [
+          "גובה הגל",
+          "חוף"
+        ],
+        "reason": "The crest/height of a wave is distinct from a shore/beach."
+      }
+    ],
+    "deferredPairs": [
+      {
+        "records": [
+          "KRU10360",
+          "KRU10151"
+        ],
+        "meanings": [
+          "תמיד, בכל אופן",
+          "ירוש׳ גיט׳ פ״ד מ״ו ע״ב: לצמיתות – לחולטנית (ובדפוס ויניציא רפ״ג: לחולטנות)."
+        ],
+        "reason": "Deferred: the citation-only Jastrow/Krupnik record is glossed 'finally, for ever' in the English metadata, while the other record has separate 'always' and 'still' senses. Compare the exact Hebrew source context before linking."
+      },
+      {
+        "records": [
+          "KRU10360",
+          "KRU10151"
+        ],
+        "meanings": [
+          "עדיין, בכל זאת",
+          "ירוש׳ גיט׳ פ״ד מ״ו ע״ב: לצמיתות – לחולטנית (ובדפוס ויניציא רפ״ג: לחולטנות)."
+        ],
+        "reason": "Deferred: the 'still/nonetheless' sense may be distinct from the citation's 'permanently/for ever' meaning; preserve the numbered distinction."
+      },
+      {
+        "records": [
+          "KRU04997",
+          "KRU04995"
+        ],
+        "meanings": [
+          "עי׳ זַחְלָא. פסיק׳ זכור כ״ו ע״א: דחלא.",
+          "ירא"
+        ],
+        "reason": "Deferred: one record is a see-reference/citation-only form and the other has an explicit 'fearing' gloss; verify whether this is a variant/cross-reference or a distinct sense."
+      }
+    ],
+    "addedReviewedNonSynonymPairs": 9,
+    "previousReviewedNonSynonymPairs": 199,
+    "newReviewedNonSynonymPairs": 208,
+    "addedDeferredPairs": 3,
+    "previousDeferredPairs": 12,
+    "newDeferredPairs": 15,
+    "note": "Nine clear homonym/meaning mismatches were excluded from the Hebrew synonym queue. Three citation-only or numbered-sense pairs were explicitly deferred for Phase 2; no synonym was added based on English gloss similarity alone. Candidate totals await the next regenerated inventory."
   }
 }

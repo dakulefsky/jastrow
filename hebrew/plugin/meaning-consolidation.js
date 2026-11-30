@@ -266,6 +266,15 @@
   ["KRU15180","KRU15181","נוח","1) נתרבה","Resting/being at ease is distinct from increasing or growing."],
   ["KRU15437","KRU15439","בור","פרי","A pit/cistern is distinct from fruit."],
   ["KRU15437","KRU15439","בור","תועלת, הנאה, שימוש","A pit/cistern is distinct from usufruct, benefit, or use."],
+  ["KRU04995","KRU04996","ירא","אלהות, יראה","The first is an adjectival/participial 'fearing' sense; the second is a separate homonymous noun sense ('deity/fear')."],
+  ["KRU05469","KRU05471","שורה","פסח׳ כ״ו ע״א: אסא דרא.","A row/line is distinct from the 'damp' sense in the Pesachim citation."],
+  ["KRU05469","KRU05471","מדורה","תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא.","A pyre/fire is distinct from a court/yard in the Esther citation."],
+  ["KRU05469","KRU05471","מדורה","פסח׳ כ״ו ע״א: אסא דרא.","A pyre/fire is distinct from the dampness sense in the Pesachim citation."],
+  ["KRU09355","KRU09356","כפה בבנין","אבן טובה","An architectural arch/vault is distinct from a precious stone; these are separately numbered homonymous entries."],
+  ["KRU09355","KRU09356","כפה בבנין","חוף","An architectural arch/vault is distinct from a shore/beach."],
+  ["KRU09355","KRU09356","גובה הגל","אבן","The crest/height of a wave is distinct from a stone."],
+  ["KRU09355","KRU09356","גובה הגל","אבן טובה","The crest/height of a wave is distinct from a precious stone."],
+  ["KRU09355","KRU09356","גובה הגל","חוף","The crest/height of a wave is distinct from a shore/beach."],
 ].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];
@@ -284,6 +293,9 @@
   ["KRU17544","KRU17546","עי׳ נִכְפָּה 1. (כפה) ירוש׳ נד׳ פ״ח מ׳ ע״ג: דרגש נזקפת ואינה ניקפת.","עי׳ קִיפָה. ספרא שמיני פרק ג׳ פרשה ד׳: צירן ורוטבן ואת הקפה שלהן.","Deferred: both entries are cross-references to different headwords/forms with no shared explicit gloss; the relation cannot be resolved safely from these source lines alone."],
   ["KRU03025","KRU03026","חמוץ,","יין שנחמץ","Deferred: the Hebrew glosses 'sour/fermenting' and 'wine that has fermented' may describe the same lexical phenomenon, but the source examples differ. Do not merge until the exact intended sense is confirmed."],
   ["KRU04460","KRU04461","טמון, שמור","אוצר","Deferred: 'hidden/stored' and 'treasure/storehouse' are related but not demonstrably synonymous; preserve the distinction pending source-context review."],
+  ["KRU10360","KRU10151","תמיד, בכל אופן","ירוש׳ גיט׳ פ״ד מ״ו ע״ב: לצמיתות – לחולטנית (ובדפוס ויניציא רפ״ג: לחולטנות).","Deferred: the citation-only Jastrow/Krupnik record is glossed 'finally, for ever' in the English metadata, while the other record has separate 'always' and 'still' senses. Compare the exact Hebrew source context before linking."],
+  ["KRU10360","KRU10151","עדיין, בכל זאת","ירוש׳ גיט׳ פ״ד מ״ו ע״ב: לצמיתות – לחולטנית (ובדפוס ויניציא רפ״ג: לחולטנות).","Deferred: the 'still/nonetheless' sense may be distinct from the citation's 'permanently/for ever' meaning; preserve the numbered distinction."],
+  ["KRU04997","KRU04995","עי׳ זַחְלָא. פסיק׳ זכור כ״ו ע״א: דחלא.","ירא","Deferred: one record is a see-reference/citation-only form and the other has an explicit 'fearing' gloss; verify whether this is a variant/cross-reference or a distinct sense."],
 ].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];
