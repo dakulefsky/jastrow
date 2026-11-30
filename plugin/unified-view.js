@@ -3083,6 +3083,17 @@
   ["KRU02219","A03423","strange!","strange! it sounds curious"],
   ["KRU03509","C00031","the exterior part of a thing","the exterior"],
   ["KRU03514","C00084","collector of taxes or charities","collector"],
+  // Same Abodah Zarah 9a / Chullin 42b senses; only the shared alternatives are joined.
+  ["KRU03195","B01107","to be small","to be small"],
+  ["KRU03195","B01107","to want","to want"],
+  // Both Af senses in Jastrow are separately numbered and match Krupnik Af 1/2.
+  ["KRU03319","B01237","to strengthen","to strengthen"],
+  ["KRU03319","B01237","to perforate","to perforate"],
+  // Tosefta Kilayim I:9 cites the same creature sense in both dictionaries.
+  ["KRU02689","B01246","creature","creature"],
+  // Both cite Chullin 115b for the same ripening/cooking category.
+  ["KRU03413","B01347","ripening","ripening"],
+  ["KRU03413","B01347","cooking","cooking"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
