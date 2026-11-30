@@ -2153,6 +2153,7 @@
 
   ["KRU08919","J00720","an orphan Amen, the responder not having heard the benediction to which the Amen refers","fatherless, orphan, public charge","Rejected: Krupnik's phrase denotes an 'orphan Amen' (a response said without hearing the benediction), not an orphaned child or person supported by the community. The shared word 'orphan' is incidental."],
   ["KRU09356","K00599","precious stone","rock, stone, ball","Rejected: Krupnik's numbered sense is specifically a precious stone, while the candidate Jastrow phrase is the general rock/stone/ball sense. Jastrow's separate jewel/pearl example is not the same reader-extracted gloss."],
+  // Keep the market-place sense separate from the market-retailer sense in the same source records.
   ["KRU13430","O00584","retailer in the market, huckster","market-stand, provision market","Rejected: these are different numbered senses in the same records. Jastrow's market-stand/provision-market sense names the place or stall; Krupnik's retailer/huckster sense names the seller. The shared word 'market' does not make the place and vendor synonymous."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
