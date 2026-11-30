@@ -14867,5 +14867,18 @@
       }
     ],
     "note": "One source-scoped proper-name match accepted from the identical Zevachim I:5 passage. The mapping is limited to Jastrow sense 2 and Krupnik's place-name entry; the separate deity sense remains distinct."
+  },
+  "fortyFourthSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU04242",
+        "jastrow": "C00854",
+        "krupnikGloss": "fur of) ermine imported by the Axeinoi",
+        "jastrowGloss": "the weasel imported by the Axeinoi",
+        "evidence": "Both entries cite Gen. R. s. 20, end, for the same animal/fur imported by the Axeinoi. Jastrow's original HTML explicitly brackets the omitted words '[fur of]' before 'the weasel imported by the Axeinoi' and separately identifies the animal as ermine. Krupnik's Hebrew gloss identifies the referent as fur and gives 'ermine imported by the Axeinoi'. The source-specific display correction restores the omitted words and unifies the two source glosses as 'fur of the weasel (ermine) imported by the Axeinoi'."
+      }
+    ],
+    "note": "One conservative source-scoped equivalence accepted from the shared Genesis Rabbah citation and explicit original source wording. Both original records and citations remain attached; no global weasel/ermine synonym rule was added."
   }
 }
