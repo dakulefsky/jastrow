@@ -392,25 +392,25 @@
       }
     ],
     "candidateInventory": {
-      "generatedFromCommit": "9cbc219e4bcfb6bb857ffcdc233c0728fb50c8f5",
-      "latestGeneratedFromCommit": "9cbc219e4bcfb6bb857ffcdc233c0728fb50c8f5",
+      "generatedFromCommit": "0e159a232b05e050fc4332bb1eaaac562721340d",
+      "latestGeneratedFromCommit": "0e159a232b05e050fc4332bb1eaaac562721340d",
       "sourceRecords": 20177,
       "uniqueHeadwordForms": 20104,
       "repeatedHeadwordForms": 1726,
-      "candidates": 229,
+      "candidates": 221,
       "runtimeRuleHandledCandidates": 1,
-      "manualReviewCandidates": 228,
+      "manualReviewCandidates": 220,
       "evidenceCounts": {
         "exact-gloss": 1,
         "shared-content-terms": 0,
         "different-glosses": 0,
-        "missing-gloss": 228
+        "missing-gloss": 220
       },
-      "reviewedNonSynonymPairs": 314,
+      "reviewedNonSynonymPairs": 322,
       "deferredSynonymPairs": 24,
       "reviewedSenseSegmentPairs": 3,
       "partialHebrewOverlap": 1,
-      "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at validated commit 9cbc219e4bcfb6bb857ffcdc233c0728fb50c8f5. It contains 229 rows: 1 guarded exact-alternative runtime match and 228 manual-review candidates. There are 314 reviewed non-synonym pairs, 24 ambiguous deferred pairs, and 3 reviewed sense-segment mappings."
+      "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at validated commit 0e159a232b05e050fc4332bb1eaaac562721340d. It contains 221 rows: 1 guarded exact-alternative runtime match and 220 manual-review candidates. There are 322 reviewed non-synonym pairs, 24 ambiguous deferred pairs, and 3 reviewed sense-segment mappings."
     },
     "reviewedNonSynonymPairs": [
       {
@@ -14294,8 +14294,8 @@
     "policy": "A single headword may have several adjacent lexical senses; approve only the exact source-backed referent and preserve related liturgical, specific, and broad senses separately."
   },
   "inventory": {
-    "generatedFromCommit": "9cbc219e4bcfb6bb857ffcdc233c0728fb50c8f5",
-    "latestGeneratedFromCommit": "9cbc219e4bcfb6bb857ffcdc233c0728fb50c8f5",
+    "generatedFromCommit": "0e159a232b05e050fc4332bb1eaaac562721340d",
+    "latestGeneratedFromCommit": "0e159a232b05e050fc4332bb1eaaac562721340d",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -14313,7 +14313,7 @@
     "reviewedSourceGlossPairCount": 1500,
     "curatedSynonymFamilies": 23,
     "manualReviewCandidates": 1079,
-    "note": "Candidate inventory regenerated from all 47,919 original source entries at validated branch commit 9cbc219e4bcfb6bb857ffcdc233c0728fb50c8f5. It contains 3,524 rows: 2,445 guarded runtime exact-alternative matches, 448 ambiguity-flagged exact matches, and 631 weak/moderate non-exact semantic candidates. 180 known false positives are rejected and 230 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,079 candidates (448 ambiguity-flagged exact plus 631 non-exact). This is a review inventory, not an approval list."
+    "note": "Candidate inventory regenerated from all 47,919 original source entries at validated branch commit 0e159a232b05e050fc4332bb1eaaac562721340d. It contains 3,524 rows: 2,445 guarded runtime exact-alternative matches, 448 ambiguity-flagged exact matches, and 631 weak/moderate non-exact semantic candidates. 180 known false positives are rejected and 230 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,079 candidates (448 ambiguity-flagged exact plus 631 non-exact). This is a review inventory, not an approval list."
   },
   "fourteenthSemanticTranche": {
     "date": "2026-11-29",
