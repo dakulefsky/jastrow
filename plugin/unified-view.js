@@ -2171,6 +2171,11 @@
   ["KRU19370","U01772","to go down","to carry down, carry along","Rejected: Krupnik's candidate is the intransitive 'to go down'; Jastrow's phrase is transitive/carrying something down or along. The direction and valency differ."],
   ["KRU19421","U01871","to take","to cause to take, to give","Rejected: Krupnik's candidate is 'to take'; Jastrow's phrase is causative 'to cause to take/to give'. The causative and base-form actions must remain distinct."],
   ["KRU19018","U01060","silk garment","silk.","Rejected: Jastrow names the material 'silk'; Krupnik names a garment made of silk. Material and finished object are different referents."],
+  ["KRU17591","S01764","to cause to leap","to leap (with joined feet), jump; to be excited","Rejected: Krupnik's Hifil is causative 'to cause to leap'; Jastrow's candidate is the Qal sense 'to leap/jump'. Jastrow separately records its own Hifil sense, so this candidate crosses verbal stems."],
+  ["KRU18104","T00536","to cause to trust","to lean on; to trust; to be safe","Rejected: Krupnik's candidate is causative 'to cause to trust'; Jastrow's candidate is the base-form 'to lean on/to trust/to be safe'. The source records distinguish the valency."],
+  ["KRU18656","U00373","to cause to swim, to teach swimming","to roam, fly, swim, row","Rejected: Krupnik's Hifil means 'to cause to swim/teach swimming'; Jastrow's candidate is Qal 'to roam/fly/swim/row'. Causative and intransitive senses differ."],
+  ["KRU18656","U00372","to cause to swim, to teach swimming","to roam, fly, float, swim","Rejected: Krupnik's Hifil means 'to cause to swim/teach swimming'; Jastrow's candidate is Qal 'to roam/fly/float/swim'. Causative and intransitive senses differ."],
+  ["KRU18656","U00372","to swim","to cause to swim, teach swimming","Rejected: Jastrow's candidate is Hifil 'to cause to swim/teach swimming'; Krupnik's candidate is Qal 'to swim'. The two directions of action must remain separate."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU04957","D01098","threshing","threshing","Deferred: KRU04957 and KRU05527 both contain a threshing gloss with overlapping source evidence. The current pairwise grouping yields separate result groups if both are linked to the same Jastrow record. Keep KRU04957 unmapped for Phase 2; map the fuller KRU05527 entry and preserve its separate threshing-time sense."],
@@ -2443,6 +2448,7 @@
   ["KRU07997","I00424","arrangement","banner, arrangement of troops, standard, division belonging to one standard","Deferred: the meanings overlap, but the source citations are not the same passages (Jastrow cites Targum Numbers II:2–3 and Song of Songs VI:4; Krupnik cites Targum Yerushalmi Numbers I:13 and Song of Songs II:4). Keep the broad/specific relation for Phase 2."],
   ["KRU12532","N00448","a nazarite for life","Nazarite","Deferred: 'a Nazarite for life' is a specific lifelong category, while Jastrow's candidate is the broader 'Nazarite'; the source citations differ. Do not treat a subtype as automatically interchangeable with the general category."],
   ["KRU18725","U00511","the best","best portion","Deferred: Jastrow's phrase is the noun 'best portion'; Krupnik's gloss is the superlative 'the best'. They may overlap in context, but the grammatical/referential distinction needs Phase 2 review."],
+  ["KRU18656","U00373","to swim","to roam, fly, swim, row","Deferred: both glosses contain 'swim', but Jastrow's citations for this Qal sense concern floating/roaming and flying, while Krupnik's Qal gloss cites the Beitzah swimming-on-water passage that matches Jastrow's separate U00372 entry. Keep this cross-record candidate for Phase 2."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -3185,6 +3191,8 @@
   ["KRU19367","U01768","a species of olives","rich olive"],
   // Both cite Yerushalmi Ketubot VII:31c for the same 'open road' phrase; Jastrow gives the broader 'road' gloss.
   ["KRU18736","U00537","open road","road"],
+  ["KRU18656","U00372","to swim","swim"],
+
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
