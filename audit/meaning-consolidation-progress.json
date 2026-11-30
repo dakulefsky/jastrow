@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "d295c0a0c456eb97497d5a99853cd91fe8d7bab0",
-    "latestGeneratedFromCommit": "d295c0a0c456eb97497d5a99853cd91fe8d7bab0",
+    "generatedFromCommit": "4cdf9806747fa3d7310b968ba7db8298cc1fdaa0",
+    "latestGeneratedFromCommit": "4cdf9806747fa3d7310b968ba7db8298cc1fdaa0",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,14 +72,14 @@
     "exactAlternativeCandidates": 2878,
     "runtimeRuleHandledCandidates": 2450,
     "ambiguityFlaggedExactCandidates": 428,
-    "nonExactSemanticCandidates": 626,
-    "rejectedKnownCandidates": 180,
+    "nonExactSemanticCandidates": 625,
+    "rejectedKnownCandidates": 181,
     "deferredKnownCandidates": 230,
-    "candidates": 3504,
+    "candidates": 3503,
     "reviewedSourceAlternativePairCount": 512,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1054,
-    "note": "Inventory regenerated from all 47,919 original source entries at validated commit d295c0a0c456eb97497d5a99853cd91fe8d7bab0. It contains 3,504 rows: 2,450 guarded runtime exact-alternative matches, 428 ambiguity-flagged exact matches, and 626 non-exact semantic candidates. 180 known false positives are rejected and 230 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,054 candidates (428 ambiguity-flagged exact plus 626 non-exact).",
+    "manualReviewCandidates": 1053,
+    "note": "Inventory regenerated from all 47,919 original source entries at validated commit 4cdf9806747fa3d7310b968ba7db8298cc1fdaa0. It contains 3,503 rows: 2,450 guarded runtime exact-alternative matches, 428 ambiguity-flagged exact matches, and 625 non-exact semantic candidates. 181 known false positives are rejected and 230 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,053 candidates (428 ambiguity-flagged exact plus 625 non-exact).",
     "curatedSynonymFamilies": 23
   },
   "reviewedTranche": {
@@ -12968,18 +12968,18 @@
     ]
   },
   "latestValidation": {
-    "commit": "d295c0a0c456eb97497d5a99853cd91fe8d7bab0",
+    "commit": "4cdf9806747fa3d7310b968ba7db8298cc1fdaa0",
     "date": "2026-11-30",
     "counts": {
       "sourceScopedWholeGlossMappings": 1500,
       "sourceScopedAlternativeMappings": 512,
       "curatedSynonymFamilies": 23,
       "readerVerifiedJastrowPhrases": 2012,
-      "remainingCandidateRows": 3504,
+      "remainingCandidateRows": 3503,
       "runtimeRuleHandledExactAlternatives": 2450,
       "ambiguityFlaggedExactCandidates": 428,
-      "nonExactSemanticCandidates": 626,
-      "rejectedKnownCandidates": 180,
+      "nonExactSemanticCandidates": 625,
+      "rejectedKnownCandidates": 181,
       "deferredKnownCandidates": 230,
       "hebrewReviewedSynonymPairs": 12,
       "hebrewReviewedNonSynonymPairs": 335,
@@ -12988,7 +12988,7 @@
       "hebrewManualReviewCandidates": 207
     },
     "checks": {
-      "unifiedMeaningTests": "passed: all 512 source-scoped alternative mappings, including the three new same-citation matches, plus numbered-sense, binyan, and alternative-scope safeguards",
+      "unifiedMeaningTests": "passed: all 512 source-scoped alternative mappings, numbered-sense and binyan safeguards, including the new Qal/Hifil cross-sense rejection",
       "communityDictionary": "passed",
       "phraseExtractorAudit": "passed: all 2,012 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
       "hebrewConsolidation": "passed: 335 reviewed non-synonym decisions, 24 deferred pairs, Hebrew source/grouping tests, Chromium UI/offline behavior, and rebuilt review queue",
@@ -13000,15 +13000,15 @@
       "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start native submenu",
       "releaseWorkflow": "passed: complete English and Hebrew offline builds, dictionary/selection lookup, phrase audit, and all English/Hebrew Chromium regressions; publishing, separate store-card updates, and installable release steps were skipped because this is an open PR branch."
     },
-    "regressionCoverage": "Five new source-scoped English mappings across two tranches; numbered-sense and binyan safeguards; comma-separated alternative scope; deferred nested sub-senses; exact reader phrase audit; Hebrew homonym/non-synonym registry coverage.",
+    "regressionCoverage": "Five new source-scoped English mappings across two tranches; one exact full-gloss Qal/Hifil false-positive rejection; numbered-sense, binyan, comma-separated alternative scope, and deferred nested sub-sense safeguards; exact reader phrase audit; Hebrew homonym/non-synonym registry coverage.",
     "publishing": "No publishing occurred. English and Hebrew validator/store publishing, store-card updates, and installable release steps were skipped because the branch is not main.",
     "workflowRuns": {
-      "unifiedMeaningTests": 46419665512,
-      "communityDictionary": 46419665484,
-      "phraseExtractorAudit": 46419665524,
-      "hebrewConsolidation": 46419665589,
-      "candidateInventory": 46419665380,
-      "releaseValidation": 46419665648
+      "unifiedMeaningTests": 46420643004,
+      "communityDictionary": 46420642848,
+      "phraseExtractorAudit": 46420642923,
+      "hebrewConsolidation": 46420642884,
+      "candidateInventory": 46420642997,
+      "releaseValidation": 46420642970
     }
   },
   "eightyNinthReviewedTranche": {
@@ -17957,7 +17957,7 @@
     "note": "Eleven Hebrew false-positive source-meaning pairs were reviewed in this batch. Nine candidate rows were removed in the first regenerated inventory; follow-up inspection caught one citation-only place-name gloss that needed its exact source wording and two additional noun senses sharing one verbal record. Those exact source meanings are now all explicitly excluded; no synonym mapping was added."
   },
   "hebrewCandidateInventory": {
-    "generatedFromCommit": "d295c0a0c456eb97497d5a99853cd91fe8d7bab0",
+    "generatedFromCommit": "4cdf9806747fa3d7310b968ba7db8298cc1fdaa0",
     "sourceRecords": 20177,
     "uniqueHeadwordForms": 20104,
     "repeatedHeadwordForms": 1726,
@@ -17973,7 +17973,7 @@
       "different-glosses": 0,
       "missing-gloss": 207
     },
-    "note": "Hebrew inventory regenerated from 20,177 source records at validated commit d295c0a0c456eb97497d5a99853cd91fe8d7bab0. It contains 208 rows: one handled by the runtime exact-alternative rule and 207 still requiring manual review. The review log records 335 reviewed non-synonym pairs and 24 deferred ambiguous pairs."
+    "note": "Hebrew inventory regenerated from 20,177 source records at validated commit 4cdf9806747fa3d7310b968ba7db8298cc1fdaa0. It contains 208 rows: one handled by the runtime exact-alternative rule and 207 still requiring manual review. The review log records 335 reviewed non-synonym pairs and 24 deferred ambiguous pairs."
   },
   "thirtyThirdSemanticTranche": {
     "date": "2026-11-30",
