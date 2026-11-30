@@ -2843,9 +2843,284 @@
           "בא בעלילה"
         ],
         "reason": "Outwitting is distinct from seeking a pretext against someone; related pragmatic context does not establish synonymy."
+      },
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "נתרחק",
+          "חילק"
+        ],
+        "reason": "'To go away' is distinct from 'to divide'."
+      },
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "נתרחק",
+          "היה מחולק בדעות"
+        ],
+        "reason": "'To go away' is distinct from 'to differ in opinions'."
+      },
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "נסע בספינה",
+          "חילק"
+        ],
+        "reason": "'To go to sea' is distinct from 'to divide'."
+      },
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "נסע בספינה",
+          "היה מחולק בדעות"
+        ],
+        "reason": "'To go to sea' is distinct from 'to differ in opinions'."
+      },
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "שבת",
+          "חילק"
+        ],
+        "reason": "'To rest from work' is distinct from 'to divide'."
+      },
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "שבת",
+          "היה מחולק בדעות"
+        ],
+        "reason": "'To rest from work' is distinct from 'to differ in opinions'."
+      },
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "דחה, הסיח את הדעת",
+          "חילק"
+        ],
+        "reason": "'To divert/put off' is distinct from 'to divide'."
+      },
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "דחה, הסיח את הדעת",
+          "היה מחולק בדעות"
+        ],
+        "reason": "'To divert/put off' is distinct from 'to differ in opinions'."
+      },
+      {
+        "records": [
+          "KRU15510",
+          "KRU15511"
+        ],
+        "meanings": [
+          "בעל חי בתחלת ימי בגרותו",
+          "מין בגד"
+        ],
+        "reason": "An animal at the beginning of maturity is distinct from a kind of garment."
+      },
+      {
+        "records": [
+          "KRU15723",
+          "KRU15724"
+        ],
+        "meanings": [
+          "חיתוך",
+          "בריכה"
+        ],
+        "reason": "Cutting apart is distinct from a pool."
+      },
+      {
+        "records": [
+          "KRU15723",
+          "KRU15724"
+        ],
+        "meanings": [
+          "חוט נפרד",
+          "בריכה"
+        ],
+        "reason": "A separated thread is distinct from a pool."
+      },
+      {
+        "records": [
+          "KRU15849",
+          "KRU15850"
+        ],
+        "meanings": [
+          "הצמיח צמח",
+          "שיכל (את הידים)"
+        ],
+        "reason": "Sprouting/germinating is distinct from exchanging."
+      },
+      {
+        "records": [
+          "KRU16157",
+          "KRU16159"
+        ],
+        "meanings": [
+          "שנַים",
+          "נִיפּוּלָה, פַּת נִיפּוּלִין לחם המתפורר"
+        ],
+        "reason": "The number two is distinct from a crumbly kind of bread."
+      },
+      {
+        "records": [
+          "KRU16285",
+          "KRU16286"
+        ],
+        "meanings": [
+          "עשה מזהיר ומבהיק",
+          "הבין"
+        ],
+        "reason": "Making something bright/shining is distinct from understanding."
+      },
+      {
+        "records": [
+          "KRU16338",
+          "KRU16339"
+        ],
+        "meanings": [
+          "יצק",
+          "ירא"
+        ],
+        "reason": "Pouring is distinct from worrying."
+      },
+      {
+        "records": [
+          "KRU16400",
+          "KRU16401"
+        ],
+        "meanings": [
+          "חלק <",
+          "צלילות הדעת"
+        ],
+        "reason": "A part/share is distinct from clarity of mind."
+      },
+      {
+        "records": [
+          "KRU16603",
+          "KRU16604"
+        ],
+        "meanings": [
+          "איבה",
+          "נחר"
+        ],
+        "reason": "Enmity is distinct from roughness/harshness."
+      },
+      {
+        "records": [
+          "KRU16831",
+          "KRU16832"
+        ],
+        "meanings": [
+          "הניח, השאיר",
+          "עמד, היה קיים"
+        ],
+        "reason": "Leaving something over is distinct from standing/existing."
+      },
+      {
+        "records": [
+          "KRU16831",
+          "KRU16832"
+        ],
+        "meanings": [
+          "הציג, שם",
+          "עמד, היה קיים"
+        ],
+        "reason": "Placing something is distinct from standing/existing."
+      },
+      {
+        "records": [
+          "KRU17029",
+          "KRU17030"
+        ],
+        "meanings": [
+          "בוצר ענבים",
+          "אשכול שעומד ליקטף"
+        ],
+        "reason": "A grape harvester is a person; a ripe cluster is the fruit."
+      },
+      {
+        "records": [
+          "KRU17222",
+          "KRU17223"
+        ],
+        "meanings": [
+          "עיר־חוף בצפון א״י",
+          "מעיר קיסרי"
+        ],
+        "reason": "The city of Caesarea is distinct from the adjective/demonym Caesarean."
+      },
+      {
+        "records": [
+          "KRU17539",
+          "KRU17540"
+        ],
+        "meanings": [
+          "דייק ביותר",
+          "כנ״ל 3. פס׳ ק״י ע״ב: כל דקפיד קפדי בהדיה. אִיקְּפַד, אִיתְקְפַד אתפ׳, 1) נתכווץ ונתקצר"
+        ],
+        "reason": "Being strict is distinct from becoming contracted/shortened."
+      },
+      {
+        "records": [
+          "KRU17635",
+          "KRU17636"
+        ],
+        "meanings": [
+          "כובס",
+          "מבצר"
+        ],
+        "reason": "A fuller is a person/occupation; a fort is a structure."
+      },
+      {
+        "records": [
+          "KRU17636",
+          "KRU17637"
+        ],
+        "meanings": [
+          "מבצר",
+          "חולי קושי הנשימה"
+        ],
+        "reason": "A fort is distinct from asthma."
+      },
+      {
+        "records": [
+          "KRU18103",
+          "KRU18104"
+        ],
+        "meanings": [
+          "כיבס וניקה",
+          "נסמך, בטח"
+        ],
+        "reason": "Cleansing is distinct from relying/trusting."
       }
     ],
-    "reviewedNonSynonymPairCount": 221,
+    "reviewedNonSynonymPairCount": 246,
     "deferredSynonymPairs": [
       {
         "records": [
@@ -2969,7 +3244,7 @@
         "reason": "Deferred: 'hidden/stored' and 'treasure/storehouse' are related but not demonstrably synonymous; preserve the distinction pending source-context review."
       }
     ],
-    "deferredSynonymPairCount": 15
+    "deferredSynonymPairCount": 23
   },
   "secondReviewedTranche": {
     "attemptedRows": 46,
@@ -15012,5 +15287,383 @@
     ],
     "deferred": [],
     "policy": "Accept only source-verified same-sense alternatives, preserve numbered senses and complete original wording."
+  },
+  "hebrewPhaseOneFifthReview": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "af7f2ce1dd84a0eaabd301067cb4573ac05fbe03",
+    "reviewedNonSynonymPairs": [
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "נתרחק",
+          "חילק"
+        ],
+        "reason": "'To go away' is distinct from 'to divide'."
+      },
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "נתרחק",
+          "היה מחולק בדעות"
+        ],
+        "reason": "'To go away' is distinct from 'to differ in opinions'."
+      },
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "נסע בספינה",
+          "חילק"
+        ],
+        "reason": "'To go to sea' is distinct from 'to divide'."
+      },
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "נסע בספינה",
+          "היה מחולק בדעות"
+        ],
+        "reason": "'To go to sea' is distinct from 'to differ in opinions'."
+      },
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "שבת",
+          "חילק"
+        ],
+        "reason": "'To rest from work' is distinct from 'to divide'."
+      },
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "שבת",
+          "היה מחולק בדעות"
+        ],
+        "reason": "'To rest from work' is distinct from 'to differ in opinions'."
+      },
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "דחה, הסיח את הדעת",
+          "חילק"
+        ],
+        "reason": "'To divert/put off' is distinct from 'to divide'."
+      },
+      {
+        "records": [
+          "KRU15499",
+          "KRU15500"
+        ],
+        "meanings": [
+          "דחה, הסיח את הדעת",
+          "היה מחולק בדעות"
+        ],
+        "reason": "'To divert/put off' is distinct from 'to differ in opinions'."
+      },
+      {
+        "records": [
+          "KRU15510",
+          "KRU15511"
+        ],
+        "meanings": [
+          "בעל חי בתחלת ימי בגרותו",
+          "מין בגד"
+        ],
+        "reason": "An animal at the beginning of maturity is distinct from a kind of garment."
+      },
+      {
+        "records": [
+          "KRU15723",
+          "KRU15724"
+        ],
+        "meanings": [
+          "חיתוך",
+          "בריכה"
+        ],
+        "reason": "Cutting apart is distinct from a pool."
+      },
+      {
+        "records": [
+          "KRU15723",
+          "KRU15724"
+        ],
+        "meanings": [
+          "חוט נפרד",
+          "בריכה"
+        ],
+        "reason": "A separated thread is distinct from a pool."
+      },
+      {
+        "records": [
+          "KRU15849",
+          "KRU15850"
+        ],
+        "meanings": [
+          "הצמיח צמח",
+          "שיכל (את הידים)"
+        ],
+        "reason": "Sprouting/germinating is distinct from exchanging."
+      },
+      {
+        "records": [
+          "KRU16157",
+          "KRU16159"
+        ],
+        "meanings": [
+          "שנַים",
+          "נִיפּוּלָה, פַּת נִיפּוּלִין לחם המתפורר"
+        ],
+        "reason": "The number two is distinct from a crumbly kind of bread."
+      },
+      {
+        "records": [
+          "KRU16285",
+          "KRU16286"
+        ],
+        "meanings": [
+          "עשה מזהיר ומבהיק",
+          "הבין"
+        ],
+        "reason": "Making something bright/shining is distinct from understanding."
+      },
+      {
+        "records": [
+          "KRU16338",
+          "KRU16339"
+        ],
+        "meanings": [
+          "יצק",
+          "ירא"
+        ],
+        "reason": "Pouring is distinct from worrying."
+      },
+      {
+        "records": [
+          "KRU16400",
+          "KRU16401"
+        ],
+        "meanings": [
+          "חלק <",
+          "צלילות הדעת"
+        ],
+        "reason": "A part/share is distinct from clarity of mind."
+      },
+      {
+        "records": [
+          "KRU16603",
+          "KRU16604"
+        ],
+        "meanings": [
+          "איבה",
+          "נחר"
+        ],
+        "reason": "Enmity is distinct from roughness/harshness."
+      },
+      {
+        "records": [
+          "KRU16831",
+          "KRU16832"
+        ],
+        "meanings": [
+          "הניח, השאיר",
+          "עמד, היה קיים"
+        ],
+        "reason": "Leaving something over is distinct from standing/existing."
+      },
+      {
+        "records": [
+          "KRU16831",
+          "KRU16832"
+        ],
+        "meanings": [
+          "הציג, שם",
+          "עמד, היה קיים"
+        ],
+        "reason": "Placing something is distinct from standing/existing."
+      },
+      {
+        "records": [
+          "KRU17029",
+          "KRU17030"
+        ],
+        "meanings": [
+          "בוצר ענבים",
+          "אשכול שעומד ליקטף"
+        ],
+        "reason": "A grape harvester is a person; a ripe cluster is the fruit."
+      },
+      {
+        "records": [
+          "KRU17222",
+          "KRU17223"
+        ],
+        "meanings": [
+          "עיר־חוף בצפון א״י",
+          "מעיר קיסרי"
+        ],
+        "reason": "The city of Caesarea is distinct from the adjective/demonym Caesarean."
+      },
+      {
+        "records": [
+          "KRU17539",
+          "KRU17540"
+        ],
+        "meanings": [
+          "דייק ביותר",
+          "כנ״ל 3. פס׳ ק״י ע״ב: כל דקפיד קפדי בהדיה. אִיקְּפַד, אִיתְקְפַד אתפ׳, 1) נתכווץ ונתקצר"
+        ],
+        "reason": "Being strict is distinct from becoming contracted/shortened."
+      },
+      {
+        "records": [
+          "KRU17635",
+          "KRU17636"
+        ],
+        "meanings": [
+          "כובס",
+          "מבצר"
+        ],
+        "reason": "A fuller is a person/occupation; a fort is a structure."
+      },
+      {
+        "records": [
+          "KRU17636",
+          "KRU17637"
+        ],
+        "meanings": [
+          "מבצר",
+          "חולי קושי הנשימה"
+        ],
+        "reason": "A fort is distinct from asthma."
+      },
+      {
+        "records": [
+          "KRU18103",
+          "KRU18104"
+        ],
+        "meanings": [
+          "כיבס וניקה",
+          "נסמך, בטח"
+        ],
+        "reason": "Cleansing is distinct from relying/trusting."
+      }
+    ],
+    "deferredPairs": [
+      {
+        "records": [
+          "KRU08098",
+          "KRU08099"
+        ],
+        "meanings": [
+          "נתבולל, נבלע",
+          "טבע ונשקע"
+        ],
+        "reason": "Deferred: 'to be mixed/absorbed' and 'to sink/be submerged' may overlap in some contexts; compare the original examples before deciding."
+      },
+      {
+        "records": [
+          "KRU09012",
+          "KRU09013"
+        ],
+        "meanings": [
+          "מעוגל",
+          "כלי חרס עגול"
+        ],
+        "reason": "Deferred: a rounded adjective and a round earthenware vessel may be related, but the noun/object sense is more specific."
+      },
+      {
+        "records": [
+          "KRU09584",
+          "KRU09585"
+        ],
+        "meanings": [
+          "התקבץ והתכנס",
+          "קיבץ"
+        ],
+        "reason": "Deferred: Jastrow's reflexive/intransitive 'assemble, join' and Krupnik's transitive 'gather in' differ in voice and argument structure."
+      },
+      {
+        "records": [
+          "KRU11392",
+          "KRU11393"
+        ],
+        "meanings": [
+          "הוריד, כפף",
+          "השפיל"
+        ],
+        "reason": "Deferred: bending/lowering and humbling share a semantic field but may represent different actions or senses."
+      },
+      {
+        "records": [
+          "KRU13087",
+          "KRU13089"
+        ],
+        "meanings": [
+          "היה לבעל מום",
+          "פַּעל, טימא"
+        ],
+        "reason": "Deferred: becoming blemished/unfit is a resulting state; defiling is a causative action."
+      },
+      {
+        "records": [
+          "KRU13946",
+          "KRU13947"
+        ],
+        "meanings": [
+          "נהפך ונשתנה",
+          "העביר"
+        ],
+        "reason": "Deferred: turning/changing and transferring/happening may overlap lexically but differ in transitivity and sense."
+      },
+      {
+        "records": [
+          "KRU16045",
+          "KRU16046"
+        ],
+        "meanings": [
+          "התפנק והתעדן",
+          "פינק"
+        ],
+        "reason": "Deferred: being pampered/refined and pampering are related but differ in voice and argument structure."
+      },
+      {
+        "records": [
+          "KRU17781",
+          "KRU17782"
+        ],
+        "meanings": [
+          "גרד",
+          "התגרד"
+        ],
+        "reason": "Deferred: currying/grooming an animal and scratching oneself are related actions but not safely identical."
+      }
+    ],
+    "addedReviewedNonSynonymPairs": 25,
+    "previousReviewedNonSynonymPairs": 221,
+    "newReviewedNonSynonymPairs": 246,
+    "addedDeferredPairs": 8,
+    "previousDeferredPairs": 15,
+    "newDeferredPairs": 23,
+    "note": "Twenty-five clear unrelated or homonymous meanings were excluded from the Hebrew synonym queue. Eight voice, specificity, or semantic-overlap cases were explicitly deferred for Phase 2. No new Hebrew synonym was approved in this batch."
   }
 }
