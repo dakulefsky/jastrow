@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 486 retained alternative-level mappings (1,986 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 485 retained alternative-level mappings (1,985 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 486,
+    "reviewedSourceAlternativePairCount": 485,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact reader-emitted Jastrow phrase alternative with one alternative embedded in a longer Krupnik gloss. Unmatched alternatives and numbered senses remain separate unless independently reviewed; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -16199,5 +16199,62 @@
     "previousReviewedNonSynonymPairs": 258,
     "newReviewedNonSynonymPairs": 267,
     "note": "Nine clear Hebrew false-positive candidates were excluded: distinct referents, unrelated homonyms, and separate grammatical/lexical senses. The existing 12 accepted synonym pairs, 3 sense-segment mappings, and 24 ambiguous deferrals remain unchanged. Regenerate the candidate inventory to refresh its remaining-work count."
+  },
+  "twentySeventhSemanticTranche": {
+    "date": "2026-11-30",
+    "accepted": [
+      {
+        "krupnik": "KRU03195",
+        "jastrow": "B01107",
+        "krupnikGloss": "to be small",
+        "jastrowGloss": "to be small",
+        "evidence": "Both source entries cite Avodah Zarah 9a and Chullin 42b for the same diminishment/shortfall sense; only these two exact alternatives are joined."
+      },
+      {
+        "krupnik": "KRU03195",
+        "jastrow": "B01107",
+        "krupnikGloss": "to want",
+        "jastrowGloss": "to want",
+        "evidence": "Same source pair and numbered sense; the exact 'to want' alternative is common to both."
+      },
+      {
+        "krupnik": "KRU03319",
+        "jastrow": "B01237",
+        "krupnikGloss": "to strengthen",
+        "jastrowGloss": "to strengthen",
+        "evidence": "Both entries give Af. אַבְרִי 1) 'to strengthen'; the mapping is limited to that numbered verbal sense."
+      },
+      {
+        "krupnik": "KRU02689",
+        "jastrow": "B01246",
+        "krupnikGloss": "creature",
+        "jastrowGloss": "creature",
+        "evidence": "Both cite Tosefta Kilayim I:9 for the same creature sense; a separate Krupnik creature entry with different citations remains unmapped."
+      },
+      {
+        "krupnik": "KRU03413",
+        "jastrow": "B01347",
+        "krupnikGloss": "ripening",
+        "jastrowGloss": "ripening",
+        "evidence": "Both source entries cite Chullin 115b for the same category of ripening/cooking."
+      },
+      {
+        "krupnik": "KRU03413",
+        "jastrow": "B01347",
+        "krupnikGloss": "cooking",
+        "jastrowGloss": "cooking",
+        "evidence": "Both source entries cite Chullin 115b for the same category of ripening/cooking."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU03319",
+        "jastrow": "B01237",
+        "krupnikGloss": "to perforate",
+        "jastrowGloss": "to permeate, perforate",
+        "reason": "The actual reader emits the complete coordinated phrase, not the narrower subphrase 'to perforate' alone. Preserve the phrase boundary until Phase 2."
+      }
+    ],
+    "note": "Six exact source-scoped phrase mappings accepted; one tempting narrower subphrase match explicitly deferred because it is not emitted as a standalone reader phrase."
   }
 }
