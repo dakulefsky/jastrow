@@ -3131,6 +3131,17 @@
   // KRU04957 is a duplicate threshing entry; KRU05527 preserves the separate threshing-time sense.
   ["KRU05527","D01098","threshing","threshing"],
   ["KRU05527","D01098","threshing time","threshing time"],
+  // Both original sources cite Targum I Kings 12:10 and Targum Ecclesiastes 10:17.
+  ["KRU07236","H01129","weakness","weakness"],
+  ["KRU07236","H01129","laxity","laxity"],
+  // Both cite Shevuot VI:1 for the legal claim.
+  ["KRU08151","I00620","claim","claim"],
+  // Both cite Targum Yerushalmi Genesis 18:3 for gathering guests.
+  ["KRU09574","K00861","to gather","to gather"],
+  // Both cite Avot IV:11 for a gathering united for a sacred purpose.
+  ["KRU09575","K00864","union","union"],
+  // Both cite Yoma 38a for embracing/clinging to the door.
+  ["KRU09800","K01185","to embrace","embrace"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){

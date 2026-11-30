@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,501,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,507,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4609,6 +4609,13 @@ verifyPhaseOneAlternative('KRU05527','D01098','threshing','threshing');
 verifyPhaseOneAlternative('KRU05527','D01098','threshing time','threshing time');
 
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU04957','D01098','threshing','threshing')),'the second Krupnik threshing record must remain deferred rather than creating a second result for one Jastrow sense');
+// Twelfth English tranche: exact alternatives with matching source citations.
+verifyPhaseOneAlternative('KRU07236','H01129','weakness','weakness');
+verifyPhaseOneAlternative('KRU07236','H01129','laxity','laxity');
+verifyPhaseOneAlternative('KRU08151','I00620','claim','claim');
+verifyPhaseOneAlternative('KRU09574','K00861','to gather','to gather');
+verifyPhaseOneAlternative('KRU09575','K00864','union','union');
+verifyPhaseOneAlternative('KRU09800','K01185','to embrace','embrace');
 
 
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18181','T00655','eye-lid','eye-lid with eye-lashes')),
