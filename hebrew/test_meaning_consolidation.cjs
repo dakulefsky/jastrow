@@ -262,7 +262,16 @@ assertRejectedPair("KRU12489","KRU12490","אמר, דיבר","היה ישן ונ�
 assertRejectedPair("KRU13083","KRU13084","ניטל ממנו האיסור","נשר ונפל");
 assertRejectedPair("KRU13253","KRU13254","הניע והסיע","שטה מדרך הישר");
 assertRejectedPair("KRU05469","KRU05471","שורה","תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא.");
-assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,258,'all source-reviewed Hebrew non-synonym decisions must be registered');
+assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,267,'all source-reviewed Hebrew non-synonym decisions must be registered');
+assertRejectedPair("KRU03212","KRU09687","ירוש׳ חגי׳ א׳ ע״ה ע״ד: מעשה בר׳ יוחנן בן ברוקה ור״א חסמא וכו׳ והקבילו ר׳ יהושע בבקיעין ועי׳ פְּקִיעִין.","(נוסף לשמות כמה מקומות בארץ ישראל)");
+assertRejectedPair("KRU18803","KRU18805","חימם","1) עי׳ הִשְׁחִין. כת׳ י׳ ע״ב: תמרי משחנן וכו׳. 2) דגר");
+assertRejectedPair("KRU19032","KRU19033","יסוד, מסד","ששה");
+assertRejectedPair("KRU19306","KRU19307","רבית","מדה וגבול");
+assertRejectedPair("KRU19444","KRU19445","הזוקף את השער","מתח והושיט");
+assertRejectedPair("KRU19489","KRU19490","נתרגל ונסתגל","1) עי׳ אַשְׁרֵשׁ. תרג׳ תה׳ פ׳ י׳ (ותשרש שרשיה): ושרשתא שורשיהון. 2) עקר מן השורש");
+assertRejectedPair("KRU19935","KRU19936","מיץ, עסיס","עיקר, שארית");
+assertRejectedPair("KRU19960","KRU19961","שנינו במשנה","עשן");
+assertRejectedPair("KRU19960","KRU19961","שנינו במשנה","ריח רע <");
 assertDeferredPair("KRU03032","KRU03041","י׳, כנ״ל. כלי׳ פב״ד מ״ו: שלש בססיות הן; במ״ר י׳: יש להם קופליות מלמעלן ובסיסיות מלמטן.","עי׳ בְּסִיסִית. כלי׳ פכ״ד מ״ו: שלש בססיות הן.");
 assertDeferredPair("KRU03136","KRU03138","בערב שבת.","ב״ה בערב שבת בין השמשות.");
 assertDeferredPair("KRU03979","KRU03980","גזירה לגזירה.","ל״ג גזירה לגזירה לא גזרינן.");
