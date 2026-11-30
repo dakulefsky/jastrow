@@ -3009,7 +3009,7 @@
   ["KRU02523","B00518","vanity","vanity","vanity","vanity, idleness"],
   ["KRU02523","B00518","idleness","idleness","idleness","vanity, idleness"],
   // Jastrow's explanatory definition and Krupnik's gloss describe the same levirate brother (yavam).
-  ["KRU08415","J00058","husband’s brother, who in the case of his brother dying without issue marries his wife","husband’s brother, brother-in-law"],
+  ["KRU08415","J00058","husband’s brother","husband’s brother"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
