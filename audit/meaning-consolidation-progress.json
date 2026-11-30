@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 485 retained alternative-level mappings (1,985 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 492 retained alternative-level mappings (1,992 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 485,
+    "reviewedSourceAlternativePairCount": 492,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact reader-emitted Jastrow phrase alternative with one alternative embedded in a longer Krupnik gloss. Unmatched alternatives and numbered senses remain separate unless independently reviewed; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -17389,5 +17389,60 @@
     "previousReviewedNonSynonymPairs": 301,
     "newReviewedNonSynonymPairs": 314,
     "note": "Thirteen clear Hebrew abbreviation, plant/name, and grammatical-category collisions were excluded from the synonym queue. The 12 accepted synonym pairs, 3 sense-segment mappings, and 24 ambiguous deferrals remain unchanged."
+  },
+  "twentyNinthSemanticTranche": {
+    "date": "2026-11-30",
+    "accepted": [
+      {
+        "krupnik": "KRU06146",
+        "jastrow": "F00014",
+        "krupnikGloss": "certain",
+        "jastrowGloss": "certain",
+        "evidence": "Both cite Arakhin 1:1 for the same legal sense of certainty."
+      },
+      {
+        "krupnik": "KRU06146",
+        "jastrow": "F00014",
+        "krupnikGloss": "distinct",
+        "jastrowGloss": "distinct",
+        "evidence": "Both cite Arakhin 1:1 for the same legal distinction; only this precise alternative is mapped."
+      },
+      {
+        "krupnik": "KRU05140",
+        "jastrow": "D00602",
+        "krupnikGloss": "sycophant",
+        "jastrowGloss": "sycophant",
+        "evidence": "Both cite Sanhedrin 43b for the informer/sycophant meaning; the separate Krupnik sycophant entry with a different citation remains unmapped."
+      },
+      {
+        "krupnik": "KRU06746",
+        "jastrow": "H00304",
+        "krupnikGloss": "fold",
+        "jastrowGloss": "fold",
+        "evidence": "Both cite Shabbat 32a for the sheep-fold sense; KRU's other staff and place-name senses remain separate."
+      },
+      {
+        "krupnik": "KRU06746",
+        "jastrow": "H00304",
+        "krupnikGloss": "enclosure",
+        "jastrowGloss": "enclosure",
+        "evidence": "Same Shabbat 32a fold/enclosure sense; the source-scoped match does not absorb other numbered KRU senses."
+      },
+      {
+        "krupnik": "KRU06389",
+        "jastrow": "G00490",
+        "krupnikGloss": "sprinkling",
+        "jastrowGloss": "sprinkling",
+        "evidence": "Both cite Shabbat 95a for sprinkling floors."
+      },
+      {
+        "krupnik": "KRU06464",
+        "jastrow": "G00490",
+        "krupnikGloss": "gurgling",
+        "jastrowGloss": "gurgling",
+        "evidence": "Both cite Targum Psalms 42:8 for the gurgling of gutters."
+      }
+    ],
+    "note": "Seven exact alternative-level mappings accepted after checking the original source citations and reader-emitted phrases; each mapping is scoped to its exact source records and sense."
   }
 }
