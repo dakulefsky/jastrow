@@ -61,25 +61,25 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "f8100457a5a6b7e2c44c55ee7b40897facc2e05c",
-    "latestGeneratedFromCommit": "f8100457a5a6b7e2c44c55ee7b40897facc2e05c",
+    "generatedFromCommit": "b6158a8098707c130792b879a0c67c039ef27d5f",
+    "latestGeneratedFromCommit": "b6158a8098707c130792b879a0c67c039ef27d5f",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
     "jastrowEntriesWithReaderPhrases": 19341,
     "sharedHeadwordRecordPairs": 16731,
     "jastrowHeadwordIndexAssociations": 43604,
-    "exactAlternativeCandidates": 2913,
-    "runtimeRuleHandledCandidates": 2438,
-    "ambiguityFlaggedExactCandidates": 475,
-    "nonExactSemanticCandidates": 630,
+    "exactAlternativeCandidates": 2878,
+    "runtimeRuleHandledCandidates": 2450,
+    "ambiguityFlaggedExactCandidates": 428,
+    "nonExactSemanticCandidates": 631,
     "rejectedKnownCandidates": 180,
-    "deferredKnownCandidates": 220,
-    "candidates": 3543,
-    "reviewedSourceAlternativePairCount": 479,
+    "deferredKnownCandidates": 230,
+    "candidates": 3509,
+    "reviewedSourceAlternativePairCount": 507,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1105,
-    "note": "Candidate inventory regenerated from all 47,919 original source entries at validated commit f8100457a5a6b7e2c44c55ee7b40897facc2e05c. It contains 3,543 rows: 2,438 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 630 non-exact semantic candidates. 180 known false positives are rejected and 220 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,105 candidates (475 ambiguity-flagged exact plus 630 non-exact).",
+    "manualReviewCandidates": 1059,
+    "note": "Inventory regenerated from all 47,919 original source entries at validated commit b6158a8098707c130792b879a0c67c039ef27d5f. It contains 3,509 rows: 2,450 guarded runtime exact-alternative matches, 428 ambiguity-flagged exact matches, and 631 non-exact semantic candidates. 180 known false positives are rejected and 230 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,059 candidates (428 ambiguity-flagged exact plus 631 non-exact).",
     "curatedSynonymFamilies": 23
   },
   "reviewedTranche": {
@@ -17947,5 +17947,24 @@
     "previousReviewedNonSynonymPairs": 324,
     "newReviewedNonSynonymPairs": 335,
     "note": "Eleven Hebrew false-positive source-meaning pairs were reviewed in this batch. Nine candidate rows were removed in the first regenerated inventory; follow-up inspection caught one citation-only place-name gloss that needed its exact source wording and two additional noun senses sharing one verbal record. Those exact source meanings are now all explicitly excluded; no synonym mapping was added."
+  },
+  "hebrewCandidateInventory": {
+    "generatedFromCommit": "b6158a8098707c130792b879a0c67c039ef27d5f",
+    "sourceRecords": 20177,
+    "uniqueHeadwordForms": 20104,
+    "repeatedHeadwordForms": 1726,
+    "candidates": 208,
+    "reviewedNonSynonymPairs": 335,
+    "deferredSynonymPairs": 24,
+    "partialHebrewOverlap": 1,
+    "runtimeRuleHandledCandidates": 1,
+    "manualReviewCandidates": 207,
+    "evidenceCounts": {
+      "exact-gloss": 1,
+      "shared-content-terms": 0,
+      "different-glosses": 0,
+      "missing-gloss": 207
+    },
+    "note": "Hebrew inventory regenerated from 20,177 source records at validated commit b6158a8098707c130792b879a0c67c039ef27d5f. It contains 208 rows: one handled by the runtime exact-alternative rule and 207 still requiring manual review. The review log records 335 reviewed non-synonym pairs and 24 deferred ambiguous pairs."
   }
 }
