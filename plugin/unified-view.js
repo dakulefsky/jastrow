@@ -3059,6 +3059,8 @@
   ["KRU18989","U01002","board","planed board"],
   // Both entries cite Yerushalmi Berakhot V:9 for refusing/declining an office.
   ["KRU13575","O00835","declining","declining an office"],
+  // Both entries cite Tosefta Mikvaot III:4 for clear water.
+  ["KRU13653","O00964","clear","clear water"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
