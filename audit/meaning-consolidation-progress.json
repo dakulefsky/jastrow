@@ -357,7 +357,7 @@
         "meaning": "gullet"
       }
     ],
-    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 301 source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
+    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 314 source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
     "reviewedSenseSegmentPairs": 7,
     "reviewedSenseSegmentPairDetails": [
       {
@@ -3723,9 +3723,152 @@
           "עשה את הדבר מבהיק"
         ],
         "reason": "The abbreviation תרגום is distinct from the verb 'to make something shine/bright'."
+      },
+      {
+        "records": [
+          "KRU00321",
+          "KRU00322"
+        ],
+        "meanings": [
+          "אהלות.",
+          "מין צמח"
+        ],
+        "reason": "The tractate abbreviation אהלות is distinct from the name of a plant (saltwort)."
+      },
+      {
+        "records": [
+          "KRU06415",
+          "KRU06416"
+        ],
+        "meanings": [
+          "כנ״ל 1. ירוש׳ בר׳ פ״ט י״ג ע״ג: אין עבר ההן זיקא בכסיל מחריב העולם.",
+          "חיבור וקישור"
+        ],
+        "reason": "The cited זיקא entry is a wind-related lexical sense, distinct from connection/joining."
+      },
+      {
+        "records": [
+          "KRU06415",
+          "KRU06416"
+        ],
+        "meanings": [
+          "כנ״ל 1. ירוש׳ בר׳ פ״ט י״ג ע״ג: אין עבר ההן זיקא בכסיל מחריב העולם.",
+          "חיוב, התחייבות"
+        ],
+        "reason": "The wind-related זיקא sense is distinct from obligation/commitment."
+      },
+      {
+        "records": [
+          "KRU06415",
+          "KRU06416"
+        ],
+        "meanings": [
+          "כנ״ל 2. תענ׳ כ״ד ע״א: נשב זיקא.",
+          "חיבור וקישור"
+        ],
+        "reason": "The expression 'the wind blew' is distinct from connection/joining."
+      },
+      {
+        "records": [
+          "KRU06415",
+          "KRU06416"
+        ],
+        "meanings": [
+          "כנ״ל 2. תענ׳ כ״ד ע״א: נשב זיקא.",
+          "חיוב, התחייבות"
+        ],
+        "reason": "The expression 'the wind blew' is distinct from obligation/commitment."
+      },
+      {
+        "records": [
+          "KRU06654",
+          "KRU06655"
+        ],
+        "meanings": [
+          "חגיגה.",
+          "חג הסוכות"
+        ],
+        "reason": "The abbreviation חגיגה (tractate Chagigah) is distinct from the festival of Sukkot."
+      },
+      {
+        "records": [
+          "KRU06654",
+          "KRU06655"
+        ],
+        "meanings": [
+          "חגיגה.",
+          "קרבן"
+        ],
+        "reason": "The abbreviation חגיגה (tractate Chagigah) is distinct from a sacrificial offering."
+      },
+      {
+        "records": [
+          "KRU07526",
+          "KRU07528"
+        ],
+        "meanings": [
+          "כנ״ל 4. סוכה ע״ב ע״א: כפת תמרים אימא חרותא.",
+          "יצאנית"
+        ],
+        "reason": "The cited חרותא date-palm reference is distinct from a prostitute."
+      },
+      {
+        "records": [
+          "KRU10281",
+          "KRU10282"
+        ],
+        "meanings": [
+          "לכאורה.",
+          "הנה והנה, לכאן ולכאן"
+        ],
+        "reason": "The abbreviation לכאורה ('apparently') is distinct from 'here and there/to and fro'."
+      },
+      {
+        "records": [
+          "KRU10281",
+          "KRU10283"
+        ],
+        "meanings": [
+          "לכאורה.",
+          "עסיס צמח המשמש לצבע"
+        ],
+        "reason": "The abbreviation לכאורה is distinct from plant juice used as dye."
+      },
+      {
+        "records": [
+          "KRU13242",
+          "KRU13425"
+        ],
+        "meanings": [
+          "פיעל, כנ״ל 1. ע״ז פ״ג מ״ז: סיידה וכיירה וכו׳.",
+          "שיד"
+        ],
+        "reason": "The verb סייד (to plaster/whitewash) is distinct from the noun שיד (lime material)."
+      },
+      {
+        "records": [
+          "KRU13242",
+          "KRU13425"
+        ],
+        "meanings": [
+          "פיעל, כנ״ל 1. ע״ז פ״ג מ״ז: סיידה וכיירה וכו׳.",
+          "מין סם להשיר את השערות"
+        ],
+        "reason": "The verb סייד (to plaster/whitewash) is distinct from a depilatory substance."
+      },
+      {
+        "records": [
+          "KRU18492",
+          "KRU18493"
+        ],
+        "meanings": [
+          "׳ שביעית.",
+          "לקח בשבי"
+        ],
+        "reason": "The abbreviation שביעית is distinct from the verb phrase 'to take captive'."
       }
     ],
-    "reviewedNonSynonymPairCount": 301,
+    "reviewedNonSynonymPairCount": 314,
     "deferredSynonymPairs": [
       {
         "records": [
@@ -17093,5 +17236,158 @@
     "previousReviewedNonSynonymPairs": 275,
     "newReviewedNonSynonymPairs": 301,
     "note": "Twenty-six clear Hebrew abbreviation-versus-lexical-sense collisions were excluded from the synonym queue. These include tractate abbreviations versus unrelated nouns/verbs, personal-name abbreviations versus letter names, and the abbreviation חולין versus unrelated verbal senses. The 12 accepted synonym pairs, 3 sense-segment mappings, and 24 ambiguous deferrals remain unchanged."
+  },
+  "hebrewPhaseOneTenthReview": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "66c0804d4e54a4ffc133a2e6fa4f32cc193b88e4",
+    "reviewedNonSynonymPairs": [
+      {
+        "records": [
+          "KRU00321",
+          "KRU00322"
+        ],
+        "meanings": [
+          "אהלות.",
+          "מין צמח"
+        ],
+        "reason": "The tractate abbreviation אהלות is distinct from the name of a plant (saltwort)."
+      },
+      {
+        "records": [
+          "KRU06415",
+          "KRU06416"
+        ],
+        "meanings": [
+          "כנ״ל 1. ירוש׳ בר׳ פ״ט י״ג ע״ג: אין עבר ההן זיקא בכסיל מחריב העולם.",
+          "חיבור וקישור"
+        ],
+        "reason": "The cited זיקא entry is a wind-related lexical sense, distinct from connection/joining."
+      },
+      {
+        "records": [
+          "KRU06415",
+          "KRU06416"
+        ],
+        "meanings": [
+          "כנ״ל 1. ירוש׳ בר׳ פ״ט י״ג ע״ג: אין עבר ההן זיקא בכסיל מחריב העולם.",
+          "חיוב, התחייבות"
+        ],
+        "reason": "The wind-related זיקא sense is distinct from obligation/commitment."
+      },
+      {
+        "records": [
+          "KRU06415",
+          "KRU06416"
+        ],
+        "meanings": [
+          "כנ״ל 2. תענ׳ כ״ד ע״א: נשב זיקא.",
+          "חיבור וקישור"
+        ],
+        "reason": "The expression 'the wind blew' is distinct from connection/joining."
+      },
+      {
+        "records": [
+          "KRU06415",
+          "KRU06416"
+        ],
+        "meanings": [
+          "כנ״ל 2. תענ׳ כ״ד ע״א: נשב זיקא.",
+          "חיוב, התחייבות"
+        ],
+        "reason": "The expression 'the wind blew' is distinct from obligation/commitment."
+      },
+      {
+        "records": [
+          "KRU06654",
+          "KRU06655"
+        ],
+        "meanings": [
+          "חגיגה.",
+          "חג הסוכות"
+        ],
+        "reason": "The abbreviation חגיגה (tractate Chagigah) is distinct from the festival of Sukkot."
+      },
+      {
+        "records": [
+          "KRU06654",
+          "KRU06655"
+        ],
+        "meanings": [
+          "חגיגה.",
+          "קרבן"
+        ],
+        "reason": "The abbreviation חגיגה (tractate Chagigah) is distinct from a sacrificial offering."
+      },
+      {
+        "records": [
+          "KRU07526",
+          "KRU07528"
+        ],
+        "meanings": [
+          "כנ״ל 4. סוכה ע״ב ע״א: כפת תמרים אימא חרותא.",
+          "יצאנית"
+        ],
+        "reason": "The cited חרותא date-palm reference is distinct from a prostitute."
+      },
+      {
+        "records": [
+          "KRU10281",
+          "KRU10282"
+        ],
+        "meanings": [
+          "לכאורה.",
+          "הנה והנה, לכאן ולכאן"
+        ],
+        "reason": "The abbreviation לכאורה ('apparently') is distinct from 'here and there/to and fro'."
+      },
+      {
+        "records": [
+          "KRU10281",
+          "KRU10283"
+        ],
+        "meanings": [
+          "לכאורה.",
+          "עסיס צמח המשמש לצבע"
+        ],
+        "reason": "The abbreviation לכאורה is distinct from plant juice used as dye."
+      },
+      {
+        "records": [
+          "KRU13242",
+          "KRU13425"
+        ],
+        "meanings": [
+          "פיעל, כנ״ל 1. ע״ז פ״ג מ״ז: סיידה וכיירה וכו׳.",
+          "שיד"
+        ],
+        "reason": "The verb סייד (to plaster/whitewash) is distinct from the noun שיד (lime material)."
+      },
+      {
+        "records": [
+          "KRU13242",
+          "KRU13425"
+        ],
+        "meanings": [
+          "פיעל, כנ״ל 1. ע״ז פ״ג מ״ז: סיידה וכיירה וכו׳.",
+          "מין סם להשיר את השערות"
+        ],
+        "reason": "The verb סייד (to plaster/whitewash) is distinct from a depilatory substance."
+      },
+      {
+        "records": [
+          "KRU18492",
+          "KRU18493"
+        ],
+        "meanings": [
+          "׳ שביעית.",
+          "לקח בשבי"
+        ],
+        "reason": "The abbreviation שביעית is distinct from the verb phrase 'to take captive'."
+      }
+    ],
+    "addedReviewedNonSynonymPairs": 13,
+    "previousReviewedNonSynonymPairs": 301,
+    "newReviewedNonSynonymPairs": 314,
+    "note": "Thirteen clear Hebrew abbreviation, plant/name, and grammatical-category collisions were excluded from the synonym queue. The 12 accepted synonym pairs, 3 sense-segment mappings, and 24 ambiguous deferrals remain unchanged."
   }
 }
