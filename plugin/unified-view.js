@@ -3013,7 +3013,7 @@
   ["KRU18930","U00900","belonging to","related belonging to"],
   // Jastrow’s reader-emitted “locusts” phrase and Krupnik’s species gloss identify שושיבא in Avodah Zarah 37a.
   ["KRU18757","U00568","a species of locusts","locusts"],
-  // Both entries cite Yerushalmi Shabbat VIII:11a for the small market retailer/huckster.
+  // Yerushalmi Shabbat VIII:11a supports the reader-emitted “retailer” alternative; the huckster alternative stays separate.
   ["KRU13430","O00584","retailer in the market","retailer"],
  ];
  const alternativePairsByRef=new Map();
