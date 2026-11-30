@@ -13,6 +13,7 @@
   ["Q01943::to uncover one's self","to uncover oneself"],
   ['Q01339::to distribute','to distribute with the shovel'],
   ['T00986::a worm','grain worm'],
+  ['KRU18709::rock','smooth rock'],
   // Jastrow brackets the omitted words "[fur of]" and identifies the animal as ermine.
   ['C00854::the weasel imported by the axeinoi','fur of the weasel (ermine) imported by the Axeinoi'],
   // Krupnik explicitly glosses the same Gen. R. s. 20 fur as ermine.
@@ -2026,6 +2027,7 @@
   ["KRU04983","D00407","to push","to push aside, drive off","Rejected: Jastrow's candidate is the Af. 'to push aside/drive off'; Krupnik sense 1 is the base 'to push'. Krupnik's separate sense 2 'to set aside' is the appropriate related sense, so this pair would attach the Af. meaning to the wrong numbered sense."],
   ["KRU04994","D00411","to fear","to frighten, to cause fear","Rejected: Jastrow's Pa. is causative 'to frighten/cause fear'; Krupnik's candidate is the intransitive 'to fear'. The change in valency is substantive."],
   ["KRU05030","D00470","Divine Speech","utterance, speech, dictate","Rejected: the Jastrow phrase is the general noun 'utterance/speech'; Krupnik's candidate is the technical, hypostasized Divine Speech. Jastrow separately identifies that technical sense, so the general gloss must not be merged into it."],
+  ["KRU16515","R00567","swelling, morbid growth","growth, sprout, plant","Rejected: Jastrow's candidate is the ordinary growth of a plant or sprout; Krupnik's numbered sense is a pathological swelling/morbid growth. Jastrow separately lists morbid growths and ulcers as a distinct transferred sense, so the general plant-growth phrase must not be paired with it."],
   ["KRU19456","U01960","to rest, to dwell","to cause to rest","Rejected: Jastrow's Hifil sense 1 is causative ('to cause to rest') and cites Shabbat 139a, Sanhedrin 7a, and Genesis Rabbah 7. Krupnik's candidate is the separate base-form 'to rest, to dwell' sense, cited at Sanhedrin 11a. Krupnik's own Hifil 'to cause to rest' is the corresponding derived sense."],
   ["KRU17591","S01764","to cause to leap","to leap; to skip","Rejected: Jastrow's Piel sense 1 means to leap/skip (an intransitive action); Krupnik's Hifil means to cause someone or something to leap. The stems, valency, and cited examples differ; Jastrow's separate Piel causative sense is not this candidate."],
   ["KRU12265","M03050","college, academy","the proceedings at college, subject of discussions","Rejected: Jastrow's numbered sense is the proceedings or subject discussed at a college; Krupnik's numbered sense is the college/academy institution itself. The same entries contain separate institution and discussion senses, so this cross-numbered pairing is not equivalent."],
@@ -2450,6 +2452,7 @@
 
   // Kept separate for Phase 2 because of stem, breadth, or bundled-sense differences.
   ["KRU18405","T01122","to bubble, to boil","to heat, boil","Deferred: the candidate crosses the base-form Qal bubble/boil gloss with Jastrow's separate derived Pi. heat/boil phrase; preserve the grammatical-form distinction."],
+  ["KRU18405","T01122","to grow hot","to bubble, boil, be hot","Deferred: Jastrow's broad base-form Qal gloss includes bubbling/boiling and being hot, while Krupnik's candidate is a separate Hifil 'to grow hot' sense with different source examples. The close change-of-state wording is not enough to assign the same numbered sense safely."],
   ["KRU19013","U01047","a vessel","earthen vessel","Deferred: Krupnik gives a broad vessel category while Jastrow identifies a specific earthen vessel; the shared passage does not prove one-to-one equivalence."],
   ["KRU16042","Q01901","provision support","provision, maintenance, outfit","Deferred: Jastrow bundles provision, maintenance, and outfit, while Krupnik's support gloss does not isolate which alternative is intended."],
   ["KRU18315","T00944","to loosen","to loosen, let go","Deferred: the candidate glosses arise from different source-form/sense segments and examples; preserve until the stem and phrase boundaries are checked."],
@@ -3228,6 +3231,8 @@
   ["KRU15739","Q01339","to distribute with the shovel","to distribute"],
   // Both entries cite Bava Batra 91b for the grain worm.
   ["KRU18334","T00986","grain worm","a worm"],
+  // Both dictionaries cite Targum Proverbs 30:19 for this same smooth rock.
+  ["KRU18709","U00479","rock","smooth rock"],
 
 ];
  const alternativePairsByRef=new Map();
