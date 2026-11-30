@@ -14982,5 +14982,18 @@
       }
     ],
     "note": "One exact shared-citation rock sense consolidated, one broad/pathological false positive rejected, and one uncertain Qal/Hifil hot/boil pair deferred."
+  },
+  "fiftiethSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU19765",
+        "jastrow": "V00426",
+        "krupnikGloss": "twins (of plants)",
+        "jastrowGloss": "twins",
+        "evidence": "Both entries cite Succah 36a for the same joined-together plant twins. Jastrow defines the word as 'twins, two grown together'; Krupnik glosses the same source passage as 'twins (of plants)'. The mapping is limited to the exact alternative 'twins', and the unified display combines the source-supported details."
+      }
+    ],
+    "note": "One source-scoped plant-twins equivalence accepted from the identical Succah 36a citation; no global synonym rule was added."
   }
 }
