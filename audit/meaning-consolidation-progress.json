@@ -357,7 +357,7 @@
         "meaning": "gullet"
       }
     ],
-    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 221 source-reviewed non-synonym candidates excluded from the queue, and 15 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
+    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 246 source-reviewed non-synonym candidates excluded from the queue, and 23 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
     "reviewedSenseSegmentPairs": 3,
     "reviewedSenseSegmentPairDetails": [
       {
@@ -392,25 +392,25 @@
       }
     ],
     "candidateInventory": {
-      "generatedFromCommit": "f8100457a5a6b7e2c44c55ee7b40897facc2e05c",
-      "latestGeneratedFromCommit": "f8100457a5a6b7e2c44c55ee7b40897facc2e05c",
+      "generatedFromCommit": "4fe4bdb59efe02addd7e6f6bf52c6923ea470a75",
+      "latestGeneratedFromCommit": "4fe4bdb59efe02addd7e6f6bf52c6923ea470a75",
       "sourceRecords": 20177,
       "uniqueHeadwordForms": 20104,
       "repeatedHeadwordForms": 1726,
-      "candidates": 330,
+      "candidates": 297,
       "runtimeRuleHandledCandidates": 1,
-      "manualReviewCandidates": 329,
+      "manualReviewCandidates": 296,
       "evidenceCounts": {
         "exact-gloss": 1,
         "shared-content-terms": 0,
-        "different-glosses": 48,
+        "different-glosses": 15,
         "missing-gloss": 281
       },
-      "reviewedNonSynonymPairs": 221,
-      "deferredSynonymPairs": 15,
+      "reviewedNonSynonymPairs": 246,
+      "deferredSynonymPairs": 23,
       "reviewedSenseSegmentPairs": 3,
       "partialHebrewOverlap": 1,
-      "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at validated commit f8100457a5a6b7e2c44c55ee7b40897facc2e05c. It contains 330 rows: 1 guarded exact-alternative runtime match and 329 manual-review candidates. There are 221 reviewed non-synonym pairs, 15 ambiguous deferred pairs, and 3 reviewed sense-segment mappings."
+      "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at validated commit 4fe4bdb59efe02addd7e6f6bf52c6923ea470a75. It contains 297 rows: 1 guarded exact-alternative runtime match and 296 manual-review candidates. There are 246 reviewed non-synonym pairs, 23 ambiguous deferred pairs, and 3 reviewed sense-segment mappings."
     },
     "reviewedNonSynonymPairs": [
       {
@@ -12110,7 +12110,7 @@
     ]
   },
   "latestValidation": {
-    "commit": "f8100457a5a6b7e2c44c55ee7b40897facc2e05c",
+    "commit": "4fe4bdb59efe02addd7e6f6bf52c6923ea470a75",
     "date": "2026-11-30",
     "counts": {
       "sourceScopedWholeGlossMappings": 1500,
@@ -12124,16 +12124,16 @@
       "rejectedKnownCandidates": 180,
       "deferredKnownCandidates": 220,
       "hebrewReviewedSynonymPairs": 12,
-      "hebrewReviewedNonSynonymPairs": 221,
-      "hebrewDeferredPairs": 15,
-      "hebrewRemainingCandidateRows": 330,
-      "hebrewManualReviewCandidates": 329
+      "hebrewReviewedNonSynonymPairs": 246,
+      "hebrewDeferredPairs": 23,
+      "hebrewRemainingCandidateRows": 297,
+      "hebrewManualReviewCandidates": 296
     },
     "checks": {
-      "unifiedMeaningTests": "passed: nine new exact source-specific mappings, two false-positive rejections, two deferred nested-sense safeguards, comma-alternative scope safeguards, and Hebrew grouping tests",
+      "unifiedMeaningTests": "passed: source-specific English mappings, numbered-sense and binyan safeguards, comma-alternative scope safeguards, and Hebrew grouping tests",
       "communityDictionary": "passed",
       "phraseExtractorAudit": "passed: all 1,979 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
-      "hebrewConsolidation": "passed: source/grouping tests, 221 reviewed non-synonym decisions, 15 deferred pairs, Hebrew UI/offline checks, and review-queue build",
+      "hebrewConsolidation": "passed: 246 reviewed non-synonym decisions, 23 deferred pairs, Hebrew source/grouping tests, UI/offline behavior, and rebuilt review queue",
       "candidateInventory": "passed: rebuilt from all 47,919 original English source entries and all 20,177 Hebrew source records",
       "englishOfflineBavliBuild": "passed",
       "englishDictionaryLookup": "passed",
@@ -15664,6 +15664,11 @@
     "addedDeferredPairs": 8,
     "previousDeferredPairs": 15,
     "newDeferredPairs": 23,
-    "note": "Twenty-five clear unrelated or homonymous meanings were excluded from the Hebrew synonym queue. Eight voice, specificity, or semantic-overlap cases were explicitly deferred for Phase 2. No new Hebrew synonym was approved in this batch."
+    "note": "Twenty-five clear unrelated or homonymous meanings were excluded from the Hebrew synonym queue. Eight voice, specificity, or semantic-overlap cases were explicitly deferred for Phase 2. No new Hebrew synonym was approved in this batch.",
+    "validation": {
+      "commit": "4fe4bdb59efe02addd7e6f6bf52c6923ea470a75",
+      "status": "passed",
+      "manualCandidates": 296
+    }
   }
 }
