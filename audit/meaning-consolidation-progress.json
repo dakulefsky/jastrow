@@ -6,13 +6,13 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 443 retained alternative-level mappings (1,943 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 455 retained alternative-level mappings (1,955 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 443,
-    "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact Jastrow phrase with one alternative embedded in a longer Krupnik gloss. Matching ignores parenthetical punctuation while retaining the words inside parentheses. Unmatched alternatives from that original gloss remain a separate result; More detail retains the complete original source wording.",
+    "reviewedSourceAlternativePairCount": 455,
+    "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact reader-emitted Jastrow phrase alternative with one alternative embedded in a longer Krupnik gloss. Unmatched alternatives and numbered senses remain separate unless independently reviewed; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
     "homonymPolicy": "If both source headwords explicitly carry different Roman or superscript Arabic homonym numbers, they are not compatible for consolidation. A numbered headword may still match an unnumbered counterpart, since one dictionary may omit the numbering."
@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "ec62bf67f780b1f2157cdb9d1e288a1bece09ca3",
-    "latestGeneratedFromCommit": "ec62bf67f780b1f2157cdb9d1e288a1bece09ca3",
+    "generatedFromCommit": "86dc9c1c7c0a78792e2a901961135313447628ba",
+    "latestGeneratedFromCommit": "86dc9c1c7c0a78792e2a901961135313447628ba",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,14 +72,15 @@
     "exactAlternativeCandidates": 2915,
     "runtimeRuleHandledCandidates": 2440,
     "ambiguityFlaggedExactCandidates": 475,
-    "nonExactSemanticCandidates": 693,
-    "rejectedKnownCandidates": 170,
-    "deferredKnownCandidates": 199,
-    "candidates": 3608,
-    "reviewedSourceAlternativePairCount": 443,
+    "nonExactSemanticCandidates": 672,
+    "rejectedKnownCandidates": 176,
+    "deferredKnownCandidates": 204,
+    "candidates": 3587,
+    "reviewedSourceAlternativePairCount": 455,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1168,
-    "note": "Candidate artifact regenerated from all 47,919 original source entries at commit ec62bf6. It contains 3,608 rows: 2,440 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 693 non-exact semantic candidates. 170 known false positives are rejected and 199 uncertain or sense-boundary cases are deferred. Manual review remains 1,168 candidates. This is a discovery/review inventory, not an approval list."
+    "manualReviewCandidates": 1147,
+    "note": "Candidate inventory regenerated from all 47,919 original source entries at the current validated branch checkpoint. It contains 3,587 rows: 2,440 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 672 non-exact semantic candidates. 176 known false positives are rejected and 204 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,147 candidates (475 ambiguity-flagged exact plus 672 non-exact). This is a review inventory, not an approval list.",
+    "curatedSynonymFamilies": 23
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -391,25 +392,25 @@
       }
     ],
     "candidateInventory": {
-      "generatedFromCommit": "5f02802d4f52fe15162c032c54f38ac467be379a",
-      "latestGeneratedFromCommit": "5f02802d4f52fe15162c032c54f38ac467be379a",
+      "generatedFromCommit": "86dc9c1c7c0a78792e2a901961135313447628ba",
+      "latestGeneratedFromCommit": "86dc9c1c7c0a78792e2a901961135313447628ba",
       "sourceRecords": 20177,
       "uniqueHeadwordForms": 20104,
       "repeatedHeadwordForms": 1726,
-      "candidates": 404,
+      "candidates": 388,
       "runtimeRuleHandledCandidates": 1,
-      "manualReviewCandidates": 403,
+      "manualReviewCandidates": 387,
       "evidenceCounts": {
         "exact-gloss": 1,
         "shared-content-terms": 0,
-        "different-glosses": 121,
+        "different-glosses": 105,
         "missing-gloss": 282
       },
-      "reviewedNonSynonymPairs": 150,
+      "reviewedNonSynonymPairs": 166,
       "deferredSynonymPairs": 12,
       "reviewedSenseSegmentPairs": 3,
       "partialHebrewOverlap": 1,
-      "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at commit 5f02802. It contains 404 candidate rows: 1 guarded exact-alternative runtime match and 403 manual-review candidates. The explicit KRU04418→KRU04454 Gittin 68a see-reference is resolved as a third exact partial-sense mapping; 150 reviewed non-synonym pairs and 12 ambiguous deferred pairs remain registered."
+      "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at the current validated branch checkpoint. It contains 388 candidate rows: 1 guarded exact-alternative runtime match and 387 manual-review candidates. The explicit KRU04418→KRU04454 Gittin 68a see-reference remains resolved as a third exact partial-sense mapping; 166 reviewed non-synonym pairs and 12 ambiguous deferred pairs remain registered."
     },
     "reviewedNonSynonymPairs": [
       {
@@ -2061,9 +2062,174 @@
           "הקדיש"
         ],
         "reason": "To spread a net versus to consecrate/dedicate; unrelated actions."
+      },
+      {
+        "records": [
+          "KRU04988",
+          "KRU04989"
+        ],
+        "meanings": [
+          "נורא",
+          "מורא ופחד"
+        ],
+        "reason": "Adjective describing something awe-inspiring versus the noun fear; related root, distinct grammatical meaning."
+      },
+      {
+        "records": [
+          "KRU04995",
+          "KRU04996"
+        ],
+        "meanings": [
+          "ירא",
+          "מורא ופחד"
+        ],
+        "reason": "The participial/adjectival sense 'fearing' is not the noun 'fear'; preserve the grammatical distinction."
+      },
+      {
+        "records": [
+          "KRU07107",
+          "KRU07108"
+        ],
+        "meanings": [
+          "נחש",
+          "כנוי"
+        ],
+        "reason": "Snake versus nickname/by-name; unrelated lexical meanings despite similar consonants."
+      },
+      {
+        "records": [
+          "KRU07811",
+          "KRU07812"
+        ],
+        "meanings": [
+          "אדם שאין להבחין בו אם זכר הוא או נקבה",
+          "גוף מתנועע מעצמו"
+        ],
+        "reason": "A person of indeterminate sex versus a self-moving body; distinct definitions."
+      },
+      {
+        "records": [
+          "KRU08011",
+          "KRU08012"
+        ],
+        "meanings": [
+          "משמר, מצפה",
+          "טריינוס קיסר רומי"
+        ],
+        "reason": "Guard/watch versus the Roman emperor Trajan; distinct lexical/entity senses."
+      },
+      {
+        "records": [
+          "KRU08391",
+          "KRU08392"
+        ],
+        "meanings": [
+          "הספיד",
+          "תקע והריע"
+        ],
+        "reason": "To lament versus to sound an alarm/shout; different vocal actions."
+      },
+      {
+        "records": [
+          "KRU09012",
+          "KRU09013"
+        ],
+        "meanings": [
+          "כאשר",
+          "כלי חרס עגול"
+        ],
+        "reason": "The conjunction 'when/as' versus a round earthenware vessel; unrelated homonymous senses."
+      },
+      {
+        "records": [
+          "KRU09355",
+          "KRU09356"
+        ],
+        "meanings": [
+          "כפה בבנין",
+          "אבן"
+        ],
+        "reason": "An architectural arch/vault versus a stone; distinct concrete meanings."
+      },
+      {
+        "records": [
+          "KRU09623",
+          "KRU09624"
+        ],
+        "meanings": [
+          "נעשה חוור",
+          "התבייש"
+        ],
+        "reason": "To grow pale versus to feel ashamed; related possible reactions but not equivalent meanings."
+      },
+      {
+        "records": [
+          "KRU10892",
+          "KRU10893"
+        ],
+        "meanings": [
+          "מוֹרָא שָׁמַיִם יראת אלהים",
+          "שוטה (בל׳ יונית)"
+        ],
+        "reason": "Fear of the Lord versus the Greek-derived sense 'stupid'; unrelated meanings."
+      },
+      {
+        "records": [
+          "KRU11989",
+          "KRU11990"
+        ],
+        "meanings": [
+          "נוהג היה לומר",
+          "פנינה, אבן טובה."
+        ],
+        "reason": "'He used to say' versus pearl/jewel; a verbal expression versus an object."
+      },
+      {
+        "records": [
+          "KRU12328",
+          "KRU12329"
+        ],
+        "meanings": [
+          "הִבִּיט ·– האיר",
+          "צף וצמח"
+        ],
+        "reason": "To look/shine/illuminate versus to float and sprout/grow; distinct actions."
+      },
+      {
+        "records": [
+          "KRU12489",
+          "KRU12490"
+        ],
+        "meanings": [
+          "אמר, דיבר",
+          "היה ישן ונרדם"
+        ],
+        "reason": "To say/speak versus to sleep/slumber; unrelated verbal meanings."
+      },
+      {
+        "records": [
+          "KRU13083",
+          "KRU13084"
+        ],
+        "meanings": [
+          "ניטל ממנו האיסור",
+          "נשר ונפל"
+        ],
+        "reason": "To become permitted versus to fall off/drop; distinct legal and physical meanings."
+      },
+      {
+        "records": [
+          "KRU13253",
+          "KRU13254"
+        ],
+        "meanings": [
+          "הניע והסיע",
+          "שטה מדרך הישר"
+        ],
+        "reason": "To shake/swing versus to go astray; different actions."
       }
     ],
-    "reviewedNonSynonymPairCount": 150,
+    "reviewedNonSynonymPairCount": 165,
     "deferredSynonymPairs": [
       {
         "records": [
@@ -2749,7 +2915,7 @@
       "manualReviewCandidates": 387,
       "reviewedNonSynonymPairs": 166,
       "deferredSynonymPairs": 12,
-      "generatedFromCommit": "d6c5b961327f2badd0a323429bf4e05c3363cf44",
+      "generatedFromCommit": "86dc9c1c7c0a78792e2a901961135313447628ba",
       "ranking": "Exact English glosses and exact shared Hebrew alternatives prioritize review only; English evidence never approves Hebrew synonym merges."
     },
     "note": "The Hebrew candidate inventory remains dominated by homonym/different-gloss and missing-gloss rows. Sixteen additional exact candidate rows have now been screened across two batches and rejected as distinct grammatical senses, entities, actions, objects, or unrelated meanings; no new Hebrew synonym merge was added.",
@@ -11053,18 +11219,18 @@
     ]
   },
   "latestValidation": {
-    "commit": "d6c5b961327f2badd0a323429bf4e05c3363cf44",
-    "date": "2026-11-29",
+    "commit": "86dc9c1c7c0a78792e2a901961135313447628ba",
+    "date": "2026-11-30",
     "counts": {
       "sourceScopedWholeGlossMappings": 1500,
-      "sourceScopedAlternativeMappings": 452,
+      "sourceScopedAlternativeMappings": 455,
       "curatedSynonymFamilies": 23,
-      "readerVerifiedJastrowPhrases": 1952,
-      "remainingCandidateRows": 3591,
+      "readerVerifiedJastrowPhrases": 1955,
+      "remainingCandidateRows": 3587,
       "runtimeRuleHandledExactAlternatives": 2440,
       "ambiguityFlaggedExactCandidates": 475,
-      "nonExactSemanticCandidates": 676,
-      "rejectedKnownCandidates": 175,
+      "nonExactSemanticCandidates": 672,
+      "rejectedKnownCandidates": 176,
       "deferredKnownCandidates": 204,
       "hebrewReviewedSynonymPairs": 12,
       "hebrewReviewedNonSynonymPairs": 166,
@@ -11075,15 +11241,15 @@
     "checks": {
       "unifiedMeaningTests": "passed",
       "communityDictionary": "passed",
-      "phraseExtractorAudit": "passed: all 1,952 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
+      "phraseExtractorAudit": "passed: all 1,955 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
       "hebrewConsolidation": "passed: source/grouping tests, Hebrew UI/offline checks, and review-queue build",
       "candidateInventory": "passed: rebuilt from all 47,919 original source entries",
       "englishOfflineBavliBuild": "passed",
       "englishDictionaryLookup": "passed",
       "hebrewOfflineSteinsaltzBavliBuild": "passed",
       "hebrewChromiumAndOfflineBehavior": "passed: full offline Hebrew Steinsaltz Bavli build and Hebrew interface in Chromium",
-      "releaseWorkflow": "passed: complete English and Hebrew offline builds, dictionary/selection lookup, phrase audit, and all English/Hebrew Chromium regressions; both English and Hebrew publishing, store-card updates, and installable release steps were skipped because this is an open PR branch.",
-      "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start native submenu"
+      "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start native submenu",
+      "releaseWorkflow": "passed: complete English and Hebrew offline builds, dictionary/selection lookup, phrase audit, and all English/Hebrew Chromium regressions; English and Hebrew publishing, store-card updates, and installable release steps were skipped because this is an open PR branch."
     },
     "regressionCoverage": "Source-specific phrase mappings, unreviewed lookalike safeguards, hyphenation-specific target groups, exact reader phrase audit, separate numbered-sense buckets, and Hebrew homonym/non-synonym registry coverage.",
     "publishing": "No publishing occurred. English and Hebrew validator/store publishing steps were skipped because the branch is not main; store-card changes and installable release steps were also skipped."
@@ -12401,8 +12567,8 @@
     "policy": "A single headword may have several adjacent lexical senses; approve only the exact source-backed referent and preserve related liturgical, specific, and broad senses separately."
   },
   "inventory": {
-    "generatedFromCommit": "d6c5b961327f2badd0a323429bf4e05c3363cf44",
-    "latestGeneratedFromCommit": "d6c5b961327f2badd0a323429bf4e05c3363cf44",
+    "generatedFromCommit": "86dc9c1c7c0a78792e2a901961135313447628ba",
+    "latestGeneratedFromCommit": "86dc9c1c7c0a78792e2a901961135313447628ba",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -12412,15 +12578,15 @@
     "exactAlternativeCandidates": 2915,
     "runtimeRuleHandledCandidates": 2440,
     "ambiguityFlaggedExactCandidates": 475,
-    "nonExactSemanticCandidates": 676,
-    "rejectedKnownCandidates": 175,
+    "nonExactSemanticCandidates": 672,
+    "rejectedKnownCandidates": 176,
     "deferredKnownCandidates": 204,
-    "candidates": 3591,
-    "reviewedSourceAlternativePairCount": 452,
+    "candidates": 3587,
+    "reviewedSourceAlternativePairCount": 455,
     "reviewedSourceGlossPairCount": 1500,
     "curatedSynonymFamilies": 23,
-    "manualReviewCandidates": 1151,
-    "note": "Candidate inventory regenerated from all 47,919 original source entries at commit d6c5b96. It contains 3,591 rows: 2,440 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 676 non-exact semantic candidates. 175 known false positives are rejected and 204 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,151 candidates (475 ambiguity-flagged exact plus 676 non-exact). This is a review inventory, not an approval list."
+    "manualReviewCandidates": 1147,
+    "note": "Candidate inventory regenerated from all 47,919 original source entries at the current validated branch checkpoint. It contains 3,587 rows: 2,440 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 672 non-exact semantic candidates. 176 known false positives are rejected and 204 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,147 candidates (475 ambiguity-flagged exact plus 672 non-exact). This is a review inventory, not an approval list."
   },
   "fourteenthSemanticTranche": {
     "date": "2026-11-29",
