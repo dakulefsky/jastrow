@@ -3011,6 +3011,8 @@
   ["KRU02523","B00518","idleness","idleness","idleness","vanity, idleness"],
   // Both cite Bava Kamma 15a and Bava Metzia 98b; group only Jastrow’s reader-emitted “related belonging to” phrase.
   ["KRU18930","U00900","belonging to","related belonging to"],
+  // Both dictionaries identify שושיבא with the same long-headed locust species in Avodah Zarah 37a.
+  ["KRU18757","U00568","a species of locusts","locusts"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
