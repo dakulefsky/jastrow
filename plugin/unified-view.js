@@ -14,6 +14,8 @@
   ['Q01339::to distribute','to distribute with the shovel'],
   ['T00986::a worm','grain worm'],
   ['KRU18709::rock','smooth rock'],
+  ['Q00076::the decrease of the moon','waning of the moon'],
+  ['KRU15002::the waning of the moon','waning of the moon'],
   ['V00426::twins','twins of plants (two grown together)'],
   ['KRU19765::twins (of plants)','twins of plants (two grown together)'],
   // Jastrow brackets the omitted words "[fur of]" and identifies the animal as ermine.
@@ -2029,6 +2031,8 @@
   ["KRU04983","D00407","to push","to push aside, drive off","Rejected: Jastrow's candidate is the Af. 'to push aside/drive off'; Krupnik sense 1 is the base 'to push'. Krupnik's separate sense 2 'to set aside' is the appropriate related sense, so this pair would attach the Af. meaning to the wrong numbered sense."],
   ["KRU04994","D00411","to fear","to frighten, to cause fear","Rejected: Jastrow's Pa. is causative 'to frighten/cause fear'; Krupnik's candidate is the intransitive 'to fear'. The change in valency is substantive."],
   ["KRU05030","D00470","Divine Speech","utterance, speech, dictate","Rejected: the Jastrow phrase is the general noun 'utterance/speech'; Krupnik's candidate is the technical, hypostasized Divine Speech. Jastrow separately identifies that technical sense, so the general gloss must not be merged into it."],
+  ["KRU04069","C00663","Emperor Caius Caligula","Caius, Gaius","Rejected: the Jastrow sense 'Caius, Gaius' is a general gentile-name form used with Lucius; Krupnik's numbered sense is the specific Roman emperor Caligula. Both entries separately contain the Emperor Caius Caligula sense, so this cross-numbered pairing is false."],
+  ["KRU04069","C00663","Caius, Gaius","Emperor Caius Caligula","Rejected: Krupnik's 'Caius, Gaius' is the general gentile-name form, while Jastrow's numbered sense is the specific Emperor Caius Caligula. The exact emperor sense is separately represented in both entries."],
   ["KRU16515","R00567","swelling, morbid growth","growth, sprout, plant","Rejected: Jastrow's candidate is the ordinary growth of a plant or sprout; Krupnik's numbered sense is a pathological swelling/morbid growth. Jastrow separately lists morbid growths and ulcers as a distinct transferred sense, so the general plant-growth phrase must not be paired with it."],
   ["KRU19456","U01960","to rest, to dwell","to cause to rest","Rejected: Jastrow's Hifil sense 1 is causative ('to cause to rest') and cites Shabbat 139a, Sanhedrin 7a, and Genesis Rabbah 7. Krupnik's candidate is the separate base-form 'to rest, to dwell' sense, cited at Sanhedrin 11a. Krupnik's own Hifil 'to cause to rest' is the corresponding derived sense."],
   ["KRU17591","S01764","to cause to leap","to leap; to skip","Rejected: Jastrow's Piel sense 1 means to leap/skip (an intransitive action); Krupnik's Hifil means to cause someone or something to leap. The stems, valency, and cited examples differ; Jastrow's separate Piel causative sense is not this candidate."],
@@ -3237,6 +3241,8 @@
   ["KRU18709","U00479","rock","smooth rock"],
   // Both entries cite Succah 36a for the same joined-together plant twins.
   ["KRU19765","V00426","twins (of plants)","twins"],
+  // Both entries cite Pesiqta Rabbati 15 for the waning/decrease of the moon.
+  ["KRU15002","Q00076","the waning of the moon","the decrease of the moon"],
 
 ];
  const alternativePairsByRef=new Map();
