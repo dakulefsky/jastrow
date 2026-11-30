@@ -262,7 +262,7 @@ assertRejectedPair("KRU12489","KRU12490","אמר, דיבר","היה ישן ונ�
 assertRejectedPair("KRU13083","KRU13084","ניטל ממנו האיסור","נשר ונפל");
 assertRejectedPair("KRU13253","KRU13254","הניע והסיע","שטה מדרך הישר");
 assertRejectedPair("KRU05469","KRU05471","שורה","תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא.");
-assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,208,'all source-reviewed Hebrew non-synonym decisions must be registered');
+assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,221,'all source-reviewed Hebrew non-synonym decisions must be registered');
 assertDeferredPair("KRU03032","KRU03041","י׳, כנ״ל. כלי׳ פב״ד מ״ו: שלש בססיות הן; במ״ר י׳: יש להם קופליות מלמעלן ובסיסיות מלמטן.","עי׳ בְּסִיסִית. כלי׳ פכ״ד מ״ו: שלש בססיות הן.");
 assertDeferredPair("KRU03136","KRU03138","בערב שבת.","ב״ה בערב שבת בין השמשות.");
 assertDeferredPair("KRU03979","KRU03980","גזירה לגזירה.","ל״ג גזירה לגזירה לא גזרינן.");
