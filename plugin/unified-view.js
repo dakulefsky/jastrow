@@ -3170,6 +3170,14 @@
   ["KRU12368","N00151","dry","dry land"],
   // Both entries cite Shabbat 50b for the same plant used after meals in place of spices.
   ["KRU13665","O00994","a plant","a fragrant plant"],
+  // Both cite the same Mishnah Moed Katan 24a phrase about turning the rent in a mourner's garment; this is the alternative 'turning backward' gloss alongside the already mapped 'turning inside' gloss.
+  ["KRU06895","H00565","turning","turning backward"],
+  // Both cite Targum Psalms XLII:8 (the gurgling of gutters); the Krupnik 'jet of water' and Jastrow 'jet' are the same water-flow sense, alongside the already mapped 'gurgling' alternative.
+  ["KRU06464","G00490","jet of water","jet"],
+  // Both cite Peah VII:1 and Yerushalmi Peah 20a for the same oil-rich species of olive.
+  ["KRU19367","U01768","a species of olives","rich olive"],
+  // Both cite Yerushalmi Ketubot VII:31c for the same 'open road' phrase; Jastrow gives the broader 'road' gloss.
+  ["KRU18736","U00537","open road","road"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
