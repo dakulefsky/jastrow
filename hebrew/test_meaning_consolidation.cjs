@@ -262,7 +262,15 @@ assertRejectedPair("KRU12489","KRU12490","אמר, דיבר","היה ישן ונ�
 assertRejectedPair("KRU13083","KRU13084","ניטל ממנו האיסור","נשר ונפל");
 assertRejectedPair("KRU13253","KRU13254","הניע והסיע","שטה מדרך הישר");
 assertRejectedPair("KRU05469","KRU05471","שורה","תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא.");
-assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,267,'all source-reviewed Hebrew non-synonym decisions must be registered');
+assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,275,'all source-reviewed Hebrew non-synonym decisions must be registered');
+assertRejectedPair("KRU00537","KRU00538","עי׳ עוּר. ירוש׳ ע״ז פ״ב מ׳ ע״ד: אור דשערין.","אש");
+assertRejectedPair("KRU00537","KRU00538","עי׳ עוּר. ירוש׳ ע״ז פ״ב מ׳ ע״ד: אור דשערין.","ערב");
+assertRejectedPair("KRU00558","KRU00559","[אוּרֵיה] עי׳ עוּר. ירוש׳ שבי׳ פ״ג ל״ד ע״ד: אנא חמית משך דחיוי עבד אורי וכו׳.","שם אמורא");
+assertRejectedPair("KRU00697","KRU00699","איתא.","ירוש׳ עיר׳ פ״ג כ״א ע״ב: אי אידא אי אידא.");
+assertRejectedPair("KRU00697","KRU00699","איתא.","לא, אין");
+assertRejectedPair("KRU00697","KRU00699","איתא.","מכי׳ מס׳ דפסחא ו׳ ח׳: אי ביום ההוא יכול מבעוד יום.");
+assertRejectedPair("KRU00697","KRU00699","איתא.","או");
+assertRejectedPair("KRU00697","KRU00700","איתא.","מה״ת, או");
 assertRejectedPair("KRU03212","KRU09687","ירוש׳ חגי׳ א׳ ע״ה ע״ד: מעשה בר׳ יוחנן בן ברוקה ור״א חסמא וכו׳ והקבילו ר׳ יהושע בבקיעין ועי׳ פְּקִיעִין.","(נוסף לשמות כמה מקומות בארץ ישראל)");
 assertRejectedPair("KRU18803","KRU18805","חימם","1) עי׳ הִשְׁחִין. כת׳ י׳ ע״ב: תמרי משחנן וכו׳. 2) דגר");
 assertRejectedPair("KRU19032","KRU19033","יסוד, מסד","ששה");
