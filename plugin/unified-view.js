@@ -3157,6 +3157,12 @@
   ["KRU15769","Q01396","to uncover oneself","to uncover"],
   // Both cite Bava Batra 174a for paying a creditor; map only this numbered sense.
   ["KRU16003","Q01821","paying","paying a debt."],
+  // Both entries cite the same Avodah Zarah III:8 passage (48b) for the foliage falling from the Asherah tree.
+  ["KRU12333","N00086","leaves","leaves and flowers."],
+  // Both entries cite Targum Exodus XIV:21 for the sea becoming dry land.
+  ["KRU12368","N00151","dry","dry land"],
+  // Both entries cite Shabbat 50b for the same plant used after meals in place of spices.
+  ["KRU13665","O00994","a plant","a fragrant plant"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
