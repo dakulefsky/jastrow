@@ -18034,5 +18034,55 @@
       }
     ],
     "note": "One clear cross-binyan false-positive English candidate rejected using the exact complete reader gloss so the review-inventory builder excludes the candidate row. This protects the intransitive/causative distinction and leaves the already accepted matching Qal and Hifil source-gloss mappings intact."
+  },
+  "thirtySixthSemanticTranche": {
+    "date": "2026-11-30",
+    "rejected": [
+      {
+        "krupnik": "KRU16051",
+        "jastrow": "Q01911",
+        "krupnikGloss": "half a Maneh",
+        "jastrowGloss": "part, half",
+        "reason": "Rejected: Krupnik's numbered sense is the specific measure 'half a Maneh'; Jastrow's candidate is the separate general sense 'part, half'. Jastrow has a distinct half-a-Maneh sense, so this candidate crosses numbered meanings."
+      },
+      {
+        "krupnik": "KRU16051",
+        "jastrow": "Q01911",
+        "krupnikGloss": "half a Maneh",
+        "jastrowGloss": "P’ras, half the length of a furrow",
+        "reason": "Rejected: Krupnik's numbered sense is 'half a Maneh'; Jastrow's candidate is 'half the length of a furrow', a different measure and numbered sense. Do not conflate the weight measure with the furrow-length measure."
+      },
+      {
+        "krupnik": "KRU08170",
+        "jastrow": "I00637",
+        "krupnikGloss": "to strike",
+        "jastrowGloss": "to strike, forge",
+        "reason": "Rejected: Krupnik cites Targum Jonah IV:8 for the sun beating down, which Jastrow places in its separate Pa. sense 'to slap, strike with hand, stamp with foot'. Jastrow's candidate here is sense 4 'to strike, forge', supported by Targum Psalms CXLI:5 and Isaiah XLI:7. The shared verb does not erase the different numbered senses and citations."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU08170",
+        "jastrow": "I00637",
+        "krupnikGloss": "to strike",
+        "jastrowGloss": "to slap, strike with hand, stamp with foot",
+        "reason": "Deferred: both records cite Targum Jonah IV:8 for the sun beating down, but Jastrow's gloss includes the more specific 'strike with hand' while Krupnik says only 'to strike'. The source context is shared, but the gloss boundary needs Phase 2 review."
+      },
+      {
+        "krupnik": "KRU07997",
+        "jastrow": "I00424",
+        "krupnikGloss": "arrangement",
+        "jastrowGloss": "banner, arrangement of troops, standard, division belonging to one standard",
+        "reason": "Deferred: the meanings overlap, but the source citations are not the same passages (Jastrow cites Targum Numbers II:2–3 and Song of Songs VI:4; Krupnik cites Targum Yerushalmi Numbers I:13 and Song of Songs II:4). Keep the broad/specific relation for Phase 2."
+      },
+      {
+        "krupnik": "KRU12532",
+        "jastrow": "N00448",
+        "krupnikGloss": "a nazarite for life",
+        "jastrowGloss": "Nazarite",
+        "reason": "Deferred: 'a Nazarite for life' is a specific lifelong category, while Jastrow's candidate is the broader 'Nazarite'; the source citations differ. Do not treat a subtype as automatically interchangeable with the general category."
+      }
+    ],
+    "note": "Six English Phase 1 candidate decisions: three clear cross-numbered/sense mismatches rejected, and three broader or insufficiently aligned cases deferred for Phase 2. No global synonym rules were added."
   }
 }
