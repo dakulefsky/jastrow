@@ -2700,6 +2700,149 @@
           "חוף"
         ],
         "reason": "The crest/height of a wave is distinct from a shore/beach."
+      },
+      {
+        "records": [
+          "KRU09069",
+          "KRU09070"
+        ],
+        "meanings": [
+          "שמות אמוראים",
+          "חול׳ מ״ט ע״א; ישמעאל כהנא מסייע כהני."
+        ],
+        "reason": "A list of Amoraim's names is distinct from the priest/כהנא citation; the shared headword is homonymous."
+      },
+      {
+        "records": [
+          "KRU09399",
+          "KRU09400"
+        ],
+        "meanings": [
+          "שן בכלל",
+          "דְאַקְלִידָא שן המפתח"
+        ],
+        "reason": "A tooth in general is distinct from the bit/ward of a key; shared tooth imagery does not make the objects synonymous."
+      },
+      {
+        "records": [
+          "KRU09623",
+          "KRU09624"
+        ],
+        "meanings": [
+          "ירד מערכו",
+          "התבייש"
+        ],
+        "reason": "To fall in value is distinct from to feel ashamed; these are separate verbal senses."
+      },
+      {
+        "records": [
+          "KRU09623",
+          "KRU09624"
+        ],
+        "meanings": [
+          "בייש",
+          "התבייש"
+        ],
+        "reason": "To put someone to shame is causative/transitive, while to feel ashamed is reflexive/intransitive."
+      },
+      {
+        "records": [
+          "KRU13083",
+          "KRU13084"
+        ],
+        "meanings": [
+          "ביטל את האיסור, לא נהג איסור",
+          "נשר ונפל"
+        ],
+        "reason": "To annul a prohibition or cease observing it is distinct from falling off."
+      },
+      {
+        "records": [
+          "KRU13083",
+          "KRU13084"
+        ],
+        "meanings": [
+          "הפקיר",
+          "נשר ונפל"
+        ],
+        "reason": "To abandon or make ownerless is distinct from falling off."
+      },
+      {
+        "records": [
+          "KRU13083",
+          "KRU13085"
+        ],
+        "meanings": [
+          "ניטל ממנו האיסור",
+          "נתפורר ונפל"
+        ],
+        "reason": "Becoming permitted is distinct from crumbling and falling; legal status versus physical change."
+      },
+      {
+        "records": [
+          "KRU13083",
+          "KRU13085"
+        ],
+        "meanings": [
+          "ביטל את האיסור, לא נהג איסור",
+          "נתפורר ונפל"
+        ],
+        "reason": "Annulment/non-observance of a prohibition is distinct from crumbling and falling."
+      },
+      {
+        "records": [
+          "KRU13083",
+          "KRU13085"
+        ],
+        "meanings": [
+          "הפקיר",
+          "נתפורר ונפל"
+        ],
+        "reason": "Making ownerless is distinct from crumbling and falling."
+      },
+      {
+        "records": [
+          "KRU13282",
+          "KRU13283"
+        ],
+        "meanings": [
+          "נתעוור, נסתמא",
+          "שם"
+        ],
+        "reason": "Becoming blind is distinct from putting/placing; distinct homonymous verbal meanings."
+      },
+      {
+        "records": [
+          "KRU14548",
+          "KRU14549"
+        ],
+        "meanings": [
+          "הכלים, ציער",
+          "נכנע"
+        ],
+        "reason": "Insulting or vexing is distinct from submitting/yielding."
+      },
+      {
+        "records": [
+          "KRU14778",
+          "KRU14779"
+        ],
+        "meanings": [
+          "הלך סחור סחור",
+          "בא בעלילה"
+        ],
+        "reason": "Going around/circumventing is distinct from seeking a pretext against someone."
+      },
+      {
+        "records": [
+          "KRU14778",
+          "KRU14779"
+        ],
+        "meanings": [
+          "הערים",
+          "בא בעלילה"
+        ],
+        "reason": "Outwitting is distinct from seeking a pretext against someone; related pragmatic context does not establish synonymy."
       }
     ],
     "reviewedNonSynonymPairCount": 208,
@@ -14520,5 +14663,158 @@
     "previousDeferredPairs": 12,
     "newDeferredPairs": 15,
     "note": "Nine clear homonym/meaning mismatches were excluded from the Hebrew synonym queue. Three citation-only or numbered-sense pairs were explicitly deferred for Phase 2; no synonym was added based on English gloss similarity alone. Candidate totals await the next regenerated inventory."
+  },
+  "hebrewPhaseOneFourthReview": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "8789843470f4dd722568532eaa3589c40e11b4bc",
+    "reviewedNonSynonymPairs": [
+      {
+        "records": [
+          "KRU09069",
+          "KRU09070"
+        ],
+        "meanings": [
+          "שמות אמוראים",
+          "חול׳ מ״ט ע״א; ישמעאל כהנא מסייע כהני."
+        ],
+        "reason": "A list of Amoraim's names is distinct from the priest/כהנא citation; the shared headword is homonymous."
+      },
+      {
+        "records": [
+          "KRU09399",
+          "KRU09400"
+        ],
+        "meanings": [
+          "שן בכלל",
+          "דְאַקְלִידָא שן המפתח"
+        ],
+        "reason": "A tooth in general is distinct from the bit/ward of a key; shared tooth imagery does not make the objects synonymous."
+      },
+      {
+        "records": [
+          "KRU09623",
+          "KRU09624"
+        ],
+        "meanings": [
+          "ירד מערכו",
+          "התבייש"
+        ],
+        "reason": "To fall in value is distinct from to feel ashamed; these are separate verbal senses."
+      },
+      {
+        "records": [
+          "KRU09623",
+          "KRU09624"
+        ],
+        "meanings": [
+          "בייש",
+          "התבייש"
+        ],
+        "reason": "To put someone to shame is causative/transitive, while to feel ashamed is reflexive/intransitive."
+      },
+      {
+        "records": [
+          "KRU13083",
+          "KRU13084"
+        ],
+        "meanings": [
+          "ביטל את האיסור, לא נהג איסור",
+          "נשר ונפל"
+        ],
+        "reason": "To annul a prohibition or cease observing it is distinct from falling off."
+      },
+      {
+        "records": [
+          "KRU13083",
+          "KRU13084"
+        ],
+        "meanings": [
+          "הפקיר",
+          "נשר ונפל"
+        ],
+        "reason": "To abandon or make ownerless is distinct from falling off."
+      },
+      {
+        "records": [
+          "KRU13083",
+          "KRU13085"
+        ],
+        "meanings": [
+          "ניטל ממנו האיסור",
+          "נתפורר ונפל"
+        ],
+        "reason": "Becoming permitted is distinct from crumbling and falling; legal status versus physical change."
+      },
+      {
+        "records": [
+          "KRU13083",
+          "KRU13085"
+        ],
+        "meanings": [
+          "ביטל את האיסור, לא נהג איסור",
+          "נתפורר ונפל"
+        ],
+        "reason": "Annulment/non-observance of a prohibition is distinct from crumbling and falling."
+      },
+      {
+        "records": [
+          "KRU13083",
+          "KRU13085"
+        ],
+        "meanings": [
+          "הפקיר",
+          "נתפורר ונפל"
+        ],
+        "reason": "Making ownerless is distinct from crumbling and falling."
+      },
+      {
+        "records": [
+          "KRU13282",
+          "KRU13283"
+        ],
+        "meanings": [
+          "נתעוור, נסתמא",
+          "שם"
+        ],
+        "reason": "Becoming blind is distinct from putting/placing; distinct homonymous verbal meanings."
+      },
+      {
+        "records": [
+          "KRU14548",
+          "KRU14549"
+        ],
+        "meanings": [
+          "הכלים, ציער",
+          "נכנע"
+        ],
+        "reason": "Insulting or vexing is distinct from submitting/yielding."
+      },
+      {
+        "records": [
+          "KRU14778",
+          "KRU14779"
+        ],
+        "meanings": [
+          "הלך סחור סחור",
+          "בא בעלילה"
+        ],
+        "reason": "Going around/circumventing is distinct from seeking a pretext against someone."
+      },
+      {
+        "records": [
+          "KRU14778",
+          "KRU14779"
+        ],
+        "meanings": [
+          "הערים",
+          "בא בעלילה"
+        ],
+        "reason": "Outwitting is distinct from seeking a pretext against someone; related pragmatic context does not establish synonymy."
+      }
+    ],
+    "addedReviewedNonSynonymPairs": 13,
+    "previousReviewedNonSynonymPairs": 208,
+    "newReviewedNonSynonymPairs": 221,
+    "note": "Thirteen clear Hebrew homonym, referent, or grammatical-sense mismatches were excluded from the synonym queue. No synonym merges were inferred from English metadata or shared headword forms. The existing twelve approved Hebrew synonym pairs and fifteen ambiguous deferrals remain unchanged; regenerate the candidate inventory to refresh totals."
   }
 }
