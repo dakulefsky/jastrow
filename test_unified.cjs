@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,454,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,455,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4498,3 +4498,11 @@ const longHeadedLocustMeaning=U.merge([
  {id:7866,entry:sourceByRef.get('KRU18757'),meanings:[{text:'a species of locusts',label:''}]}
 ],S.normalize(sourceByRef.get('U00568').h));
 assert(longHeadedLocustMeaning.some(group=>group.sources.some(source=>source.entry.r==='U00568')&&group.sources.some(source=>source.entry.r==='KRU18757')),'the shared Avodah Zarah locust-species meaning must consolidate');
+
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13430','O00584','retailer in the market','retailer')),'the shared small-retailer sense must be source-scoped');
+const marketRetailerMeaning=U.merge([
+ {id:7867,entry:sourceByRef.get('O00584'),meanings:[{text:'small dealer, retailer',label:'',section:'1)'}]},
+ {id:7868,entry:sourceByRef.get('KRU13430'),meanings:[{text:'retailer in the market, huckster',label:'1'}]}
+],S.normalize(sourceByRef.get('O00584').h));
+assert(marketRetailerMeaning.some(group=>group.sources.some(source=>source.entry.r==='O00584')&&group.sources.some(source=>source.entry.r==='KRU13430')),'the shared Yerushalmi Shabbat market-retailer meaning must consolidate');
+assert(marketRetailerMeaning.some(group=>group.sources.some(source=>source.entry.r==='KRU13430')&&!group.sources.some(source=>source.entry.r==='O00584')),'Krupnik’s separate huckster alternative must remain independently represented');
