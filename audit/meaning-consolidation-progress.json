@@ -16442,5 +16442,74 @@
     "previousReviewedNonSynonymPairs": 267,
     "newReviewedNonSynonymPairs": 275,
     "note": "Eight obvious Hebrew candidate false positives were excluded: a pair of unrelated homonyms and an abbreviation איתא against separate אי/אֵי particles (it/not/if/or). The 12 accepted synonym pairs, 3 sense-segment mappings, and 24 ambiguous deferrals remain unchanged."
+  },
+  "twentyEighthSemanticTranche": {
+    "date": "2026-11-30",
+    "deferred": [
+      {
+        "krupnik": "KRU03337",
+        "jastrow": "B01242",
+        "krupnikGloss": "creation, formation natural condition",
+        "jastrowGloss": "creation, formation",
+        "reason": "Deferred: the actual Jastrow phrase is the combined 'creation, formation'; Krupnik appends 'natural condition'. No standalone 'creation' phrase is emitted, and the fuller scope differs."
+      },
+      {
+        "krupnik": "KRU04017",
+        "jastrow": "C00005",
+        "krupnikGloss": "lofty, proud",
+        "jastrowGloss": "lofty; ruler, lord; proud, haughty",
+        "reason": "Deferred: Jastrow combines adjective and noun senses in one reader gloss, while Krupnik gives a shorter adjective gloss. Preserve the source's separate sense structure until Phase 2."
+      },
+      {
+        "krupnik": "KRU03496",
+        "jastrow": "C00009",
+        "krupnikGloss": "redemption",
+        "jastrowGloss": "redemption, delivery",
+        "reason": "Deferred: Krupnik separates redemption and delivery into numbered senses, while Jastrow combines them in one numbered gloss. Mapping either alternative risks collapsing sense boundaries."
+      },
+      {
+        "krupnik": "KRU03496",
+        "jastrow": "C00009",
+        "krupnikGloss": "delivery",
+        "jastrowGloss": "redemption, delivery",
+        "reason": "Deferred: same source pair; Krupnik's numbered delivery sense should remain distinct from redemption rather than merge into Jastrow's combined gloss."
+      },
+      {
+        "krupnik": "KRU02199",
+        "jastrow": "A03394",
+        "krupnikGloss": "sign",
+        "jastrowGloss": "sign, type; letter",
+        "reason": "Deferred: Krupnik separates sign and letter into numbered senses, while Jastrow presents a combined gloss. Preserve the numbered sense boundary."
+      },
+      {
+        "krupnik": "KRU02199",
+        "jastrow": "A03394",
+        "krupnikGloss": "letter",
+        "jastrowGloss": "sign, type; letter",
+        "reason": "Deferred: same source pair; the letter sense is distinct from the sign/type sense in Krupnik's numbered structure."
+      },
+      {
+        "krupnik": "KRU02911",
+        "jastrow": "B00899",
+        "krupnikGloss": "to be absorbed, to disappear",
+        "jastrowGloss": "to be swallowed up, to disappear",
+        "reason": "Deferred: the definitions overlap, but Jastrow labels the form Ithpeel while Krupnik gives Nifal. Preserve the grammatical-form distinction pending closer source review."
+      },
+      {
+        "krupnik": "KRU03025",
+        "jastrow": "B00990",
+        "krupnikGloss": "sweet, pleasant, ripe, boild",
+        "jastrowGloss": "boiled, ripe",
+        "reason": "Deferred: Jastrow's initial 'boiled, ripe' descriptor and Krupnik's numbered sweet/pleasant/ripe/boiled sense overlap, but Jastrow separately numbers its sweet/pleasant sense; do not collapse without source-sense review."
+      },
+      {
+        "krupnik": "KRU03025",
+        "jastrow": "B00990",
+        "krupnikGloss": "sweet, pleasant, ripe, boild",
+        "jastrowGloss": "sweet, pleasant, well-seasoned",
+        "reason": "Deferred: Jastrow's numbered sweet/pleasant sense and Krupnik's broader combined list overlap, but the latter includes ripe/boiled as well; preserve the source boundary."
+      }
+    ],
+    "note": "Eight exact-candidate overlaps were deferred rather than merged because the source records combine senses, split numbered meanings, or differ by grammatical form. This closes the easy part of the tranche without forcing borderline equivalences."
   }
 }
