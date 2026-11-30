@@ -455,6 +455,8 @@
   {"a":"KRU03663","b":"KRU03665","aMeaning":"גידל, חינך","bExactPrefix":"פַעל, כנ״ל","display":"גידל, חינך"},
   // KRU04514 points to KRU04512's Piel-1 embrace sense; keep Piel-2 "surround" distinct.
   {a:'KRU04512',b:'KRU04514',aMeaning:'חיבק',bExactPrefix:'עי׳ גִּפֵּף 1',display:'חיבק'},
+  // KRU11527 is the prefixed form of the same ממה נפשך idiom and explicitly points to KRU10709.
+  {a:'KRU10709',b:'KRU11527',aMeaning:'כרצונך, בין כך ובין כך',bExactPrefix:'עי׳ מַה נַּפְשְׁךָ',display:'כרצונך, בין כך ובין כך'},
 ];
  const reviewedSenseSegmentPairRefs=new Set(reviewedSenseSegmentPairRecords.map(pair=>[pair.a,pair.b].sort().join('|')));
  const splitNumberedSenseSegments=value=>{
