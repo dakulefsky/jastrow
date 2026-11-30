@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,470,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,479,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4592,3 +4592,25 @@ assert(!U.reviewedSourceAlternativePairs.has(decisionKey('KRU20117','V01026','to
 // Shared wording across different numbered senses is a false positive.
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13508','O00718','agreement','an implicit condition the non-fulfillment of which annuls the agreement')),
  'the contract itself must not merge with the condition that may annul it across numbered senses');
+
+
+// Fifth superficial English tranche: source-specific equivalences.
+verifyPhaseOneAlternative("KRU06792","H00390","restriction","ritual restriction");
+verifyPhaseOneAlternative("KRU12286","M03089","sprinkling the blood on the altar","sprinkling or smearing the blood");
+verifyPhaseOneAlternative("KRU06023","A02838","isolation (for a sacred purpose)","setting apart for a sacred purpose");
+verifyPhaseOneAlternative("KRU04338","C00964","to cheat (by fixing an arbitrary price)","fix an arbitrary price");
+verifyPhaseOneAlternative("KRU06445","G00468","the pointed side of an object","pointed side of a double tool");
+verifyPhaseOneAlternative("KRU07775","I00129","picnic","picnic of young men");
+verifyPhaseOneAlternative("KRU02219","A03423","strange!","strange! it sounds curious");
+verifyPhaseOneAlternative("KRU03509","C00031","the exterior part of a thing","the exterior");
+verifyPhaseOneAlternative("KRU03514","C00084","collector of taxes or charities","collector");
+
+// Preserve numbered senses, binyan distinctions, and nested Kiddush sub-senses.
+assert(U.rejectedSourceGlossPairs.has(decisionKey("KRU09509","K00789","how! how many! how much!","how many, many")),
+ 'the numbered-sense or binyan distinction must remain rejected');
+assert(U.rejectedSourceGlossPairs.has(decisionKey("KRU02342","B00184","to shine","to shine with a pale light, be white, glisten")),
+ 'the numbered-sense or binyan distinction must remain rejected');
+assert(U.deferredSourceGlossPairs.has(decisionKey("KRU17105","S00873","the Kiddusch, (proclamation of the sanctity of Sabbath or Holy Day)","proclamation of sanctity; a")),
+ 'the nested Kiddush sub-sense must remain deferred for Phase 2');
+assert(U.deferredSourceGlossPairs.has(decisionKey("KRU17105","S00873","proclamation of the New Moon or the New Year","proclamation of sanctity; a")),
+ 'the nested Kiddush sub-sense must remain deferred for Phase 2');

@@ -2157,6 +2157,10 @@
   ["KRU13430","O00584","retailer in the market, huckster","market-stand, provision market","Rejected: these are different numbered senses in the same records. Jastrow's market-stand/provision-market sense names the place or stall; Krupnik's retailer/huckster sense names the seller. The shared word 'market' does not make the place and vendor synonymous."],
   ["KRU07111","H00931","tenant on a fixed rent payable in kind","the fixed annual rent in kind","Rejected: the Jastrow phrase is explicitly numbered sense 2 (the rent itself), while the Krupnik phrase is sense 1 (the tenant). The same Krupnik entry has a separate sense 2 for rent; do not pair Jastrow rent with the tenant sense."],
   ["KRU13508","O00718","agreement","an implicit condition the non-fulfillment of which annuls the agreement","Rejected: Krupnik's first numbered sense is the agreement/contract itself; Jastrow's third numbered sense is the implicit condition that may annul that agreement. The shared word 'agreement' names the object of the condition, not the same meaning. Keep the numbered senses separate."],
+
+  // Cross-numbered sense and binyan lookalikes are not synonym pairs.
+  ["KRU09509","K00789","how! how many! how much!","how many, many","Rejected: Krupnik sense 1 is the interrogative 'how/how many/how much'; Jastrow sense 3 is the indefinite quantity 'many'. The shared words 'how many' occur in other Jastrow senses, not this numbered sense."],
+  ["KRU02342","B00184","to shine","to shine with a pale light, be white, glisten","Rejected: Krupnik is Hifil 'to shine', while the candidate Jastrow gloss is the separate Qal sense. Jastrow has its own Hifil 'to shine, be bright' sense; do not pair across binyanim."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU05897","E00566","rule, tradional law","traditional law, tradition, custom.","Deferred: Krupnik sense 1 combines 'rule' and 'traditional law', while Jastrow separates 'practice/adopted opinion/rule' (sense 1) from 'traditional law/tradition/custom' (sense 2). The exact 'rule' alternative is already handled; mapping the second Jastrow sense to the same Krupnik numbered sense could collapse distinct Jastrow senses, so retain for later source review."],
@@ -2410,6 +2414,10 @@
   ["KRU18181","T00655","eye-lid","eye-lid with eye-lashes","Deferred: Krupnik gives the general eyelid while Jastrow specifies the eyelid with eyelashes; preserve the anatomical detail pending source-sense review."],
   ["KRU18469","U00078","the week of circumcision","a period of seven days, week","Deferred: the week of circumcision is a specific ritual week, while Jastrow gives the general seven-day period."],
   ["KRU18185","T00660","crumb, piece","piece of a garment","Deferred: the generic crumb/piece gloss and the garment-specific piece may be related but are not proven equivalent by the different citations."],
+
+  // Nested Kiddush sub-senses require Phase 2 reader-context review.
+  ["KRU17105","S00873","the Kiddusch, (proclamation of the sanctity of Sabbath or Holy Day)","proclamation of sanctity; a","Deferred: Jastrow's entry divides official proclamation of the New Moon/seasons from the separate Kiddush prayer for Sabbath/Holy Day. Verify the precise reader-emitted sub-sense before linking."],
+  ["KRU17105","S00873","proclamation of the New Moon or the New Year","proclamation of sanctity; a","Deferred: the Jastrow gloss is a heading with nested sub-senses ('of the New Moon, seasons' and day-Kiddush); confirm the exact reader phrase and sub-sense boundary before mapping."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -3064,6 +3072,17 @@
   ["KRU13653","O00964","clear","clear water"],
   // Both entries cite Ketubot 57b for the same conditional defect/annulment rule.
   ["KRU13508","O00718","a condition the now-fulfillment of which annuls the agreement","an implicit condition the non-fulfillment of which annuls the agreement"],
+
+  // Fifth superficial tranche: clear source-specific phrase equivalences.
+  ["KRU06792","H00390","restriction","ritual restriction"],
+  ["KRU12286","M03089","sprinkling the blood on the altar","sprinkling or smearing the blood"],
+  ["KRU06023","A02838","isolation (for a sacred purpose)","setting apart for a sacred purpose"],
+  ["KRU04338","C00964","to cheat (by fixing an arbitrary price)","fix an arbitrary price"],
+  ["KRU06445","G00468","the pointed side of an object","pointed side of a double tool"],
+  ["KRU07775","I00129","picnic","picnic of young men"],
+  ["KRU02219","A03423","strange!","strange! it sounds curious"],
+  ["KRU03509","C00031","the exterior part of a thing","the exterior"],
+  ["KRU03514","C00084","collector of taxes or charities","collector"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){

@@ -14878,20 +14878,96 @@
   },
   "twentyFifthSemanticTranche": {
     "date": "2026-11-30",
-    "reviewedFromInventoryCommit": "130f9e7f78e7cf580a39b740f2022f6674b5bb39",
-    "addedUniqueSourceAlternativePairs": 1,
+    "reviewedFromInventoryCommit": "2351e05bb339a826d886aaceb822133db62d47b8",
     "accepted": [
       {
-        "krupnik": "KRU13653",
-        "jastrow": "O00964",
-        "krupnikGloss": "clear",
-        "jastrowGloss": "clear water",
-        "evidence": "Both original entries cite Tosefta Mikvaot III:4 for the same clear-water description; Krupnik's adjective and Jastrow's fuller English phrase identify the same quality in that source context.",
-        "safeguard": "Only this exact reader-emitted Jastrow phrase and Krupnik alternative are linked for these two source records; no global adjective/water synonym rule is created."
+        "krupnik": "KRU06792",
+        "jastrow": "H00390",
+        "krupnikGloss": "restriction",
+        "jastrowGloss": "ritual restriction"
+      },
+      {
+        "krupnik": "KRU12286",
+        "jastrow": "M03089",
+        "krupnikGloss": "sprinkling the blood on the altar",
+        "jastrowGloss": "sprinkling or smearing the blood"
+      },
+      {
+        "krupnik": "KRU06023",
+        "jastrow": "A02838",
+        "krupnikGloss": "isolation (for a sacred purpose)",
+        "jastrowGloss": "setting apart for a sacred purpose"
+      },
+      {
+        "krupnik": "KRU04338",
+        "jastrow": "C00964",
+        "krupnikGloss": "to cheat (by fixing an arbitrary price)",
+        "jastrowGloss": "fix an arbitrary price"
+      },
+      {
+        "krupnik": "KRU06445",
+        "jastrow": "G00468",
+        "krupnikGloss": "the pointed side of an object",
+        "jastrowGloss": "pointed side of a double tool"
+      },
+      {
+        "krupnik": "KRU07775",
+        "jastrow": "I00129",
+        "krupnikGloss": "picnic",
+        "jastrowGloss": "picnic of young men"
+      },
+      {
+        "krupnik": "KRU02219",
+        "jastrow": "A03423",
+        "krupnikGloss": "strange!",
+        "jastrowGloss": "strange! it sounds curious"
+      },
+      {
+        "krupnik": "KRU03509",
+        "jastrow": "C00031",
+        "krupnikGloss": "the exterior part of a thing",
+        "jastrowGloss": "the exterior"
+      },
+      {
+        "krupnik": "KRU03514",
+        "jastrow": "C00084",
+        "krupnikGloss": "collector of taxes or charities",
+        "jastrowGloss": "collector"
       }
     ],
-    "deferred": [],
-    "policy": "Accept only exact reader-emitted alternatives with matching source-context meaning; preserve broader or unrelated senses."
+    "rejected": [
+      {
+        "krupnik": "KRU09509",
+        "jastrow": "K00789",
+        "krupnikGloss": "how! how many! how much!",
+        "jastrowGloss": "how many, many",
+        "reason": "Rejected: Krupnik sense 1 is the interrogative 'how/how many/how much'; Jastrow sense 3 is the indefinite quantity 'many'. The shared words 'how many' occur in other Jastrow senses, not this numbered sense."
+      },
+      {
+        "krupnik": "KRU02342",
+        "jastrow": "B00184",
+        "krupnikGloss": "to shine",
+        "jastrowGloss": "to shine with a pale light, be white, glisten",
+        "reason": "Rejected: Krupnik is Hifil 'to shine', while the candidate Jastrow gloss is the separate Qal sense. Jastrow has its own Hifil 'to shine, be bright' sense; do not pair across binyanim."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU17105",
+        "jastrow": "S00873",
+        "krupnikGloss": "the Kiddusch, (proclamation of the sanctity of Sabbath or Holy Day)",
+        "jastrowGloss": "proclamation of sanctity; a",
+        "reason": "Deferred: Jastrow's entry divides official proclamation of the New Moon/seasons from the separate Kiddush prayer for Sabbath/Holy Day. Verify the precise reader-emitted sub-sense before linking."
+      },
+      {
+        "krupnik": "KRU17105",
+        "jastrow": "S00873",
+        "krupnikGloss": "proclamation of the New Moon or the New Year",
+        "jastrowGloss": "proclamation of sanctity; a",
+        "reason": "Deferred: the Jastrow gloss is a heading with nested sub-senses ('of the New Moon, seasons' and day-Kiddush); confirm the exact reader phrase and sub-sense boundary before mapping."
+      }
+    ],
+    "policy": "Only exact source-specific alternatives are mapped; preserve numbered senses, grammatical binyan, and nested sub-sense boundaries."
   },
   "phaseOneMappingScopeCorrection": {
     "date": "2026-11-30",
