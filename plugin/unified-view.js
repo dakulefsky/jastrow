@@ -1840,8 +1840,6 @@
   ,["KRU10810","M00481","a species of figs","figs"]
   ,["KRU10897","M00621","a species of locusts","locusts"]
   ,["KRU13428","O00579","ration","the daily ration"]
-  // Both entries cite Yerushalmi Berakhot V:9 for refusing/declining an office.
-  ,["KRU13575","O00835","declining","declining an office"]
   ,["KRU13489","O00677","chip","kindling chip"]
   ,["KRU15100","Q00260","a coin (Dupondium)","Dupondium"]
   ,["KRU15358","Q00688","Pelusium in Egypt","Pelusium"]
@@ -3059,6 +3057,8 @@
   // Third conservative phase-one batch; exact alternatives only.
   ["KRU09496","K00775","towards","directed towards"],
   ["KRU18989","U01002","board","planed board"],
+  // Both entries cite Yerushalmi Berakhot V:9 for refusing/declining an office.
+  ["KRU13575","O00835","declining","declining an office"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
