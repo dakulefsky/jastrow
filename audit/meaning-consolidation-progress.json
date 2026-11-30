@@ -14912,5 +14912,25 @@
       }
     ],
     "note": "The generic 'to uncover' candidate is deferred because the source records contain multiple stems; the exact Nifal equivalence is handled separately."
+  },
+  "fortyEighthSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU15739",
+        "jastrow": "Q01339",
+        "krupnikGloss": "to distribute with the shovel",
+        "jastrowGloss": "to distribute",
+        "evidence": "Both entries cite Tosefta Uktzin I:5 and quote the same grain-distribution passage (תבואה שפססה בגורן). Jastrow's original entry explicitly adds '(with the shovel)' outside the extracted italic phrase; the display correction restores that omitted detail."
+      },
+      {
+        "krupnik": "KRU18334",
+        "jastrow": "T00986",
+        "krupnikGloss": "grain worm",
+        "jastrowGloss": "a worm",
+        "evidence": "Both entries cite Bava Batra 91b and refer to the grain worm. Jastrow's original entry says 'name of a worm in grain', with 'in grain' outside the italic phrase; the display correction restores the defining context."
+      }
+    ],
+    "note": "Two source-scoped equivalences accepted from matching citations and original source wording. Display corrections restore reader-extractor omissions; no global synonym rules were added."
   }
 }
