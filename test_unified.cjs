@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,512,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,516,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4527,6 +4527,10 @@ verifyPhaseOneAlternative('KRU16003','Q01821','paying','paying a debt.');
 verifyPhaseOneAlternative('KRU12333','N00086',"leaves","leaves and flowers.");
 verifyPhaseOneAlternative('KRU12368','N00151',"dry","dry land");
 verifyPhaseOneAlternative('KRU13665','O00994',"a plant","a fragrant plant");
+verifyPhaseOneAlternative('KRU06895','H00565',"turning","turning backward");
+verifyPhaseOneAlternative('KRU06464','G00490',"jet of water","jet");
+verifyPhaseOneAlternative('KRU19367','U01768',"a species of olives","rich olive");
+verifyPhaseOneAlternative('KRU18736','U00537',"open road","road");
 verifyPhaseOneAlternative('KRU09555','K00843','a Babylonian festive time','Babylonian festive season');
 verifyPhaseOneAlternative('KRU20054','V00923','forbidden) fat','fat');
 verifyPhaseOneAlternative('KRU20069','V00947','a species of beet','beet');
