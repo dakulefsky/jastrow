@@ -389,6 +389,11 @@
   ["KRU00001","KRU00002","אל ארך אפים.","אין אומרים אל ארך אפים.","The phrase אל ארך אפים is distinct from the separate statement אין אומרים אל ארך אפים ('we do not say...')."],
   ["KRU16632","KRU16633","קאמר.","(מלה שלא ניתנה להתרגם, באה בראש הבינוני הארמי)","The abbreviation קאמר ('he says') is distinct from the grammatical particle קא prefixed to an Aramaic participle."],
   ["KRU14875","KRU14876","עשה ערימה, גדש","כנ״ל. מכות כ״ג ע״ב: ודילמא איערומא מיערמא.","To heap/pile up is distinct from the separate sense of acting craftily/deceiving; shared normalized headword does not establish synonymy."],
+  ["KRU00321","KRU00322","אהלות.","מין צמח","The tractate abbreviation אהלות is distinct from the name of a plant (saltwort)."],
+  ["KRU06654","KRU06655","חגיגה.","חג הסוכות","The abbreviation חגיגה (tractate Chagigah) is distinct from the festival of Sukkot."],
+  ["KRU06654","KRU06655","חגיגה.","קרבן","The abbreviation חגיגה (tractate Chagigah) is distinct from a sacrificial offering."],
+  ["KRU02327","KRU02328","ברוך השם; בעזרת השם.","וב״ש ברוך הוא וברוך שמו.","The abbreviations have different expansions: 'Baruch Hashem/Be'ezrat Hashem' versus 'Baruch Hu u'Varuch Shemo'; they are not equivalent lexical meanings."],
+  ["KRU03144","KRU03145","בעל תשובה; בעלי תריסין.","וב״ל ע״ת בין עשה תשובה ובין לא עשה תשובה.","The first record abbreviates 'penitent' / 'shield-bearers'; the second is a separate phrase about whether one repented or not."],
 ].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];

@@ -262,7 +262,12 @@ assertRejectedPair("KRU12489","KRU12490","אמר, דיבר","היה ישן ונ�
 assertRejectedPair("KRU13083","KRU13084","ניטל ממנו האיסור","נשר ונפל");
 assertRejectedPair("KRU13253","KRU13254","הניע והסיע","שטה מדרך הישר");
 assertRejectedPair("KRU05469","KRU05471","שורה","תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא.");
-assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,322,'all source-reviewed Hebrew non-synonym decisions must be registered');
+assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,327,'all source-reviewed Hebrew non-synonym decisions must be registered');
+assertRejectedPair("KRU00321","KRU00322","אהלות.","מין צמח");
+assertRejectedPair("KRU06654","KRU06655","חגיגה.","חג הסוכות");
+assertRejectedPair("KRU06654","KRU06655","חגיגה.","קרבן");
+assertRejectedPair("KRU02327","KRU02328","ברוך השם; בעזרת השם.","וב״ש ברוך הוא וברוך שמו.");
+assertRejectedPair("KRU03144","KRU03145","בעל תשובה; בעלי תריסין.","וב״ל ע״ת בין עשה תשובה ובין לא עשה תשובה.");
 assertRejectedPair("KRU07748","KRU07749","טהרות.","נפ׳,·– נִטְהַר נעשה טהור");
 assertRejectedPair("KRU07748","KRU07750","טהרות.","היה בהיר");
 assertRejectedPair("KRU07748","KRU07750","טהרות.","היה טהור");
