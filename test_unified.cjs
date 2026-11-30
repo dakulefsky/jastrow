@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,517,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,518,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4532,6 +4532,7 @@ verifyPhaseOneAlternative('KRU06464','G00490',"jet of water","jet");
 verifyPhaseOneAlternative('KRU19367','U01768',"a species of olives","rich olive");
 verifyPhaseOneAlternative('KRU18736','U00537',"open road","road");
 verifyPhaseOneAlternative('KRU18656','U00372',"to swim","swim");
+verifyPhaseOneAlternative('KRU00677','A01073','because of','because of');
 verifyPhaseOneAlternative('KRU09555','K00843','a Babylonian festive time','Babylonian festive season');
 verifyPhaseOneAlternative('KRU20054','V00923','forbidden) fat','fat');
 verifyPhaseOneAlternative('KRU20069','V00947','a species of beet','beet');
