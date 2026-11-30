@@ -17816,5 +17816,114 @@
       }
     ],
     "note": "Six exact source-scoped alternative mappings accepted after matching original cited passages and checking reader phrase emission."
+  },
+  "hebrewPhaseOneThirteenthReview": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "4e05362b443b68e36e5f4cccad42a57702cd93ba",
+    "reviewedNonSynonymPairs": [
+      {
+        "records": [
+          "KRU00161",
+          "KRU00162"
+        ],
+        "meanings": [
+          "עוגן",
+          "עי׳ בָּאיָין. תנח׳ בוב׳ אמור כ״ז: מי שהוא יוצא ואגוז בידו הכל יודעים שהוא נוצה."
+        ],
+        "reason": "An anchor/grappling object is distinct from the אגוז mentioned as an item carried in the Midrashic passage; the second entry is a cross-reference to בָּאיָין, not the nautical object."
+      },
+      {
+        "records": [
+          "KRU00206",
+          "KRU00360"
+        ],
+        "meanings": [
+          "כנ״ל. ב״מ ע״ז ע״א: אוגיר אגורי.",
+          "גל"
+        ],
+        "reason": "The cited phrase אוגיר אגורי concerns hiring workers; it is distinct from גל, a heap/mound."
+      },
+      {
+        "records": [
+          "KRU02052",
+          "KRU02053"
+        ],
+        "meanings": [
+          "שדרכו להאריך",
+          "עי׳ אַרְכוֹן. ב״ב קס״ד ע״ב: בשנת פלוני ארכן."
+        ],
+        "reason": "'Long-tongued' is an adjectival description; the second is a dated historical term/name cited as ארכן. The shared consonants do not establish equivalence."
+      },
+      {
+        "records": [
+          "KRU02628",
+          "KRU02629"
+        ],
+        "meanings": [
+          "חיות הבית",
+          "עי׳ בָּיְיתוֹס 1. תוס׳ יומא א׳ י״ד: מרתא בת בייתות."
+        ],
+        "reason": "Domestic animals are distinct from the personal/family name in the citation (Marta bat Baytus)."
+      },
+      {
+        "records": [
+          "KRU02813",
+          "KRU02814"
+        ],
+        "meanings": [
+          "מין אגס",
+          "עי׳ בְּכָא. ברכ׳ ה׳ ע״ב: חזייה דהוה בכי ר׳ אליעזר."
+        ],
+        "reason": "A pear variety is distinct from the crying verb referenced by the cited Berakhot passage."
+      },
+      {
+        "records": [
+          "KRU02814",
+          "KRU02815"
+        ],
+        "meanings": [
+          "עי׳ בְּכָא. ברכ׳ ה׳ ע״ב: חזייה דהוה בכי ר׳ אליעזר.",
+          "שם מקום"
+        ],
+        "reason": "The crying verb in the Berakhot citation is distinct from the place-name sense documented in the second entry."
+      },
+      {
+        "records": [
+          "KRU03406",
+          "KRU03408"
+        ],
+        "meanings": [
+          "בשודא דדייני, בשבועה דאורייתא.",
+          "ט״ש צא״ת בור שחת, דומא טיט היון, שאול צלמות, ארץ תחתית."
+        ],
+        "reason": "These are different abbreviation expansions: legal phrases in the first entry versus a list of biblical/underworld terms in the second."
+      },
+      {
+        "records": [
+          "KRU03634",
+          "KRU03691"
+        ],
+        "meanings": [
+          "שם איש",
+          "עי׳ גָּדַשׁ 1. ב״ק פ״ו מ״ג: המגדש בתוך שדה חבירו שלא ברשות."
+        ],
+        "reason": "A man's personal name is distinct from the verbal sense 'to heap/pile up' in the cited Bava Kamma passage."
+      },
+      {
+        "records": [
+          "KRU03716",
+          "KRU03718"
+        ],
+        "meanings": [
+          "אפע׳. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.",
+          "בור"
+        ],
+        "reason": "The Aphel verbal form in the Berakhot citation is distinct from the noun בור ('pit'); verbal and nominal source senses are unrelated."
+      }
+    ],
+    "addedReviewedNonSynonymPairs": 9,
+    "previousReviewedNonSynonymPairs": 324,
+    "newReviewedNonSynonymPairs": 333,
+    "note": "Nine clear Hebrew false-positive candidates were excluded: unrelated referents, a personal name versus a verbal sense, distinct abbreviation expansions, and a verbal form versus a noun. No new synonym mapping was added; all uncertain or partially overlapping cases remain deferred."
   }
 }
