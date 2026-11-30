@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,486,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,485,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4575,7 +4575,7 @@ verifyPhaseOneAlternative('KRU13508','O00718','a condition the now-fulfillment o
 verifyPhaseOneAlternative('KRU03195','B01107','to be small','to be small');
 verifyPhaseOneAlternative('KRU03195','B01107','to want','to want');
 verifyPhaseOneAlternative('KRU03319','B01237','to strengthen','to strengthen');
-verifyPhaseOneAlternative('KRU03319','B01237','to perforate','to perforate');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU03319','B01237','to perforate','to permeate, perforate')),'the whole reader phrase must remain deferred rather than mapping a non-emitted subphrase');
 verifyPhaseOneAlternative('KRU02689','B01246','creature','creature');
 verifyPhaseOneAlternative('KRU03413','B01347','ripening','ripening');
 verifyPhaseOneAlternative('KRU03413','B01347','cooking','cooking');
