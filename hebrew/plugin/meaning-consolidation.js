@@ -334,6 +334,14 @@
   ["KRU19935","KRU19936","מיץ, עסיס","עיקר, שארית","Juice/essence is distinct from the main part or remainder/residue."],
   ["KRU19960","KRU19961","שנינו במשנה","עשן","The phrase 'it is stated in the Mishnah' is distinct from smoke."],
   ["KRU19960","KRU19961","שנינו במשנה","ריח רע <","The phrase 'it is stated in the Mishnah' is distinct from stench/bad smell."],
+  ["KRU00537","KRU00538","עי׳ עוּר. ירוש׳ ע״ז פ״ב מ׳ ע״ד: אור דשערין.","אש","The first record is an obscure cross-reference for the barley/עור form; it is distinct from אור meaning fire."],
+  ["KRU00537","KRU00538","עי׳ עוּר. ירוש׳ ע״ז פ״ב מ׳ ע״ד: אור דשערין.","ערב","The barley/עור cross-reference is distinct from the separate evening sense of אוֹר."],
+  ["KRU00558","KRU00559","[אוּרֵיה] עי׳ עוּר. ירוש׳ שבי׳ פ״ג ל״ד ע״ד: אנא חמית משך דחיוי עבד אורי וכו׳.","שם אמורא","The obscure אוריה/עור cross-reference is not the personal name Uri, an Amora."],
+  ["KRU00697","KRU00699","איתא.","ירוש׳ עיר׳ פ״ג כ״א ע״ב: אי אידא אי אידא.","The abbreviation איתא ('it is stated') is distinct from the interrogative/pronominal אי in the cited expression."],
+  ["KRU00697","KRU00699","איתא.","לא, אין","The abbreviation איתא is distinct from the negative particle אי ('not')."],
+  ["KRU00697","KRU00699","איתא.","מכי׳ מס׳ דפסחא ו׳ ח׳: אי ביום ההוא יכול מבעוד יום.","The abbreviation איתא is distinct from the conditional particle אי ('if')."],
+  ["KRU00697","KRU00699","איתא.","או","The abbreviation איתא is distinct from the disjunctive conjunction אי ('or')."],
+  ["KRU00697","KRU00700","איתא.","מה״ת, או","The abbreviation איתא is distinct from the conjunction אֵי ('or')."],
 ].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];
