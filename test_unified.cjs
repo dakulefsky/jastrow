@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,527,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,528,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4558,6 +4558,8 @@ const smoothRockGloss=verifyPhaseOneAlternative('KRU18709','U00479','rock','smoo
 assert.equal(smoothRockGloss.text,'smooth rock','the shared Targum Proverbs rock sense should retain Jastrow’s supported specific wording');
 const plantTwinsGloss=verifyPhaseOneAlternative('KRU19765','V00426','twins (of plants)','twins');
 assert.equal(plantTwinsGloss.text,'twins of plants (two grown together)','the shared Succah 36a plant-twins sense should display once with both source details');
+const moonWaningGloss=verifyPhaseOneAlternative('KRU15002','Q00076','the waning of the moon','the decrease of the moon');
+assert.equal(moonWaningGloss.text,'waning of the moon','the shared Pesiqta Rabbati lunar sense should display once');
 verifyPhaseOneAlternative('KRU09555','K00843','a Babylonian festive time','Babylonian festive season');
 verifyPhaseOneAlternative('KRU20054','V00923','forbidden) fat','fat');
 verifyPhaseOneAlternative('KRU20069','V00947','a species of beet','beet');
@@ -4732,3 +4734,6 @@ assert(U.deferredSourceGlossPairs.has(decisionKey("KRU18656","U00373","to swim",
 
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16515','R00567','swelling, morbid growth','growth, sprout, plant')),'ordinary plant growth must remain distinct from pathological swelling');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18405','T01122','to grow hot','to bubble, boil, be hot')),'the Qal boiling/hot sense must remain deferred from the Hifil grow-hot sense');
+
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU04069','C00663','Emperor Caius Caligula','Caius, Gaius')),'general Gaius must remain distinct from Emperor Caius Caligula');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU04069','C00663','Caius, Gaius','Emperor Caius Caligula')),'Emperor Caius Caligula must remain distinct from the general Gaius name');
