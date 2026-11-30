@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,460,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,465,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4541,3 +4541,21 @@ assert(U.deferredSourceGlossPairs.has(decisionKey('KRU09443','K00708','beam, pol
  'the general beam/pole sense must remain distinct from the loom-beam phrase');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU19586','V00089','merchant','travelling merchant, vendor')),
  'the general merchant category must remain distinct from travelling merchant');
+
+ 
+// Second superficial English batch: source-scoped alternatives and safeguards.
+verifyPhaseOneAlternative('KRU18333','T00984','murder','case of murder');
+verifyPhaseOneAlternative('KRU18333','T00984','execution','capital execution');
+verifyPhaseOneAlternative('KRU18414','T01139','band (of men)','band');
+verifyPhaseOneAlternative('KRU18995','U01014','a sort of cakes','cakes');
+verifyPhaseOneAlternative('KRU12543','N00465','to vow to be a Nazarite','to vow');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18405','T01122','to bubble, to boil','to heat, boil')),
+ 'base-form boiling and derived heating must remain separate');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU19013','U01047','a vessel','earthen vessel')),
+ 'a generic vessel must not automatically absorb the specific earthen-vessel meaning');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU16042','Q01901','provision support','provision, maintenance, outfit')),
+ 'the bundled provision/maintenance/outfit gloss must remain deferred');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18315','T00944','to loosen','to loosen, let go')),
+ 'the different source-form loosening phrases must remain deferred');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU19167','U01380','to boil','to boil thoroughly, boil to a pulp, seethe')),
+ 'generic boiling and intensive seething must remain distinct pending review');

@@ -2397,6 +2397,13 @@
   ["KRU15945","Q01730","the festival of the midwinter solstice","the day of the midwinter solstice","Deferred: the sources identify the same solstice observance but differ between the festival and the day; preserve the distinction for Phase 2."],
   ["KRU09443","K00708","beam, pole","beam of the loom","Deferred: Jastrow distinguishes a loom-beam from the broader beam/pole sense; the shared object class does not establish a one-to-one equivalence."],
   ["KRU19586","V00089","merchant","travelling merchant, vendor","Deferred: Jastrow specifies a travelling merchant/vendor while Krupnik gives the broader merchant category; retain the scope distinction pending source review."],
+
+  // Kept separate for Phase 2 because of stem, breadth, or bundled-sense differences.
+  ["KRU18405","T01122","to bubble, to boil","to heat, boil","Deferred: the candidate crosses the base-form Qal bubble/boil gloss with Jastrow's separate derived Pi. heat/boil phrase; preserve the grammatical-form distinction."],
+  ["KRU19013","U01047","a vessel","earthen vessel","Deferred: Krupnik gives a broad vessel category while Jastrow identifies a specific earthen vessel; the shared passage does not prove one-to-one equivalence."],
+  ["KRU16042","Q01901","provision support","provision, maintenance, outfit","Deferred: Jastrow bundles provision, maintenance, and outfit, while Krupnik's support gloss does not isolate which alternative is intended."],
+  ["KRU18315","T00944","to loosen","to loosen, let go","Deferred: the candidate glosses arise from different source-form/sense segments and examples; preserve until the stem and phrase boundaries are checked."],
+  ["KRU19167","U01380","to boil","to boil thoroughly, boil to a pulp, seethe","Deferred: Jastrow's more intensive seething wording is narrower than Krupnik's generic boil; the entry also distinguishes multiple derived forms."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -3034,6 +3041,13 @@
   ["KRU20111","V01015","leather bag","bag"],
   // Both give Hifil sense 2 and cite the same Yerushalmi Yevamot debate.
   ["KRU20117","V01026","to debate","to resist, fight, wrestle in debate"],
+
+  // Second conservative phase-one batch; source-scoped only.
+  ["KRU18333","T00984","murder","case of murder","capital-murder-sense","capital-murder-sense"],
+  ["KRU18333","T00984","execution","capital execution","capital-murder-sense","capital-murder-sense"],
+  ["KRU18414","T01139","band (of men)","band"],
+  ["KRU18995","U01014","a sort of cakes","cakes"],
+  ["KRU12543","N00465","to vow to be a Nazarite","to vow"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){

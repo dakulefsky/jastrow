@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 455 retained alternative-level mappings (1,955 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 460 retained alternative-level mappings (1,960 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 455,
+    "reviewedSourceAlternativePairCount": 460,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact reader-emitted Jastrow phrase alternative with one alternative embedded in a longer Krupnik gloss. Unmatched alternatives and numbered senses remain separate unless independently reviewed; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "86dc9c1c7c0a78792e2a901961135313447628ba",
-    "latestGeneratedFromCommit": "86dc9c1c7c0a78792e2a901961135313447628ba",
+    "generatedFromCommit": "8c7dfbba7e423ddad5017eab4285427b4a4200e6",
+    "latestGeneratedFromCommit": "8c7dfbba7e423ddad5017eab4285427b4a4200e6",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,14 +72,14 @@
     "exactAlternativeCandidates": 2915,
     "runtimeRuleHandledCandidates": 2440,
     "ambiguityFlaggedExactCandidates": 475,
-    "nonExactSemanticCandidates": 672,
-    "rejectedKnownCandidates": 176,
-    "deferredKnownCandidates": 204,
-    "candidates": 3587,
-    "reviewedSourceAlternativePairCount": 455,
+    "nonExactSemanticCandidates": 661,
+    "rejectedKnownCandidates": 177,
+    "deferredKnownCandidates": 210,
+    "candidates": 3576,
+    "reviewedSourceAlternativePairCount": 460,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1147,
-    "note": "Candidate inventory regenerated from all 47,919 original source entries at the current validated branch checkpoint. It contains 3,587 rows: 2,440 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 672 non-exact semantic candidates. 176 known false positives are rejected and 204 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,147 candidates (475 ambiguity-flagged exact plus 672 non-exact). This is a review inventory, not an approval list.",
+    "manualReviewCandidates": 1136,
+    "note": "Candidate inventory regenerated from all 47,919 original source entries at validated commit 8c7dfbba7e423ddad5017eab4285427b4a4200e6. It contains 3,576 rows: 2,440 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 661 non-exact semantic candidates. 177 known false positives are rejected and 210 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,136 candidates (475 ambiguity-flagged exact plus 661 non-exact). This is a review inventory, not an approval list.",
     "curatedSynonymFamilies": 23
   },
   "reviewedTranche": {
@@ -357,7 +357,7 @@
         "meaning": "gullet"
       }
     ],
-    "note": "Hebrew consolidation uses original Krupnik/Silbermann Hebrew source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 2 exact partial-sense cross-references, 150 source-reviewed non-synonym candidates excluded from the review queue, and 12 ambiguous pairs explicitly deferred. The candidate builder now regression-checks that the KRU19026/KRU19092 mucus pair and KRU03025/KRU03026 citation-only pair stay out of the queue using exact candidate gloss fields.",
+    "note": "Hebrew consolidation uses original Krupnik/Silbermann Hebrew source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 2 exact partial-sense cross-references, 179 source-reviewed non-synonym candidates excluded from the review queue, and 12 ambiguous pairs explicitly deferred. The candidate builder now regression-checks that the KRU19026/KRU19092 mucus pair and KRU03025/KRU03026 citation-only pair stay out of the queue using exact candidate gloss fields.",
     "reviewedSenseSegmentPairs": 3,
     "reviewedSenseSegmentPairDetails": [
       {
@@ -392,25 +392,25 @@
       }
     ],
     "candidateInventory": {
-      "generatedFromCommit": "86dc9c1c7c0a78792e2a901961135313447628ba",
-      "latestGeneratedFromCommit": "86dc9c1c7c0a78792e2a901961135313447628ba",
+      "generatedFromCommit": "8c7dfbba7e423ddad5017eab4285427b4a4200e6",
+      "latestGeneratedFromCommit": "8c7dfbba7e423ddad5017eab4285427b4a4200e6",
       "sourceRecords": 20177,
       "uniqueHeadwordForms": 20104,
       "repeatedHeadwordForms": 1726,
-      "candidates": 388,
+      "candidates": 375,
       "runtimeRuleHandledCandidates": 1,
-      "manualReviewCandidates": 387,
+      "manualReviewCandidates": 374,
       "evidenceCounts": {
         "exact-gloss": 1,
         "shared-content-terms": 0,
-        "different-glosses": 105,
+        "different-glosses": 92,
         "missing-gloss": 282
       },
       "reviewedNonSynonymPairs": 179,
       "deferredSynonymPairs": 12,
       "reviewedSenseSegmentPairs": 3,
       "partialHebrewOverlap": 1,
-      "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at the current validated branch checkpoint. It contains 388 candidate rows: 1 guarded exact-alternative runtime match and 387 manual-review candidates. The explicit KRU04418→KRU04454 Gittin 68a see-reference remains resolved as a third exact partial-sense mapping; 179 reviewed non-synonym pairs and 12 ambiguous deferred pairs remain registered. Thirteen additional exact source-pair non-synonym decisions were added on 2026-11-30; candidate totals await the regenerated artifact."
+      "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at validated commit 8c7dfbba7e423ddad5017eab4285427b4a4200e6. It contains 375 candidate rows: 1 guarded exact-alternative runtime match and 374 manual-review candidates. The explicit KRU04418→KRU04454 Gittin 68a see-reference remains resolved as a third exact partial-sense mapping; 179 reviewed non-synonym pairs and 12 ambiguous deferred pairs remain registered."
     },
     "reviewedNonSynonymPairs": [
       {
@@ -2381,9 +2381,229 @@
           "טוב ומעולה"
         ],
         "reason": "ערב יום means the eve of a day; טוב ומעולה means good or excellent."
+      },
+      {
+        "records": [
+          "KRU07635",
+          "KRU07636"
+        ],
+        "meanings": [
+          "רופף",
+          "זמם"
+        ],
+        "reason": "The gloss 'loose/weak' is an adjective/state; זמם means to plan or plot. They are distinct meanings."
+      },
+      {
+        "records": [
+          "KRU08375",
+          "KRU08376"
+        ],
+        "meanings": [
+          "יפה, טוב",
+          "יופי"
+        ],
+        "reason": "יפה/טוב is adjectival ('nice, good'); יופי is the noun 'beauty'. Preserve the grammatical distinction."
+      },
+      {
+        "records": [
+          "KRU08722",
+          "KRU08736"
+        ],
+        "meanings": [
+          "ביסס ובנה",
+          "1) חבש"
+        ],
+        "reason": "To establish/build is not to bind or bandage; the verbs describe different actions."
+      },
+      {
+        "records": [
+          "KRU09359",
+          "KRU09360"
+        ],
+        "meanings": [
+          "השתחויה",
+          "1) בנין בצורת קשת, קמרון"
+        ],
+        "reason": "Prostration/bowing is distinct from an architectural arch or vault."
+      },
+      {
+        "records": [
+          "KRU09399",
+          "KRU09400"
+        ],
+        "meanings": [
+          "מלתעה",
+          "דְאַקְלִידָא שן המפתח"
+        ],
+        "reason": "A molar is a tooth; a key-bit is a part of a key. The shared tooth imagery does not make them synonyms."
+      },
+      {
+        "records": [
+          "KRU11779",
+          "KRU11780"
+        ],
+        "meanings": [
+          "ממין, מסוג, תמצית",
+          "מין פרי"
+        ],
+        "reason": "'Of a kind/nature, essence' is not the wild-strawberry plant."
+      },
+      {
+        "records": [
+          "KRU12454",
+          "KRU12455"
+        ],
+        "meanings": [
+          "יפה, נאה",
+          "בארץ ישראל"
+        ],
+        "reason": "Handsome/beautiful is an adjective; the other entry is a place in the Land of Israel."
+      },
+      {
+        "records": [
+          "KRU12461",
+          "KRU12462"
+        ],
+        "meanings": [
+          "כסא אורג",
+          "פ״מ ס״ז ע״א: את ונוולא אחי."
+        ],
+        "reason": "A weaver's loom/seat is an object; the other record identifies a personal name in a citation."
+      },
+      {
+        "records": [
+          "KRU12496",
+          "KRU12497"
+        ],
+        "meanings": [
+          "האות הי״ד בא״ב",
+          "דג"
+        ],
+        "reason": "The fourteenth letter of the alphabet is not a fish."
+      },
+      {
+        "records": [
+          "KRU12831",
+          "KRU12833"
+        ],
+        "meanings": [
+          "הבעיר אש בתנור",
+          "עלה"
+        ],
+        "reason": "Lighting a fire in an oven is distinct from going up/rising."
+      },
+      {
+        "records": [
+          "KRU13124",
+          "KRU13125"
+        ],
+        "meanings": [
+          "היה שבֵע",
+          "צבה, נעשה נפוח"
+        ],
+        "reason": "Being satisfied is distinct from swelling/becoming bloated."
+      },
+      {
+        "records": [
+          "KRU13106",
+          "KRU13613"
+        ],
+        "meanings": [
+          "זקנה",
+          "מצפה"
+        ],
+        "reason": "Old age is distinct from a watchpost/lookout."
+      },
+      {
+        "records": [
+          "KRU13106",
+          "KRU13613"
+        ],
+        "meanings": [
+          "זקנה",
+          "צפיה, תקוה"
+        ],
+        "reason": "Old age is distinct from hope or expectation."
+      },
+      {
+        "records": [
+          "KRU13667",
+          "KRU13668"
+        ],
+        "meanings": [
+          "כסא",
+          "שכר"
+        ],
+        "reason": "A stool/chair is an object; שכר means wages or salary."
+      },
+      {
+        "records": [
+          "KRU13830",
+          "KRU13835"
+        ],
+        "meanings": [
+          "ארוחה, משתה",
+          "עונש"
+        ],
+        "reason": "A meal/feast is distinct from punishment or visitation."
+      },
+      {
+        "records": [
+          "KRU14885",
+          "KRU14887"
+        ],
+        "meanings": [
+          "שפשף את הגרון",
+          "הועיד, הזמין"
+        ],
+        "reason": "Gargling is distinct from appointing, summoning, or inviting."
+      },
+      {
+        "records": [
+          "KRU14958",
+          "KRU14959"
+        ],
+        "meanings": [
+          "נטלטל ממקום למקום",
+          "בלה מזוקן"
+        ],
+        "reason": "Being moved from place to place is distinct from becoming worn out with age."
+      },
+      {
+        "records": [
+          "KRU15180",
+          "KRU15181"
+        ],
+        "meanings": [
+          "נוח",
+          "1) נתרבה"
+        ],
+        "reason": "Resting/being at ease is distinct from increasing or growing."
+      },
+      {
+        "records": [
+          "KRU15437",
+          "KRU15439"
+        ],
+        "meanings": [
+          "בור",
+          "פרי"
+        ],
+        "reason": "A pit/cistern is distinct from fruit."
+      },
+      {
+        "records": [
+          "KRU15437",
+          "KRU15439"
+        ],
+        "meanings": [
+          "בור",
+          "תועלת, הנאה, שימוש"
+        ],
+        "reason": "A pit/cistern is distinct from usufruct, benefit, or use."
       }
     ],
-    "reviewedNonSynonymPairCount": 179,
+    "reviewedNonSynonymPairCount": 199,
     "deferredSynonymPairs": [
       {
         "records": [
@@ -11373,31 +11593,31 @@
     ]
   },
   "latestValidation": {
-    "commit": "86dc9c1c7c0a78792e2a901961135313447628ba",
+    "commit": "8c7dfbba7e423ddad5017eab4285427b4a4200e6",
     "date": "2026-11-30",
     "counts": {
       "sourceScopedWholeGlossMappings": 1500,
-      "sourceScopedAlternativeMappings": 455,
+      "sourceScopedAlternativeMappings": 460,
       "curatedSynonymFamilies": 23,
-      "readerVerifiedJastrowPhrases": 1955,
-      "remainingCandidateRows": 3587,
+      "readerVerifiedJastrowPhrases": 1960,
+      "remainingCandidateRows": 3576,
       "runtimeRuleHandledExactAlternatives": 2440,
       "ambiguityFlaggedExactCandidates": 475,
-      "nonExactSemanticCandidates": 672,
-      "rejectedKnownCandidates": 176,
-      "deferredKnownCandidates": 204,
+      "nonExactSemanticCandidates": 661,
+      "rejectedKnownCandidates": 177,
+      "deferredKnownCandidates": 210,
       "hebrewReviewedSynonymPairs": 12,
-      "hebrewReviewedNonSynonymPairs": 166,
+      "hebrewReviewedNonSynonymPairs": 179,
       "hebrewDeferredPairs": 12,
-      "hebrewRemainingCandidateRows": 388,
-      "hebrewManualReviewCandidates": 387
+      "hebrewRemainingCandidateRows": 375,
+      "hebrewManualReviewCandidates": 374
     },
     "checks": {
-      "unifiedMeaningTests": "passed",
+      "unifiedMeaningTests": "passed: test_unified.cjs, including source-scoped English mappings and rejected/deferred safeguards",
       "communityDictionary": "passed",
-      "phraseExtractorAudit": "passed: all 1,955 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
-      "hebrewConsolidation": "passed: source/grouping tests, Hebrew UI/offline checks, and review-queue build",
-      "candidateInventory": "passed: rebuilt from all 47,919 original source entries",
+      "phraseExtractorAudit": "passed: all 1,960 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
+      "hebrewConsolidation": "passed: source/grouping tests, 179 reviewed non-synonym decisions, Hebrew UI/offline checks, and review-queue build",
+      "candidateInventory": "passed: rebuilt from all 47,919 original English source entries and all 20,177 Hebrew source records",
       "englishOfflineBavliBuild": "passed",
       "englishDictionaryLookup": "passed",
       "hebrewOfflineSteinsaltzBavliBuild": "passed",
@@ -11405,7 +11625,7 @@
       "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start native submenu",
       "releaseWorkflow": "passed: complete English and Hebrew offline builds, dictionary/selection lookup, phrase audit, and all English/Hebrew Chromium regressions; English and Hebrew publishing, store-card updates, and installable release steps were skipped because this is an open PR branch."
     },
-    "regressionCoverage": "Source-specific phrase mappings, unreviewed lookalike safeguards, hyphenation-specific target groups, exact reader phrase audit, separate numbered-sense buckets, and Hebrew homonym/non-synonym registry coverage.",
+    "regressionCoverage": "Source-specific phrase mappings, unreviewed lookalike safeguards, numbered-sense grouping, exact reader phrase audit, Hebrew homonym/non-synonym registry coverage.",
     "publishing": "No publishing occurred. English and Hebrew validator/store publishing steps were skipped because the branch is not main; store-card changes and installable release steps were also skipped."
   },
   "eightyNinthReviewedTranche": {
@@ -13517,7 +13737,13 @@
         "reason": "Jastrow specifies a travelling merchant/vendor while Krupnik gives the broader merchant category."
       }
     ],
-    "policy": "Approve only same-referent source phrases; retain all broader/narrower, numbered-sense, grammatical, and source-context distinctions."
+    "policy": "Approve only same-referent source phrases; retain all broader/narrower, numbered-sense, grammatical, and source-context distinctions.",
+    "validation": {
+      "commit": "8c7dfbba7e423ddad5017eab4285427b4a4200e6",
+      "status": "passed",
+      "readerPhraseCount": 1960,
+      "englishManualCandidates": 1136
+    }
   },
   "hebrewPhaseOneReview": {
     "date": "2026-11-30",
@@ -13670,6 +13896,326 @@
     "addedReviewedNonSynonymPairs": 13,
     "previousReviewedNonSynonymPairs": 166,
     "newReviewedNonSynonymPairs": 179,
-    "note": "Thirteen clear false-positive candidate rows were excluded from the Hebrew synonym queue. No Hebrew synonyms were added in this batch; the twelve previously approved synonym pairs and twelve ambiguous deferrals remain unchanged. Candidate totals will be refreshed by the next inventory build."
+    "note": "Thirteen clear false-positive candidate rows were excluded from the Hebrew synonym queue. No Hebrew synonyms were added in this batch; the twelve previously approved synonym pairs and twelve ambiguous deferrals remain unchanged. Candidate totals will be refreshed by the next inventory build.",
+    "validation": {
+      "commit": "8c7dfbba7e423ddad5017eab4285427b4a4200e6",
+      "status": "passed",
+      "manualCandidates": 374
+    }
+  },
+  "twentySecondSemanticTranche": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "8c7dfbba7e423ddad5017eab4285427b4a4200e6",
+    "accepted": [
+      {
+        "krupnik": "KRU18333",
+        "jastrow": "T00984",
+        "krupnikGloss": "murder",
+        "jastrowGloss": "case of murder",
+        "evidence": "Both entries define the same capital-murder case and cite Mekhilta Mishpatim section 4; Jastrow's alternatives 'case of murder', 'capital case', and 'capital execution' and Krupnik's 'murder'/'execution' form one legal sense.",
+        "safeguard": "Two source-scoped alternatives share one targetGroup so the full numbered sense stays together; no global murder/execution synonym rule."
+      },
+      {
+        "krupnik": "KRU18333",
+        "jastrow": "T00984",
+        "krupnikGloss": "execution",
+        "jastrowGloss": "capital execution",
+        "evidence": "Same source pair and same capital-murder legal sense as the preceding alternative mapping.",
+        "safeguard": "Grouped only with the paired capital-murder alternatives for these exact source records."
+      },
+      {
+        "krupnik": "KRU18414",
+        "jastrow": "T01139",
+        "krupnikGloss": "band (of men)",
+        "jastrowGloss": "band",
+        "evidence": "Both entries cite Targum Isaiah XXI:9 and identify the same band/group of men; Jastrow separately lists 'chain' and 'band'.",
+        "safeguard": "Only the 'band' segment is mapped; the separate 'chain' segment remains independent."
+      },
+      {
+        "krupnik": "KRU18995",
+        "jastrow": "U01014",
+        "krupnikGloss": "a sort of cakes",
+        "jastrowGloss": "cakes",
+        "evidence": "Both entries cite Targum Yerushalmi Exodus XVI:31 for the same named kind of cakes.",
+        "safeguard": "Exact source-pair mapping only."
+      },
+      {
+        "krupnik": "KRU12543",
+        "jastrow": "N00465",
+        "krupnikGloss": "to vow to be a Nazarite",
+        "jastrowGloss": "to vow",
+        "evidence": "Both entries describe the vow of nazariteship; Jastrow's complete source phrase also preserves 'to abstain' and 'observe nazariteship'.",
+        "safeguard": "Only the 'to vow' alternative is mapped; the separate 'to abstain' sense remains separate."
+      }
+    ],
+    "rejected": [],
+    "deferred": [
+      {
+        "krupnik": "KRU18405",
+        "jastrow": "T01122",
+        "krupnikGloss": "to bubble, to boil",
+        "jastrowGloss": "to heat, boil",
+        "reason": "The candidate crosses a base-form Qal bubble/boil gloss with Jastrow's separate derived Pi. heat/boil phrase."
+      },
+      {
+        "krupnik": "KRU19013",
+        "jastrow": "U01047",
+        "krupnikGloss": "a vessel",
+        "jastrowGloss": "earthen vessel",
+        "reason": "Krupnik gives a broad vessel category while Jastrow identifies a specific earthen vessel."
+      },
+      {
+        "krupnik": "KRU16042",
+        "jastrow": "Q01901",
+        "krupnikGloss": "provision support",
+        "jastrowGloss": "provision, maintenance, outfit",
+        "reason": "Jastrow bundles provision, maintenance, and outfit, while Krupnik's support gloss does not isolate which alternative is intended."
+      },
+      {
+        "krupnik": "KRU18315",
+        "jastrow": "T00944",
+        "krupnikGloss": "to loosen",
+        "jastrowGloss": "to loosen, let go",
+        "reason": "The candidate glosses arise from different source-form/sense segments and examples; preserve until the stem and phrase boundaries are checked."
+      },
+      {
+        "krupnik": "KRU19167",
+        "jastrow": "U01380",
+        "krupnikGloss": "to boil",
+        "jastrowGloss": "to boil thoroughly, boil to a pulp, seethe",
+        "reason": "Jastrow's more intensive seething wording is narrower than Krupnik's generic boil; the entry also distinguishes multiple derived forms."
+      }
+    ],
+    "policy": "Approve only source-specific, reader-emitted alternatives with matching referents and sense boundaries; defer broader/narrower, stem, and bundled-gloss cases."
+  },
+  "hebrewPhaseOneSecondReview": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "8c7dfbba7e423ddad5017eab4285427b4a4200e6",
+    "reviewedNonSynonymPairs": [
+      {
+        "records": [
+          "KRU07635",
+          "KRU07636"
+        ],
+        "meanings": [
+          "רופף",
+          "זמם"
+        ],
+        "reason": "The gloss 'loose/weak' is an adjective/state; זמם means to plan or plot. They are distinct meanings."
+      },
+      {
+        "records": [
+          "KRU08375",
+          "KRU08376"
+        ],
+        "meanings": [
+          "יפה, טוב",
+          "יופי"
+        ],
+        "reason": "יפה/טוב is adjectival ('nice, good'); יופי is the noun 'beauty'. Preserve the grammatical distinction."
+      },
+      {
+        "records": [
+          "KRU08722",
+          "KRU08736"
+        ],
+        "meanings": [
+          "ביסס ובנה",
+          "1) חבש"
+        ],
+        "reason": "To establish/build is not to bind or bandage; the verbs describe different actions."
+      },
+      {
+        "records": [
+          "KRU09359",
+          "KRU09360"
+        ],
+        "meanings": [
+          "השתחויה",
+          "1) בנין בצורת קשת, קמרון"
+        ],
+        "reason": "Prostration/bowing is distinct from an architectural arch or vault."
+      },
+      {
+        "records": [
+          "KRU09399",
+          "KRU09400"
+        ],
+        "meanings": [
+          "מלתעה",
+          "דְאַקְלִידָא שן המפתח"
+        ],
+        "reason": "A molar is a tooth; a key-bit is a part of a key. The shared tooth imagery does not make them synonyms."
+      },
+      {
+        "records": [
+          "KRU11779",
+          "KRU11780"
+        ],
+        "meanings": [
+          "ממין, מסוג, תמצית",
+          "מין פרי"
+        ],
+        "reason": "'Of a kind/nature, essence' is not the wild-strawberry plant."
+      },
+      {
+        "records": [
+          "KRU12454",
+          "KRU12455"
+        ],
+        "meanings": [
+          "יפה, נאה",
+          "בארץ ישראל"
+        ],
+        "reason": "Handsome/beautiful is an adjective; the other entry is a place in the Land of Israel."
+      },
+      {
+        "records": [
+          "KRU12461",
+          "KRU12462"
+        ],
+        "meanings": [
+          "כסא אורג",
+          "פ״מ ס״ז ע״א: את ונוולא אחי."
+        ],
+        "reason": "A weaver's loom/seat is an object; the other record identifies a personal name in a citation."
+      },
+      {
+        "records": [
+          "KRU12496",
+          "KRU12497"
+        ],
+        "meanings": [
+          "האות הי״ד בא״ב",
+          "דג"
+        ],
+        "reason": "The fourteenth letter of the alphabet is not a fish."
+      },
+      {
+        "records": [
+          "KRU12831",
+          "KRU12833"
+        ],
+        "meanings": [
+          "הבעיר אש בתנור",
+          "עלה"
+        ],
+        "reason": "Lighting a fire in an oven is distinct from going up/rising."
+      },
+      {
+        "records": [
+          "KRU13124",
+          "KRU13125"
+        ],
+        "meanings": [
+          "היה שבֵע",
+          "צבה, נעשה נפוח"
+        ],
+        "reason": "Being satisfied is distinct from swelling/becoming bloated."
+      },
+      {
+        "records": [
+          "KRU13106",
+          "KRU13613"
+        ],
+        "meanings": [
+          "זקנה",
+          "מצפה"
+        ],
+        "reason": "Old age is distinct from a watchpost/lookout."
+      },
+      {
+        "records": [
+          "KRU13106",
+          "KRU13613"
+        ],
+        "meanings": [
+          "זקנה",
+          "צפיה, תקוה"
+        ],
+        "reason": "Old age is distinct from hope or expectation."
+      },
+      {
+        "records": [
+          "KRU13667",
+          "KRU13668"
+        ],
+        "meanings": [
+          "כסא",
+          "שכר"
+        ],
+        "reason": "A stool/chair is an object; שכר means wages or salary."
+      },
+      {
+        "records": [
+          "KRU13830",
+          "KRU13835"
+        ],
+        "meanings": [
+          "ארוחה, משתה",
+          "עונש"
+        ],
+        "reason": "A meal/feast is distinct from punishment or visitation."
+      },
+      {
+        "records": [
+          "KRU14885",
+          "KRU14887"
+        ],
+        "meanings": [
+          "שפשף את הגרון",
+          "הועיד, הזמין"
+        ],
+        "reason": "Gargling is distinct from appointing, summoning, or inviting."
+      },
+      {
+        "records": [
+          "KRU14958",
+          "KRU14959"
+        ],
+        "meanings": [
+          "נטלטל ממקום למקום",
+          "בלה מזוקן"
+        ],
+        "reason": "Being moved from place to place is distinct from becoming worn out with age."
+      },
+      {
+        "records": [
+          "KRU15180",
+          "KRU15181"
+        ],
+        "meanings": [
+          "נוח",
+          "1) נתרבה"
+        ],
+        "reason": "Resting/being at ease is distinct from increasing or growing."
+      },
+      {
+        "records": [
+          "KRU15437",
+          "KRU15439"
+        ],
+        "meanings": [
+          "בור",
+          "פרי"
+        ],
+        "reason": "A pit/cistern is distinct from fruit."
+      },
+      {
+        "records": [
+          "KRU15437",
+          "KRU15439"
+        ],
+        "meanings": [
+          "בור",
+          "תועלת, הנאה, שימוש"
+        ],
+        "reason": "A pit/cistern is distinct from usufruct, benefit, or use."
+      }
+    ],
+    "addedReviewedNonSynonymPairs": 20,
+    "previousReviewedNonSynonymPairs": 179,
+    "newReviewedNonSynonymPairs": 199,
+    "note": "Twenty clear false-positive candidate rows were excluded from the Hebrew synonym queue. No new Hebrew synonym merges were inferred from English similarity alone; the twelve approved synonym pairs and twelve ambiguous deferrals remain unchanged. Candidate totals await the next regenerated inventory."
   }
 }
