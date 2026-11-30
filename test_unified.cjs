@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,467,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,468,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4564,6 +4564,8 @@ assert(U.deferredSourceGlossPairs.has(decisionKey('KRU19167','U01380','to boil',
 // Third superficial English batch: same reader sense under the same headword.
 verifyPhaseOneAlternative('KRU09496','K00775','towards','directed towards');
 verifyPhaseOneAlternative('KRU18989','U01002','board','planed board');
+// Both original records cite Yerushalmi Berakhot V:9 for declining an office.
+verifyPhaseOneAlternative('KRU13575','O00835','declining','declining an office');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18181','T00655','eye-lid','eye-lid with eye-lashes')),
  'the eyelid-with-lashes detail must remain deferred');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18469','U00078','the week of circumcision','a period of seven days, week')),
