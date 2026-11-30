@@ -4588,3 +4588,7 @@ assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU20117','V01026','to 
  'only the debate-specific alternative should be the explicit source-pair mapping');
 assert(!U.reviewedSourceAlternativePairs.has(decisionKey('KRU20117','V01026','to debate','to resist, fight, wrestle in debate')),
  'the full comma-separated action list must not be stored as one indivisible mapping');
+
+// Shared wording across different numbered senses is a false positive.
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13508','O00718','agreement','an implicit condition the non-fulfillment of which annuls the agreement')),
+ 'the contract itself must not merge with the condition that may annul it across numbered senses');

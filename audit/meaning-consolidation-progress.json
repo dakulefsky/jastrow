@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "a7c665eb4f498c7be516f6e80ab6d908cc99c998",
-    "latestGeneratedFromCommit": "a7c665eb4f498c7be516f6e80ab6d908cc99c998",
+    "generatedFromCommit": "1a623c656117e150b95099c7fad8b9644accaa8e",
+    "latestGeneratedFromCommit": "1a623c656117e150b95099c7fad8b9644accaa8e",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,14 +72,14 @@
     "exactAlternativeCandidates": 2913,
     "runtimeRuleHandledCandidates": 2438,
     "ambiguityFlaggedExactCandidates": 475,
-    "nonExactSemanticCandidates": 645,
+    "nonExactSemanticCandidates": 644,
     "rejectedKnownCandidates": 177,
     "deferredKnownCandidates": 218,
-    "candidates": 3558,
+    "candidates": 3557,
     "reviewedSourceAlternativePairCount": 470,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1120,
-    "note": "Candidate inventory regenerated from all 47,919 original source entries at validated commit a7c665eb4f498c7be516f6e80ab6d908cc99c998. It contains 3,558 rows: 2,438 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 645 non-exact semantic candidates. 177 known false positives are rejected and 218 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,120 candidates (475 ambiguity-flagged exact plus 645 non-exact). This is a review inventory, not an approval list.",
+    "manualReviewCandidates": 1119,
+    "note": "Candidate inventory regenerated from all 47,919 original source entries at commit 1a623c656117e150b95099c7fad8b9644accaa8e. It contains 3,557 rows: 2,438 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 644 non-exact semantic candidates. 177 known false positives are rejected and 218 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,119 candidates (475 ambiguity-flagged exact plus 644 non-exact).",
     "curatedSynonymFamilies": 23
   },
   "reviewedTranche": {
@@ -11835,40 +11835,40 @@
     ]
   },
   "latestValidation": {
-    "commit": "29d33f290e8f0a1b140db9056768aef0245a3f4a",
+    "commit": "1a623c656117e150b95099c7fad8b9644accaa8e",
     "date": "2026-11-30",
     "counts": {
       "sourceScopedWholeGlossMappings": 1500,
-      "sourceScopedAlternativeMappings": 465,
+      "sourceScopedAlternativeMappings": 470,
       "curatedSynonymFamilies": 23,
-      "readerVerifiedJastrowPhrases": 1965,
-      "remainingCandidateRows": 3567,
+      "readerVerifiedJastrowPhrases": 1970,
+      "remainingCandidateRows": 3557,
       "runtimeRuleHandledExactAlternatives": 2438,
       "ambiguityFlaggedExactCandidates": 475,
-      "nonExactSemanticCandidates": 654,
+      "nonExactSemanticCandidates": 644,
       "rejectedKnownCandidates": 177,
-      "deferredKnownCandidates": 215,
+      "deferredKnownCandidates": 218,
       "hebrewReviewedSynonymPairs": 12,
-      "hebrewReviewedNonSynonymPairs": 199,
-      "hebrewDeferredPairs": 12,
-      "hebrewRemainingCandidateRows": 355,
-      "hebrewManualReviewCandidates": 354
+      "hebrewReviewedNonSynonymPairs": 221,
+      "hebrewDeferredPairs": 15,
+      "hebrewRemainingCandidateRows": 330,
+      "hebrewManualReviewCandidates": 329
     },
     "checks": {
-      "unifiedMeaningTests": "passed: test_unified.cjs, including source-scoped English mappings and rejected/deferred safeguards",
+      "unifiedMeaningTests": "passed: source-specific English mappings, numbered-sense safeguards, Hebrew grouping tests, and rejected/deferred safeguards",
       "communityDictionary": "passed",
-      "phraseExtractorAudit": "passed: all 1,965 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
-      "hebrewConsolidation": "passed: source/grouping tests, 199 reviewed non-synonym decisions, Hebrew UI/offline checks, and review-queue build",
+      "phraseExtractorAudit": "passed: all 1,970 reviewed whole-gloss and alternative-level Jastrow phrases emitted by JastrowReadingView.phrases",
+      "hebrewConsolidation": "passed: source/grouping tests, 221 reviewed non-synonym decisions, 15 deferred pairs, Hebrew UI/offline checks, and review-queue build",
       "candidateInventory": "passed: rebuilt from all 47,919 original English source entries and all 20,177 Hebrew source records",
-      "englishOfflineBavliBuild": "passed",
-      "englishDictionaryLookup": "passed",
-      "hebrewOfflineSteinsaltzBavliBuild": "passed",
-      "hebrewChromiumAndOfflineBehavior": "passed",
-      "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start native submenu",
-      "releaseWorkflow": "passed: complete English and Hebrew offline builds, dictionary/selection lookup, phrase audit, and all English/Hebrew Chromium regressions; English and Hebrew publishing, store-card updates, and installable release steps were skipped because this is an open PR branch."
+      "englishOfflineBavliBuild": "passed on 130f9e7f78e7cf580a39b740f2022f6674b5bb39",
+      "englishDictionaryLookup": "passed on 130f9e7f78e7cf580a39b740f2022f6674b5bb39",
+      "hebrewOfflineSteinsaltzBavliBuild": "passed on 130f9e7f78e7cf580a39b740f2022f6674b5bb39",
+      "hebrewChromiumAndOfflineBehavior": "passed on 130f9e7f78e7cf580a39b740f2022f6674b5bb39",
+      "englishChromiumRegressions": "passed on 130f9e7f78e7cf580a39b740f2022f6674b5bb39",
+      "releaseWorkflow": "Not completed on 1a623c656117e150b95099c7fad8b9644accaa8e because the workflow was canceled after a progress-only branch advance; the complete English/Hebrew offline and Chromium suite last passed on 130f9e7f78e7cf580a39b740f2022f6674b5bb39. No publishing occurred."
     },
     "regressionCoverage": "Source-specific phrase mappings, unreviewed lookalike safeguards, numbered-sense grouping, exact reader phrase audit, Hebrew homonym/non-synonym registry coverage.",
-    "publishing": "No publishing occurred. English and Hebrew validator/store publishing steps were skipped because the branch is not main; store-card changes and installable release steps were also skipped."
+    "publishing": "No publishing occurred. English and Hebrew store publishing, store-card updates, and installable release steps are skipped on this PR branch."
   },
   "eightyNinthReviewedTranche": {
     "attemptedCandidates": 3,
@@ -14847,20 +14847,33 @@
   },
   "twentyFourthSemanticTranche": {
     "date": "2026-11-30",
-    "reviewedFromInventoryCommit": "8789843470f4dd722568532eaa3589c40e11b4bc",
-    "addedUniqueSourceAlternativePairs": 1,
+    "reviewedFromInventoryCommit": "1a623c656117e150b95099c7fad8b9644accaa8e",
     "accepted": [
       {
-        "krupnik": "KRU13575",
-        "jastrow": "O00835",
-        "krupnikGloss": "declining",
-        "jastrowGloss": "declining an office",
-        "evidence": "Both original entries cite Yerushalmi Berakhot V:9c for the refusal/declining of an office; Jastrow's fuller wording describes the same act as Krupnik's 'declining'.",
-        "safeguard": "Only this exact reader-emitted Jastrow alternative and Krupnik alternative are linked for these two source records; no global synonym rule is created."
+        "krupnik": "KRU13508",
+        "jastrow": "O00718",
+        "krupnikGloss": "a condition the now-fulfillment of which annuls the agreement",
+        "jastrowGloss": "an implicit condition the non-fulfillment of which annuls the agreement",
+        "evidence": "The source entries describe a condition that annuls the contract; the KRU sense is numbered 2 and the Jastrow sense is numbered 3.",
+        "safeguard": "Only this exact condition-sense pair is mapped; the contract/agreement sense is kept separate."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU13508",
+        "jastrow": "O00718",
+        "krupnikGloss": "agreement",
+        "jastrowGloss": "an implicit condition the non-fulfillment of which annuls the agreement",
+        "reason": "Krupnik's sense 1 is the contract itself, while Jastrow's sense 3 is a condition that may annul it. Shared word 'agreement' is not semantic identity."
       }
     ],
     "deferred": [],
-    "policy": "Accept only exact reader-emitted alternatives with matching source-context meaning; retain unrelated or broader senses independently."
+    "validation": {
+      "commit": "1a623c656117e150b95099c7fad8b9644accaa8e",
+      "status": "source-specific mapping and reader tests passed; release workflow was canceled by a progress-only branch advance",
+      "readerPhraseCount": 1970,
+      "englishManualCandidates": 1119
+    }
   },
   "twentyFifthSemanticTranche": {
     "date": "2026-11-30",
