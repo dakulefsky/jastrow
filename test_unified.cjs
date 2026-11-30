@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,492,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,495,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4596,6 +4596,10 @@ verifyPhaseOneAlternative('KRU06746','H00304','fold','fold');
 verifyPhaseOneAlternative('KRU06746','H00304','enclosure','enclosure');
 verifyPhaseOneAlternative('KRU06389','G00490','sprinkling','sprinkling');
 verifyPhaseOneAlternative('KRU06464','G00490','gurgling','gurgling');
+// Tenth English tranche: exact alternatives confirmed by identical source citations.
+verifyPhaseOneAlternative('KRU04989','D00414','fear','fear');
+verifyPhaseOneAlternative('KRU05001','D00430','to press','to press');
+verifyPhaseOneAlternative('KRU05161','D00633','to conclude','conclude');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18181','T00655','eye-lid','eye-lid with eye-lashes')),
  'the eyelid-with-lashes detail must remain deferred');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18469','U00078','the week of circumcision','a period of seven days, week')),
