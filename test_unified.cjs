@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,479,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,486,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4571,6 +4571,14 @@ verifyPhaseOneAlternative('KRU13575','O00835','declining','declining an office')
 verifyPhaseOneAlternative('KRU13653','O00964','clear','clear water');
 // Both entries cite Ketubot 57b for the same conditional defect/annulment rule.
 verifyPhaseOneAlternative('KRU13508','O00718','a condition the now-fulfillment of which annuls the agreement','an implicit condition the non-fulfillment of which annuls the agreement');
+// Seventh conservative batch: exact source alternatives with shared citations.
+verifyPhaseOneAlternative('KRU03195','B01107','to be small','to be small');
+verifyPhaseOneAlternative('KRU03195','B01107','to want','to want');
+verifyPhaseOneAlternative('KRU03319','B01237','to strengthen','to strengthen');
+verifyPhaseOneAlternative('KRU03319','B01237','to perforate','to perforate');
+verifyPhaseOneAlternative('KRU02689','B01246','creature','creature');
+verifyPhaseOneAlternative('KRU03413','B01347','ripening','ripening');
+verifyPhaseOneAlternative('KRU03413','B01347','cooking','cooking');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18181','T00655','eye-lid','eye-lid with eye-lashes')),
  'the eyelid-with-lashes detail must remain deferred');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18469','U00078','the week of circumcision','a period of seven days, week')),
