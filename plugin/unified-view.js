@@ -3153,6 +3153,10 @@
 
   // Both cite Yoma 38a for embracing/clinging to the door.
 
+  // Both cite Sanhedrin VII:6 for the same reflexive Peor-worship action; Jastrow explicitly glosses "to uncover (one's self)".
+  ["KRU15769","Q01396","to uncover oneself","to uncover"],
+  // Both cite Bava Batra 174a for paying a creditor; map only this numbered sense.
+  ["KRU16003","Q01821","paying","paying a debt."],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
