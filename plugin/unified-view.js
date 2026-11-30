@@ -3103,6 +3103,18 @@
   // Both cite Chullin 115b for the same ripening/cooking category.
   ["KRU03413","B01347","ripening","ripening"],
   ["KRU03413","B01347","cooking","cooking"],
+  // Both cite Arakhin 1:1 for the legal distinction between certain and distinct.
+  ["KRU06146","F00014","certain","certain"],
+  ["KRU06146","F00014","distinct","distinct"],
+  // Both cite Sanhedrin 43b for the informer/sycophant meaning.
+  ["KRU05140","D00602","sycophant","sycophant"],
+  // Both cite Shabbat 32a for the sheep-fold meaning; keep KRU's staff/place senses separate.
+  ["KRU06746","H00304","fold","fold"],
+  ["KRU06746","H00304","enclosure","enclosure"],
+  // Both cite Shabbat 95a for sprinkling floors.
+  ["KRU06389","G00490","sprinkling","sprinkling"],
+  // Both cite Targum Psalms 42:8 for the gurgling of gutters.
+  ["KRU06464","G00490","gurgling","gurgling"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
