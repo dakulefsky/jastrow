@@ -4,6 +4,8 @@
  const clean=text=>String(text).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
  const displayCorrections=new Map([
   ['C00635::rearing','rearing (of children)'],
+  // Jastrow's reader phrase omits the object outside italics; restore it from the original source gloss.
+  ['C00367::to roll up','to roll up a scroll of the Law'],
   ['C00799::peat','turf or peat'],
   ['C00469::to gnaw','to gnaw (of mice)'],
   ['C00690::to low','to low (of oxen)'],
@@ -3195,6 +3197,8 @@
   // Both entries cite Gittin 53b for the phrase קנסו שוגג אטו מזיד.
   // Map only Jastrow sense 1's "because of" alternative to Krupnik sense 2.
   ["KRU00677","A01073","because of","because of"],
+  // Both cite Yerushalmi Megillah IV:75b for rolling the Torah scroll; map only this reader alternative.
+  ["KRU03807","C00367","to roll up a scroll of the Law","to roll up"],
 
 ];
  const alternativePairsByRef=new Map();
