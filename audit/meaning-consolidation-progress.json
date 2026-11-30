@@ -9482,20 +9482,20 @@
     ]
   },
   "latestValidation": {
-    "commit": "38c9b225a450ebaadcb3d7bba32ad55bd1de2d6d",
+    "commit": "390bee5464b0d98ad44feb5cfd05675f39caf9aa",
     "date": "2026-12-01",
     "counts": {
       "sourceScopedWholeGlossMappings": 1500,
       "sourceScopedAlternativeMappings": 523,
       "curatedSynonymFamilies": 23,
       "readerVerifiedJastrowPhrases": 2023,
-      "remainingCandidateRows": 3469,
+      "remainingCandidateRows": 3466,
       "runtimeRuleHandledExactAlternatives": 2447,
       "ambiguityFlaggedExactCandidates": 426,
-      "nonExactSemanticCandidates": 596,
+      "nonExactSemanticCandidates": 593,
       "rejectedKnownCandidates": 200,
-      "deferredKnownCandidates": 235,
-      "englishManualReviewCandidates": 1022,
+      "deferredKnownCandidates": 236,
+      "englishManualReviewCandidates": 1019,
       "hebrewReviewedSynonymPairs": 12,
       "hebrewReviewedNonSynonymPairs": 336,
       "hebrewReviewedSenseSegmentPairs": 5,
@@ -9504,11 +9504,11 @@
       "hebrewManualReviewCandidates": 204
     },
     "checks": {
-      "unifiedMeaningTests": "passed: 523 source-scoped alternative mappings; exact Nifal 'to uncover oneself' mapping verified against Berakhot 62a; transitive/derived-form alternatives remain separate",
+      "unifiedMeaningTests": "passed: 523 source-scoped alternative mappings; exact Nifal 'to uncover oneself' mapping verified against Berakhot 62a; generic cross-form 'to uncover' candidate explicitly deferred",
       "communityDictionary": "passed",
       "phraseExtractorAudit": "passed: all 2,023 reviewed whole-gloss and alternative-level Jastrow phrases are emitted by the real Chromium JastrowReadingView.phrases extractor",
       "hebrewConsolidation": "passed: 336 reviewed non-synonym decisions, 5 reviewed source-backed sense-segment/cross-reference mappings, 24 deferred pairs, Hebrew source/grouping tests, Chromium UI/offline behavior, and rebuilt review queue",
-      "candidateInventory": "passed: rebuilt from all 47,919 original English source entries and all 20,177 Hebrew source records; English queue has 1,022 manual candidates and Hebrew queue has 204",
+      "candidateInventory": "passed: rebuilt from all 47,919 original English source entries and all 20,177 Hebrew source records; English queue has 1,019 manual candidates and Hebrew queue has 204",
       "englishOfflineBavliBuild": "passed",
       "englishDictionaryLookup": "passed",
       "hebrewOfflineSteinsaltzBavliBuild": "passed",
@@ -9516,15 +9516,15 @@
       "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start native submenu",
       "releaseWorkflow": "passed: complete English and Hebrew offline builds, dictionary/selection lookup, phrase audit, and English/Hebrew Chromium regressions; publishing, store-card updates, and installable release steps were skipped because this is an open PR branch."
     },
-    "regressionCoverage": "The latest source-scoped Nifal mapping consolidates only Jastrow's 'to uncover one’s self' and Krupnik's 'to uncover oneself', both citing Berakhot 62a; the separate Qal/Piel/Hifil 'to uncover' senses remain unmerged. The earlier ermine-fur mapping restores Jastrow's bracketed '[fur of]' and displays the shared Gen. R. s. 20 sense once. Other display corrections preserve the Torah-scroll object and burial-court explanation, while the Gad Yavan proper-name mapping remains separate from the deity sense. Explicit reviewed source-pair mappings can bridge only their own verified transliteration variants. Five cross-numbered/valency false positives were added to the rejection registry across the latest two review batches. Hebrew homonym, valency, numbered-sense, comma-separated alternative-scope, and deferred nested sub-sense safeguards remain covered.",
+    "regressionCoverage": "The latest Nifal mapping consolidates only Jastrow's 'to uncover one’s self' and Krupnik's 'to uncover oneself', both citing Berakhot 62a. The broader Jastrow 'to uncover' phrase against Krupnik's reflexive sense is explicitly deferred because the Jastrow source record contains several Qal/Piel/Hifil forms; the exact Nifal equivalence remains separate. The ermine-fur mapping restores Jastrow's bracketed '[fur of]' and displays the shared Gen. R. s. 20 sense once. Earlier display corrections preserve the Torah-scroll object and burial-court explanation, while the Gad Yavan proper-name mapping remains separate from the deity sense. Explicit reviewed source-pair mappings can bridge only their own verified transliteration variants. Seven cross-numbered/valency false positives are now rejected across the recent review batches; Hebrew homonym, valency, numbered-sense, comma-separated alternative-scope, and deferred nested sub-sense safeguards remain covered.",
     "publishing": "No publishing occurred. English and Hebrew validator/store publishing, store-card updates, and installable release steps were skipped because the branch is not main.",
     "workflowRuns": {
-      "unifiedMeaningTests": 46531616429,
-      "communityDictionary": 46531616774,
-      "phraseExtractorAudit": 46531616493,
-      "hebrewConsolidation": 46531616458,
-      "candidateInventory": 46531616473,
-      "releaseValidation": 46531616457
+      "unifiedMeaningTests": 46532094367,
+      "communityDictionary": 46532094368,
+      "phraseExtractorAudit": 46532094421,
+      "hebrewConsolidation": 46532094278,
+      "candidateInventory": 46532094449,
+      "releaseValidation": 46532094290
     }
   },
   "eightyNinthReviewedTranche": {
@@ -10840,8 +10840,8 @@
     "policy": "A single headword may have several adjacent lexical senses; approve only the exact source-backed referent and preserve related liturgical, specific, and broad senses separately."
   },
   "inventory": {
-    "generatedFromCommit": "38c9b225a450ebaadcb3d7bba32ad55bd1de2d6d",
-    "latestGeneratedFromCommit": "38c9b225a450ebaadcb3d7bba32ad55bd1de2d6d",
+    "generatedFromCommit": "390bee5464b0d98ad44feb5cfd05675f39caf9aa",
+    "latestGeneratedFromCommit": "390bee5464b0d98ad44feb5cfd05675f39caf9aa",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -10851,15 +10851,15 @@
     "exactAlternativeCandidates": 2873,
     "runtimeRuleHandledCandidates": 2447,
     "ambiguityFlaggedExactCandidates": 426,
-    "nonExactSemanticCandidates": 596,
+    "nonExactSemanticCandidates": 593,
     "rejectedKnownCandidates": 200,
-    "deferredKnownCandidates": 235,
-    "candidates": 3469,
+    "deferredKnownCandidates": 236,
+    "candidates": 3466,
     "reviewedSourceAlternativePairCount": 523,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1022,
+    "manualReviewCandidates": 1019,
     "curatedSynonymFamilies": 23,
-    "note": "Inventory regenerated from all 47,919 original English source entries at validated code checkpoint 38c9b225. It contains 3,469 candidate rows: 2,447 guarded runtime exact-alternative matches, 426 ambiguity-flagged exact candidates, and 596 non-exact semantic candidates. 200 known false positives are rejected and 235 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,022 candidates (426 ambiguity-flagged exact plus 596 non-exact)."
+    "note": "Inventory regenerated from all 47,919 original English source entries at validated code checkpoint 390bee54. It contains 3,466 candidate rows: 2,447 guarded runtime exact-alternative matches, 426 ambiguity-flagged exact candidates, and 593 non-exact semantic candidates. 200 known false positives are rejected and 236 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,019 candidates (426 ambiguity-flagged exact plus 593 non-exact)."
   },
   "fourteenthSemanticTranche": {
     "date": "2026-11-29",
@@ -14473,7 +14473,7 @@
     "note": "Eleven Hebrew false-positive source-meaning pairs were reviewed in this batch. Nine candidate rows were removed in the first regenerated inventory; follow-up inspection caught one citation-only place-name gloss that needed its exact source wording and two additional noun senses sharing one verbal record. Those exact source meanings are now all explicitly excluded; no synonym mapping was added."
   },
   "hebrewCandidateInventory": {
-    "generatedFromCommit": "38c9b225a450ebaadcb3d7bba32ad55bd1de2d6d",
+    "generatedFromCommit": "390bee5464b0d98ad44feb5cfd05675f39caf9aa",
     "sourceRecords": 20177,
     "uniqueHeadwordForms": 20104,
     "repeatedHeadwordForms": 1726,
@@ -14489,7 +14489,7 @@
       "different-glosses": 0,
       "missing-gloss": 204
     },
-    "note": "Hebrew inventory regenerated from 20,177 source records at validated code checkpoint 38c9b225. It contains 205 rows: one handled by the runtime exact-alternative rule and 204 still requiring manual review. The review log records 336 reviewed non-synonym pairs, 24 deferred ambiguous pairs, and 5 reviewed sense-segment mappings."
+    "note": "Hebrew inventory regenerated from 20,177 source records at validated code checkpoint 390bee54. It contains 205 rows: one handled by the runtime exact-alternative rule and 204 still requiring manual review. The review log records 336 reviewed non-synonym pairs, 24 deferred ambiguous pairs, and 5 reviewed sense-segment mappings."
   },
   "thirtyThirdSemanticTranche": {
     "date": "2026-11-30",
@@ -14765,7 +14765,7 @@
     "note": "One conservative exact-alternative mapping accepted after checking the original entries and identical Gittin 53b citation. No global synonym rule or whole-entry merge was added."
   },
   "hebrew": {
-    "generatedFromCommit": "38c9b225a450ebaadcb3d7bba32ad55bd1de2d6d",
+    "generatedFromCommit": "390bee5464b0d98ad44feb5cfd05675f39caf9aa",
     "sourceRecords": 20177,
     "uniqueHeadwordForms": 20104,
     "repeatedHeadwordForms": 1726,
@@ -14781,7 +14781,7 @@
       "different-glosses": 0,
       "missing-gloss": 204
     },
-    "note": "Hebrew inventory regenerated from 20,177 source records at validated code checkpoint 38c9b225. It contains 205 rows: one handled by the runtime exact-alternative rule and 204 still requiring manual review. The review log records 336 reviewed non-synonym pairs, 24 deferred ambiguous pairs, and 5 reviewed sense-segment mappings."
+    "note": "Hebrew inventory regenerated from 20,177 source records at validated code checkpoint 390bee54. It contains 205 rows: one handled by the runtime exact-alternative rule and 204 still requiring manual review. The review log records 336 reviewed non-synonym pairs, 24 deferred ambiguous pairs, and 5 reviewed sense-segment mappings."
   },
   "hebrewPhaseOneFourteenthReview": {
     "date": "2026-11-30",
