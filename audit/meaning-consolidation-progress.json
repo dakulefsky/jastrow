@@ -5957,6 +5957,28 @@
           "growth, sprout, plant"
         ],
         "reason": "Jastrow's candidate is the ordinary growth of a plant or sprout; Krupnik's numbered sense is a pathological swelling/morbid growth. Jastrow separately lists morbid growths and ulcers as a distinct transferred sense, so the general plant-growth phrase must not be paired with it."
+      },
+      {
+        "refs": [
+          "KRU04069",
+          "C00663"
+        ],
+        "glosses": [
+          "Emperor Caius Caligula",
+          "Caius, Gaius"
+        ],
+        "reason": "The Jastrow sense 'Caius, Gaius' is a general gentile-name form used with Lucius; Krupnik's numbered sense is the specific Roman emperor Caligula. Both entries separately contain the Emperor Caius Caligula sense, so this cross-numbered pairing is false."
+      },
+      {
+        "refs": [
+          "KRU04069",
+          "C00663"
+        ],
+        "glosses": [
+          "Caius, Gaius",
+          "Emperor Caius Caligula"
+        ],
+        "reason": "Krupnik's 'Caius, Gaius' is the general gentile-name form, while Jastrow's numbered sense is the specific Emperor Caius Caligula. The exact emperor sense is separately represented in both entries."
       }
     ],
     "deferredSourceGlossPairs": [
@@ -6738,23 +6760,34 @@
       ],
       "rationale": "One close but not securely equivalent cross-form pair deferred for Phase 2."
     },
-    "rejectedSourceGlossPairsAdded": 1,
+    "rejectedSourceGlossPairsAdded": 2,
     "latestRejectedReview": {
       "date": "2026-12-01",
       "pairs": [
         {
           "refs": [
-            "KRU16515",
-            "R00567"
+            "KRU04069",
+            "C00663"
           ],
           "glosses": [
-            "swelling, morbid growth",
-            "growth, sprout, plant"
+            "Emperor Caius Caligula",
+            "Caius, Gaius"
           ],
-          "reason": "Jastrow's candidate is the ordinary growth of a plant or sprout; Krupnik's numbered sense is a pathological swelling/morbid growth. Jastrow separately lists morbid growths and ulcers as a distinct transferred sense, so the general plant-growth phrase must not be paired with it."
+          "reason": "The Jastrow sense 'Caius, Gaius' is a general gentile-name form used with Lucius; Krupnik's numbered sense is the specific Roman emperor Caligula. Both entries separately contain the Emperor Caius Caligula sense, so this cross-numbered pairing is false."
+        },
+        {
+          "refs": [
+            "KRU04069",
+            "C00663"
+          ],
+          "glosses": [
+            "Caius, Gaius",
+            "Emperor Caius Caligula"
+          ],
+          "reason": "Krupnik's 'Caius, Gaius' is the general gentile-name form, while Jastrow's numbered sense is the specific Emperor Caius Caligula. The exact emperor sense is separately represented in both entries."
         }
       ],
-      "rationale": "One broad-versus-pathological false positive rejected after checking Jastrow's separate transferred sense and the Krupnik numbered definition."
+      "rationale": "Two cross-numbered proper-name false positives rejected after checking both entries' separate general-name and emperor senses."
     }
   },
   "thirtyEighthReviewedTranche": {
@@ -14995,5 +15028,42 @@
       }
     ],
     "note": "One source-scoped plant-twins equivalence accepted from the identical Succah 36a citation; no global synonym rule was added."
+  },
+  "fiftyFirstSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU15002",
+        "jastrow": "Q00076",
+        "krupnikGloss": "the waning of the moon",
+        "jastrowGloss": "the decrease of the moon",
+        "evidence": "Both entries cite Pesiqta Rabbati 15 and quote the same lunar passage (אתם מונין לפגמו). Jastrow calls it 'the decrease of the moon'; Krupnik calls it 'the waning of the moon'. The source-specific display uses the concise canonical wording 'waning of the moon'."
+      }
+    ],
+    "rejected": [
+      {
+        "refs": [
+          "KRU04069",
+          "C00663"
+        ],
+        "glosses": [
+          "Emperor Caius Caligula",
+          "Caius, Gaius"
+        ],
+        "reason": "The Jastrow sense 'Caius, Gaius' is a general gentile-name form used with Lucius; Krupnik's numbered sense is the specific Roman emperor Caligula. Both entries separately contain the Emperor Caius Caligula sense, so this cross-numbered pairing is false."
+      },
+      {
+        "refs": [
+          "KRU04069",
+          "C00663"
+        ],
+        "glosses": [
+          "Caius, Gaius",
+          "Emperor Caius Caligula"
+        ],
+        "reason": "Krupnik's 'Caius, Gaius' is the general gentile-name form, while Jastrow's numbered sense is the specific Emperor Caius Caligula. The exact emperor sense is separately represented in both entries."
+      }
+    ],
+    "note": "One exact same-citation lunar equivalence accepted and two cross-numbered proper-name false positives rejected."
   }
 }
