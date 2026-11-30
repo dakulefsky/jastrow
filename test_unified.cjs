@@ -4674,5 +4674,5 @@ assert(U.deferredSourceGlossPairs.has(decisionKey("KRU17105","S00873","the Kiddu
 assert(U.deferredSourceGlossPairs.has(decisionKey("KRU17105","S00873","proclamation of the New Moon or the New Year","proclamation of sanctity; a")),
  'the nested Kiddush sub-sense must remain deferred for Phase 2');
 
-assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU15744','Q01350','to cease','to cause to cease')),
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU15744','Q01350','to cease','to interrupt; to cause to cease; to leave off; to pause')),
  'the Qal act of ceasing must remain distinct from the Hifil act of causing something to cease');
