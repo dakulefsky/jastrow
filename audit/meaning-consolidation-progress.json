@@ -18029,10 +18029,10 @@
         "krupnik": "KRU15744",
         "jastrow": "Q01350",
         "krupnikGloss": "to cease",
-        "jastrowGloss": "to cause to cease",
-        "evidence": "The Krupnik candidate is the Qal/neuter sense 'to cease'; the Jastrow candidate is Hifil 'to cause to cease'. Jastrow separately records the Qal 'to cease' sense citing Sotah IX:9, which is the corresponding match."
+        "jastrowGloss": "to interrupt; to cause to cease; to leave off; to pause",
+        "evidence": "The candidate inventory row is the complete Jastrow Hifil gloss 'to interrupt; to cause to cease; to leave off; to pause' paired with Krupnik's Qal/neuter 'to cease'. Jastrow separately has a Qal 'to cease' sense citing Sotah IX:9, which is the matching source sense."
       }
     ],
-    "note": "One clear cross-binyan false-positive English candidate rejected. This protects the intransitive/causative distinction and leaves the already accepted matching Qal and Hifil source-gloss mappings intact."
+    "note": "One clear cross-binyan false-positive English candidate rejected using the exact complete reader gloss so the review-inventory builder excludes the candidate row. This protects the intransitive/causative distinction and leaves the already accepted matching Qal and Hifil source-gloss mappings intact."
   }
 }
