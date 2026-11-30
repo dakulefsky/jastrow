@@ -357,7 +357,7 @@
         "meaning": "gullet"
       }
     ],
-    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 258 source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
+    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 267 source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
     "reviewedSenseSegmentPairs": 7,
     "reviewedSenseSegmentPairDetails": [
       {
@@ -3250,9 +3250,108 @@
           "הבריא"
         ],
         "reason": "Becoming swollen is distinct from recovering/getting well."
+      },
+      {
+        "records": [
+          "KRU03212",
+          "KRU09687"
+        ],
+        "meanings": [
+          "ירוש׳ חגי׳ א׳ ע״ה ע״ד: מעשה בר׳ יוחנן בן ברוקה ור״א חסמא וכו׳ והקבילו ר׳ יהושע בבקיעין ועי׳ פְּקִיעִין.",
+          "(נוסף לשמות כמה מקומות בארץ ישראל)"
+        ],
+        "reason": "A specific place-name (B'kiin) is not equivalent to the element כפר prefixed to numerous place-names."
+      },
+      {
+        "records": [
+          "KRU18803",
+          "KRU18805"
+        ],
+        "meanings": [
+          "חימם",
+          "1) עי׳ הִשְׁחִין. כת׳ י׳ ע״ב: תמרי משחנן וכו׳. 2) דגר"
+        ],
+        "reason": "The Hifil 'to heat' is distinct from the separate senses 'to hatch' and 'to get warm'."
+      },
+      {
+        "records": [
+          "KRU19032",
+          "KRU19033"
+        ],
+        "meanings": [
+          "יסוד, מסד",
+          "ששה"
+        ],
+        "reason": "Foundation/base is distinct from the numeral six; homonymous headwords."
+      },
+      {
+        "records": [
+          "KRU19306",
+          "KRU19307"
+        ],
+        "meanings": [
+          "רבית",
+          "מדה וגבול"
+        ],
+        "reason": "Interest/usury is distinct from measure/proportion/limit."
+      },
+      {
+        "records": [
+          "KRU19444",
+          "KRU19445"
+        ],
+        "meanings": [
+          "הזוקף את השער",
+          "מתח והושיט"
+        ],
+        "reason": "Currying/combing an animal is distinct from stretching/reaching out."
+      },
+      {
+        "records": [
+          "KRU19489",
+          "KRU19490"
+        ],
+        "meanings": [
+          "נתרגל ונסתגל",
+          "1) עי׳ אַשְׁרֵשׁ. תרג׳ תה׳ פ׳ י׳ (ותשרש שרשיה): ושרשתא שורשיהון. 2) עקר מן השורש"
+        ],
+        "reason": "Becoming accustomed is distinct from uprooting/taking root; the latter entry has separate derived senses."
+      },
+      {
+        "records": [
+          "KRU19935",
+          "KRU19936"
+        ],
+        "meanings": [
+          "מיץ, עסיס",
+          "עיקר, שארית"
+        ],
+        "reason": "Juice/essence is distinct from the main part or remainder/residue."
+      },
+      {
+        "records": [
+          "KRU19960",
+          "KRU19961"
+        ],
+        "meanings": [
+          "שנינו במשנה",
+          "עשן"
+        ],
+        "reason": "The phrase 'it is stated in the Mishnah' is distinct from smoke."
+      },
+      {
+        "records": [
+          "KRU19960",
+          "KRU19961"
+        ],
+        "meanings": [
+          "שנינו במשנה",
+          "ריח רע <"
+        ],
+        "reason": "The phrase 'it is stated in the Mishnah' is distinct from stench/bad smell."
       }
     ],
-    "reviewedNonSynonymPairCount": 258,
+    "reviewedNonSynonymPairCount": 267,
     "deferredSynonymPairs": [
       {
         "records": [
@@ -15991,5 +16090,114 @@
     "newDeferredPairs": 24,
     "addedSenseSegmentMappings": 4,
     "note": "Twelve clearly unrelated Hebrew candidate pairs were excluded, one partial-alternative case was deferred, and four exact citation-only cross-references were linked to their attested lexical meanings. No Hebrew synonym pair was globally merged."
+  },
+  "hebrewPhaseOneSeventhReview": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "db7afcd72f40655722ca3f363e31cf8de3c480e6",
+    "reviewedNonSynonymPairs": [
+      {
+        "records": [
+          "KRU03212",
+          "KRU09687"
+        ],
+        "meanings": [
+          "ירוש׳ חגי׳ א׳ ע״ה ע״ד: מעשה בר׳ יוחנן בן ברוקה ור״א חסמא וכו׳ והקבילו ר׳ יהושע בבקיעין ועי׳ פְּקִיעִין.",
+          "(נוסף לשמות כמה מקומות בארץ ישראל)"
+        ],
+        "reason": "A specific place-name (B'kiin) is not equivalent to the element כפר prefixed to numerous place-names."
+      },
+      {
+        "records": [
+          "KRU18803",
+          "KRU18805"
+        ],
+        "meanings": [
+          "חימם",
+          "1) עי׳ הִשְׁחִין. כת׳ י׳ ע״ב: תמרי משחנן וכו׳. 2) דגר"
+        ],
+        "reason": "The Hifil 'to heat' is distinct from the separate senses 'to hatch' and 'to get warm'."
+      },
+      {
+        "records": [
+          "KRU19032",
+          "KRU19033"
+        ],
+        "meanings": [
+          "יסוד, מסד",
+          "ששה"
+        ],
+        "reason": "Foundation/base is distinct from the numeral six; homonymous headwords."
+      },
+      {
+        "records": [
+          "KRU19306",
+          "KRU19307"
+        ],
+        "meanings": [
+          "רבית",
+          "מדה וגבול"
+        ],
+        "reason": "Interest/usury is distinct from measure/proportion/limit."
+      },
+      {
+        "records": [
+          "KRU19444",
+          "KRU19445"
+        ],
+        "meanings": [
+          "הזוקף את השער",
+          "מתח והושיט"
+        ],
+        "reason": "Currying/combing an animal is distinct from stretching/reaching out."
+      },
+      {
+        "records": [
+          "KRU19489",
+          "KRU19490"
+        ],
+        "meanings": [
+          "נתרגל ונסתגל",
+          "1) עי׳ אַשְׁרֵשׁ. תרג׳ תה׳ פ׳ י׳ (ותשרש שרשיה): ושרשתא שורשיהון. 2) עקר מן השורש"
+        ],
+        "reason": "Becoming accustomed is distinct from uprooting/taking root; the latter entry has separate derived senses."
+      },
+      {
+        "records": [
+          "KRU19935",
+          "KRU19936"
+        ],
+        "meanings": [
+          "מיץ, עסיס",
+          "עיקר, שארית"
+        ],
+        "reason": "Juice/essence is distinct from the main part or remainder/residue."
+      },
+      {
+        "records": [
+          "KRU19960",
+          "KRU19961"
+        ],
+        "meanings": [
+          "שנינו במשנה",
+          "עשן"
+        ],
+        "reason": "The phrase 'it is stated in the Mishnah' is distinct from smoke."
+      },
+      {
+        "records": [
+          "KRU19960",
+          "KRU19961"
+        ],
+        "meanings": [
+          "שנינו במשנה",
+          "ריח רע <"
+        ],
+        "reason": "The phrase 'it is stated in the Mishnah' is distinct from stench/bad smell."
+      }
+    ],
+    "addedReviewedNonSynonymPairs": 9,
+    "previousReviewedNonSynonymPairs": 258,
+    "newReviewedNonSynonymPairs": 267,
+    "note": "Nine clear Hebrew false-positive candidates were excluded: distinct referents, unrelated homonyms, and separate grammatical/lexical senses. The existing 12 accepted synonym pairs, 3 sense-segment mappings, and 24 ambiguous deferrals remain unchanged. Regenerate the candidate inventory to refresh its remaining-work count."
   }
 }
