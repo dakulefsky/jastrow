@@ -325,6 +325,15 @@
   ["KRU19960","KRU19961","איתא במשנה","עשן, קיטור","A phrase meaning 'it is stated in the Mishnah' is distinct from smoke/steam."],
   ["KRU19960","KRU19961","איתא במשנה","צחנה, ריח רע","A phrase meaning 'it is stated in the Mishnah' is distinct from stench/bad smell."],
   ["KRU19991","KRU19993","נעשה נפוח, צבה","הבריא","Becoming swollen is distinct from recovering/getting well."],
+  ["KRU03212","KRU09687","ירוש׳ חגי׳ א׳ ע״ה ע״ד: מעשה בר׳ יוחנן בן ברוקה ור״א חסמא וכו׳ והקבילו ר׳ יהושע בבקיעין ועי׳ פְּקִיעִין.","(נוסף לשמות כמה מקומות בארץ ישראל)","A specific place-name (B'kiin) is not equivalent to the element כפר prefixed to numerous place-names."],
+  ["KRU18803","KRU18805","חימם","1) עי׳ הִשְׁחִין. כת׳ י׳ ע״ב: תמרי משחנן וכו׳. 2) דגר","The Hifil 'to heat' is distinct from the separate senses 'to hatch' and 'to get warm'."],
+  ["KRU19032","KRU19033","יסוד, מסד","ששה","Foundation/base is distinct from the numeral six; homonymous headwords."],
+  ["KRU19306","KRU19307","רבית","מדה וגבול","Interest/usury is distinct from measure/proportion/limit."],
+  ["KRU19444","KRU19445","הזוקף את השער","מתח והושיט","Currying/combing an animal is distinct from stretching/reaching out."],
+  ["KRU19489","KRU19490","נתרגל ונסתגל","1) עי׳ אַשְׁרֵשׁ. תרג׳ תה׳ פ׳ י׳ (ותשרש שרשיה): ושרשתא שורשיהון. 2) עקר מן השורש","Becoming accustomed is distinct from uprooting/taking root; the latter entry has separate derived senses."],
+  ["KRU19935","KRU19936","מיץ, עסיס","עיקר, שארית","Juice/essence is distinct from the main part or remainder/residue."],
+  ["KRU19960","KRU19961","שנינו במשנה","עשן","The phrase 'it is stated in the Mishnah' is distinct from smoke."],
+  ["KRU19960","KRU19961","שנינו במשנה","ריח רע <","The phrase 'it is stated in the Mishnah' is distinct from stench/bad smell."],
 ].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];
