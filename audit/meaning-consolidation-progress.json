@@ -18118,5 +18118,62 @@
       }
     ],
     "note": "Four conservative English source-scoped alternatives accepted after matching the exact cited passages. Two are additional alternative-level links within source pairs that already have another mapped phrase; no global synonym rules were added."
+  },
+  "thirtyEighthSemanticTranche": {
+    "date": "2026-11-30",
+    "rejected": [
+      {
+        "krupnik": "KRU13028",
+        "jastrow": "N01300",
+        "krupnikGloss": "to cause to forget",
+        "jastrowGloss": "to discard, forget",
+        "reason": "Rejected: Jastrow's candidate is the base-form 'to discard, forget'; Krupnik's gloss is the causative 'to cause to forget'. The shared root does not erase the Qal/Hifil valency distinction."
+      },
+      {
+        "krupnik": "KRU16514",
+        "jastrow": "R00565",
+        "krupnikGloss": "to grow",
+        "jastrowGloss": "to cause to grow, produce",
+        "reason": "Rejected: Krupnik's candidate is the intransitive 'to grow'; Jastrow's gloss is causative 'to cause to grow/produce'. The two verbal senses are not interchangeable."
+      },
+      {
+        "krupnik": "KRU18224",
+        "jastrow": "T00745",
+        "krupnikGloss": "to cause to ride, to put on",
+        "jastrowGloss": "to ride",
+        "reason": "Rejected: Jastrow's candidate is the base action 'to ride'; Krupnik's gloss is causative 'to cause to ride/to put on'. Preserve the different stem and valency."
+      },
+      {
+        "krupnik": "KRU19370",
+        "jastrow": "U01772",
+        "krupnikGloss": "to go down",
+        "jastrowGloss": "to carry down, carry along",
+        "reason": "Rejected: Krupnik's candidate is the intransitive 'to go down'; Jastrow's phrase is transitive/carrying something down or along. The direction and valency differ."
+      },
+      {
+        "krupnik": "KRU19421",
+        "jastrow": "U01871",
+        "krupnikGloss": "to take",
+        "jastrowGloss": "to cause to take, to give",
+        "reason": "Rejected: Krupnik's candidate is 'to take'; Jastrow's phrase is causative 'to cause to take/to give'. The causative and base-form actions must remain distinct."
+      },
+      {
+        "krupnik": "KRU19018",
+        "jastrow": "U01060",
+        "krupnikGloss": "silk garment",
+        "jastrowGloss": "silk.",
+        "reason": "Rejected: Jastrow names the material 'silk'; Krupnik names a garment made of silk. Material and finished object are different referents."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU18725",
+        "jastrow": "U00511",
+        "krupnikGloss": "the best",
+        "jastrowGloss": "best portion",
+        "reason": "Deferred: Jastrow's phrase is the noun 'best portion'; Krupnik's gloss is the superlative 'the best'. They may overlap in context, but the grammatical/referential distinction needs Phase 2 review."
+      }
+    ],
+    "note": "Seven English Phase 1 decisions: six clear valency/material-object mismatches rejected and one noun/superlative boundary deferred for Phase 2. No dictionary definitions were rewritten and no global synonym rules were added."
   }
 }
