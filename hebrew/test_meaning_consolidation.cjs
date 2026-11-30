@@ -516,6 +516,15 @@ assertRejectedPair("KRU19960","KRU19961","איתא במשנה","עשן, קיטו
 assertRejectedPair("KRU19960","KRU19961","איתא במשנה","צחנה, ריח רע");
 assertRejectedPair("KRU19991","KRU19993","נעשה נפוח, צבה","הבריא");
 assertDeferredPair("KRU01084","KRU01085","איתא; איתמר.","יש");
+assertRejectedPair("KRU00161","KRU00162","עוגן","עי׳ בָּאיָין. תנח׳ בוב׳ אמור כ״ז: מי שהוא יוצא ואגוז בידו הכל יודעים שהוא נוצה.");
+assertRejectedPair("KRU00206","KRU00360","כנ״ל. ב״מ ע״ז ע״א: אוגיר אגורי.","גל");
+assertRejectedPair("KRU02052","KRU02053","שדרכו להאריך","עי׳ אַרְכוֹן. ב״ב קס״ד ע״ב: בשנת פלוני ארכן.");
+assertRejectedPair("KRU02628","KRU02629","חיות הבית","עי׳ בָּיְיתוֹס 1. תוס׳ יומא א׳ י״ד: מרתא בת בייתות.");
+assertRejectedPair("KRU02813","KRU02814","מין אגס","עי׳ בְּכָא. ברכ׳ ה׳ ע״ב: חזייה דהוה בכי ר׳ אליעזר.");
+assertRejectedPair("KRU02814","KRU02815","עי׳ בְּכָא. ברכ׳ ה׳ ע״ב: חזייה דהוה בכי ר׳ אליעזר.","שם מקום");
+assertRejectedPair("KRU03406","KRU03408","בשודא דדייני, בשבועה דאורייתא.","ט״ש צא״ת בור שחת, דומא טיט היון, שאול צלמות, ארץ תחתית.");
+assertRejectedPair("KRU03634","KRU03691","שם איש","עי׳ גָּדַשׁ 1. ב״ק פ״ו מ״ג: המגדש בתוך שדה חבירו שלא ברשות.");
+assertRejectedPair("KRU03716","KRU03718","אפע׳. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.","בור");
 
 function assertCrossReferencePair(a,b,word,display){
  const records=ctx.HEBREW_DICTIONARY.entries.filter(entry=>[a,b].includes(entry.rid));
