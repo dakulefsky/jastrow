@@ -3009,7 +3009,7 @@
   // Jastrow's combined vanity/idleness gloss maps to the corresponding Krupnik senses separately.
   ["KRU02523","B00518","vanity","vanity","vanity","vanity, idleness"],
   ["KRU02523","B00518","idleness","idleness","idleness","vanity, idleness"],
-  // Both cite Bava Kamma 15a and Bava Metzia 98b; group only the shared “belonging to” alternative.
+  // Both cite Bava Kamma 15a and Bava Metzia 98b; group only Jastrow’s reader-emitted “related belonging to” phrase.
   ["KRU18930","U00900","belonging to","related belonging to"],
  ];
  const alternativePairsByRef=new Map();
