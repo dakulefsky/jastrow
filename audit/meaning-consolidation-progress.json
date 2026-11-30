@@ -15065,5 +15065,18 @@
       }
     ],
     "note": "One exact same-citation lunar equivalence accepted and two cross-numbered proper-name false positives rejected."
+  },
+  "fiftySecondSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU14686",
+        "jastrow": "P01052",
+        "krupnikGloss": "to keep engaged",
+        "jastrowGloss": "to engage, keep interested, entertain.",
+        "evidence": "Both entries identify the Hifil הֶעֱסִיק and cite Yoma I, 7 for ומעסיקין אותו, the attendants keeping the officiating Kohen engaged/awake. Jastrow's expanded gloss and Krupnik's concise gloss describe the same action; the unified display preserves both details."
+      }
+    ],
+    "note": "One source-scoped Hifil equivalence accepted from the identical Yoma I:7 citation. Other Nithpael senses in the same source records remain separate."
   }
 }
