@@ -368,6 +368,19 @@
   ["KRU19949","KRU19951","תנחומא.","נאנח","The Midrash Tanchuma abbreviation is distinct from the verb 'to sigh'."],
   ["KRU20061","KRU20062","תרגום.","האכיל אתרוגים","The abbreviation תרגום is distinct from the verb 'to feed etrogim'."],
   ["KRU20061","KRU20063","תרגום.","עשה את הדבר מבהיק","The abbreviation תרגום is distinct from the verb 'to make something shine/bright'."],
+  ["KRU00321","KRU00322","אהלות.","מין צמח","The tractate abbreviation אהלות is distinct from the name of a plant (saltwort)."],
+  ["KRU06415","KRU06416","כנ״ל 1. ירוש׳ בר׳ פ״ט י״ג ע״ג: אין עבר ההן זיקא בכסיל מחריב העולם.","חיבור וקישור","The cited זיקא entry is a wind-related lexical sense, distinct from connection/joining."],
+  ["KRU06415","KRU06416","כנ״ל 1. ירוש׳ בר׳ פ״ט י״ג ע״ג: אין עבר ההן זיקא בכסיל מחריב העולם.","חיוב, התחייבות","The wind-related זיקא sense is distinct from obligation/commitment."],
+  ["KRU06415","KRU06416","כנ״ל 2. תענ׳ כ״ד ע״א: נשב זיקא.","חיבור וקישור","The expression 'the wind blew' is distinct from connection/joining."],
+  ["KRU06415","KRU06416","כנ״ל 2. תענ׳ כ״ד ע״א: נשב זיקא.","חיוב, התחייבות","The expression 'the wind blew' is distinct from obligation/commitment."],
+  ["KRU06654","KRU06655","חגיגה.","חג הסוכות","The abbreviation חגיגה (tractate Chagigah) is distinct from the festival of Sukkot."],
+  ["KRU06654","KRU06655","חגיגה.","קרבן","The abbreviation חגיגה (tractate Chagigah) is distinct from a sacrificial offering."],
+  ["KRU07526","KRU07528","כנ״ל 4. סוכה ע״ב ע״א: כפת תמרים אימא חרותא.","יצאנית","The cited חרותא date-palm reference is distinct from a prostitute."],
+  ["KRU10281","KRU10282","לכאורה.","הנה והנה, לכאן ולכאן","The abbreviation לכאורה ('apparently') is distinct from 'here and there/to and fro'."],
+  ["KRU10281","KRU10283","לכאורה.","עסיס צמח המשמש לצבע","The abbreviation לכאורה is distinct from plant juice used as dye."],
+  ["KRU13242","KRU13425","פיעל, כנ״ל 1. ע״ז פ״ג מ״ז: סיידה וכיירה וכו׳.","שיד","The verb סייד (to plaster/whitewash) is distinct from the noun שיד (lime material)."],
+  ["KRU13242","KRU13425","פיעל, כנ״ל 1. ע״ז פ״ג מ״ז: סיידה וכיירה וכו׳.","מין סם להשיר את השערות","The verb סייד (to plaster/whitewash) is distinct from a depilatory substance."],
+  ["KRU18492","KRU18493","׳ שביעית.","לקח בשבי","The abbreviation שביעית is distinct from the verb phrase 'to take captive'."],
 ].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];
