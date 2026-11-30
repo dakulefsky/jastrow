@@ -3115,6 +3115,12 @@
   ["KRU06389","G00490","sprinkling","sprinkling"],
   // Both cite Targum Psalms 42:8 for the gurgling of gutters.
   ["KRU06464","G00490","gurgling","gurgling"],
+  // Both cite Targum Onkelos Genesis 28:17 for fear/fearfulness.
+  ["KRU04989","D00414","fear","fear"],
+  // Both cite Yevamot 103a for pressing the foot firmly on the ground.
+  ["KRU05001","D00430","to press","to press"],
+  // Both cite Pesachim 27b for the sense 'to conclude'.
+  ["KRU05161","D00633","to conclude","conclude"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
