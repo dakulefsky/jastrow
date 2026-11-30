@@ -399,10 +399,12 @@
   ["KRU02052","KRU02053","שדרכו להאריך","עי׳ אַרְכוֹן. ב״ב קס״ד ע״ב: בשנת פלוני ארכן.","'Long-tongued' is an adjectival description; the second is a dated historical term/name cited as ארכן. The shared consonants do not establish equivalence."],
   ["KRU02628","KRU02629","חיות הבית","עי׳ בָּיְיתוֹס. תוס׳ יומא א׳ י״ד: מרתא בת בייתות.","Domestic animals are distinct from the personal/family name in the citation (Marta bat Baytus)."],
   ["KRU02813","KRU02814","מין אגס","עי׳ בְּכָא. ברכ׳ ה׳ ע״ב: חזייה דהוה בכי ר׳ אליעזר.","A pear variety is distinct from the crying verb referenced by the cited Berakhot passage."],
-  ["KRU02814","KRU02815","עי׳ בְּכָא. ברכ׳ ה׳ ע״ב: חזייה דהוה בכי ר׳ אליעזר.","שם מקום","The crying verb in the Berakhot citation is distinct from the place-name sense documented in the second entry."],
+  ["KRU02814","KRU02815","עי׳ בְּכָא. ברכ׳ ה׳ ע״ב: חזייה דהוה בכי ר׳ אליעזר.","ע״ז י״א ע״ב: יריד שבעין בכי; מעשרות ה׳ ח׳: שום בעל בכי.","The crying verb in the Berakhot citation is distinct from the place-name sense documented in the second entry."],
   ["KRU03406","KRU03408","בשודא דדייני, בשבועה דאורייתא.","ט״ש צא״ת בור שחת, דומא טיט היון, שאול צלמות, ארץ תחתית.","These are different abbreviation expansions: legal phrases in the first entry versus a list of biblical/underworld terms in the second."],
   ["KRU03634","KRU03691","שם איש","עי׳ גָּדַשׁ 1. ב״ק פ״ו מ״ג: המגדש בתוך שדה חבירו שלא ברשות.","A man's personal name is distinct from the verbal sense 'to heap/pile up' in the cited Bava Kamma passage."],
   ["KRU03716","KRU03718","כנ״ל. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.","בור","The Aphel verbal form in the Berakhot citation is distinct from the noun בור ('pit'); verbal and nominal source senses are unrelated."],
+  ["KRU03716","KRU03718","כנ״ל. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.","מקום גבוה, גובה","The Aphel verbal form in the Berakhot citation is distinct from the noun meaning 'height/elevation'."],
+  ["KRU03716","KRU03718","כנ״ל. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.","גוף, חתיכה","The Aphel verbal form in the Berakhot citation is distinct from the noun meaning 'body/trunk/piece'."],
 ].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];
