@@ -411,8 +411,8 @@
       "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at validated commit 5e7ce831e90759f61bdd57e9c659ff1806801120. It contains 208 rows: 1 guarded exact-alternative runtime match and 207 manual-review candidates. There are 335 reviewed non-synonym pairs, 24 ambiguous deferred pairs, and 3 reviewed sense-segment mappings.",
       "reviewedSenseSegmentPairs": 3
     },
-    "reviewedNonSynonymPairs": 335,
-    "reviewedNonSynonymPairCount": 335,
+    "reviewedNonSynonymPairs": 336,
+    "reviewedNonSynonymPairCount": 336,
     "deferredSynonymPairs": [
       {
         "records": [
@@ -14701,5 +14701,23 @@
       "missing-gloss": 207
     },
     "note": "Hebrew inventory regenerated from 20,177 source records at validated commit 5e7ce831e90759f61bdd57e9c659ff1806801120. It contains 208 rows: one handled by the runtime exact-alternative rule and 207 still requiring manual review. The review log records 335 reviewed non-synonym pairs and 24 deferred ambiguous pairs."
+  },
+  "hebrewPhaseOneFourteenthReview": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "eb11379b34f4142320fb807a92016bc6baf71823",
+    "reviewedNonSynonymPairs": 336,
+    "addedReviewedNonSynonymPairs": 1,
+    "previousReviewedNonSynonymPairs": 335,
+    "newReviewedNonSynonymPairs": 1,
+    "decision": {
+      "records": [
+        "KRU04512",
+        "KRU04514"
+      ],
+      "sourceAMeaning": "הקיף",
+      "sourceBMeaning": "עי׳ גִּפֵּף 1. סנה׳ פ״ב ע״ב: גפתה לאמא.",
+      "reason": "KRU04512 Piel sense 2 means 'to surround/encircle'. KRU04514 points specifically to גִּפֵּף 1 and cites Sanhedrin 82b for 'גפתה לאמא', the embrace sense. Reject only this sense-2 candidate; preserve KRU04512 sense 1 'חיבק' for separate review."
+    },
+    "note": "One source-specific Hebrew false-positive candidate rejected because the referenced sense is explicitly the embrace sense, while the paired candidate is the separate 'surround/encircle' sense. This decision affects the manual-review inventory only; no runtime meaning or definition was changed."
   }
 }
