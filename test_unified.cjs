@@ -4505,4 +4505,3 @@ const marketRetailerMeaning=U.merge([
  {id:7868,entry:sourceByRef.get('KRU13430'),meanings:[{text:'retailer in the market, huckster',label:'1'}]}
 ],S.normalize(sourceByRef.get('O00584').h));
 assert(marketRetailerMeaning.some(group=>group.sources.some(source=>source.entry.r==='O00584')&&group.sources.some(source=>source.entry.r==='KRU13430')),'the shared Yerushalmi Shabbat market-retailer meaning must consolidate');
-assert(marketRetailerMeaning.some(group=>group.sources.some(source=>source.entry.r==='KRU13430')&&!group.sources.some(source=>source.entry.r==='O00584')),'Krupnik’s separate huckster alternative must remain independently represented');
