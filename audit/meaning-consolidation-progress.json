@@ -357,7 +357,7 @@
         "meaning": "gullet"
       }
     ],
-    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 267 source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
+    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 275 source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
     "reviewedSenseSegmentPairs": 7,
     "reviewedSenseSegmentPairDetails": [
       {
@@ -3349,9 +3349,97 @@
           "ריח רע <"
         ],
         "reason": "The phrase 'it is stated in the Mishnah' is distinct from stench/bad smell."
+      },
+      {
+        "records": [
+          "KRU00537",
+          "KRU00538"
+        ],
+        "meanings": [
+          "עי׳ עוּר. ירוש׳ ע״ז פ״ב מ׳ ע״ד: אור דשערין.",
+          "אש"
+        ],
+        "reason": "The first record is an obscure cross-reference for the barley/עור form; it is distinct from אור meaning fire."
+      },
+      {
+        "records": [
+          "KRU00537",
+          "KRU00538"
+        ],
+        "meanings": [
+          "עי׳ עוּר. ירוש׳ ע״ז פ״ב מ׳ ע״ד: אור דשערין.",
+          "ערב"
+        ],
+        "reason": "The barley/עור cross-reference is distinct from the separate evening sense of אוֹר."
+      },
+      {
+        "records": [
+          "KRU00558",
+          "KRU00559"
+        ],
+        "meanings": [
+          "[אוּרֵיה] עי׳ עוּר. ירוש׳ שבי׳ פ״ג ל״ד ע״ד: אנא חמית משך דחיוי עבד אורי וכו׳.",
+          "שם אמורא"
+        ],
+        "reason": "The obscure אוריה/עור cross-reference is not the personal name Uri, an Amora."
+      },
+      {
+        "records": [
+          "KRU00697",
+          "KRU00699"
+        ],
+        "meanings": [
+          "איתא.",
+          "ירוש׳ עיר׳ פ״ג כ״א ע״ב: אי אידא אי אידא."
+        ],
+        "reason": "The abbreviation איתא ('it is stated') is distinct from the interrogative/pronominal אי in the cited expression."
+      },
+      {
+        "records": [
+          "KRU00697",
+          "KRU00699"
+        ],
+        "meanings": [
+          "איתא.",
+          "לא, אין"
+        ],
+        "reason": "The abbreviation איתא is distinct from the negative particle אי ('not')."
+      },
+      {
+        "records": [
+          "KRU00697",
+          "KRU00699"
+        ],
+        "meanings": [
+          "איתא.",
+          "מכי׳ מס׳ דפסחא ו׳ ח׳: אי ביום ההוא יכול מבעוד יום."
+        ],
+        "reason": "The abbreviation איתא is distinct from the conditional particle אי ('if')."
+      },
+      {
+        "records": [
+          "KRU00697",
+          "KRU00699"
+        ],
+        "meanings": [
+          "איתא.",
+          "או"
+        ],
+        "reason": "The abbreviation איתא is distinct from the disjunctive conjunction אי ('or')."
+      },
+      {
+        "records": [
+          "KRU00697",
+          "KRU00700"
+        ],
+        "meanings": [
+          "איתא.",
+          "מה״ת, או"
+        ],
+        "reason": "The abbreviation איתא is distinct from the conjunction אֵי ('or')."
       }
     ],
-    "reviewedNonSynonymPairCount": 267,
+    "reviewedNonSynonymPairCount": 275,
     "deferredSynonymPairs": [
       {
         "records": [
@@ -16256,5 +16344,103 @@
       }
     ],
     "note": "Six exact source-scoped phrase mappings accepted; one tempting narrower subphrase match explicitly deferred because it is not emitted as a standalone reader phrase."
+  },
+  "hebrewPhaseOneEighthReview": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "db7afcd72f40655722ca3f363e31cf8de3c480e6",
+    "reviewedNonSynonymPairs": [
+      {
+        "records": [
+          "KRU00537",
+          "KRU00538"
+        ],
+        "meanings": [
+          "עי׳ עוּר. ירוש׳ ע״ז פ״ב מ׳ ע״ד: אור דשערין.",
+          "אש"
+        ],
+        "reason": "The first record is an obscure cross-reference for the barley/עור form; it is distinct from אור meaning fire."
+      },
+      {
+        "records": [
+          "KRU00537",
+          "KRU00538"
+        ],
+        "meanings": [
+          "עי׳ עוּר. ירוש׳ ע״ז פ״ב מ׳ ע״ד: אור דשערין.",
+          "ערב"
+        ],
+        "reason": "The barley/עור cross-reference is distinct from the separate evening sense of אוֹר."
+      },
+      {
+        "records": [
+          "KRU00558",
+          "KRU00559"
+        ],
+        "meanings": [
+          "[אוּרֵיה] עי׳ עוּר. ירוש׳ שבי׳ פ״ג ל״ד ע״ד: אנא חמית משך דחיוי עבד אורי וכו׳.",
+          "שם אמורא"
+        ],
+        "reason": "The obscure אוריה/עור cross-reference is not the personal name Uri, an Amora."
+      },
+      {
+        "records": [
+          "KRU00697",
+          "KRU00699"
+        ],
+        "meanings": [
+          "איתא.",
+          "ירוש׳ עיר׳ פ״ג כ״א ע״ב: אי אידא אי אידא."
+        ],
+        "reason": "The abbreviation איתא ('it is stated') is distinct from the interrogative/pronominal אי in the cited expression."
+      },
+      {
+        "records": [
+          "KRU00697",
+          "KRU00699"
+        ],
+        "meanings": [
+          "איתא.",
+          "לא, אין"
+        ],
+        "reason": "The abbreviation איתא is distinct from the negative particle אי ('not')."
+      },
+      {
+        "records": [
+          "KRU00697",
+          "KRU00699"
+        ],
+        "meanings": [
+          "איתא.",
+          "מכי׳ מס׳ דפסחא ו׳ ח׳: אי ביום ההוא יכול מבעוד יום."
+        ],
+        "reason": "The abbreviation איתא is distinct from the conditional particle אי ('if')."
+      },
+      {
+        "records": [
+          "KRU00697",
+          "KRU00699"
+        ],
+        "meanings": [
+          "איתא.",
+          "או"
+        ],
+        "reason": "The abbreviation איתא is distinct from the disjunctive conjunction אי ('or')."
+      },
+      {
+        "records": [
+          "KRU00697",
+          "KRU00700"
+        ],
+        "meanings": [
+          "איתא.",
+          "מה״ת, או"
+        ],
+        "reason": "The abbreviation איתא is distinct from the conjunction אֵי ('or')."
+      }
+    ],
+    "addedReviewedNonSynonymPairs": 8,
+    "previousReviewedNonSynonymPairs": 267,
+    "newReviewedNonSynonymPairs": 275,
+    "note": "Eight obvious Hebrew candidate false positives were excluded: a pair of unrelated homonyms and an abbreviation איתא against separate אי/אֵי particles (it/not/if/or). The 12 accepted synonym pairs, 3 sense-segment mappings, and 24 ambiguous deferrals remain unchanged."
   }
 }
