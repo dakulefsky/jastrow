@@ -357,7 +357,7 @@
         "meaning": "gullet"
       }
     ],
-    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 327 source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
+    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 324 unique source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
     "reviewedSenseSegmentPairs": 7,
     "reviewedSenseSegmentPairDetails": [
       {
@@ -3957,39 +3957,6 @@
       },
       {
         "records": [
-          "KRU00321",
-          "KRU00322"
-        ],
-        "meanings": [
-          "אהלות.",
-          "מין צמח"
-        ],
-        "reason": "The tractate abbreviation אהלות is distinct from the name of a plant (saltwort)."
-      },
-      {
-        "records": [
-          "KRU06654",
-          "KRU06655"
-        ],
-        "meanings": [
-          "חגיגה.",
-          "חג הסוכות"
-        ],
-        "reason": "The abbreviation חגיגה (tractate Chagigah) is distinct from the festival of Sukkot."
-      },
-      {
-        "records": [
-          "KRU06654",
-          "KRU06655"
-        ],
-        "meanings": [
-          "חגיגה.",
-          "קרבן"
-        ],
-        "reason": "The abbreviation חגיגה (tractate Chagigah) is distinct from a sacrificial offering."
-      },
-      {
-        "records": [
           "KRU02327",
           "KRU02328"
         ],
@@ -4011,7 +3978,7 @@
         "reason": "The first record abbreviates 'penitent' / 'shield-bearers'; the second is a separate phrase about whether one repented or not."
       }
     ],
-    "reviewedNonSynonymPairCount": 327,
+    "reviewedNonSynonymPairCount": 324,
     "deferredSynonymPairs": [
       {
         "records": [
@@ -17719,39 +17686,6 @@
     "reviewedNonSynonymPairs": [
       {
         "records": [
-          "KRU00321",
-          "KRU00322"
-        ],
-        "meanings": [
-          "אהלות.",
-          "מין צמח"
-        ],
-        "reason": "The tractate abbreviation אהלות is distinct from the name of a plant (saltwort)."
-      },
-      {
-        "records": [
-          "KRU06654",
-          "KRU06655"
-        ],
-        "meanings": [
-          "חגיגה.",
-          "חג הסוכות"
-        ],
-        "reason": "The abbreviation חגיגה (tractate Chagigah) is distinct from the festival of Sukkot."
-      },
-      {
-        "records": [
-          "KRU06654",
-          "KRU06655"
-        ],
-        "meanings": [
-          "חגיגה.",
-          "קרבן"
-        ],
-        "reason": "The abbreviation חגיגה (tractate Chagigah) is distinct from a sacrificial offering."
-      },
-      {
-        "records": [
           "KRU02327",
           "KRU02328"
         ],
@@ -17773,9 +17707,9 @@
         "reason": "The first record abbreviates 'penitent' / 'shield-bearers'; the second is a separate phrase about whether one repented or not."
       }
     ],
-    "addedReviewedNonSynonymPairs": 5,
+    "addedReviewedNonSynonymPairs": 2,
     "previousReviewedNonSynonymPairs": 322,
-    "newReviewedNonSynonymPairs": 327,
-    "note": "Five clear Hebrew abbreviation/lexical-collision candidates were excluded: tractate abbreviations against plant/festival/offering meanings, and two distinct acronym expansions. The 12 accepted synonym pairs, 3 sense-segment mappings, and 24 ambiguous deferrals remain unchanged."
+    "newReviewedNonSynonymPairs": 324,
+    "note": "Two new clear Hebrew acronym-expansion collisions were excluded. Three other apparent candidates in this tranche had already been recorded in earlier review batches, so they were deduplicated rather than counted twice. The 12 accepted synonym pairs, 3 sense-segment mappings, and 24 ambiguous deferrals remain unchanged."
   }
 }
