@@ -3061,6 +3061,8 @@
   ["KRU13575","O00835","declining","declining an office"],
   // Both entries cite Tosefta Mikvaot III:4 for clear water.
   ["KRU13653","O00964","clear","clear water"],
+  // Both entries cite Ketubot 57b for the same conditional defect/annulment rule.
+  ["KRU13508","O00718","a condition the now-fulfillment of which annuls the agreement","an implicit condition the non-fulfillment of which annuls the agreement"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
