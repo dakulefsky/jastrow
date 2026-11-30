@@ -3121,6 +3121,16 @@
   ["KRU05001","D00430","to press","to press"],
   // Both cite Pesachim 27b for the sense 'to conclude'.
   ["KRU05161","D00633","to conclude","conclude"],
+  // Both source citations match for the distinct lecturer and lawyer alternatives.
+  ["KRU05554","D01133","lecturer","lecturer"],
+  ["KRU05554","D01133","lawyer","lawyer"],
+  // Both cite Targum Esther 3:11 for buyer, and Yerushalmi Kilayim II for merchant.
+  ["KRU06220","G00025","buyer","buyer"],
+  ["KRU06220","G00025","merchant","merchant"],
+  // KRU04957 is a duplicate threshing entry; KRU05527 preserves the separate threshing-time sense.
+  ["KRU04957","D01098","threshing","threshing"],
+  ["KRU05527","D01098","threshing","threshing"],
+  ["KRU05527","D01098","threshing time","threshing time"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
