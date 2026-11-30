@@ -381,6 +381,14 @@
   ["KRU13242","KRU13425","פיעל, כנ״ל 1. ע״ז פ״ג מ״ז: סיידה וכיירה וכו׳.","שיד","The verb סייד (to plaster/whitewash) is distinct from the noun שיד (lime material)."],
   ["KRU13242","KRU13425","פיעל, כנ״ל 1. ע״ז פ״ג מ״ז: סיידה וכיירה וכו׳.","מין סם להשיר את השערות","The verb סייד (to plaster/whitewash) is distinct from a depilatory substance."],
   ["KRU18492","KRU18493","׳ שביעית.","לקח בשבי","The abbreviation שביעית is distinct from the verb phrase 'to take captive'."],
+  ["KRU07748","KRU07749","טהרות.","נפ׳,·– נִטְהַר נעשה טהור","The tractate abbreviation טהרות is distinct from the verb נִטְהַר ('became clean')."],
+  ["KRU07748","KRU07750","טהרות.","היה בהיר","The tractate abbreviation טהרות is distinct from the verbal sense 'was bright/clear'."],
+  ["KRU07748","KRU07750","טהרות.","היה טהור","The tractate abbreviation טהרות is distinct from the verbal sense 'was clean/pure'."],
+  ["KRU07748","KRU07750","טהרות.","פנה והלך","The tractate abbreviation טהרות is distinct from the verbal sense 'turned away and went'."],
+  ["KRU07748","KRU07751","טהרות.","עצם פני הדבר","The tractate abbreviation טהרות is distinct from the noun meaning 'the very surface/essence of the thing'."],
+  ["KRU00001","KRU00002","אל ארך אפים.","אין אומרים אל ארך אפים.","The phrase אל ארך אפים is distinct from the separate statement אין אומרים אל ארך אפים ('we do not say...')."],
+  ["KRU16632","KRU16633","קאמר.","(מלה שלא ניתנה להתרגם, באה בראש הבינוני הארמי)","The abbreviation קאמר ('he says') is distinct from the grammatical particle קא prefixed to an Aramaic participle."],
+  ["KRU14875","KRU14876","עשה ערימה, גדש","כנ״ל. מכות כ״ג ע״ב: ודילמא איערומא מיערמא.","To heap/pile up is distinct from the separate sense of acting craftily/deceiving; shared normalized headword does not establish synonymy."],
 ].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];
