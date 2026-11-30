@@ -2604,6 +2604,7 @@
   ["KRU08324","I00859","to strike against","strike against"],
   ["KRU08324","I00859","to knock","knock"],
   ["KRU08324","I00859","to become t’refah","to become t’refah"],
+  // Both entries define the same levirate brother; group only their shared core phrase.
   ["KRU08415","J00058","husband’s brother","husband’s brother"],
   ["KRU08428","J00074","dry fruits","dry fruits"],
   ["KRU08546","J00225","loving to go out","loving to go out"],
