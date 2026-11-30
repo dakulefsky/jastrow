@@ -5924,6 +5924,28 @@
           "property confiscated by the Roman government"
         ],
         "reason": "Jastrow's gloss names the confiscated property itself; Krupnik's numbered sense names the legal rule governing its purchase. The legal rule and the property are distinct meanings."
+      },
+      {
+        "refs": [
+          "KRU19456",
+          "U01960"
+        ],
+        "glosses": [
+          "to rest, to dwell",
+          "to cause to rest"
+        ],
+        "reason": "Jastrow's Hifil sense 1 is causative ('to cause to rest') and cites Shabbat 139a, Sanhedrin 7a, and Genesis Rabbah 7. Krupnik's candidate is the separate base-form 'to rest, to dwell' sense, cited at Sanhedrin 11a. Krupnik's own Hifil 'to cause to rest' is the corresponding derived sense."
+      },
+      {
+        "refs": [
+          "KRU17591",
+          "S01764"
+        ],
+        "glosses": [
+          "to cause to leap",
+          "to leap; to skip"
+        ],
+        "reason": "Jastrow's Piel sense 1 means to leap/skip (an intransitive action); Krupnik's Hifil means to cause someone or something to leap. The stems, valency, and cited examples differ; Jastrow's separate Piel causative sense is not this candidate."
       }
     ],
     "deferredSourceGlossPairs": [
@@ -6699,45 +6721,34 @@
         }
       ]
     },
-    "rejectedSourceGlossPairsAdded": 3,
+    "rejectedSourceGlossPairsAdded": 2,
     "latestRejectedReview": {
       "date": "2026-12-01",
       "pairs": [
         {
           "refs": [
-            "KRU12265",
-            "M03050"
+            "KRU19456",
+            "U01960"
           ],
           "glosses": [
-            "college, academy",
-            "the proceedings at college, subject of discussions"
+            "to rest, to dwell",
+            "to cause to rest"
           ],
-          "reason": "Jastrow's numbered sense is the proceedings or subject discussed at a college; Krupnik's numbered sense is the college/academy institution itself. The same entries contain separate institution and discussion senses, so this cross-numbered pairing is not equivalent."
+          "reason": "Jastrow's Hifil sense 1 is causative ('to cause to rest') and cites Shabbat 139a, Sanhedrin 7a, and Genesis Rabbah 7. Krupnik's candidate is the separate base-form 'to rest, to dwell' sense, cited at Sanhedrin 11a. Krupnik's own Hifil 'to cause to rest' is the corresponding derived sense."
         },
         {
           "refs": [
-            "KRU13570",
-            "O00825"
+            "KRU17591",
+            "S01764"
           ],
           "glosses": [
-            "the possessor of confiscated property",
-            "property confiscated by the Roman government"
+            "to cause to leap",
+            "to leap; to skip"
           ],
-          "reason": "Jastrow's gloss names the confiscated property, while Krupnik's numbered sense names the person possessing it. Object and possessor are different referents."
-        },
-        {
-          "refs": [
-            "KRU13570",
-            "O00825"
-          ],
-          "glosses": [
-            "the law concerning the purchase of confiscated property",
-            "property confiscated by the Roman government"
-          ],
-          "reason": "Jastrow's gloss names the confiscated property itself; Krupnik's numbered sense names the legal rule governing its purchase. The legal rule and the property are distinct meanings."
+          "reason": "Jastrow's Piel sense 1 means to leap/skip (an intransitive action); Krupnik's Hifil means to cause someone or something to leap. The stems, valency, and cited examples differ; Jastrow's separate Piel causative sense is not this candidate."
         }
       ],
-      "rationale": "Three clear cross-numbered false positives rejected after checking the full original Jastrow and Krupnik entries. These are review-queue exclusions only; no dictionary meanings or runtime synonym mappings were changed."
+      "rationale": "Two further false-positive candidates rejected after comparing the exact verbal stems and original source citations. These are review-queue exclusions only; the separate corresponding derived-form meanings remain available."
     }
   },
   "thirtyEighthReviewedTranche": {
