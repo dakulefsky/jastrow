@@ -4500,6 +4500,7 @@ const longHeadedLocustMeaning=U.merge([
 assert(longHeadedLocustMeaning.some(group=>group.sources.some(source=>source.entry.r==='U00568')&&group.sources.some(source=>source.entry.r==='KRU18757')),'the shared Avodah Zarah locust-species meaning must consolidate');
 
 assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU13430','O00584','retailer in the market','retailer')),'the shared small-retailer sense must be source-scoped');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13430','O00584','retailer in the market, huckster','market-stand, provision market')),'the market-place sense must not merge with the market-retailer sense');
 const marketRetailerMeaning=U.merge([
  {id:7867,entry:sourceByRef.get('O00584'),meanings:[{text:'small dealer, retailer',label:'',section:'1)'}]},
  {id:7868,entry:sourceByRef.get('KRU13430'),meanings:[{text:'retailer in the market, huckster',label:'1'}]}
