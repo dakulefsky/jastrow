@@ -17883,9 +17883,9 @@
         ],
         "meanings": [
           "עי׳ בְּכָא. ברכ׳ ה׳ ע״ב: חזייה דהוה בכי ר׳ אליעזר.",
-          "שם מקום"
+          "ע״ז י״א ע״ב: יריד שבעין בכי; מעשרות ה׳ ח׳: שום בעל בכי."
         ],
-        "reason": "The crying verb in the Berakhot citation is distinct from the place-name sense documented in the second entry."
+        "reason": "The crying verb in the Berakhot citation is distinct from the place-name evidence in the second entry's citations (Avodah Zarah and Maaserot)."
       },
       {
         "records": [
@@ -17919,11 +17919,33 @@
           "בור"
         ],
         "reason": "The Aphel verbal form in the Berakhot citation is distinct from the noun בור ('pit'); verbal and nominal source senses are unrelated."
+      },
+      {
+        "records": [
+          "KRU03716",
+          "KRU03718"
+        ],
+        "meanings": [
+          "כנ״ל. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.",
+          "מקום גבוה, גובה"
+        ],
+        "reason": "The Aphel verbal form in the Berakhot citation is distinct from the noun meaning 'height/elevation'."
+      },
+      {
+        "records": [
+          "KRU03716",
+          "KRU03718"
+        ],
+        "meanings": [
+          "כנ״ל. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.",
+          "גוף, חתיכה"
+        ],
+        "reason": "The Aphel verbal form in the Berakhot citation is distinct from the noun meaning 'body/trunk/piece'."
       }
     ],
-    "addedReviewedNonSynonymPairs": 9,
+    "addedReviewedNonSynonymPairs": 11,
     "previousReviewedNonSynonymPairs": 324,
-    "newReviewedNonSynonymPairs": 333,
-    "note": "Nine clear Hebrew false-positive candidates were excluded: unrelated referents, a personal name versus a verbal sense, distinct abbreviation expansions, and a verbal form versus a noun. No new synonym mapping was added; all uncertain or partially overlapping cases remain deferred."
+    "newReviewedNonSynonymPairs": 335,
+    "note": "Eleven Hebrew false-positive source-meaning pairs were reviewed in this batch. Nine candidate rows were removed in the first regenerated inventory; follow-up inspection caught one citation-only place-name gloss that needed its exact source wording and two additional noun senses sharing one verbal record. Those exact source meanings are now all explicitly excluded; no synonym mapping was added."
   }
 }
