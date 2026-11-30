@@ -3192,6 +3192,9 @@
   // Both cite Yerushalmi Ketubot VII:31c for the same 'open road' phrase; Jastrow gives the broader 'road' gloss.
   ["KRU18736","U00537","open road","road"],
   ["KRU18656","U00372","to swim","swim"],
+  // Both entries cite Gittin 53b for the phrase קנסו שוגג אטו מזיד.
+  // Map only Jastrow sense 1's "because of" alternative to Krupnik sense 2.
+  ["KRU00677","A01073","because of","because of"],
 
 ];
  const alternativePairsByRef=new Map();
