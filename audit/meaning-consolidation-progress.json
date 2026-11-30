@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 512 retained alternative-level mappings (2,012 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 516 retained alternative-level mappings (2,016 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 512,
+    "reviewedSourceAlternativePairCount": 516,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact reader-emitted Jastrow phrase alternative with one alternative embedded in a longer Krupnik gloss. Unmatched alternatives and numbered senses remain separate unless independently reviewed; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -18084,5 +18084,39 @@
       }
     ],
     "note": "Six English Phase 1 candidate decisions: three clear cross-numbered/sense mismatches rejected, and three broader or insufficiently aligned cases deferred for Phase 2. No global synonym rules were added."
+  },
+  "thirtySeventhSemanticTranche": {
+    "date": "2026-11-30",
+    "accepted": [
+      {
+        "krupnik": "KRU06895",
+        "jastrow": "H00565",
+        "krupnikGloss": "turning",
+        "jastrowGloss": "turning backward",
+        "evidence": "Both cite the same Mishnah Moed Katan 24a phrase about turning the rent in a mourner's garment; this is the alternative 'turning backward' gloss alongside the already mapped 'turning inside' gloss."
+      },
+      {
+        "krupnik": "KRU06464",
+        "jastrow": "G00490",
+        "krupnikGloss": "jet of water",
+        "jastrowGloss": "jet",
+        "evidence": "Both cite Targum Psalms XLII:8 (the gurgling of gutters); the Krupnik 'jet of water' and Jastrow 'jet' are the same water-flow sense, alongside the already mapped 'gurgling' alternative."
+      },
+      {
+        "krupnik": "KRU19367",
+        "jastrow": "U01768",
+        "krupnikGloss": "a species of olives",
+        "jastrowGloss": "rich olive",
+        "evidence": "Both cite Peah VII:1 and Yerushalmi Peah 20a for the same oil-rich species of olive."
+      },
+      {
+        "krupnik": "KRU18736",
+        "jastrow": "U00537",
+        "krupnikGloss": "open road",
+        "jastrowGloss": "road",
+        "evidence": "Both cite Yerushalmi Ketubot VII:31c for the same 'open road' phrase; Jastrow gives the broader 'road' gloss."
+      }
+    ],
+    "note": "Four conservative English source-scoped alternatives accepted after matching the exact cited passages. Two are additional alternative-level links within source pairs that already have another mapped phrase; no global synonym rules were added."
   }
 }
