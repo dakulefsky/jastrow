@@ -2161,6 +2161,7 @@
   // Cross-numbered sense and binyan lookalikes are not synonym pairs.
   ["KRU09509","K00789","how! how many! how much!","how many, many","Rejected: Krupnik sense 1 is the interrogative 'how/how many/how much'; Jastrow sense 3 is the indefinite quantity 'many'. The shared words 'how many' occur in other Jastrow senses, not this numbered sense."],
   ["KRU02342","B00184","to shine","to shine with a pale light, be white, glisten","Rejected: Krupnik is Hifil 'to shine', while the candidate Jastrow gloss is the separate Qal sense. Jastrow has its own Hifil 'to shine, be bright' sense; do not pair across binyanim."],
+  ["KRU15744","Q01350","to cease","to cause to cease","Rejected: Krupnik's candidate is the Qal/neuter sense 'to cease'; Jastrow's candidate is Hifil 'to cause to cease'. Jastrow separately has a Qal 'to cease' sense citing Sotah IX:9, which is the matching source sense. Preserve the binyan/valency distinction."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU04957","D01098","threshing","threshing","Deferred: KRU04957 and KRU05527 both contain a threshing gloss with overlapping source evidence. The current pairwise grouping yields separate result groups if both are linked to the same Jastrow record. Keep KRU04957 unmapped for Phase 2; map the fuller KRU05527 entry and preserve its separate threshing-time sense."],
