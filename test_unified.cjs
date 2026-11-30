@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,518,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,519,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4521,6 +4521,7 @@ const verifyPhaseOneAlternative=(kr,jr,kg,jg)=>{
  assert.equal(mergedPhaseOne.length,1,'the reviewed source phrases should display as one result: '+kr+'/'+jr);
  assert(mergedPhaseOne[0].sources.some(source=>source.entry.r===jr)&&mergedPhaseOne[0].sources.some(source=>source.entry.r===kr),
   'both original source records must remain attached: '+kr+'/'+jr);
+ return mergedPhaseOne[0];
 };
 verifyPhaseOneAlternative('KRU15769','Q01396','to uncover oneself','to uncover');
 verifyPhaseOneAlternative('KRU16003','Q01821','paying','paying a debt.');
@@ -4533,6 +4534,8 @@ verifyPhaseOneAlternative('KRU19367','U01768',"a species of olives","rich olive"
 verifyPhaseOneAlternative('KRU18736','U00537',"open road","road");
 verifyPhaseOneAlternative('KRU18656','U00372',"to swim","swim");
 verifyPhaseOneAlternative('KRU00677','A01073','because of','because of');
+const scrollGloss=verifyPhaseOneAlternative('KRU03807','C00367','to roll up a scroll of the Law','to roll up');
+assert.equal(scrollGloss.text,'to roll up a scroll of the Law','the restored object should display once, without a repetitive shorter variant');
 verifyPhaseOneAlternative('KRU09555','K00843','a Babylonian festive time','Babylonian festive season');
 verifyPhaseOneAlternative('KRU20054','V00923','forbidden) fat','fat');
 verifyPhaseOneAlternative('KRU20069','V00947','a species of beet','beet');
