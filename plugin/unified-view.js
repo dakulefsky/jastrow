@@ -11,6 +11,8 @@
   // Jastrow's source identifies the place name and location outside the italicized headword phrase.
   ['C00155::gad yavan','Gad Javan (Greek Fortune) a town near Jerusalem'],
   ["Q01943::to uncover one's self","to uncover oneself"],
+  ['Q01339::to distribute','to distribute with the shovel'],
+  ['T00986::a worm','grain worm'],
   // Jastrow brackets the omitted words "[fur of]" and identifies the animal as ermine.
   ['C00854::the weasel imported by the axeinoi','fur of the weasel (ermine) imported by the Axeinoi'],
   // Krupnik explicitly glosses the same Gen. R. s. 20 fur as ermine.
@@ -3222,6 +3224,10 @@
   ["KRU04242","C00854","fur of) ermine imported by the Axeinoi","the weasel imported by the Axeinoi"],
   // Both Nifal senses cite Berakhot 62a for uncovering oneself only after sitting.
   ["KRU16068","Q01943","to uncover oneself","to uncover one’s self"],
+  // Both dictionaries cite Tosefta Uktzin I:5 for distributing grain with a shovel.
+  ["KRU15739","Q01339","to distribute with the shovel","to distribute"],
+  // Both entries cite Bava Batra 91b for the grain worm.
+  ["KRU18334","T00986","grain worm","a worm"],
 
 ];
  const alternativePairsByRef=new Map();
