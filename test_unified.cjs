@@ -4478,7 +4478,7 @@ const castAgainstWall=U.merge([
 assert(castAgainstWall.some(group=>group.sources.some(source=>source.entry.r==='I00859')&&group.sources.some(source=>source.entry.r==='KRU08324')),'the shared Ḥullin III:3 cast-against-the-wall sense must consolidate');
 assert(castAgainstWall.some(group=>group.sources.some(source=>source.entry.r==='I00859')&&!group.sources.some(source=>source.entry.r==='KRU08324')),'Jastrow’s separate throw-away/reject/eject sense must remain separate');
 
-assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU08415','J00058','husband’s brother, who in the case of his brother dying without issue marries his wife','husband’s brother, brother-in-law')),'the matching levirate-brother definition must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU08415','J00058','husband’s brother','husband’s brother')),'the matching levirate-brother definition must be source-scoped');
 const yavamMeaning=U.merge([
  {id:7861,entry:sourceByRef.get('J00058'),meanings:[{text:'husband’s brother, brother-in-law',label:''}]},
  {id:7862,entry:sourceByRef.get('KRU08415'),meanings:[{text:'husband’s brother, who in the case of his brother dying without issue marries his wife',label:''}]}
