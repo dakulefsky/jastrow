@@ -14,6 +14,8 @@
   ['Q01339::to distribute','to distribute with the shovel'],
   ['T00986::a worm','grain worm'],
   ['KRU18709::rock','smooth rock'],
+  ['V00426::twins','twins of plants (two grown together)'],
+  ['KRU19765::twins (of plants)','twins of plants (two grown together)'],
   // Jastrow brackets the omitted words "[fur of]" and identifies the animal as ermine.
   ['C00854::the weasel imported by the axeinoi','fur of the weasel (ermine) imported by the Axeinoi'],
   // Krupnik explicitly glosses the same Gen. R. s. 20 fur as ermine.
@@ -3233,6 +3235,8 @@
   ["KRU18334","T00986","grain worm","a worm"],
   // Both dictionaries cite Targum Proverbs 30:19 for this same smooth rock.
   ["KRU18709","U00479","rock","smooth rock"],
+  // Both entries cite Succah 36a for the same joined-together plant twins.
+  ["KRU19765","V00426","twins (of plants)","twins"],
 
 ];
  const alternativePairsByRef=new Map();
