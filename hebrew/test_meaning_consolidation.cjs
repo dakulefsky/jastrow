@@ -262,7 +262,7 @@ assertRejectedPair("KRU12489","KRU12490","אמר, דיבר","היה ישן ונ�
 assertRejectedPair("KRU13083","KRU13084","ניטל ממנו האיסור","נשר ונפל");
 assertRejectedPair("KRU13253","KRU13254","הניע והסיע","שטה מדרך הישר");
 assertRejectedPair("KRU05469","KRU05471","שורה","תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא.");
-assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,324,'all source-reviewed Hebrew non-synonym decisions must be registered');
+assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,333,'all source-reviewed Hebrew non-synonym decisions must be registered');
 assertRejectedPair("KRU00321","KRU00322","אהלות.","מין צמח");
 assertRejectedPair("KRU06654","KRU06655","חגיגה.","חג הסוכות");
 assertRejectedPair("KRU06654","KRU06655","חגיגה.","קרבן");
