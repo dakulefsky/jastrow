@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,453,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,454,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4491,3 +4491,10 @@ const belongingMeaning=U.merge([
  {id:7864,entry:sourceByRef.get('KRU18930'),meanings:[{text:'belonging to',label:''}]}
 ],S.normalize(sourceByRef.get('U00900').h));
 assert(belongingMeaning.some(group=>group.sources.some(source=>source.entry.r==='U00900')&&group.sources.some(source=>source.entry.r==='KRU18930')),'the shared Bava Kamma/Bava Metzia belonging sense must consolidate');
+
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU18757','U00568','a species of locusts','locusts')),'the shared locust-species identification must be source-scoped');
+const longHeadedLocustMeaning=U.merge([
+ {id:7865,entry:sourceByRef.get('U00568'),meanings:[{text:'locusts',label:''}]},
+ {id:7866,entry:sourceByRef.get('KRU18757'),meanings:[{text:'a species of locusts',label:''}]}
+],S.normalize(sourceByRef.get('U00568').h));
+assert(longHeadedLocustMeaning.some(group=>group.sources.some(source=>source.entry.r==='U00568')&&group.sources.some(source=>source.entry.r==='KRU18757')),'the shared Avodah Zarah locust-species meaning must consolidate');
