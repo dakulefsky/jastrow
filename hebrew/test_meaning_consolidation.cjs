@@ -521,10 +521,12 @@ assertRejectedPair("KRU00206","KRU00360","כנ״ל. ב״מ ע״ז ע״א: אוג
 assertRejectedPair("KRU02052","KRU02053","שדרכו להאריך","עי׳ אַרְכוֹן. ב״ב קס״ד ע״ב: בשנת פלוני ארכן.");
 assertRejectedPair("KRU02628","KRU02629","חיות הבית","עי׳ בָּיְיתוֹס. תוס׳ יומא א׳ י״ד: מרתא בת בייתות.");
 assertRejectedPair("KRU02813","KRU02814","מין אגס","עי׳ בְּכָא. ברכ׳ ה׳ ע״ב: חזייה דהוה בכי ר׳ אליעזר.");
-assertRejectedPair("KRU02814","KRU02815","עי׳ בְּכָא. ברכ׳ ה׳ ע״ב: חזייה דהוה בכי ר׳ אליעזר.","שם מקום");
+assertRejectedPair("KRU02814","KRU02815","עי׳ בְּכָא. ברכ׳ ה׳ ע״ב: חזייה דהוה בכי ר׳ אליעזר.","ע״ז י״א ע״ב: יריד שבעין בכי; מעשרות ה׳ ח׳: שום בעל בכי.");
 assertRejectedPair("KRU03406","KRU03408","בשודא דדייני, בשבועה דאורייתא.","ט״ש צא״ת בור שחת, דומא טיט היון, שאול צלמות, ארץ תחתית.");
 assertRejectedPair("KRU03634","KRU03691","שם איש","עי׳ גָּדַשׁ 1. ב״ק פ״ו מ״ג: המגדש בתוך שדה חבירו שלא ברשות.");
 assertRejectedPair("KRU03716","KRU03718","כנ״ל. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.","בור");
+assertRejectedPair("KRU03716","KRU03718","כנ״ל. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.","מקום גבוה, גובה");
+assertRejectedPair("KRU03716","KRU03718","כנ״ל. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.","גוף, חתיכה");
 
 function assertCrossReferencePair(a,b,word,display){
  const records=ctx.HEBREW_DICTIONARY.entries.filter(entry=>[a,b].includes(entry.rid));
