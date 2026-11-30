@@ -150,7 +150,7 @@ const weighGroup=stumbleGroups.find(group=>group.items.some(item=>item.e.rid==='
 assert(weighGroup,'KRU20038 sense 1 שקל must remain a separate result');
 assert.equal(weighGroup.items.length,1,'the unrelated weighing sense must not be absorbed into the stumble group');
 assert(ctx.HebrewMeaningConsolidation.reviewedSenseSegmentPairRefs.has(['KRU20037','KRU20038'].sort().join('|')),'the second-numbered-sense mapping must be recorded for candidate discovery');
-assert.equal(ctx.HebrewMeaningConsolidation.reviewedSenseSegmentPairRefs.size,3,'all exact partial-sense and cross-reference mappings must be registered');
+assert.equal(ctx.HebrewMeaningConsolidation.reviewedSenseSegmentPairRefs.size,7,'all exact partial-sense and cross-reference mappings must be registered');
 
 const crossReferenceWithoutTarget=merge([{word:'קנט',records:[crossReferencedSenseRecords.find(entry=>entry.rid==='KRU17475')]}],'קנט');
 assert(!crossReferenceWithoutTarget.some(group=>group.text==='הִקְנִיט הרגיז'),'the shorthand must not be expanded unless its exact referenced source record is present');
@@ -262,7 +262,7 @@ assertRejectedPair("KRU12489","KRU12490","אמר, דיבר","היה ישן ונ�
 assertRejectedPair("KRU13083","KRU13084","ניטל ממנו האיסור","נשר ונפל");
 assertRejectedPair("KRU13253","KRU13254","הניע והסיע","שטה מדרך הישר");
 assertRejectedPair("KRU05469","KRU05471","שורה","תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא.");
-assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,246,'all source-reviewed Hebrew non-synonym decisions must be registered');
+assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,258,'all source-reviewed Hebrew non-synonym decisions must be registered');
 assertDeferredPair("KRU03032","KRU03041","י׳, כנ״ל. כלי׳ פב״ד מ״ו: שלש בססיות הן; במ״ר י׳: יש להם קופליות מלמעלן ובסיסיות מלמטן.","עי׳ בְּסִיסִית. כלי׳ פכ״ד מ״ו: שלש בססיות הן.");
 assertDeferredPair("KRU03136","KRU03138","בערב שבת.","ב״ה בערב שבת בין השמשות.");
 assertDeferredPair("KRU03979","KRU03980","גזירה לגזירה.","ל״ג גזירה לגזירה לא גזרינן.");
@@ -272,7 +272,7 @@ assertDeferredPair("KRU19026","KRU19092","זיבת ליחה","ליחה האדו�
 assertDeferredPair("KRU03025","KRU03026","כתוב׳ ק״ד ע״א: דמדליא ובסים אוירא; ר״ה כ״א ע״א: בסים תבשילא דבבלאי ביומא רבא דמערבא; תרג׳ יב״ע במדבר ל״ג כ״ח: דבסימין.","יין שנחמץ");
 assertDeferredPair("KRU06489","KRU06491","עי׳ זָמַם. תרג׳ יב״ע בר׳ י״ג ז׳: הוון זממין בעירהון; שם דב׳ כ״ה כ׳ (לא תחסום שור): לא תזממון פום תורא. אֵזֵּים אפ׳, עי׳ הֵזִים ( זָמַם ). ב״ק ע״ג: דאפכינהו ואזמינהו. אִתְּזַם, אִתְּזוֹם אתפ׳ עי׳ נִזְדַּמֵּם (זָמַּם). שם: אטבוחה דקא מיתזמי איתזום. אִתְזְמִים אתפ׳ נדהם תרג׳ יש׳ כ״ט ט׳ (השתעשעו): אתזמימו.","כנ״ל 2. תרג׳ יש׳ ל״ז כ״ט (ומתגי בשפתיך): וזמם בשפוותך; שבת קי״א ע״ב: קיטרא דזממא.");
 assertDeferredPair("KRU17544","KRU17546","עי׳ נִכְפָּה 1. (כפה) ירוש׳ נד׳ פ״ח מ׳ ע״ג: דרגש נזקפת ואינה ניקפת.","עי׳ קִיפָה. ספרא שמיני פרק ג׳ פרשה ד׳: צירן ורוטבן ואת הקפה שלהן.");
-assert.equal(ctx.HebrewMeaningConsolidation.deferredSynonymPairs.size,23,'all ambiguous Hebrew source pairs must remain explicitly deferred');
+assert.equal(ctx.HebrewMeaningConsolidation.deferredSynonymPairs.size,24,'all ambiguous Hebrew source pairs must remain explicitly deferred');
 assertDeferredPair('KRU12499','KRU12500',"התרומם","התנופף ברוח");
 assertRejectedPair("KRU04583","KRU04584","שם מקום","מה שנגרד מהכלי");
 assertRejectedPair("KRU04970","KRU04973","נתרגל","1) דרך ודרס");
@@ -434,4 +434,32 @@ assertDeferredPair("KRU13087","KRU13089","היה לבעל מום","פַּעל, �
 assertDeferredPair("KRU13946","KRU13947","נהפך ונשתנה","העביר");
 assertDeferredPair("KRU16045","KRU16046","התפנק והתעדן","פינק");
 assertDeferredPair("KRU17781","KRU17782","גרד","התגרד");
+assertRejectedPair("KRU18339","KRU18341","הלקה ברצועה","רצע וניקב במרצע");
+assertRejectedPair("KRU18712","KRU18713","1) נשב, נישוב","נשמט");
+assertRejectedPair("KRU18803","KRU18804","חימם","הדליק");
+assertRejectedPair("KRU18937","KRU18938","עובר אורח","אורחה");
+assertRejectedPair("KRU18937","KRU18938","עובר אורח","שארי בשר, קרובים");
+assertRejectedPair("KRU19032","KRU19033","יסוד","שש");
+assertRejectedPair("KRU19306","KRU19307","רבית","יחס, מנה, גבול");
+assertRejectedPair("KRU19444","KRU19445","קרצף, סרק","מתח");
+assertRejectedPair("KRU19935","KRU19936","מיץ","שארית, פסולת");
+assertRejectedPair("KRU19960","KRU19961","איתא במשנה","עשן, קיטור");
+assertRejectedPair("KRU19960","KRU19961","איתא במשנה","צחנה, ריח רע");
+assertRejectedPair("KRU19991","KRU19993","נעשה נפוח, צבה","הבריא");
+assertDeferredPair("KRU01084","KRU01085","איתא; איתמר.","יש");
+
+function assertCrossReferencePair(a,b,word,display){
+ const records=ctx.HEBREW_DICTIONARY.entries.filter(entry=>[a,b].includes(entry.rid));
+ assert.equal(records.length,2, 'both source records for '+a+'/'+b+' must exist');
+ const groups=merge([{word,records}],word);
+ const group=groups.find(g=>g.items.some(item=>item.e.rid===a)&&g.items.some(item=>item.e.rid===b));
+ assert(group, 'the exact source-backed cross-reference '+a+'/'+b+' should consolidate');
+ assert.equal(group.text,display, 'the cross-reference should display the attested lexical meaning');
+ assert(ctx.HebrewMeaningConsolidation.reviewedSenseSegmentPairRefs.has([a,b].sort().join('|')));
+}
+assertCrossReferencePair('KRU10149','KRU02874','לְחוֹד','לבד, בפני עצמו, בפני עצמם');
+assertCrossReferencePair('KRU03031','KRU03030','בָּסִיס','יסוד, כֵּן');
+assertCrossReferencePair('KRU03534','KRU03537','גְּבוּרָא','גבורה');
+assertCrossReferencePair('KRU03663','KRU03665','גַּדֵּל','גידל, חינך');
+
 console.log('PASS: shared Hebrew meaning consolidation preserves exact source wording, labels, source records, and phrase boundaries.');

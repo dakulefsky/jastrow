@@ -358,7 +358,7 @@
       }
     ],
     "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 246 source-reviewed non-synonym candidates excluded from the queue, and 23 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
-    "reviewedSenseSegmentPairs": 3,
+    "reviewedSenseSegmentPairs": 7,
     "reviewedSenseSegmentPairDetails": [
       {
         "records": [
@@ -3118,9 +3118,141 @@
           "נסמך, בטח"
         ],
         "reason": "Cleansing is distinct from relying/trusting."
+      },
+      {
+        "records": [
+          "KRU18339",
+          "KRU18341"
+        ],
+        "meanings": [
+          "הלקה ברצועה",
+          "רצע וניקב במרצע"
+        ],
+        "reason": "Lashing with a strap is distinct from piercing an ear with an awl; these are separate numbered senses."
+      },
+      {
+        "records": [
+          "KRU18712",
+          "KRU18713"
+        ],
+        "meanings": [
+          "1) נשב, נישוב",
+          "נשמט"
+        ],
+        "reason": "Jastrow's first sense is blowing/breeze; Krupnik's sense is slipping out of place. A separate Jastrow sense concerns slipping, so this exact pair is a cross-sense false positive."
+      },
+      {
+        "records": [
+          "KRU18803",
+          "KRU18804"
+        ],
+        "meanings": [
+          "חימם",
+          "הדליק"
+        ],
+        "reason": "Heating something is distinct from lighting/igniting a fire."
+      },
+      {
+        "records": [
+          "KRU18937",
+          "KRU18938"
+        ],
+        "meanings": [
+          "עובר אורח",
+          "אורחה"
+        ],
+        "reason": "A passer-by/traveller is a person; a caravan is a travelling group."
+      },
+      {
+        "records": [
+          "KRU18937",
+          "KRU18938"
+        ],
+        "meanings": [
+          "עובר אורח",
+          "שארי בשר, קרובים"
+        ],
+        "reason": "A passer-by/traveller is distinct from relatives/kin."
+      },
+      {
+        "records": [
+          "KRU19032",
+          "KRU19033"
+        ],
+        "meanings": [
+          "יסוד",
+          "שש"
+        ],
+        "reason": "A foundation/base is distinct from the numeral six."
+      },
+      {
+        "records": [
+          "KRU19306",
+          "KRU19307"
+        ],
+        "meanings": [
+          "רבית",
+          "יחס, מנה, גבול"
+        ],
+        "reason": "Interest/usury is distinct from ratio, measure, or limit."
+      },
+      {
+        "records": [
+          "KRU19444",
+          "KRU19445"
+        ],
+        "meanings": [
+          "קרצף, סרק",
+          "מתח"
+        ],
+        "reason": "Currying/combing an animal is distinct from stretching/straining."
+      },
+      {
+        "records": [
+          "KRU19935",
+          "KRU19936"
+        ],
+        "meanings": [
+          "מיץ",
+          "שארית, פסולת"
+        ],
+        "reason": "Juice is distinct from residue/waste."
+      },
+      {
+        "records": [
+          "KRU19960",
+          "KRU19961"
+        ],
+        "meanings": [
+          "איתא במשנה",
+          "עשן, קיטור"
+        ],
+        "reason": "A phrase meaning 'it is stated in the Mishnah' is distinct from smoke/steam."
+      },
+      {
+        "records": [
+          "KRU19960",
+          "KRU19961"
+        ],
+        "meanings": [
+          "איתא במשנה",
+          "צחנה, ריח רע"
+        ],
+        "reason": "A phrase meaning 'it is stated in the Mishnah' is distinct from stench/bad smell."
+      },
+      {
+        "records": [
+          "KRU19991",
+          "KRU19993"
+        ],
+        "meanings": [
+          "נעשה נפוח, צבה",
+          "הבריא"
+        ],
+        "reason": "Becoming swollen is distinct from recovering/getting well."
       }
     ],
-    "reviewedNonSynonymPairCount": 246,
+    "reviewedNonSynonymPairCount": 258,
     "deferredSynonymPairs": [
       {
         "records": [
@@ -3244,7 +3376,7 @@
         "reason": "Deferred: 'hidden/stored' and 'treasure/storehouse' are related but not demonstrably synonymous; preserve the distinction pending source-context review."
       }
     ],
-    "deferredSynonymPairCount": 23
+    "deferredSynonymPairCount": 24
   },
   "secondReviewedTranche": {
     "attemptedRows": 46,
@@ -15670,5 +15802,194 @@
       "status": "passed",
       "manualCandidates": 296
     }
+  },
+  "hebrewPhaseOneSixthReview": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "d3b9d94b4030f0d587c3cbf1aa11e589b0213387",
+    "reviewedNonSynonymPairs": [
+      {
+        "records": [
+          "KRU18339",
+          "KRU18341"
+        ],
+        "meanings": [
+          "הלקה ברצועה",
+          "רצע וניקב במרצע"
+        ],
+        "reason": "Lashing with a strap is distinct from piercing an ear with an awl; these are separate numbered senses."
+      },
+      {
+        "records": [
+          "KRU18712",
+          "KRU18713"
+        ],
+        "meanings": [
+          "1) נשב, נישוב",
+          "נשמט"
+        ],
+        "reason": "Jastrow's first sense is blowing/breeze; Krupnik's sense is slipping out of place. A separate Jastrow sense concerns slipping, so this exact pair is a cross-sense false positive."
+      },
+      {
+        "records": [
+          "KRU18803",
+          "KRU18804"
+        ],
+        "meanings": [
+          "חימם",
+          "הדליק"
+        ],
+        "reason": "Heating something is distinct from lighting/igniting a fire."
+      },
+      {
+        "records": [
+          "KRU18937",
+          "KRU18938"
+        ],
+        "meanings": [
+          "עובר אורח",
+          "אורחה"
+        ],
+        "reason": "A passer-by/traveller is a person; a caravan is a travelling group."
+      },
+      {
+        "records": [
+          "KRU18937",
+          "KRU18938"
+        ],
+        "meanings": [
+          "עובר אורח",
+          "שארי בשר, קרובים"
+        ],
+        "reason": "A passer-by/traveller is distinct from relatives/kin."
+      },
+      {
+        "records": [
+          "KRU19032",
+          "KRU19033"
+        ],
+        "meanings": [
+          "יסוד",
+          "שש"
+        ],
+        "reason": "A foundation/base is distinct from the numeral six."
+      },
+      {
+        "records": [
+          "KRU19306",
+          "KRU19307"
+        ],
+        "meanings": [
+          "רבית",
+          "יחס, מנה, גבול"
+        ],
+        "reason": "Interest/usury is distinct from ratio, measure, or limit."
+      },
+      {
+        "records": [
+          "KRU19444",
+          "KRU19445"
+        ],
+        "meanings": [
+          "קרצף, סרק",
+          "מתח"
+        ],
+        "reason": "Currying/combing an animal is distinct from stretching/straining."
+      },
+      {
+        "records": [
+          "KRU19935",
+          "KRU19936"
+        ],
+        "meanings": [
+          "מיץ",
+          "שארית, פסולת"
+        ],
+        "reason": "Juice is distinct from residue/waste."
+      },
+      {
+        "records": [
+          "KRU19960",
+          "KRU19961"
+        ],
+        "meanings": [
+          "איתא במשנה",
+          "עשן, קיטור"
+        ],
+        "reason": "A phrase meaning 'it is stated in the Mishnah' is distinct from smoke/steam."
+      },
+      {
+        "records": [
+          "KRU19960",
+          "KRU19961"
+        ],
+        "meanings": [
+          "איתא במשנה",
+          "צחנה, ריח רע"
+        ],
+        "reason": "A phrase meaning 'it is stated in the Mishnah' is distinct from stench/bad smell."
+      },
+      {
+        "records": [
+          "KRU19991",
+          "KRU19993"
+        ],
+        "meanings": [
+          "נעשה נפוח, צבה",
+          "הבריא"
+        ],
+        "reason": "Becoming swollen is distinct from recovering/getting well."
+      }
+    ],
+    "deferredPairs": [
+      {
+        "records": [
+          "KRU01084",
+          "KRU01085"
+        ],
+        "meanings": [
+          "איתא; איתמר.",
+          "יש"
+        ],
+        "reason": "Deferred: the first gloss contains two alternatives ('איתא' and 'איתמר'); only one may correspond to 'יש'. The current Hebrew synonym registry cannot safely merge just one alternative without changing the displayed remainder. Preserve for Phase 2."
+      }
+    ],
+    "sourceBackedCrossReferencePairs": [
+      {
+        "a": "KRU10149",
+        "b": "KRU02874",
+        "aMeaning": "לבד, בפני עצמו, בפני עצמם",
+        "bExactPrefix": "עי׳ לְחוֹד",
+        "display": "לבד, בפני עצמו, בפני עצמם"
+      },
+      {
+        "a": "KRU03031",
+        "b": "KRU03030",
+        "aMeaning": "יסוד, כֵּן",
+        "bExactPrefix": "עי׳ בְּסַס",
+        "display": "יסוד, כֵּן"
+      },
+      {
+        "a": "KRU03534",
+        "b": "KRU03537",
+        "aMeaning": "גבורה",
+        "bExactPrefix": "עי׳ גְּבוּרָא",
+        "display": "גבורה"
+      },
+      {
+        "a": "KRU03663",
+        "b": "KRU03665",
+        "aMeaning": "גידל, חינך",
+        "bExactPrefix": "פַעל, כנ״ל",
+        "display": "גידל, חינך"
+      }
+    ],
+    "addedReviewedNonSynonymPairs": 12,
+    "previousReviewedNonSynonymPairs": 246,
+    "newReviewedNonSynonymPairs": 258,
+    "addedDeferredPairs": 1,
+    "previousDeferredPairs": 23,
+    "newDeferredPairs": 24,
+    "addedSenseSegmentMappings": 4,
+    "note": "Twelve clearly unrelated Hebrew candidate pairs were excluded, one partial-alternative case was deferred, and four exact citation-only cross-references were linked to their attested lexical meanings. No Hebrew synonym pair was globally merged."
   }
 }

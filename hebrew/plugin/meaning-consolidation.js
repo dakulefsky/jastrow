@@ -313,6 +313,18 @@
   ["KRU17635","KRU17636","כובס","מבצר","A fuller is a person/occupation; a fort is a structure."],
   ["KRU17636","KRU17637","מבצר","חולי קושי הנשימה","A fort is distinct from asthma."],
   ["KRU18103","KRU18104","כיבס וניקה","נסמך, בטח","Cleansing is distinct from relying/trusting."],
+  ["KRU18339","KRU18341","הלקה ברצועה","רצע וניקב במרצע","Lashing with a strap is distinct from piercing an ear with an awl; these are separate numbered senses."],
+  ["KRU18712","KRU18713","1) נשב, נישוב","נשמט","Jastrow's first sense is blowing/breeze; Krupnik's sense is slipping out of place. A separate Jastrow sense concerns slipping, so this exact pair is a cross-sense false positive."],
+  ["KRU18803","KRU18804","חימם","הדליק","Heating something is distinct from lighting/igniting a fire."],
+  ["KRU18937","KRU18938","עובר אורח","אורחה","A passer-by/traveller is a person; a caravan is a travelling group."],
+  ["KRU18937","KRU18938","עובר אורח","שארי בשר, קרובים","A passer-by/traveller is distinct from relatives/kin."],
+  ["KRU19032","KRU19033","יסוד","שש","A foundation/base is distinct from the numeral six."],
+  ["KRU19306","KRU19307","רבית","יחס, מנה, גבול","Interest/usury is distinct from ratio, measure, or limit."],
+  ["KRU19444","KRU19445","קרצף, סרק","מתח","Currying/combing an animal is distinct from stretching/straining."],
+  ["KRU19935","KRU19936","מיץ","שארית, פסולת","Juice is distinct from residue/waste."],
+  ["KRU19960","KRU19961","איתא במשנה","עשן, קיטור","A phrase meaning 'it is stated in the Mishnah' is distinct from smoke/steam."],
+  ["KRU19960","KRU19961","איתא במשנה","צחנה, ריח רע","A phrase meaning 'it is stated in the Mishnah' is distinct from stench/bad smell."],
+  ["KRU19991","KRU19993","נעשה נפוח, צבה","הבריא","Becoming swollen is distinct from recovering/getting well."],
 ].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];
@@ -342,6 +354,7 @@
   ["KRU13946","KRU13947","נהפך ונשתנה","העביר","Deferred: turning/changing and transferring/happening may overlap lexically but differ in transitivity and sense."],
   ["KRU16045","KRU16046","התפנק והתעדן","פינק","Deferred: being pampered/refined and pampering are related but differ in voice and argument structure."],
   ["KRU17781","KRU17782","גרד","התגרד","Deferred: currying/grooming an animal and scratching oneself are related actions but not safely identical."],
+  ["KRU01084","KRU01085","איתא; איתמר.","יש","Deferred: the first gloss contains two alternatives ('איתא' and 'איתמר'); only one may correspond to 'יש'. The current Hebrew synonym registry cannot safely merge just one alternative without changing the displayed remainder. Preserve for Phase 2."],
 ].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];
@@ -354,7 +367,13 @@
   {a:'KRU20037',b:'KRU20038',aMeaning:'הִתְקִיל נכשל',bPrefix:'נכשל',bSenseIndex:1,useFullText:true,display:'הִתְקִיל נכשל'},
   // KRU04418 is an explicit see-reference to KRU04454; both cite the same Gittin 68a phrase.
   {a:'KRU04454',b:'KRU04418',aMeaning:'הסיב לסעודה, שכב, ישן',bExactPrefix:'ע״י גְּנֵי',display:'הסיב לסעודה, שכב, ישן'}
- ];
+ 
+  // Exact source-backed cross-reference expansions for citation-only Hebrew records.
+  {"a":"KRU10149","b":"KRU02874","aMeaning":"לבד, בפני עצמו, בפני עצמם","bExactPrefix":"עי׳ לְחוֹד","display":"לבד, בפני עצמו, בפני עצמם"},
+  {"a":"KRU03031","b":"KRU03030","aMeaning":"יסוד, כֵּן","bExactPrefix":"עי׳ בְּסַס","display":"יסוד, כֵּן"},
+  {"a":"KRU03534","b":"KRU03537","aMeaning":"גבורה","bExactPrefix":"עי׳ גְּבוּרָא","display":"גבורה"},
+  {"a":"KRU03663","b":"KRU03665","aMeaning":"גידל, חינך","bExactPrefix":"פַעל, כנ״ל","display":"גידל, חינך"},
+];
  const reviewedSenseSegmentPairRefs=new Set(reviewedSenseSegmentPairRecords.map(pair=>[pair.a,pair.b].sort().join('|')));
  const splitNumberedSenseSegments=value=>{
   const text=String(value||''),matches=[...text.matchAll(/(?:^|\s)(\d+)\)\s*/g)];
