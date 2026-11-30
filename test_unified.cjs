@@ -4485,7 +4485,7 @@ const yavamMeaning=U.merge([
 ],S.normalize(sourceByRef.get('J00058').h));
 assert(yavamMeaning.some(group=>group.sources.some(source=>source.entry.r==='J00058')&&group.sources.some(source=>source.entry.r==='KRU08415')),'the shared levirate-brother meaning must consolidate');
 
-assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU18930','U00900','belonging to','connected, attached, related belonging to')),'the shared belonging/connection sense must be source-scoped');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU18930','U00900','belonging to','related belonging to')),'the shared belonging/connection sense must be source-scoped');
 const belongingMeaning=U.merge([
  {id:7863,entry:sourceByRef.get('U00900'),meanings:[{text:'connected, attached, related belonging to',label:''}]},
  {id:7864,entry:sourceByRef.get('KRU18930'),meanings:[{text:'belonging to',label:''}]}
