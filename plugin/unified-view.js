@@ -73,7 +73,8 @@
   ["Q02074::the plain heir's right, single share","single share of the heir, opp. to the double share of the first-born son"],
   ['KRU07518::a pap made of fruits and spices with wine (used as sauce on the passover-night)','a pap made of fruits and spices with wine or vinegar'],
   ['KRU09233::a dish consisting of sour milk, bread and salt','a preserve consisting of sour milk, bread-crusts and salt'],
- ]);
+   ["KRU07111","H00931","tenant on a fixed rent payable in kind","the fixed annual rent in kind","Rejected: the Jastrow phrase is explicitly numbered sense 2 (the rent itself), while the Krupnik phrase is sense 1 (the tenant). The same Krupnik entry has a separate sense 2 for rent; do not pair Jastrow rent with the tenant sense."],
+]);
  const displayGloss=(ref,value)=>displayCorrections.get(ref+'::'+clean(value))||value;
  const stem=label=>{
   let value=String(label||'').trim();
@@ -2390,6 +2391,12 @@
   ["KRU09223","K00407","sexual fitness","fitness, legitimacy, being","Deferred: Jastrow's gloss is broad ('fitness, legitimacy, being') and the source entry also uses 'fitness' in a sexual context, while Krupnik explicitly separates 'sexual fitness' as numbered sense 2 from general fitness sense 1. Do not bridge those numbered senses without a finer Jastrow phrase boundary."],
   ["KRU08937","J00751","cord","the cord of the bow","Deferred: Jastrow's phrase specifies a bowstring, while Krupnik's 'cord' sense is illustrated by catapult cords in Moed Katan 26a; the same entry has other rope senses, so this candidate is not yet a one-to-one source match."],
   ["KRU11553","M01684","something real","substance; substantial, real","Deferred: Jastrow combines a noun sense ('substance') with adjectival wording ('substantial, real'), while Krupnik distinguishes 'something real' from separate numbered senses of substance and substantial contents. The shared concept needs a narrower reader phrase before mapping."],
+  ["KRU06226","G00034","slaughtering","slaughtering ceremony","Deferred: Jastrow emphasizes the ritual intention/ceremony while Krupnik gives the act of sacrificial slaughter; retain both until the precise semantic boundary is reviewed."],
+  ["KRU09105","K00216","fish","fish in the cauf","Deferred: Jastrow says the term means fish generally but the reader-emitted phrase is the narrower fish-in-a-cauf wording; do not map that specific phrase to Krupnik’s generic fish gloss."],
+  ["KRU08873","J00666","a bird","unclean bird","Deferred: Krupnik gives the broad category of bird while Jastrow specifies an unclean bird; this may be a subtype rather than an equivalent definition."],
+  ["KRU15945","Q01730","the festival of the midwinter solstice","the day of the midwinter solstice","Deferred: the sources identify the same solstice observance but differ between the festival and the day; preserve the distinction for Phase 2."],
+  ["KRU09443","K00708","beam, pole","beam of the loom","Deferred: Jastrow distinguishes a loom-beam from the broader beam/pole sense; the shared object class does not establish a one-to-one equivalence."],
+  ["KRU19586","V00089","merchant","travelling merchant, vendor","Deferred: Jastrow specifies a travelling merchant/vendor while Krupnik gives the broader merchant category; retain the scope distinction pending source review."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -3017,7 +3024,17 @@
   ["KRU18757","U00568","a species of locusts","locusts"],
   // Yerushalmi Shabbat VIII:11a is the shared source for the small-dealer/market-retailer wording.
   ["KRU13430","O00584","retailer in the market","retailer"],
- ];
+   // Both entries describe the same Babylonian festive observance under this headword.
+  ["KRU09555","K00843","a Babylonian festive time","Babylonian festive season"],
+  // Both sources identify the same forbidden abdominal fat; Jastrow's source context specifies chelev.
+  ["KRU20054","V00923","forbidden) fat","fat"],
+  // Both cite Tosefta Kilayim I:11 for the same species of beet.
+  ["KRU20069","V00947","a species of beet","beet"],
+  // Both cite Shabbat 31a and define the same leather travelling bag.
+  ["KRU20111","V01015","leather bag","bag"],
+  // Both give Hifil sense 2 and cite the same Yerushalmi Yevamot debate.
+  ["KRU20117","V01026","to debate","to resist, fight, wrestle in debate"],
+];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
   const key=[kr,jr].sort().join('|')+'::'+[clean(kg),clean(jg)].sort().join(' | ');

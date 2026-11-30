@@ -406,11 +406,11 @@
         "different-glosses": 105,
         "missing-gloss": 282
       },
-      "reviewedNonSynonymPairs": 166,
+      "reviewedNonSynonymPairs": 179,
       "deferredSynonymPairs": 12,
       "reviewedSenseSegmentPairs": 3,
       "partialHebrewOverlap": 1,
-      "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at the current validated branch checkpoint. It contains 388 candidate rows: 1 guarded exact-alternative runtime match and 387 manual-review candidates. The explicit KRU04418→KRU04454 Gittin 68a see-reference remains resolved as a third exact partial-sense mapping; 166 reviewed non-synonym pairs and 12 ambiguous deferred pairs remain registered."
+      "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at the current validated branch checkpoint. It contains 388 candidate rows: 1 guarded exact-alternative runtime match and 387 manual-review candidates. The explicit KRU04418→KRU04454 Gittin 68a see-reference remains resolved as a third exact partial-sense mapping; 179 reviewed non-synonym pairs and 12 ambiguous deferred pairs remain registered. Thirteen additional exact source-pair non-synonym decisions were added on 2026-11-30; candidate totals await the regenerated artifact."
     },
     "reviewedNonSynonymPairs": [
       {
@@ -2238,9 +2238,152 @@
           "תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא."
         ],
         "reason": "A row/line versus the court/yard in the Esther passage; distinct senses."
+      },
+      {
+        "records": [
+          "KRU07944",
+          "KRU07945"
+        ],
+        "meanings": [
+          "טיפה",
+          "שם אמורא"
+        ],
+        "reason": "A drop is a common noun; the other record is explicitly a personal name of an Amora."
+      },
+      {
+        "records": [
+          "KRU08328",
+          "KRU08329"
+        ],
+        "meanings": [
+          "עלה",
+          "דפיקה"
+        ],
+        "reason": "עלה means a leaf; דפיקה is a knock or rapping sound. These are unrelated lexical meanings."
+      },
+      {
+        "records": [
+          "KRU08328",
+          "KRU08329"
+        ],
+        "meanings": [
+          "עלה",
+          "שם מקום"
+        ],
+        "reason": "עלה means a leaf; the other gloss explicitly identifies a place name."
+      },
+      {
+        "records": [
+          "KRU08643",
+          "KRU08644"
+        ],
+        "meanings": [
+          "יכול אני",
+          "אחד מלגיונות הרומאים"
+        ],
+        "reason": "יכול אני means 'I can'; the other entry names a Roman military cohort (Joviani)."
+      },
+      {
+        "records": [
+          "KRU08991",
+          "KRU08992"
+        ],
+        "meanings": [
+          "חלת דבש",
+          "שם מקום"
+        ],
+        "reason": "A honeycomb is an object; the other entry is a place name."
+      },
+      {
+        "records": [
+          "KRU09350",
+          "KRU09351"
+        ],
+        "meanings": [
+          "שבלים קלויות",
+          "בגדי פשתן"
+        ],
+        "reason": "Roasted ears of grain and linen garments are different objects."
+      },
+      {
+        "records": [
+          "KRU10028",
+          "KRU10029"
+        ],
+        "meanings": [
+          "כלי צמר",
+          "מין כלי קטן"
+        ],
+        "reason": "Woollen garments/material are not a small vessel."
+      },
+      {
+        "records": [
+          "KRU10061",
+          "KRU10062"
+        ],
+        "meanings": [
+          "מדת הלח",
+          "תוס׳ יומא ב׳ ז׳: שמעון בן לוגא (שהש״ר ג׳ ו׳: לוגה)."
+        ],
+        "reason": "A liquid measure is distinct from the personal name Shimon ben Luga."
+      },
+      {
+        "records": [
+          "KRU10611",
+          "KRU10612"
+        ],
+        "meanings": [
+          "חנם",
+          "מזיגה, תמיסה"
+        ],
+        "reason": "חנם means 'for nothing/free of charge'; מזיגה/תמיסה means a mixture or solution."
+      },
+      {
+        "records": [
+          "KRU10727",
+          "KRU10728"
+        ],
+        "meanings": [
+          "מהיכן, מנין?",
+          "מתנה"
+        ],
+        "reason": "The interrogative 'whence/from where?' is not the noun 'gift'."
+      },
+      {
+        "records": [
+          "KRU10864",
+          "KRU10865"
+        ],
+        "meanings": [
+          "מוץ",
+          "מוֹצָאֵי יוֹם טוֹב לילה שאחרי תום החג"
+        ],
+        "reason": "Chaff is a plant husk; the other entry names the night following a festival."
+      },
+      {
+        "records": [
+          "KRU10864",
+          "KRU10865"
+        ],
+        "meanings": [
+          "מקום סמוך לירושלים",
+          "מוֹצָאֵי יוֹם טוֹב לילה שאחרי תום החג"
+        ],
+        "reason": "Motsa, a place near Jerusalem, is distinct from the night following a festival."
+      },
+      {
+        "records": [
+          "KRU11788",
+          "KRU11790"
+        ],
+        "meanings": [
+          "ערב יום",
+          "טוב ומעולה"
+        ],
+        "reason": "ערב יום means the eve of a day; טוב ומעולה means good or excellent."
       }
     ],
-    "reviewedNonSynonymPairCount": 166,
+    "reviewedNonSynonymPairCount": 179,
     "deferredSynonymPairs": [
       {
         "records": [
@@ -13275,5 +13418,258 @@
     ],
     "deferred": [],
     "policy": "Approve phrase-level overlap only when the original citation and referent agree; retain the mapping at exact source-record granularity."
+  },
+  "twentyFirstSemanticTranche": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "86dc9c1c7c0a78792e2a901961135313447628ba",
+    "accepted": [
+      {
+        "krupnik": "KRU09555",
+        "jastrow": "K00843",
+        "krupnikGloss": "a Babylonian festive time",
+        "jastrowGloss": "Babylonian festive season",
+        "evidence": "Both entries identify the same Babylonian festive observance under the same headword; Krupnik calls it a festive time and Jastrow a festive season.",
+        "safeguard": "Exact source-pair mapping only; no global season/time synonym rule."
+      },
+      {
+        "krupnik": "KRU20054",
+        "jastrow": "V00923",
+        "krupnikGloss": "forbidden) fat",
+        "jastrowGloss": "fat",
+        "evidence": "Both source entries identify chelev/forbidden abdominal fat; Jastrow's full entry explicitly equates the term with Hebrew חלב and gives the forbidden abdominal-fat sense, while the source citations include Bekhorot 30a.",
+        "safeguard": "Exact source-pair mapping only; no general fat/forbidden-fat normalization."
+      },
+      {
+        "krupnik": "KRU20069",
+        "jastrow": "V00947",
+        "krupnikGloss": "a species of beet",
+        "jastrowGloss": "beet",
+        "evidence": "Both entries describe the same beet species and cite Tosefta Kilayim I:11.",
+        "safeguard": "Exact source-pair mapping only; no global species/general-plant synonym rule."
+      },
+      {
+        "krupnik": "KRU20111",
+        "jastrow": "V01015",
+        "krupnikGloss": "leather bag",
+        "jastrowGloss": "bag",
+        "evidence": "Both entries describe the leather travelling bag and cite Shabbat 31a; Jastrow explicitly parenthesizes leather as the material.",
+        "safeguard": "Exact source-pair mapping only; the separate seed-pod sense in Jastrow remains independent."
+      },
+      {
+        "krupnik": "KRU20117",
+        "jastrow": "V01026",
+        "krupnikGloss": "to debate",
+        "jastrowGloss": "to resist, fight, wrestle in debate",
+        "evidence": "Both sources give Hifil sense 2 and cite the same Yerushalmi Yevamot XVI:15d debate with R. H.; the longer Jastrow wording describes the same act of debating.",
+        "safeguard": "Exact source-pair mapping only and limited to Hifil sense 2; Hifil sense 1 'to protect' remains separate."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU07111",
+        "jastrow": "H00931",
+        "krupnikGloss": "tenant on a fixed rent payable in kind",
+        "jastrowGloss": "the fixed annual rent in kind",
+        "reason": "Jastrow's candidate is explicitly numbered sense 2 (the rent itself), while Krupnik's candidate is sense 1 (the tenant). The same Krupnik entry has a separate sense 2 for rent; this cross-numbered pairing is false."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU06226",
+        "jastrow": "G00034",
+        "krupnikGloss": "slaughtering",
+        "jastrowGloss": "slaughtering ceremony",
+        "reason": "Ritual intention/ceremony versus the act of sacrificial slaughter; retain pending a finer source-sense review."
+      },
+      {
+        "krupnik": "KRU09105",
+        "jastrow": "K00216",
+        "krupnikGloss": "fish",
+        "jastrowGloss": "fish in the cauf",
+        "reason": "Jastrow gives a specific reader phrase for fish in a cauf, while the entry also says the term means fish generally; do not map the specific phrase to the generic Krupnik gloss."
+      },
+      {
+        "krupnik": "KRU08873",
+        "jastrow": "J00666",
+        "krupnikGloss": "a bird",
+        "jastrowGloss": "unclean bird",
+        "reason": "The Krupnik category is broader; Jastrow specifies an unclean bird."
+      },
+      {
+        "krupnik": "KRU15945",
+        "jastrow": "Q01730",
+        "krupnikGloss": "the festival of the midwinter solstice",
+        "jastrowGloss": "the day of the midwinter solstice",
+        "reason": "The sources differ between the festival and the day of the solstice; preserve the distinction for Phase 2."
+      },
+      {
+        "krupnik": "KRU09443",
+        "jastrow": "K00708",
+        "krupnikGloss": "beam, pole",
+        "jastrowGloss": "beam of the loom",
+        "reason": "Jastrow distinguishes a loom-beam from the broader beam/pole sense."
+      },
+      {
+        "krupnik": "KRU19586",
+        "jastrow": "V00089",
+        "krupnikGloss": "merchant",
+        "jastrowGloss": "travelling merchant, vendor",
+        "reason": "Jastrow specifies a travelling merchant/vendor while Krupnik gives the broader merchant category."
+      }
+    ],
+    "policy": "Approve only same-referent source phrases; retain all broader/narrower, numbered-sense, grammatical, and source-context distinctions."
+  },
+  "hebrewPhaseOneReview": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "86dc9c1c7c0a78792e2a901961135313447628ba",
+    "reviewedNonSynonymPairs": [
+      {
+        "records": [
+          "KRU07944",
+          "KRU07945"
+        ],
+        "meanings": [
+          "טיפה",
+          "שם אמורא"
+        ],
+        "reason": "A drop is a common noun; the other record is explicitly a personal name of an Amora."
+      },
+      {
+        "records": [
+          "KRU08328",
+          "KRU08329"
+        ],
+        "meanings": [
+          "עלה",
+          "דפיקה"
+        ],
+        "reason": "עלה means a leaf; דפיקה is a knock or rapping sound. These are unrelated lexical meanings."
+      },
+      {
+        "records": [
+          "KRU08328",
+          "KRU08329"
+        ],
+        "meanings": [
+          "עלה",
+          "שם מקום"
+        ],
+        "reason": "עלה means a leaf; the other gloss explicitly identifies a place name."
+      },
+      {
+        "records": [
+          "KRU08643",
+          "KRU08644"
+        ],
+        "meanings": [
+          "יכול אני",
+          "אחד מלגיונות הרומאים"
+        ],
+        "reason": "יכול אני means 'I can'; the other entry names a Roman military cohort (Joviani)."
+      },
+      {
+        "records": [
+          "KRU08991",
+          "KRU08992"
+        ],
+        "meanings": [
+          "חלת דבש",
+          "שם מקום"
+        ],
+        "reason": "A honeycomb is an object; the other entry is a place name."
+      },
+      {
+        "records": [
+          "KRU09350",
+          "KRU09351"
+        ],
+        "meanings": [
+          "שבלים קלויות",
+          "בגדי פשתן"
+        ],
+        "reason": "Roasted ears of grain and linen garments are different objects."
+      },
+      {
+        "records": [
+          "KRU10028",
+          "KRU10029"
+        ],
+        "meanings": [
+          "כלי צמר",
+          "מין כלי קטן"
+        ],
+        "reason": "Woollen garments/material are not a small vessel."
+      },
+      {
+        "records": [
+          "KRU10061",
+          "KRU10062"
+        ],
+        "meanings": [
+          "מדת הלח",
+          "תוס׳ יומא ב׳ ז׳: שמעון בן לוגא (שהש״ר ג׳ ו׳: לוגה)."
+        ],
+        "reason": "A liquid measure is distinct from the personal name Shimon ben Luga."
+      },
+      {
+        "records": [
+          "KRU10611",
+          "KRU10612"
+        ],
+        "meanings": [
+          "חנם",
+          "מזיגה, תמיסה"
+        ],
+        "reason": "חנם means 'for nothing/free of charge'; מזיגה/תמיסה means a mixture or solution."
+      },
+      {
+        "records": [
+          "KRU10727",
+          "KRU10728"
+        ],
+        "meanings": [
+          "מהיכן, מנין?",
+          "מתנה"
+        ],
+        "reason": "The interrogative 'whence/from where?' is not the noun 'gift'."
+      },
+      {
+        "records": [
+          "KRU10864",
+          "KRU10865"
+        ],
+        "meanings": [
+          "מוץ",
+          "מוֹצָאֵי יוֹם טוֹב לילה שאחרי תום החג"
+        ],
+        "reason": "Chaff is a plant husk; the other entry names the night following a festival."
+      },
+      {
+        "records": [
+          "KRU10864",
+          "KRU10865"
+        ],
+        "meanings": [
+          "מקום סמוך לירושלים",
+          "מוֹצָאֵי יוֹם טוֹב לילה שאחרי תום החג"
+        ],
+        "reason": "Motsa, a place near Jerusalem, is distinct from the night following a festival."
+      },
+      {
+        "records": [
+          "KRU11788",
+          "KRU11790"
+        ],
+        "meanings": [
+          "ערב יום",
+          "טוב ומעולה"
+        ],
+        "reason": "ערב יום means the eve of a day; טוב ומעולה means good or excellent."
+      }
+    ],
+    "addedReviewedNonSynonymPairs": 13,
+    "previousReviewedNonSynonymPairs": 166,
+    "newReviewedNonSynonymPairs": 179,
+    "note": "Thirteen clear false-positive candidate rows were excluded from the Hebrew synonym queue. No Hebrew synonyms were added in this batch; the twelve previously approved synonym pairs and twelve ambiguous deferrals remain unchanged. Candidate totals will be refreshed by the next inventory build."
   }
 }

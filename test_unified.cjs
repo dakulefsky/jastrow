@@ -4506,3 +4506,38 @@ const marketRetailerMeaning=U.merge([
  {id:7868,entry:sourceByRef.get('KRU13430'),meanings:[{text:'retailer in the market, huckster',label:'1'}]}
 ],S.normalize(sourceByRef.get('O00584').h));
 assert(marketRetailerMeaning.some(group=>group.sources.some(source=>source.entry.r==='O00584')&&group.sources.some(source=>source.entry.r==='KRU13430')),'the shared Yerushalmi Shabbat market-retailer meaning must consolidate');
+
+ 
+// Phase 1 superficial consolidation: exact source-pair mappings whose original
+// reader phrases, headwords, and source contexts were checked against inventory.
+const verifyPhaseOneAlternative=(kr,jr,kg,jg)=>{
+ assert(U.reviewedSourceAlternativePairs.has(decisionKey(kr,jr,kg,jg)),'Phase 1 source-scoped mapping must be registered: '+kr+'/'+jr);
+ const j=sourceByRef.get(jr),k=sourceByRef.get(kr);
+ assert(j&&k,'both original source records must exist: '+kr+'/'+jr);
+ const mergedPhaseOne=U.merge([
+  {id:9901,entry:j,meanings:[{text:jg,label:''}]},
+  {id:9902,entry:k,meanings:[{text:kg,label:''}]}
+ ],S.normalize(j.h));
+ assert.equal(mergedPhaseOne.length,1,'the reviewed source phrases should display as one result: '+kr+'/'+jr);
+ assert(mergedPhaseOne[0].sources.some(source=>source.entry.r===jr)&&mergedPhaseOne[0].sources.some(source=>source.entry.r===kr),
+  'both original source records must remain attached: '+kr+'/'+jr);
+};
+verifyPhaseOneAlternative('KRU09555','K00843','a Babylonian festive time','Babylonian festive season');
+verifyPhaseOneAlternative('KRU20054','V00923','forbidden) fat','fat');
+verifyPhaseOneAlternative('KRU20069','V00947','a species of beet','beet');
+verifyPhaseOneAlternative('KRU20111','V01015','leather bag','bag');
+verifyPhaseOneAlternative('KRU20117','V01026','to debate','to resist, fight, wrestle in debate');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU07111','H00931','tenant on a fixed rent payable in kind','the fixed annual rent in kind')),
+ 'the tenant/rent cross-numbered false match must remain rejected');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU06226','G00034','slaughtering','slaughtering ceremony')),
+ 'ritual slaughtering wording must remain deferred for Phase 2');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU09105','K00216','fish','fish in the cauf')),
+ 'the specific fish-in-cauf phrase must not be merged into the generic fish gloss');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU08873','J00666','a bird','unclean bird')),
+ 'a broad bird category and an unclean-bird subtype must remain separate');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU15945','Q01730','the festival of the midwinter solstice','the day of the midwinter solstice')),
+ 'the festival/day distinction must remain deferred');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU09443','K00708','beam, pole','beam of the loom')),
+ 'the general beam/pole sense must remain distinct from the loom-beam phrase');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU19586','V00089','merchant','travelling merchant, vendor')),
+ 'the general merchant category must remain distinct from travelling merchant');

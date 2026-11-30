@@ -233,6 +233,19 @@
   ["KRU13083","KRU13084","ניטל ממנו האיסור","נשר ונפל","To become permitted versus to fall off/drop; distinct legal and physical meanings."],
   ["KRU13253","KRU13254","הניע והסיע","שטה מדרך הישר","To shake/swing versus to go astray; different actions."],
   ["KRU05469","KRU05471","שורה","תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא.","A row/line versus the court/yard in the Esther passage; distinct senses."],
+  ["KRU07944","KRU07945","טיפה","שם אמורא","A drop is a common noun; the other record is explicitly a personal name of an Amora."],
+  ["KRU08328","KRU08329","עלה","דפיקה","עלה means a leaf; דפיקה is a knock or rapping sound. These are unrelated lexical meanings."],
+  ["KRU08328","KRU08329","עלה","שם מקום","עלה means a leaf; the other gloss explicitly identifies a place name."],
+  ["KRU08643","KRU08644","יכול אני","אחד מלגיונות הרומאים","יכול אני means 'I can'; the other entry names a Roman military cohort (Joviani)."],
+  ["KRU08991","KRU08992","חלת דבש","שם מקום","A honeycomb is an object; the other entry is a place name."],
+  ["KRU09350","KRU09351","שבלים קלויות","בגדי פשתן","Roasted ears of grain and linen garments are different objects."],
+  ["KRU10028","KRU10029","כלי צמר","מין כלי קטן","Woollen garments/material are not a small vessel."],
+  ["KRU10061","KRU10062","מדת הלח","תוס׳ יומא ב׳ ז׳: שמעון בן לוגא (שהש״ר ג׳ ו׳: לוגה).","A liquid measure is distinct from the personal name Shimon ben Luga."],
+  ["KRU10611","KRU10612","חנם","מזיגה, תמיסה","חנם means 'for nothing/free of charge'; מזיגה/תמיסה means a mixture or solution."],
+  ["KRU10727","KRU10728","מהיכן, מנין?","מתנה","The interrogative 'whence/from where?' is not the noun 'gift'."],
+  ["KRU10864","KRU10865","מוץ","מוֹצָאֵי יוֹם טוֹב לילה שאחרי תום החג","Chaff is a plant husk; the other entry names the night following a festival."],
+  ["KRU10864","KRU10865","מקום סמוך לירושלים","מוֹצָאֵי יוֹם טוֹב לילה שאחרי תום החג","Motsa, a place near Jerusalem, is distinct from the night following a festival."],
+  ["KRU11788","KRU11790","ערב יום","טוב ומעולה","ערב יום means the eve of a day; טוב ומעולה means good or excellent."],
 ].map(([a,b,x,y,reason])=>{
   const ids=[a,b].sort().join('|'),glosses=[normalize(x),normalize(y)].sort().join(' | ');
   return [ids+'::'+glosses,reason];
