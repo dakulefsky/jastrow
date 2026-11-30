@@ -2793,6 +2793,8 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU18302','T00918',"to be bro
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU20168','V01113',"from below","below")),'reviewed false positive must remain rejected: V01113 / KRU20168');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16710','S00123',"holiness","his holiness")),'reviewed false positive must remain rejected: S00123 / KRU16710');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU11621','M01807','a trader enjoying a monopoly','a trading mart enjoying a monopoly.')),'trader and trading mart must remain distinct');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU19456','U01960','to rest, to dwell','to cause to rest')),'the base-form resting sense must remain distinct from Hifil cause-to-rest');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU17591','S01764','to cause to leap','to leap; to skip')),'Piel leaping/skipping must remain distinct from Hifil cause-to-leap');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12265','M03050','college, academy','the proceedings at college, subject of discussions')),'the college institution must remain distinct from proceedings held there');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13570','O00825','the possessor of confiscated property','property confiscated by the Roman government')),'the possessor must remain distinct from confiscated property');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13570','O00825','the law concerning the purchase of confiscated property','property confiscated by the Roman government')),'the law governing confiscated-property purchases must remain distinct from the property itself');
