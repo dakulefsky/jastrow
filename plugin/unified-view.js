@@ -73,7 +73,6 @@
   ["Q02074::the plain heir's right, single share","single share of the heir, opp. to the double share of the first-born son"],
   ['KRU07518::a pap made of fruits and spices with wine (used as sauce on the passover-night)','a pap made of fruits and spices with wine or vinegar'],
   ['KRU09233::a dish consisting of sour milk, bread and salt','a preserve consisting of sour milk, bread-crusts and salt'],
-   ["KRU07111","H00931","tenant on a fixed rent payable in kind","the fixed annual rent in kind","Rejected: the Jastrow phrase is explicitly numbered sense 2 (the rent itself), while the Krupnik phrase is sense 1 (the tenant). The same Krupnik entry has a separate sense 2 for rent; do not pair Jastrow rent with the tenant sense."],
 ]);
  const displayGloss=(ref,value)=>displayCorrections.get(ref+'::'+clean(value))||value;
  const stem=label=>{
@@ -2156,6 +2155,7 @@
   ["KRU09356","K00599","precious stone","rock, stone, ball","Rejected: Krupnik's numbered sense is specifically a precious stone, while the candidate Jastrow phrase is the general rock/stone/ball sense. Jastrow's separate jewel/pearl example is not the same reader-extracted gloss."],
   // Keep the market-place sense separate from the market-retailer sense in the same source records.
   ["KRU13430","O00584","retailer in the market, huckster","market-stand, provision market","Rejected: these are different numbered senses in the same records. Jastrow's market-stand/provision-market sense names the place or stall; Krupnik's retailer/huckster sense names the seller. The shared word 'market' does not make the place and vendor synonymous."],
+  ["KRU07111","H00931","tenant on a fixed rent payable in kind","the fixed annual rent in kind","Rejected: the Jastrow phrase is explicitly numbered sense 2 (the rent itself), while the Krupnik phrase is sense 1 (the tenant). The same Krupnik entry has a separate sense 2 for rent; do not pair Jastrow rent with the tenant sense."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU05897","E00566","rule, tradional law","traditional law, tradition, custom.","Deferred: Krupnik sense 1 combines 'rule' and 'traditional law', while Jastrow separates 'practice/adopted opinion/rule' (sense 1) from 'traditional law/tradition/custom' (sense 2). The exact 'rule' alternative is already handled; mapping the second Jastrow sense to the same Krupnik numbered sense could collapse distinct Jastrow senses, so retain for later source review."],
