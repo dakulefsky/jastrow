@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,525,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,526,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4554,6 +4554,8 @@ const shovelGloss=verifyPhaseOneAlternative('KRU15739','Q01339','to distribute w
 assert.equal(shovelGloss.text,'to distribute with the shovel','the shared Tosefta Uktzin sense should restore the omitted shovel detail and display once');
 const grainWormGloss=verifyPhaseOneAlternative('KRU18334','T00986','grain worm','a worm');
 assert.equal(grainWormGloss.text,'grain worm','the shared Bava Batra grain-worm sense should display once');
+const smoothRockGloss=verifyPhaseOneAlternative('KRU18709','U00479','rock','smooth rock');
+assert.equal(smoothRockGloss.text,'smooth rock','the shared Targum Proverbs rock sense should retain Jastrow’s supported specific wording');
 verifyPhaseOneAlternative('KRU09555','K00843','a Babylonian festive time','Babylonian festive season');
 verifyPhaseOneAlternative('KRU20054','V00923','forbidden) fat','fat');
 verifyPhaseOneAlternative('KRU20069','V00947','a species of beet','beet');
@@ -4725,3 +4727,6 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey("KRU18656","U00373","to cause 
 assert(U.rejectedSourceGlossPairs.has(decisionKey("KRU18656","U00372","to cause to swim, to teach swimming","to roam, fly, float, swim")), "Rejected: Krupnik's Hifil means 'to cause to swim/teach swimming'; Jastrow's candidate is Qal 'to roam/fly/float/swim'. Causative and intransitive senses differ.");
 assert(U.rejectedSourceGlossPairs.has(decisionKey("KRU18656","U00372","to swim","to cause to swim, teach swimming")), "Rejected: Jastrow's candidate is Hifil 'to cause to swim/teach swimming'; Krupnik's candidate is Qal 'to swim'. The two directions of action must remain separate.");
 assert(U.deferredSourceGlossPairs.has(decisionKey("KRU18656","U00373","to swim","to roam, fly, swim, row")), "Deferred: both glosses contain 'swim', but Jastrow's citations for this Qal sense concern floating/roaming and flying, while Krupnik's Qal gloss cites the Beitzah swimming-on-water passage that matches Jastrow's separate U00372 entry. Keep this cross-record candidate for Phase 2.");
+
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU16515','R00567','swelling, morbid growth','growth, sprout, plant')),'ordinary plant growth must remain distinct from pathological swelling');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18405','T01122','to grow hot','to bubble, boil, be hot')),'the Qal boiling/hot sense must remain deferred from the Hifil grow-hot sense');
