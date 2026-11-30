@@ -9476,20 +9476,20 @@
     ]
   },
   "latestValidation": {
-    "commit": "052430bd878f31d1f0d754a7cde2beb7a46fa3fd",
+    "commit": "4715f57316566e001dab03f67213aa00cedbf741",
     "date": "2026-12-01",
     "counts": {
       "sourceScopedWholeGlossMappings": 1500,
-      "sourceScopedAlternativeMappings": 521,
+      "sourceScopedAlternativeMappings": 522,
       "curatedSynonymFamilies": 23,
-      "readerVerifiedJastrowPhrases": 2021,
-      "remainingCandidateRows": 3473,
+      "readerVerifiedJastrowPhrases": 2022,
+      "remainingCandidateRows": 3472,
       "runtimeRuleHandledExactAlternatives": 2448,
       "ambiguityFlaggedExactCandidates": 426,
-      "nonExactSemanticCandidates": 599,
+      "nonExactSemanticCandidates": 598,
       "rejectedKnownCandidates": 198,
       "deferredKnownCandidates": 235,
-      "englishManualReviewCandidates": 1025,
+      "englishManualReviewCandidates": 1024,
       "hebrewReviewedSynonymPairs": 12,
       "hebrewReviewedNonSynonymPairs": 336,
       "hebrewReviewedSenseSegmentPairs": 5,
@@ -9498,11 +9498,11 @@
       "hebrewManualReviewCandidates": 204
     },
     "checks": {
-      "unifiedMeaningTests": "passed: 521 source-scoped alternative mappings; explicit reviewed mappings now bridge approved headword transliteration variants; cross-numbered and binyan safeguards passed",
+      "unifiedMeaningTests": "passed: 522 source-scoped alternative mappings; reviewed transliteration variants consolidate only for their exact approved source pairs; source-specific ermine-fur display correction and cross-numbered/binyan safeguards passed",
       "communityDictionary": "passed",
-      "phraseExtractorAudit": "passed: all 2,021 reviewed whole-gloss and alternative-level Jastrow phrases are emitted by the real Chromium JastrowReadingView.phrases extractor",
+      "phraseExtractorAudit": "passed: all 2,022 reviewed whole-gloss and alternative-level Jastrow phrases are emitted by the real Chromium JastrowReadingView.phrases extractor",
       "hebrewConsolidation": "passed: 336 reviewed non-synonym decisions, 5 reviewed source-backed sense-segment/cross-reference mappings, 24 deferred pairs, Hebrew source/grouping tests, Chromium UI/offline behavior, and rebuilt review queue",
-      "candidateInventory": "passed: rebuilt from all 47,919 original English source entries and all 20,177 Hebrew source records; English queue has 1,025 manual candidates and Hebrew queue has 204",
+      "candidateInventory": "passed: rebuilt from all 47,919 original English source entries and all 20,177 Hebrew source records; English queue has 1,024 manual candidates and Hebrew queue has 204",
       "englishOfflineBavliBuild": "passed",
       "englishDictionaryLookup": "passed",
       "hebrewOfflineSteinsaltzBavliBuild": "passed",
@@ -9510,15 +9510,15 @@
       "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start native submenu",
       "releaseWorkflow": "passed: complete English and Hebrew offline builds, dictionary/selection lookup, phrase audit, and English/Hebrew Chromium regressions; publishing, store-card updates, and installable release steps were skipped because this is an open PR branch."
     },
-    "regressionCoverage": "The latest source-scoped display correction preserves the complete Torah-scroll gloss, restores the burial-court explanation, and keeps the Gad Yavan proper-name sense separate from the deity sense. Explicit reviewed source-pair mappings can bridge their own verified transliteration variants without weakening unreviewed matching. Three additional false-positive candidates are rejected: college institution versus proceedings at college, confiscated property versus its possessor, and confiscated property versus the law governing its purchase. Hebrew safeguards continue to preserve homonyms, valency, numbered senses, comma-separated alternative scope, and deferred nested sub-senses.",
+    "regressionCoverage": "The latest source-scoped display correction restores Jastrow's bracketed '[fur of]' for the weasel/ermine entry, reconciles both dictionaries' Gen. R. s. 20 wording to one 'fur of the weasel (ermine)' result, and keeps both original source records attached. Previous display corrections preserve the Torah-scroll object and burial-court explanation, while the Gad Yavan proper-name mapping remains separate from the deity sense. Explicit reviewed source-pair mappings can bridge only their own verified transliteration variants without weakening unreviewed matching. Three additional false-positive candidates are excluded: college institution versus proceedings held there, confiscated property versus its possessor, and confiscated property versus the law governing its purchase. Hebrew homonym, valency, numbered-sense, comma-separated alternative-scope, and deferred nested sub-sense safeguards remain covered.",
     "publishing": "No publishing occurred. English and Hebrew validator/store publishing, store-card updates, and installable release steps were skipped because the branch is not main.",
     "workflowRuns": {
-      "unifiedMeaningTests": 46529897452,
-      "communityDictionary": 46529896916,
-      "phraseExtractorAudit": 46529896930,
-      "hebrewConsolidation": 46529896896,
-      "candidateInventory": 46529896975,
-      "releaseValidation": 46529896898
+      "unifiedMeaningTests": 46530424846,
+      "communityDictionary": 46530424797,
+      "phraseExtractorAudit": 46530424725,
+      "hebrewConsolidation": 46530424855,
+      "candidateInventory": 46530424791,
+      "releaseValidation": 46530424870
     }
   },
   "eightyNinthReviewedTranche": {
@@ -10834,8 +10834,8 @@
     "policy": "A single headword may have several adjacent lexical senses; approve only the exact source-backed referent and preserve related liturgical, specific, and broad senses separately."
   },
   "inventory": {
-    "generatedFromCommit": "052430bd878f31d1f0d754a7cde2beb7a46fa3fd",
-    "latestGeneratedFromCommit": "052430bd878f31d1f0d754a7cde2beb7a46fa3fd",
+    "generatedFromCommit": "4715f57316566e001dab03f67213aa00cedbf741",
+    "latestGeneratedFromCommit": "4715f57316566e001dab03f67213aa00cedbf741",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -10845,15 +10845,15 @@
     "exactAlternativeCandidates": 2874,
     "runtimeRuleHandledCandidates": 2448,
     "ambiguityFlaggedExactCandidates": 426,
-    "nonExactSemanticCandidates": 599,
+    "nonExactSemanticCandidates": 598,
     "rejectedKnownCandidates": 198,
     "deferredKnownCandidates": 235,
-    "candidates": 3473,
-    "reviewedSourceAlternativePairCount": 521,
+    "candidates": 3472,
+    "reviewedSourceAlternativePairCount": 522,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1025,
+    "manualReviewCandidates": 1024,
     "curatedSynonymFamilies": 23,
-    "note": "Inventory regenerated from all 47,919 original English source entries at code checkpoint 052430bd. It contains 3,473 candidate rows: 2,448 guarded runtime exact-alternative matches, 426 ambiguity-flagged exact candidates, and 599 non-exact semantic candidates. 198 known false positives are rejected and 235 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,025 candidates (426 ambiguity-flagged exact plus 599 non-exact)."
+    "note": "Inventory regenerated from all 47,919 original English source entries at validated code checkpoint 4715f573. It contains 3,472 candidate rows: 2,448 guarded runtime exact-alternative matches, 426 ambiguity-flagged exact candidates, and 598 non-exact semantic candidates. 198 known false positives are rejected and 235 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,024 candidates (426 ambiguity-flagged exact plus 598 non-exact)."
   },
   "fourteenthSemanticTranche": {
     "date": "2026-11-29",
@@ -14467,7 +14467,7 @@
     "note": "Eleven Hebrew false-positive source-meaning pairs were reviewed in this batch. Nine candidate rows were removed in the first regenerated inventory; follow-up inspection caught one citation-only place-name gloss that needed its exact source wording and two additional noun senses sharing one verbal record. Those exact source meanings are now all explicitly excluded; no synonym mapping was added."
   },
   "hebrewCandidateInventory": {
-    "generatedFromCommit": "052430bd878f31d1f0d754a7cde2beb7a46fa3fd",
+    "generatedFromCommit": "4715f57316566e001dab03f67213aa00cedbf741",
     "sourceRecords": 20177,
     "uniqueHeadwordForms": 20104,
     "repeatedHeadwordForms": 1726,
@@ -14483,7 +14483,7 @@
       "different-glosses": 0,
       "missing-gloss": 204
     },
-    "note": "Hebrew inventory regenerated from 20,177 source records at code checkpoint 052430bd. It contains 205 rows: one handled by the runtime exact-alternative rule and 204 still requiring manual review. The review log records 336 reviewed non-synonym pairs, 24 deferred ambiguous pairs, and 5 reviewed sense-segment mappings."
+    "note": "Hebrew inventory regenerated from 20,177 source records at validated code checkpoint 4715f573. It contains 205 rows: one handled by the runtime exact-alternative rule and 204 still requiring manual review. The review log records 336 reviewed non-synonym pairs, 24 deferred ambiguous pairs, and 5 reviewed sense-segment mappings."
   },
   "thirtyThirdSemanticTranche": {
     "date": "2026-11-30",
@@ -14759,7 +14759,7 @@
     "note": "One conservative exact-alternative mapping accepted after checking the original entries and identical Gittin 53b citation. No global synonym rule or whole-entry merge was added."
   },
   "hebrew": {
-    "generatedFromCommit": "052430bd878f31d1f0d754a7cde2beb7a46fa3fd",
+    "generatedFromCommit": "4715f57316566e001dab03f67213aa00cedbf741",
     "sourceRecords": 20177,
     "uniqueHeadwordForms": 20104,
     "repeatedHeadwordForms": 1726,
@@ -14775,7 +14775,7 @@
       "different-glosses": 0,
       "missing-gloss": 204
     },
-    "note": "Hebrew inventory regenerated from 20,177 source records at code checkpoint 052430bd. It contains 205 rows: one handled by the runtime exact-alternative rule and 204 still requiring manual review. The review log records 336 reviewed non-synonym pairs, 24 deferred ambiguous pairs, and 5 reviewed sense-segment mappings."
+    "note": "Hebrew inventory regenerated from 20,177 source records at validated code checkpoint 4715f573. It contains 205 rows: one handled by the runtime exact-alternative rule and 204 still requiring manual review. The review log records 336 reviewed non-synonym pairs, 24 deferred ambiguous pairs, and 5 reviewed sense-segment mappings."
   },
   "hebrewPhaseOneFourteenthReview": {
     "date": "2026-11-30",
