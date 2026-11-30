@@ -3010,7 +3010,7 @@
   ["KRU02523","B00518","vanity","vanity","vanity","vanity, idleness"],
   ["KRU02523","B00518","idleness","idleness","idleness","vanity, idleness"],
   // Both cite Bava Kamma 15a and Bava Metzia 98b; group only the shared “belonging to” alternative.
-  ["KRU18930","U00900","belonging to","connected, attached, related belonging to"],
+  ["KRU18930","U00900","belonging to","related belonging to"],
  ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
