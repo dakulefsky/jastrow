@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,521,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,522,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4543,6 +4543,8 @@ const gatGloss=verifyPhaseOneAlternative('KRU04679','C01430','the court of a bur
 assert.equal(gatGloss.text,'the court of a burying place (the marked space into which the caverns open)','the restored Tosefta gloss should display once, without a repetitive shorter variant');
 const gadGloss=verifyPhaseOneAlternative('KRU03606','C00155','Gad Javan (Greek Fortune) a town near Jerusalem','Gad Yavan');
 assert.equal(gadGloss.text,'Gad Javan (Greek Fortune) a town near Jerusalem','the source-backed place-name gloss should display once in its fuller form');
+const ermineGloss=verifyPhaseOneAlternative('KRU04242','C00854','fur of) ermine imported by the Axeinoi','the weasel imported by the Axeinoi');
+assert.equal(ermineGloss.text,'fur of the weasel (ermine) imported by the Axeinoi','the shared Gen. R. fur gloss should display once with Jastrow’s omitted bracketed words restored');
 verifyPhaseOneAlternative('KRU09555','K00843','a Babylonian festive time','Babylonian festive season');
 verifyPhaseOneAlternative('KRU20054','V00923','forbidden) fat','fat');
 verifyPhaseOneAlternative('KRU20069','V00947','a species of beet','beet');
