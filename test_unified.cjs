@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,522,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,523,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4547,6 +4547,8 @@ const gadGloss=verifyPhaseOneAlternative('KRU03606','C00155','Gad Javan (Greek F
 assert.equal(gadGloss.text,'Gad Javan (Greek Fortune) a town near Jerusalem','the source-backed place-name gloss should display once in its fuller form');
 const ermineGloss=verifyPhaseOneAlternative('KRU04242','C00854','fur of) ermine imported by the Axeinoi','the weasel imported by the Axeinoi');
 assert.equal(ermineGloss.text,'fur of the weasel (ermine) imported by the Axeinoi','the shared Gen. R. fur gloss should display once with Jastrow’s omitted bracketed words restored');
+const uncoverGloss=verifyPhaseOneAlternative('KRU16068','Q01943','to uncover oneself','to uncover one’s self');
+assert.equal(uncoverGloss.text,'to uncover oneself','the shared Nifal Berakhot 62a sense should display once without the alternate apostrophe wording');
 verifyPhaseOneAlternative('KRU09555','K00843','a Babylonian festive time','Babylonian festive season');
 verifyPhaseOneAlternative('KRU20054','V00923','forbidden) fat','fat');
 verifyPhaseOneAlternative('KRU20069','V00947','a species of beet','beet');
