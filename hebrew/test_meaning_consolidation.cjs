@@ -527,6 +527,7 @@ assertRejectedPair("KRU03634","KRU03691","שם איש","עי׳ גָּדַשׁ 1.
 assertRejectedPair("KRU03716","KRU03718","כנ״ל. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.","בור");
 assertRejectedPair("KRU03716","KRU03718","כנ״ל. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.","מקום גבוה, גובה");
 assertRejectedPair("KRU03716","KRU03718","כנ״ל. ירוש׳ ברכ׳ א׳ ג׳ ע״ב: מגיב ליה חבריה.","גוף, חתיכה");
+assertRejectedPair("KRU04512","KRU04514","הקיף","עי׳ גִּפֵּף 1. סנה׳ פ״ב ע״ב: גפתה לאמא.");
 
 function assertCrossReferencePair(a,b,word,display){
  const records=ctx.HEBREW_DICTIONARY.entries.filter(entry=>[a,b].includes(entry.rid));
