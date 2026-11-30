@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 469 retained alternative-level mappings (1,969 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 470 retained alternative-level mappings (1,970 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 469,
+    "reviewedSourceAlternativePairCount": 470,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact reader-emitted Jastrow phrase alternative with one alternative embedded in a longer Krupnik gloss. Unmatched alternatives and numbered senses remain separate unless independently reviewed; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "aadd9739ebdbe8e3797d4305e87fcdf83df7324a",
-    "latestGeneratedFromCommit": "aadd9739ebdbe8e3797d4305e87fcdf83df7324a",
+    "generatedFromCommit": "a7c665eb4f498c7be516f6e80ab6d908cc99c998",
+    "latestGeneratedFromCommit": "a7c665eb4f498c7be516f6e80ab6d908cc99c998",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -72,14 +72,14 @@
     "exactAlternativeCandidates": 2913,
     "runtimeRuleHandledCandidates": 2438,
     "ambiguityFlaggedExactCandidates": 475,
-    "nonExactSemanticCandidates": 647,
+    "nonExactSemanticCandidates": 645,
     "rejectedKnownCandidates": 177,
     "deferredKnownCandidates": 218,
-    "candidates": 3560,
-    "reviewedSourceAlternativePairCount": 469,
+    "candidates": 3558,
+    "reviewedSourceAlternativePairCount": 470,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 1122,
-    "note": "Candidate inventory regenerated from all 47,919 original source entries at aadd9739ebdbe8e3797d4305e87fcdf83df7324a. It contains 3,560 rows: 2,438 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 647 non-exact semantic candidates. 177 known false positives are rejected and 218 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,122 candidates (475 ambiguity-flagged exact plus 647 non-exact).",
+    "manualReviewCandidates": 1120,
+    "note": "Candidate inventory regenerated from all 47,919 original source entries at validated commit a7c665eb4f498c7be516f6e80ab6d908cc99c998. It contains 3,558 rows: 2,438 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 645 non-exact semantic candidates. 177 known false positives are rejected and 218 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,120 candidates (475 ambiguity-flagged exact plus 645 non-exact). This is a review inventory, not an approval list.",
     "curatedSynonymFamilies": 23
   },
   "reviewedTranche": {
@@ -392,8 +392,8 @@
       }
     ],
     "candidateInventory": {
-      "generatedFromCommit": "aadd9739ebdbe8e3797d4305e87fcdf83df7324a",
-      "latestGeneratedFromCommit": "aadd9739ebdbe8e3797d4305e87fcdf83df7324a",
+      "generatedFromCommit": "a7c665eb4f498c7be516f6e80ab6d908cc99c998",
+      "latestGeneratedFromCommit": "a7c665eb4f498c7be516f6e80ab6d908cc99c998",
       "sourceRecords": 20177,
       "uniqueHeadwordForms": 20104,
       "repeatedHeadwordForms": 1726,
@@ -14898,5 +14898,22 @@
       }
     ],
     "note": "The mapping-record count is unchanged. These edits narrow two source-scoped mappings to the exact alternative-level sense."
+  },
+  "twentySixthSemanticTranche": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "aadd9739ebdbe8e3797d4305e87fcdf83df7324a",
+    "addedUniqueSourceAlternativePairs": 1,
+    "accepted": [
+      {
+        "krupnik": "KRU13508",
+        "jastrow": "O00718",
+        "krupnikGloss": "a condition the now-fulfillment of which annuls the agreement",
+        "jastrowGloss": "an implicit condition the non-fulfillment of which annuls the agreement",
+        "evidence": "Both original entries cite Ketubot 57b for the same simpon rule: a condition/unstated defect that annuls the agreement. The Hebrew Krupnik gloss explicitly says 'a condition that annuls the contract'; its English wording contains an apparent 'now' transcription error, while Jastrow gives the fuller legal formulation.",
+        "safeguard": "Only the exact Jastrow sense-3 phrase and Krupnik sense-2 phrase are linked for these two source records; the other numbered senses of both entries remain independent."
+      }
+    ],
+    "deferred": [],
+    "policy": "Accept only source-verified same-sense alternatives, preserve numbered senses and complete original wording."
   }
 }
