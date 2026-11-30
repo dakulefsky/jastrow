@@ -16,6 +16,8 @@
   ['KRU18709::rock','smooth rock'],
   ['Q00076::the decrease of the moon','waning of the moon'],
   ['KRU15002::the waning of the moon','waning of the moon'],
+  ['P01052::to engage, keep interested, entertain','to entertain, keep engaged'],
+  ['KRU14686::to keep engaged','to entertain, keep engaged'],
   ['V00426::twins','twins of plants (two grown together)'],
   ['KRU19765::twins (of plants)','twins of plants (two grown together)'],
   // Jastrow brackets the omitted words "[fur of]" and identifies the animal as ermine.
@@ -3243,6 +3245,8 @@
   ["KRU19765","V00426","twins (of plants)","twins"],
   // Both entries cite Pesiqta Rabbati 15 for the waning/decrease of the moon.
   ["KRU15002","Q00076","the waning of the moon","the decrease of the moon"],
+  // Both Hifil senses cite Yoma I:7 for keeping the officiating Kohen engaged/awake.
+  ["KRU14686","P01052","to keep engaged","to engage, keep interested, entertain."],
 
 ];
  const alternativePairsByRef=new Map();
