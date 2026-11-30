@@ -61,8 +61,8 @@
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "0e1d3f3e5e6c9859149174e4d3de3560354596bf",
-    "latestGeneratedFromCommit": "0e1d3f3e5e6c9859149174e4d3de3560354596bf",
+    "generatedFromCommit": "d0c0e59f815b3eec0acd3b52fc10a2bdb84984da",
+    "latestGeneratedFromCommit": "d0c0e59f815b3eec0acd3b52fc10a2bdb84984da",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -392,7 +392,7 @@
       }
     ],
     "candidateInventory": {
-      "generatedFromCommit": "0e1d3f3e5e6c9859149174e4d3de3560354596bf",
+      "generatedFromCommit": "d0c0e59f815b3eec0acd3b52fc10a2bdb84984da",
       "sourceRecords": 20177,
       "uniqueHeadwordForms": 20104,
       "repeatedHeadwordForms": 1726,
@@ -409,7 +409,7 @@
         "missing-gloss": 205
       },
       "reviewedSenseSegmentPairs": 4,
-      "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at validated commit 0e1d3f3e5e6c9859149174e4d3de3560354596bf. It contains 206 rows: 1 guarded exact-alternative runtime match and 205 manual-review candidates. There are 336 reviewed non-synonym pairs, 24 ambiguous deferred pairs, and 4 reviewed sense-segment mappings."
+      "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at validated commit d0c0e59f815b3eec0acd3b52fc10a2bdb84984da. It contains 206 rows: 1 guarded exact-alternative runtime match and 205 manual-review candidates. There are 336 reviewed non-synonym pairs, 24 ambiguous deferred pairs, and 4 reviewed sense-segment mappings."
     },
     "reviewedNonSynonymPairs": 336,
     "reviewedNonSynonymPairCount": 336,
@@ -4365,7 +4365,7 @@
     ]
   },
   "remainingSemanticReview": {
-    "generatedFromCommit": "0e1d3f3e5e6c9859149174e4d3de3560354596bf",
+    "generatedFromCommit": "d0c0e59f815b3eec0acd3b52fc10a2bdb84984da",
     "strongAlternativeOverlapCandidates": 38,
     "weakAlternativeOverlapCandidates": 567,
     "ambiguityFlaggedExactCandidates": 426,
@@ -9403,7 +9403,7 @@
     ]
   },
   "latestValidation": {
-    "commit": "0e1d3f3e5e6c9859149174e4d3de3560354596bf",
+    "commit": "d0c0e59f815b3eec0acd3b52fc10a2bdb84984da",
     "date": "2026-11-30",
     "counts": {
       "sourceScopedWholeGlossMappings": 1500,
@@ -9436,15 +9436,15 @@
       "englishChromiumRegressions": "passed: dictionary consistency, prefix/inflection lookup, native reader submenu, redirect handling, unified dictionary UI, and cold-start native submenu",
       "releaseWorkflow": "passed: complete English and Hebrew offline builds, dictionary/selection lookup, phrase audit, and English/Hebrew Chromium regressions; publishing, store-card updates, and installable release steps were skipped because this is an open PR branch."
     },
-    "regressionCoverage": "The latest English source-scoped mapping links only Jastrow A01073's 'because of' alternative to Krupnik KRU00677's 'because of' sense, supported by the same Gittin 53b phrase; separate interrogative senses remain distinct. The Hebrew registry rejects only KRU04512's 'surround/encircle' sense against KRU04514's cross-reference to the distinct 'embrace' sense, and consolidates the matching KRU04512 'חיבק' sense with KRU04514's exact cross-reference. The separate sense remains distinct; prior Hebrew homonym, valency, numbered-sense, comma-separated alternative-scope, and deferred nested sub-sense safeguards remain covered.",
+    "regressionCoverage": "English source-scoped mappings include the exact Gittin 53b 'because of' alternative while leaving interrogative senses separate. Hebrew review rejects only KRU04512's 'surround/encircle' sense against KRU04514's distinct 'embrace' reference and consolidates the matching KRU04512 'חיבק' sense with KRU04514's cross-reference. The queue now contains 205 manual Hebrew candidates. Prior Hebrew homonym, valency, numbered-sense, comma-separated alternative-scope, and deferred nested sub-sense safeguards remain covered.",
     "publishing": "No publishing occurred. English and Hebrew validator/store publishing, store-card updates, and installable release steps were skipped because the branch is not main.",
     "workflowRuns": {
-      "unifiedMeaningTests": 46486339917,
-      "communityDictionary": 46486339968,
-      "phraseExtractorAudit": 46486339885,
-      "hebrewConsolidation": 46486340041,
-      "candidateInventory": 46486340223,
-      "releaseValidation": 46486339892
+      "unifiedMeaningTests": 46486923756,
+      "communityDictionary": 46486924075,
+      "phraseExtractorAudit": 46486923721,
+      "hebrewConsolidation": 46486923716,
+      "candidateInventory": 46486923969,
+      "releaseValidation": 46486923699
     }
   },
   "eightyNinthReviewedTranche": {
@@ -10760,8 +10760,8 @@
     "policy": "A single headword may have several adjacent lexical senses; approve only the exact source-backed referent and preserve related liturgical, specific, and broad senses separately."
   },
   "inventory": {
-    "generatedFromCommit": "0e1d3f3e5e6c9859149174e4d3de3560354596bf",
-    "latestGeneratedFromCommit": "0e1d3f3e5e6c9859149174e4d3de3560354596bf",
+    "generatedFromCommit": "d0c0e59f815b3eec0acd3b52fc10a2bdb84984da",
+    "latestGeneratedFromCommit": "d0c0e59f815b3eec0acd3b52fc10a2bdb84984da",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
@@ -14393,7 +14393,7 @@
     "note": "Eleven Hebrew false-positive source-meaning pairs were reviewed in this batch. Nine candidate rows were removed in the first regenerated inventory; follow-up inspection caught one citation-only place-name gloss that needed its exact source wording and two additional noun senses sharing one verbal record. Those exact source meanings are now all explicitly excluded; no synonym mapping was added."
   },
   "hebrewCandidateInventory": {
-    "generatedFromCommit": "0e1d3f3e5e6c9859149174e4d3de3560354596bf",
+    "generatedFromCommit": "d0c0e59f815b3eec0acd3b52fc10a2bdb84984da",
     "sourceRecords": 20177,
     "uniqueHeadwordForms": 20104,
     "repeatedHeadwordForms": 1726,
@@ -14409,7 +14409,7 @@
       "different-glosses": 0,
       "missing-gloss": 207
     },
-    "note": "Hebrew inventory regenerated from 20,177 source records at validated commit 0e1d3f3e5e6c9859149174e4d3de3560354596bf. It contains 206 rows: one handled by the runtime exact-alternative rule and 205 still requiring manual review. The review log records 336 reviewed non-synonym pairs and 24 deferred ambiguous pairs."
+    "note": "Hebrew inventory regenerated from 20,177 source records at validated commit d0c0e59f815b3eec0acd3b52fc10a2bdb84984da. It contains 206 rows: one handled by the runtime exact-alternative rule and 205 still requiring manual review. The review log records 336 reviewed non-synonym pairs, 24 deferred ambiguous pairs, and 4 reviewed sense-segment mappings."
   },
   "thirtyThirdSemanticTranche": {
     "date": "2026-11-30",
@@ -14685,7 +14685,7 @@
     "note": "One conservative exact-alternative mapping accepted after checking the original entries and identical Gittin 53b citation. No global synonym rule or whole-entry merge was added."
   },
   "hebrew": {
-    "generatedFromCommit": "0e1d3f3e5e6c9859149174e4d3de3560354596bf",
+    "generatedFromCommit": "d0c0e59f815b3eec0acd3b52fc10a2bdb84984da",
     "sourceRecords": 20177,
     "uniqueHeadwordForms": 20104,
     "repeatedHeadwordForms": 1726,
@@ -14701,7 +14701,7 @@
       "different-glosses": 0,
       "missing-gloss": 207
     },
-    "note": "Hebrew inventory regenerated from 20,177 source records at validated commit 0e1d3f3e5e6c9859149174e4d3de3560354596bf. It contains 206 rows: one handled by the runtime exact-alternative rule and 205 still requiring manual review. The review log records 336 reviewed non-synonym pairs and 24 deferred ambiguous pairs."
+    "note": "Hebrew inventory regenerated from 20,177 source records at validated commit d0c0e59f815b3eec0acd3b52fc10a2bdb84984da. It contains 206 rows: one handled by the runtime exact-alternative rule and 205 still requiring manual review. The review log records 336 reviewed non-synonym pairs, 24 deferred ambiguous pairs, and 4 reviewed sense-segment mappings."
   },
   "hebrewPhaseOneFourteenthReview": {
     "date": "2026-11-30",
