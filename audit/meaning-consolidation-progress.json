@@ -358,7 +358,7 @@
       }
     ],
     "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 324 unique source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
-    "reviewedSenseSegmentPairs": 7,
+    "reviewedSenseSegmentPairs": 4,
     "reviewedSenseSegmentPairDetails": [
       {
         "records": [
@@ -408,7 +408,7 @@
         "different-glosses": 0,
         "missing-gloss": 206
       },
-      "reviewedSenseSegmentPairs": 3,
+      "reviewedSenseSegmentPairs": 4,
       "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at validated commit 223ca721ac14882c348cb9bfaf2b56d8279dbaa7. It contains 207 rows: 1 guarded exact-alternative runtime match and 206 manual-review candidates. There are 336 reviewed non-synonym pairs, 24 ambiguous deferred pairs, and 3 reviewed sense-segment mappings."
     },
     "reviewedNonSynonymPairs": 336,
@@ -14719,5 +14719,22 @@
       "reason": "KRU04512 Piel sense 2 means 'to surround/encircle'. KRU04514 points specifically to גִּפֵּף 1 and cites Sanhedrin 82b for 'גפתה לאמא', the embrace sense. Reject only this sense-2 candidate; preserve KRU04512 sense 1 'חיבק' for separate review."
     },
     "note": "One source-specific Hebrew false-positive candidate rejected because the referenced sense is explicitly the embrace sense, while the paired candidate is the separate 'surround/encircle' sense. This decision affects the manual-review inventory only; no runtime meaning or definition was changed."
+  },
+  "hebrewPhaseOneFifteenthReview": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "91851606c4b9fedec4e590a3482656758fdd746f",
+    "previousReviewedSenseSegmentPairs": 3,
+    "addedReviewedSenseSegmentPairs": 1,
+    "reviewedSenseSegmentPairs": 4,
+    "accepted": {
+      "records": [
+        "KRU04512",
+        "KRU04514"
+      ],
+      "sourceMeaning": "חיבק",
+      "crossReference": "עי׳ גִּפֵּף 1. סנה׳ פ״ב ע״ב: גפתה לאמא.",
+      "evidence": "KRU04512 Piel sense 1 means 'embrace' and cites Sanhedrin 87b and Yoma 66a; KRU04514 explicitly points to גִּפֵּף 1 and cites Sanhedrin 82b for the same embrace sense. The source-backed segment mapping consolidates only this cross-reference; KRU04512 Piel sense 2 'surround/encircle' remains explicitly rejected."
+    },
+    "note": "One source-specific Hebrew cross-reference expansion accepted. The display uses the attested lexical meaning 'חיבק' while retaining both original records and their source wording; the distinct 'surround' sense remains separate."
   }
 }
