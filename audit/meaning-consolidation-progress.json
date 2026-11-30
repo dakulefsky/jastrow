@@ -357,7 +357,7 @@
         "meaning": "gullet"
       }
     ],
-    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 314 source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
+    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 322 source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
     "reviewedSenseSegmentPairs": 7,
     "reviewedSenseSegmentPairDetails": [
       {
@@ -3866,9 +3866,97 @@
           "לקח בשבי"
         ],
         "reason": "The abbreviation שביעית is distinct from the verb phrase 'to take captive'."
+      },
+      {
+        "records": [
+          "KRU07748",
+          "KRU07749"
+        ],
+        "meanings": [
+          "טהרות.",
+          "נפ׳,·– נִטְהַר נעשה טהור"
+        ],
+        "reason": "The tractate abbreviation טהרות is distinct from the verb נִטְהַר ('became clean')."
+      },
+      {
+        "records": [
+          "KRU07748",
+          "KRU07750"
+        ],
+        "meanings": [
+          "טהרות.",
+          "היה בהיר"
+        ],
+        "reason": "The tractate abbreviation טהרות is distinct from the verbal sense 'was bright/clear'."
+      },
+      {
+        "records": [
+          "KRU07748",
+          "KRU07750"
+        ],
+        "meanings": [
+          "טהרות.",
+          "היה טהור"
+        ],
+        "reason": "The tractate abbreviation טהרות is distinct from the verbal sense 'was clean/pure'."
+      },
+      {
+        "records": [
+          "KRU07748",
+          "KRU07750"
+        ],
+        "meanings": [
+          "טהרות.",
+          "פנה והלך"
+        ],
+        "reason": "The tractate abbreviation טהרות is distinct from the verbal sense 'turned away and went'."
+      },
+      {
+        "records": [
+          "KRU07748",
+          "KRU07751"
+        ],
+        "meanings": [
+          "טהרות.",
+          "עצם פני הדבר"
+        ],
+        "reason": "The tractate abbreviation טהרות is distinct from the noun meaning 'the very surface/essence of the thing'."
+      },
+      {
+        "records": [
+          "KRU00001",
+          "KRU00002"
+        ],
+        "meanings": [
+          "אל ארך אפים.",
+          "אין אומרים אל ארך אפים."
+        ],
+        "reason": "The phrase אל ארך אפים is distinct from the separate statement אין אומרים אל ארך אפים ('we do not say...')."
+      },
+      {
+        "records": [
+          "KRU16632",
+          "KRU16633"
+        ],
+        "meanings": [
+          "קאמר.",
+          "(מלה שלא ניתנה להתרגם, באה בראש הבינוני הארמי)"
+        ],
+        "reason": "The abbreviation קאמר ('he says') is distinct from the grammatical particle קא prefixed to an Aramaic participle."
+      },
+      {
+        "records": [
+          "KRU14875",
+          "KRU14876"
+        ],
+        "meanings": [
+          "עשה ערימה, גדש",
+          "כנ״ל. מכות כ״ג ע״ב: ודילמא איערומא מיערמא."
+        ],
+        "reason": "To heap/pile up is distinct from the separate sense of acting craftily/deceiving; shared normalized headword does not establish synonymy."
       }
     ],
-    "reviewedNonSynonymPairCount": 314,
+    "reviewedNonSynonymPairCount": 322,
     "deferredSynonymPairs": [
       {
         "records": [
@@ -17444,5 +17532,103 @@
       }
     ],
     "note": "Seven exact alternative-level mappings accepted after checking the original source citations and reader-emitted phrases; each mapping is scoped to its exact source records and sense."
+  },
+  "hebrewPhaseOneEleventhReview": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "9cbc219e4bcfb6bb857ffcdc233c0728fb50c8f5",
+    "reviewedNonSynonymPairs": [
+      {
+        "records": [
+          "KRU07748",
+          "KRU07749"
+        ],
+        "meanings": [
+          "טהרות.",
+          "נפ׳,·– נִטְהַר נעשה טהור"
+        ],
+        "reason": "The tractate abbreviation טהרות is distinct from the verb נִטְהַר ('became clean')."
+      },
+      {
+        "records": [
+          "KRU07748",
+          "KRU07750"
+        ],
+        "meanings": [
+          "טהרות.",
+          "היה בהיר"
+        ],
+        "reason": "The tractate abbreviation טהרות is distinct from the verbal sense 'was bright/clear'."
+      },
+      {
+        "records": [
+          "KRU07748",
+          "KRU07750"
+        ],
+        "meanings": [
+          "טהרות.",
+          "היה טהור"
+        ],
+        "reason": "The tractate abbreviation טהרות is distinct from the verbal sense 'was clean/pure'."
+      },
+      {
+        "records": [
+          "KRU07748",
+          "KRU07750"
+        ],
+        "meanings": [
+          "טהרות.",
+          "פנה והלך"
+        ],
+        "reason": "The tractate abbreviation טהרות is distinct from the verbal sense 'turned away and went'."
+      },
+      {
+        "records": [
+          "KRU07748",
+          "KRU07751"
+        ],
+        "meanings": [
+          "טהרות.",
+          "עצם פני הדבר"
+        ],
+        "reason": "The tractate abbreviation טהרות is distinct from the noun meaning 'the very surface/essence of the thing'."
+      },
+      {
+        "records": [
+          "KRU00001",
+          "KRU00002"
+        ],
+        "meanings": [
+          "אל ארך אפים.",
+          "אין אומרים אל ארך אפים."
+        ],
+        "reason": "The phrase אל ארך אפים is distinct from the separate statement אין אומרים אל ארך אפים ('we do not say...')."
+      },
+      {
+        "records": [
+          "KRU16632",
+          "KRU16633"
+        ],
+        "meanings": [
+          "קאמר.",
+          "(מלה שלא ניתנה להתרגם, באה בראש הבינוני הארמי)"
+        ],
+        "reason": "The abbreviation קאמר ('he says') is distinct from the grammatical particle קא prefixed to an Aramaic participle."
+      },
+      {
+        "records": [
+          "KRU14875",
+          "KRU14876"
+        ],
+        "meanings": [
+          "עשה ערימה, גדש",
+          "כנ״ל. מכות כ״ג ע״ב: ודילמא איערומא מיערמא."
+        ],
+        "reason": "To heap/pile up is distinct from the separate sense of acting craftily/deceiving; shared normalized headword does not establish synonymy."
+      }
+    ],
+    "addedReviewedNonSynonymPairs": 8,
+    "previousReviewedNonSynonymPairs": 314,
+    "newReviewedNonSynonymPairs": 322,
+    "note": "Eight additional Hebrew false-positive candidates were excluded: the tractate abbreviation טהרות against distinct verb/noun senses, an abbreviation versus a negated phrase, a grammatical particle versus its expanded abbreviation, and unrelated pile-up/cunning senses."
   }
 }
