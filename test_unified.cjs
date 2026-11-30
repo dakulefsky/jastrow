@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,526,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,527,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4556,6 +4556,8 @@ const grainWormGloss=verifyPhaseOneAlternative('KRU18334','T00986','grain worm',
 assert.equal(grainWormGloss.text,'grain worm','the shared Bava Batra grain-worm sense should display once');
 const smoothRockGloss=verifyPhaseOneAlternative('KRU18709','U00479','rock','smooth rock');
 assert.equal(smoothRockGloss.text,'smooth rock','the shared Targum Proverbs rock sense should retain Jastrow’s supported specific wording');
+const plantTwinsGloss=verifyPhaseOneAlternative('KRU19765','V00426','twins (of plants)','twins');
+assert.equal(plantTwinsGloss.text,'twins of plants (two grown together)','the shared Succah 36a plant-twins sense should display once with both source details');
 verifyPhaseOneAlternative('KRU09555','K00843','a Babylonian festive time','Babylonian festive season');
 verifyPhaseOneAlternative('KRU20054','V00923','forbidden) fat','fat');
 verifyPhaseOneAlternative('KRU20069','V00947','a species of beet','beet');
