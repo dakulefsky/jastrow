@@ -3298,8 +3298,12 @@
  }
  function sameMeaning(group,item,word,ambiguousJastrowForm=false){
   const itemForm=stem(item.meaning.label);
-  if(!compatibleForm(group.form,itemForm)||!group.sources.every(s=>compatibleEntries(s.entry,item.entry,word)))return false;
+  if(!compatibleForm(group.form,itemForm))return false;
+  // An explicitly reviewed source-pair mapping is authoritative for these exact
+  // dictionary records and glosses, even when transliteration variants of the
+  // headwords are not otherwise considered compatible.
   if(group.bucketKeys?.some(key=>item.bucketKeys?.includes(key)))return true;
+  if(!group.sources.every(s=>compatibleEntries(s.entry,item.entry,word)))return false;
   const crossSource=group.sources.some(source=>source.entry.source!==item.entry.source);
   const sourceReviewed=group.sources.some(source=>reviewedEquivalent(source,item)||reviewedGlossEquivalent(source,item));
   if(ambiguousJastrowForm&&crossSource&&!sourceReviewed)return false;
