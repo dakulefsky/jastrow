@@ -366,8 +366,7 @@
   {a:'KRU17474',b:'KRU17475',aMeaning:'הִקְנִיט הרגיז',bPrefix:'כנ״ל',display:'הִקְנִיט הרגיז'},
   {a:'KRU20037',b:'KRU20038',aMeaning:'הִתְקִיל נכשל',bPrefix:'נכשל',bSenseIndex:1,useFullText:true,display:'הִתְקִיל נכשל'},
   // KRU04418 is an explicit see-reference to KRU04454; both cite the same Gittin 68a phrase.
-  {a:'KRU04454',b:'KRU04418',aMeaning:'הסיב לסעודה, שכב, ישן',bExactPrefix:'ע״י גְּנֵי',display:'הסיב לסעודה, שכב, ישן'}
- 
+  {a:'KRU04454',b:'KRU04418',aMeaning:'הסיב לסעודה, שכב, ישן',bExactPrefix:'ע״י גְּנֵי',display:'הסיב לסעודה, שכב, ישן'},
   // Exact source-backed cross-reference expansions for citation-only Hebrew records.
   {"a":"KRU10149","b":"KRU02874","aMeaning":"לבד, בפני עצמו, בפני עצמם","bExactPrefix":"עי׳ לְחוֹד","display":"לבד, בפני עצמו, בפני עצמם"},
   {"a":"KRU03031","b":"KRU03030","aMeaning":"יסוד, כֵּן","bExactPrefix":"עי׳ בְּסַס","display":"יסוד, כֵּן"},
