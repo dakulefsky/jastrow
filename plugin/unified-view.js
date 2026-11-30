@@ -2163,6 +2163,7 @@
   ["KRU02342","B00184","to shine","to shine with a pale light, be white, glisten","Rejected: Krupnik is Hifil 'to shine', while the candidate Jastrow gloss is the separate Qal sense. Jastrow has its own Hifil 'to shine, be bright' sense; do not pair across binyanim."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
+  ["KRU03319","B01237","to perforate","to permeate, perforate","Deferred: JastrowReadingView emits the complete reader phrase 'to permeate, perforate'; it does not emit 'to perforate' as a standalone phrase. Krupnik's narrower 'to perforate' is related but not a safe exact phrase mapping; revisit the sense boundary in Phase 2."],
   ["KRU05897","E00566","rule, tradional law","traditional law, tradition, custom.","Deferred: Krupnik sense 1 combines 'rule' and 'traditional law', while Jastrow separates 'practice/adopted opinion/rule' (sense 1) from 'traditional law/tradition/custom' (sense 2). The exact 'rule' alternative is already handled; mapping the second Jastrow sense to the same Krupnik numbered sense could collapse distinct Jastrow senses, so retain for later source review."],
   ["KRU05981","E00709","mourning, lamentation, funeral address","funeral ceremonies, manifestations of mourning, funeral address, eulogy","Deferred: both entries contain overlapping but non-identical lists of funeral-related meanings. The exact 'funeral address' alternative is already handled; the remaining cross-overlaps ('manifestations of mourning'/'mourning' and 'funeral ceremonies'/'funeral address') are not sufficiently one-to-one to merge the entire source senses."],
   ["KRU06494","G00538","at times","times","Deferred: the Krupnik entry explicitly distinguishes 'time' from 'times'; this phrase pair is not one-to-one."],
@@ -3088,7 +3089,6 @@
   ["KRU03195","B01107","to want","to want"],
   // Both Af senses in Jastrow are separately numbered and match Krupnik Af 1/2.
   ["KRU03319","B01237","to strengthen","to strengthen"],
-  ["KRU03319","B01237","to perforate","to perforate"],
   // Tosefta Kilayim I:9 cites the same creature sense in both dictionaries.
   ["KRU02689","B01246","creature","creature"],
   // Both cite Chullin 115b for the same ripening/cooking category.
