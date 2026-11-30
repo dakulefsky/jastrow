@@ -357,7 +357,7 @@
         "meaning": "gullet"
       }
     ],
-    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 275 source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
+    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 298 source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
     "reviewedSenseSegmentPairs": 7,
     "reviewedSenseSegmentPairDetails": [
       {
@@ -3437,9 +3437,295 @@
           "מה״ת, או"
         ],
         "reason": "The abbreviation איתא is distinct from the conjunction אֵי ('or')."
+      },
+      {
+        "records": [
+          "KRU00336",
+          "KRU00337"
+        ],
+        "meanings": [
+          "אומר, אומרים.",
+          "הוא"
+        ],
+        "reason": "The abbreviation for 'says/they say' is distinct from the pronoun 'he'."
+      },
+      {
+        "records": [
+          "KRU00336",
+          "KRU00337"
+        ],
+        "meanings": [
+          "אומר, אומרים.",
+          "ההוא"
+        ],
+        "reason": "The abbreviation for 'says/they say' is distinct from the demonstrative 'that one'."
+      },
+      {
+        "records": [
+          "KRU04719",
+          "KRU04720"
+        ],
+        "meanings": [
+          "דברים.",
+          "זאב"
+        ],
+        "reason": "The abbreviation דברים (Devarim) is distinct from זאב (wolf)."
+      },
+      {
+        "records": [
+          "KRU05575",
+          "KRU05576"
+        ],
+        "meanings": [
+          "הוה אמינא.",
+          "שם האות החמישית באלף־בית"
+        ],
+        "reason": "The Talmudic phrase הוה אמינא is distinct from the name of the fifth Hebrew letter."
+      },
+      {
+        "records": [
+          "KRU05761",
+          "KRU05762"
+        ],
+        "meanings": [
+          "השם יתברך.",
+          "שם האות החמישית באלפבית"
+        ],
+        "reason": "The honorific השם יתברך is distinct from the name of the fifth Hebrew letter."
+      },
+      {
+        "records": [
+          "KRU06755",
+          "KRU06756"
+        ],
+        "meanings": [
+          "חולין.",
+          "התאים (החג) ליום מסויים"
+        ],
+        "reason": "The abbreviation חולין is distinct from the verb meaning 'to fit the festival to a particular day'."
+      },
+      {
+        "records": [
+          "KRU06755",
+          "KRU06756"
+        ],
+        "meanings": [
+          "חולין.",
+          "היה שייך, התיחס, הוטל"
+        ],
+        "reason": "The abbreviation חולין is distinct from the verbal sense 'to belong, relate, be imposed'."
+      },
+      {
+        "records": [
+          "KRU06755",
+          "KRU06756"
+        ],
+        "meanings": [
+          "חולין.",
+          "היה מתוק"
+        ],
+        "reason": "The abbreviation חולין is distinct from the verbal sense 'to be sweet'."
+      },
+      {
+        "records": [
+          "KRU06755",
+          "KRU06758"
+        ],
+        "meanings": [
+          "חולין.",
+          "ימי המעשה"
+        ],
+        "reason": "The abbreviation חולין is distinct from ימי המעשה (weekdays)."
+      },
+      {
+        "records": [
+          "KRU08437",
+          "KRU08438"
+        ],
+        "meanings": [
+          "ידים.",
+          "רגל הקדמית בבע״ח"
+        ],
+        "reason": "The abbreviation ידים is distinct from an animal's forefoot."
+      },
+      {
+        "records": [
+          "KRU08452",
+          "KRU08454"
+        ],
+        "meanings": [
+          "יהושע.",
+          "מלת קריאה לצער"
+        ],
+        "reason": "The abbreviation יהושע is distinct from an exclamation of distress."
+      },
+      {
+        "records": [
+          "KRU08484",
+          "KRU08485"
+        ],
+        "meanings": [
+          "יורה דעה.",
+          "האות העשירית שבאלפבית"
+        ],
+        "reason": "The title יורה דעה is distinct from the tenth Hebrew letter, יו״ד."
+      },
+      {
+        "records": [
+          "KRU09013",
+          "KRU09016"
+        ],
+        "meanings": [
+          "כלי חרס עגול",
+          "כדאמרינן, כדאיתמר."
+        ],
+        "reason": "A round earthenware vessel is distinct from the Aramaic abbreviation כדאמרינן/כדאיתמר."
+      },
+      {
+        "records": [
+          "KRU09076",
+          "KRU09077"
+        ],
+        "meanings": [
+          "כולו.",
+          "חלון קטן, אשנב"
+        ],
+        "reason": "The abbreviation כולו is distinct from a small window/aperture."
+      },
+      {
+        "records": [
+          "KRU09434",
+          "KRU09435"
+        ],
+        "meanings": [
+          "כלומר.",
+          "כעס"
+        ],
+        "reason": "The abbreviation כלומר ('that is') is distinct from anger."
+      },
+      {
+        "records": [
+          "KRU09888",
+          "KRU09889"
+        ],
+        "meanings": [
+          "כתובות.",
+          "חבורה"
+        ],
+        "reason": "The tractate abbreviation כתובות is distinct from a group/company."
+      },
+      {
+        "records": [
+          "KRU10317",
+          "KRU10318"
+        ],
+        "meanings": [
+          "לית מאן דפליג; למאן דאמר.",
+          "שם האות הי״ב באלפבית"
+        ],
+        "reason": "The Talmudic phrase למאן דאמר is distinct from the name of the twelfth Hebrew letter, למ״ד."
+      },
+      {
+        "records": [
+          "KRU12469",
+          "KRU12470"
+        ],
+        "meanings": [
+          "נוטריקון.",
+          "החריד"
+        ],
+        "reason": "The abbreviation נוטריקון is distinct from the verb 'to frighten'."
+      },
+      {
+        "records": [
+          "KRU14131",
+          "KRU14138"
+        ],
+        "meanings": [
+          "עדיות.",
+          "סמרטוט לבדיקת הנדה"
+        ],
+        "reason": "The tractate abbreviation עדיות is distinct from a rag used for checking menstrual status."
+      },
+      {
+        "records": [
+          "KRU14183",
+          "KRU14184"
+        ],
+        "meanings": [
+          "עובדיה.",
+          "שק"
+        ],
+        "reason": "The biblical name עובדיה is distinct from a sack/bag."
+      },
+      {
+        "records": [
+          "KRU14183",
+          "KRU14184"
+        ],
+        "meanings": [
+          "עובדיה.",
+          "קמט, כפל"
+        ],
+        "reason": "The biblical name עובדיה is distinct from a fold/crease."
+      },
+      {
+        "records": [
+          "KRU14788",
+          "KRU14789"
+        ],
+        "meanings": [
+          "ערכין.",
+          "מין עוף דורס"
+        ],
+        "reason": "The tractate abbreviation ערכין is distinct from a bird of prey."
+      },
+      {
+        "records": [
+          "KRU19949",
+          "KRU19950"
+        ],
+        "meanings": [
+          "תנחומא.",
+          "הניח, הקיל, הביא רוחה"
+        ],
+        "reason": "The Midrash Tanchuma abbreviation is distinct from the verbal sense 'to ease/relieve'."
+      },
+      {
+        "records": [
+          "KRU19949",
+          "KRU19951"
+        ],
+        "meanings": [
+          "תנחומא.",
+          "נאנח"
+        ],
+        "reason": "The Midrash Tanchuma abbreviation is distinct from the verb 'to sigh'."
+      },
+      {
+        "records": [
+          "KRU20061",
+          "KRU20062"
+        ],
+        "meanings": [
+          "תרגום.",
+          "האכיל אתרוגים"
+        ],
+        "reason": "The abbreviation תרגום is distinct from the verb 'to feed etrogim'."
+      },
+      {
+        "records": [
+          "KRU20061",
+          "KRU20063"
+        ],
+        "meanings": [
+          "תרגום.",
+          "עשה את הדבר מבהיק"
+        ],
+        "reason": "The abbreviation תרגום is distinct from the verb 'to make something shine/bright'."
       }
     ],
-    "reviewedNonSynonymPairCount": 275,
+    "reviewedNonSynonymPairCount": 298,
     "deferredSynonymPairs": [
       {
         "records": [
@@ -16511,5 +16797,301 @@
       }
     ],
     "note": "Eight exact-candidate overlaps were deferred rather than merged because the source records combine senses, split numbered meanings, or differ by grammatical form. This closes the easy part of the tranche without forcing borderline equivalences."
+  },
+  "hebrewPhaseOneNinthReview": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "66c0804d4e54a4ffc133a2e6fa4f32cc193b88e4",
+    "reviewedNonSynonymPairs": [
+      {
+        "records": [
+          "KRU00336",
+          "KRU00337"
+        ],
+        "meanings": [
+          "אומר, אומרים.",
+          "הוא"
+        ],
+        "reason": "The abbreviation for 'says/they say' is distinct from the pronoun 'he'."
+      },
+      {
+        "records": [
+          "KRU00336",
+          "KRU00337"
+        ],
+        "meanings": [
+          "אומר, אומרים.",
+          "ההוא"
+        ],
+        "reason": "The abbreviation for 'says/they say' is distinct from the demonstrative 'that one'."
+      },
+      {
+        "records": [
+          "KRU04719",
+          "KRU04720"
+        ],
+        "meanings": [
+          "דברים.",
+          "זאב"
+        ],
+        "reason": "The abbreviation דברים (Devarim) is distinct from זאב (wolf)."
+      },
+      {
+        "records": [
+          "KRU05575",
+          "KRU05576"
+        ],
+        "meanings": [
+          "הוה אמינא.",
+          "שם האות החמישית באלף־בית"
+        ],
+        "reason": "The Talmudic phrase הוה אמינא is distinct from the name of the fifth Hebrew letter."
+      },
+      {
+        "records": [
+          "KRU05761",
+          "KRU05762"
+        ],
+        "meanings": [
+          "השם יתברך.",
+          "שם האות החמישית באלפבית"
+        ],
+        "reason": "The honorific השם יתברך is distinct from the name of the fifth Hebrew letter."
+      },
+      {
+        "records": [
+          "KRU06755",
+          "KRU06756"
+        ],
+        "meanings": [
+          "חולין.",
+          "התאים (החג) ליום מסויים"
+        ],
+        "reason": "The abbreviation חולין is distinct from the verb meaning 'to fit the festival to a particular day'."
+      },
+      {
+        "records": [
+          "KRU06755",
+          "KRU06756"
+        ],
+        "meanings": [
+          "חולין.",
+          "היה שייך, התיחס, הוטל"
+        ],
+        "reason": "The abbreviation חולין is distinct from the verbal sense 'to belong, relate, be imposed'."
+      },
+      {
+        "records": [
+          "KRU06755",
+          "KRU06756"
+        ],
+        "meanings": [
+          "חולין.",
+          "היה מתוק"
+        ],
+        "reason": "The abbreviation חולין is distinct from the verbal sense 'to be sweet'."
+      },
+      {
+        "records": [
+          "KRU06755",
+          "KRU06758"
+        ],
+        "meanings": [
+          "חולין.",
+          "ימי המעשה"
+        ],
+        "reason": "The abbreviation חולין is distinct from ימי המעשה (weekdays)."
+      },
+      {
+        "records": [
+          "KRU08437",
+          "KRU08438"
+        ],
+        "meanings": [
+          "ידים.",
+          "רגל הקדמית בבע״ח"
+        ],
+        "reason": "The abbreviation ידים is distinct from an animal's forefoot."
+      },
+      {
+        "records": [
+          "KRU08452",
+          "KRU08454"
+        ],
+        "meanings": [
+          "יהושע.",
+          "מלת קריאה לצער"
+        ],
+        "reason": "The abbreviation יהושע is distinct from an exclamation of distress."
+      },
+      {
+        "records": [
+          "KRU08484",
+          "KRU08485"
+        ],
+        "meanings": [
+          "יורה דעה.",
+          "האות העשירית שבאלפבית"
+        ],
+        "reason": "The title יורה דעה is distinct from the tenth Hebrew letter, יו״ד."
+      },
+      {
+        "records": [
+          "KRU09013",
+          "KRU09016"
+        ],
+        "meanings": [
+          "כלי חרס עגול",
+          "כדאמרינן, כדאיתמר."
+        ],
+        "reason": "A round earthenware vessel is distinct from the Aramaic abbreviation כדאמרינן/כדאיתמר."
+      },
+      {
+        "records": [
+          "KRU09076",
+          "KRU09077"
+        ],
+        "meanings": [
+          "כולו.",
+          "חלון קטן, אשנב"
+        ],
+        "reason": "The abbreviation כולו is distinct from a small window/aperture."
+      },
+      {
+        "records": [
+          "KRU09434",
+          "KRU09435"
+        ],
+        "meanings": [
+          "כלומר.",
+          "כעס"
+        ],
+        "reason": "The abbreviation כלומר ('that is') is distinct from anger."
+      },
+      {
+        "records": [
+          "KRU09888",
+          "KRU09889"
+        ],
+        "meanings": [
+          "כתובות.",
+          "חבורה"
+        ],
+        "reason": "The tractate abbreviation כתובות is distinct from a group/company."
+      },
+      {
+        "records": [
+          "KRU10317",
+          "KRU10318"
+        ],
+        "meanings": [
+          "לית מאן דפליג; למאן דאמר.",
+          "שם האות הי״ב באלפבית"
+        ],
+        "reason": "The Talmudic phrase למאן דאמר is distinct from the name of the twelfth Hebrew letter, למ״ד."
+      },
+      {
+        "records": [
+          "KRU12469",
+          "KRU12470"
+        ],
+        "meanings": [
+          "נוטריקון.",
+          "החריד"
+        ],
+        "reason": "The abbreviation נוטריקון is distinct from the verb 'to frighten'."
+      },
+      {
+        "records": [
+          "KRU14131",
+          "KRU14138"
+        ],
+        "meanings": [
+          "עדיות.",
+          "סמרטוט לבדיקת הנדה"
+        ],
+        "reason": "The tractate abbreviation עדיות is distinct from a rag used for checking menstrual status."
+      },
+      {
+        "records": [
+          "KRU14183",
+          "KRU14184"
+        ],
+        "meanings": [
+          "עובדיה.",
+          "שק"
+        ],
+        "reason": "The biblical name עובדיה is distinct from a sack/bag."
+      },
+      {
+        "records": [
+          "KRU14183",
+          "KRU14184"
+        ],
+        "meanings": [
+          "עובדיה.",
+          "קמט, כפל"
+        ],
+        "reason": "The biblical name עובדיה is distinct from a fold/crease."
+      },
+      {
+        "records": [
+          "KRU14788",
+          "KRU14789"
+        ],
+        "meanings": [
+          "ערכין.",
+          "מין עוף דורס"
+        ],
+        "reason": "The tractate abbreviation ערכין is distinct from a bird of prey."
+      },
+      {
+        "records": [
+          "KRU19949",
+          "KRU19950"
+        ],
+        "meanings": [
+          "תנחומא.",
+          "הניח, הקיל, הביא רוחה"
+        ],
+        "reason": "The Midrash Tanchuma abbreviation is distinct from the verbal sense 'to ease/relieve'."
+      },
+      {
+        "records": [
+          "KRU19949",
+          "KRU19951"
+        ],
+        "meanings": [
+          "תנחומא.",
+          "נאנח"
+        ],
+        "reason": "The Midrash Tanchuma abbreviation is distinct from the verb 'to sigh'."
+      },
+      {
+        "records": [
+          "KRU20061",
+          "KRU20062"
+        ],
+        "meanings": [
+          "תרגום.",
+          "האכיל אתרוגים"
+        ],
+        "reason": "The abbreviation תרגום is distinct from the verb 'to feed etrogim'."
+      },
+      {
+        "records": [
+          "KRU20061",
+          "KRU20063"
+        ],
+        "meanings": [
+          "תרגום.",
+          "עשה את הדבר מבהיק"
+        ],
+        "reason": "The abbreviation תרגום is distinct from the verb 'to make something shine/bright'."
+      }
+    ],
+    "addedReviewedNonSynonymPairs": 23,
+    "previousReviewedNonSynonymPairs": 275,
+    "newReviewedNonSynonymPairs": 298,
+    "note": "Twenty-three clear Hebrew abbreviation-versus-lexical-sense collisions were excluded from the synonym queue. These include tractate abbreviations versus unrelated nouns/verbs, personal-name abbreviations versus letter names, and the abbreviation חולין versus unrelated verbal senses. The 12 accepted synonym pairs, 3 sense-segment mappings, and 24 ambiguous deferrals remain unchanged."
   }
 }
