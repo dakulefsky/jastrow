@@ -358,7 +358,7 @@
       }
     ],
     "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 324 unique source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
-    "reviewedSenseSegmentPairs": 4,
+    "reviewedSenseSegmentPairs": 5,
     "reviewedSenseSegmentPairDetails": [
       {
         "records": [
@@ -408,7 +408,7 @@
         "different-glosses": 0,
         "missing-gloss": 205
       },
-      "reviewedSenseSegmentPairs": 4,
+      "reviewedSenseSegmentPairs": 5,
       "note": "Latest Hebrew inventory regenerated from original Krupnik/Silbermann source records at validated commit d0c0e59f815b3eec0acd3b52fc10a2bdb84984da. It contains 206 rows: 1 guarded exact-alternative runtime match and 205 manual-review candidates. There are 336 reviewed non-synonym pairs, 24 ambiguous deferred pairs, and 4 reviewed sense-segment mappings."
     },
     "reviewedNonSynonymPairs": 336,
@@ -14737,5 +14737,22 @@
       "evidence": "KRU04512 Piel sense 1 means 'embrace' and cites Sanhedrin 87b and Yoma 66a; KRU04514 explicitly points to גִּפֵּף 1 and cites Sanhedrin 82b for the same embrace sense. The source-backed segment mapping consolidates only this cross-reference; KRU04512 Piel sense 2 'surround/encircle' remains explicitly rejected."
     },
     "note": "One source-specific Hebrew cross-reference expansion accepted. The display uses the attested lexical meaning 'חיבק' while retaining both original records and their source wording; the distinct 'surround' sense remains separate."
+  },
+  "hebrewPhaseOneSixteenthReview": {
+    "date": "2026-11-30",
+    "reviewedFromInventoryCommit": "28b832a3636393703aa3ff1108138c716bb13d61",
+    "previousReviewedSenseSegmentPairs": 4,
+    "addedReviewedSenseSegmentPairs": 1,
+    "reviewedSenseSegmentPairs": 5,
+    "accepted": {
+      "records": [
+        "KRU10709",
+        "KRU11527"
+      ],
+      "sourceMeaning": "כרצונך, בין כך ובין כך",
+      "crossReference": "עי׳ מַה נַּפְשְׁךָ. חול׳ כ״ט ע״א: ממה נפשך אי מחצה וכו׳.",
+      "evidence": "KRU11527 is the prefixed form מִמַּה נַּפְשְׁךָ and explicitly points to מַה נַּפְשְׁךָ, KRU10709. KRU10709 gives the idiom's attested sense 'whichever way you take it / in either case'; KRU11527 contributes a source citation for the same expression. The cross-reference is mapped to that single lexical sense."
+    },
+    "note": "One exact Hebrew cross-reference expansion accepted for the same idiom. The original two source records and citations remain available; no broad token-overlap rule was added."
   }
 }
