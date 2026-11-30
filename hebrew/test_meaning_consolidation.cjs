@@ -542,5 +542,6 @@ assertCrossReferencePair('KRU10149','KRU02874','לְחוֹד','לבד, בפני 
 assertCrossReferencePair('KRU03031','KRU03030','בָּסִיס','יסוד, כֵּן');
 assertCrossReferencePair('KRU03534','KRU03537','גְּבוּרָא','גבורה');
 assertCrossReferencePair('KRU03663','KRU03665','גַּדֵּל','גידל, חינך');
+assertCrossReferencePair('KRU04512','KRU04514','גפף','חיבק');
 
 console.log('PASS: shared Hebrew meaning consolidation preserves exact source wording, labels, source records, and phrase boundaries.');
