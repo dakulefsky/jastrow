@@ -9,7 +9,7 @@
   // The Tosefta explanation gives the full court-of-burial-place sense beyond Jastrow's italicized short gloss.
   ['C01430::a marked-off space','the court of a burying place (the marked space into which the caverns open)'],
   // Jastrow's source identifies the place name and location outside the italicized headword phrase.
-  ['C00155::Gad Yavan','Gad Javan (Greek Fortune) a town near Jerusalem'],
+  ['C00155::gad yavan','Gad Javan (Greek Fortune) a town near Jerusalem'],
   ['C00799::peat','turf or peat'],
   ['C00469::to gnaw','to gnaw (of mice)'],
   ['C00690::to low','to low (of oxen)'],
