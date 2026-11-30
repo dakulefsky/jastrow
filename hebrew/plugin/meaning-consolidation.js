@@ -453,6 +453,8 @@
   {"a":"KRU03031","b":"KRU03030","aMeaning":"יסוד, כֵּן","bExactPrefix":"עי׳ בְּסַס","display":"יסוד, כֵּן"},
   {"a":"KRU03534","b":"KRU03537","aMeaning":"גבורה","bExactPrefix":"עי׳ גְּבוּרָא","display":"גבורה"},
   {"a":"KRU03663","b":"KRU03665","aMeaning":"גידל, חינך","bExactPrefix":"פַעל, כנ״ל","display":"גידל, חינך"},
+  // KRU04514 points to KRU04512's Piel-1 embrace sense; keep Piel-2 "surround" distinct.
+  {a:'KRU04512',b:'KRU04514',aMeaning:'חיבק',bExactPrefix:'עי׳ גִּפֵּף 1',display:'חיבק'},
 ];
  const reviewedSenseSegmentPairRefs=new Set(reviewedSenseSegmentPairRecords.map(pair=>[pair.a,pair.b].sort().join('|')));
  const splitNumberedSenseSegments=value=>{
