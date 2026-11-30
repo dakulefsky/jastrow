@@ -357,7 +357,7 @@
         "meaning": "gullet"
       }
     ],
-    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 298 source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
+    "note": "Hebrew consolidation uses original Krupnik/Silbermann source records only; it does not load Jastrow English source entries or generate Hebrew translations. Current reviewed work: 12 source-scoped synonym pairs, 3 reviewed partial-sense/cross-reference mappings, 301 source-reviewed non-synonym candidates excluded from the queue, and 24 ambiguous pairs explicitly deferred. The candidate builder regression-checks that deferred pairs remain excluded using exact candidate gloss fields.",
     "reviewedSenseSegmentPairs": 7,
     "reviewedSenseSegmentPairDetails": [
       {
@@ -3725,7 +3725,7 @@
         "reason": "The abbreviation תרגום is distinct from the verb 'to make something shine/bright'."
       }
     ],
-    "reviewedNonSynonymPairCount": 298,
+    "reviewedNonSynonymPairCount": 301,
     "deferredSynonymPairs": [
       {
         "records": [
@@ -17089,9 +17089,9 @@
         "reason": "The abbreviation תרגום is distinct from the verb 'to make something shine/bright'."
       }
     ],
-    "addedReviewedNonSynonymPairs": 23,
+    "addedReviewedNonSynonymPairs": 26,
     "previousReviewedNonSynonymPairs": 275,
-    "newReviewedNonSynonymPairs": 298,
-    "note": "Twenty-three clear Hebrew abbreviation-versus-lexical-sense collisions were excluded from the synonym queue. These include tractate abbreviations versus unrelated nouns/verbs, personal-name abbreviations versus letter names, and the abbreviation חולין versus unrelated verbal senses. The 12 accepted synonym pairs, 3 sense-segment mappings, and 24 ambiguous deferrals remain unchanged."
+    "newReviewedNonSynonymPairs": 301,
+    "note": "Twenty-six clear Hebrew abbreviation-versus-lexical-sense collisions were excluded from the synonym queue. These include tractate abbreviations versus unrelated nouns/verbs, personal-name abbreviations versus letter names, and the abbreviation חולין versus unrelated verbal senses. The 12 accepted synonym pairs, 3 sense-segment mappings, and 24 ambiguous deferrals remain unchanged."
   }
 }
