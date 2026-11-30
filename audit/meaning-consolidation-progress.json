@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 516 retained alternative-level mappings (2,016 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 517 retained alternative-level mappings (2,017 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 516,
+    "reviewedSourceAlternativePairCount": 517,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact reader-emitted Jastrow phrase alternative with one alternative embedded in a longer Krupnik gloss. Unmatched alternatives and numbered senses remain separate unless independently reviewed; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -18175,5 +18175,64 @@
       }
     ],
     "note": "Seven English Phase 1 decisions: six clear valency/material-object mismatches rejected and one noun/superlative boundary deferred for Phase 2. No dictionary definitions were rewritten and no global synonym rules were added."
+  },
+  "thirtyNinthSemanticTranche": {
+    "date": "2026-11-30",
+    "accepted": [
+      {
+        "krupnik": "KRU18656",
+        "jastrow": "U00372",
+        "krupnikGloss": "to swim",
+        "jastrowGloss": "swim",
+        "evidence": "Both cite Mishnah Beitzah V:2 (36b) for the prohibition on swimming on the water on Shabbat; Jastrow's Qal phrase 'swim' and Krupnik's Qal 'to swim' are the same sense."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU17591",
+        "jastrow": "S01764",
+        "krupnikGloss": "to cause to leap",
+        "jastrowGloss": "to leap (with joined feet), jump; to be excited",
+        "reason": "Rejected: Krupnik's Hifil is causative 'to cause to leap'; Jastrow's candidate is the Qal sense 'to leap/jump'. Jastrow separately records its own Hifil sense, so this candidate crosses verbal stems."
+      },
+      {
+        "krupnik": "KRU18104",
+        "jastrow": "T00536",
+        "krupnikGloss": "to cause to trust",
+        "jastrowGloss": "to lean on; to trust; to be safe",
+        "reason": "Rejected: Krupnik's candidate is causative 'to cause to trust'; Jastrow's candidate is the base-form 'to lean on/to trust/to be safe'. The source records distinguish the valency."
+      },
+      {
+        "krupnik": "KRU18656",
+        "jastrow": "U00373",
+        "krupnikGloss": "to cause to swim, to teach swimming",
+        "jastrowGloss": "to roam, fly, swim, row",
+        "reason": "Rejected: Krupnik's Hifil means 'to cause to swim/teach swimming'; Jastrow's candidate is Qal 'to roam/fly/swim/row'. Causative and intransitive senses differ."
+      },
+      {
+        "krupnik": "KRU18656",
+        "jastrow": "U00372",
+        "krupnikGloss": "to cause to swim, to teach swimming",
+        "jastrowGloss": "to roam, fly, float, swim",
+        "reason": "Rejected: Krupnik's Hifil means 'to cause to swim/teach swimming'; Jastrow's candidate is Qal 'to roam/fly/float/swim'. Causative and intransitive senses differ."
+      },
+      {
+        "krupnik": "KRU18656",
+        "jastrow": "U00372",
+        "krupnikGloss": "to swim",
+        "jastrowGloss": "to cause to swim, teach swimming",
+        "reason": "Rejected: Jastrow's candidate is Hifil 'to cause to swim/teach swimming'; Krupnik's candidate is Qal 'to swim'. The two directions of action must remain separate."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU18656",
+        "jastrow": "U00373",
+        "krupnikGloss": "to swim",
+        "jastrowGloss": "to roam, fly, swim, row",
+        "reason": "Deferred: both glosses contain 'swim', but Jastrow's citations for this Qal sense concern floating/roaming and flying, while Krupnik's Qal gloss cites the Beitzah swimming-on-water passage that matches Jastrow's separate U00372 entry. Keep this cross-record candidate for Phase 2."
+      }
+    ],
+    "note": "Seven English Phase 1 decisions: one same-citation Qal swimming match accepted, five cross-binyan false positives rejected, and one non-identical Qal swimming context deferred for Phase 2."
   }
 }
