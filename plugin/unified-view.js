@@ -8,6 +8,8 @@
   ['C00367::to roll up','to roll up a scroll of the Law'],
   // The Tosefta explanation gives the full court-of-burial-place sense beyond Jastrow's italicized short gloss.
   ['C01430::a marked-off space','the court of a burying place (the marked space into which the caverns open)'],
+  // Jastrow's source identifies the place name and location outside the italicized headword phrase.
+  ['C00155::Gad Yavan','Gad Javan (Greek Fortune) a town near Jerusalem'],
   ['C00799::peat','turf or peat'],
   ['C00469::to gnaw','to gnaw (of mice)'],
   ['C00690::to low','to low (of oxen)'],
@@ -3203,6 +3205,8 @@
   ["KRU03807","C00367","to roll up a scroll of the Law","to roll up"],
   // Both cite Tosefta Oholot XV:7 for the court of a burying place; map only this numbered sense.
   ["KRU04679","C01430","the court of a burying place (the marked space into which the caverns open)","a marked-off space"],
+  // Both entries cite Zevachim I:5 for Gad Yavan/Javan near Siloah.
+  ["KRU03606","C00155","Gad Javan (Greek Fortune) a town near Jerusalem","Gad Yavan"],
 
 ];
  const alternativePairsByRef=new Map();
