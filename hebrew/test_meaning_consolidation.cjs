@@ -262,7 +262,15 @@ assertRejectedPair("KRU12489","KRU12490","אמר, דיבר","היה ישן ונ�
 assertRejectedPair("KRU13083","KRU13084","ניטל ממנו האיסור","נשר ונפל");
 assertRejectedPair("KRU13253","KRU13254","הניע והסיע","שטה מדרך הישר");
 assertRejectedPair("KRU05469","KRU05471","שורה","תרג׳ אסת׳ ו׳ ה׳ (והמן עומד בחצר): המן קאים בדרא.");
-assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,314,'all source-reviewed Hebrew non-synonym decisions must be registered');
+assert.equal(ctx.HebrewMeaningConsolidation.reviewedNonSynonymPairs.size,322,'all source-reviewed Hebrew non-synonym decisions must be registered');
+assertRejectedPair("KRU07748","KRU07749","טהרות.","נפ׳,·– נִטְהַר נעשה טהור");
+assertRejectedPair("KRU07748","KRU07750","טהרות.","היה בהיר");
+assertRejectedPair("KRU07748","KRU07750","טהרות.","היה טהור");
+assertRejectedPair("KRU07748","KRU07750","טהרות.","פנה והלך");
+assertRejectedPair("KRU07748","KRU07751","טהרות.","עצם פני הדבר");
+assertRejectedPair("KRU00001","KRU00002","אל ארך אפים.","אין אומרים אל ארך אפים.");
+assertRejectedPair("KRU16632","KRU16633","קאמר.","(מלה שלא ניתנה להתרגם, באה בראש הבינוני הארמי)");
+assertRejectedPair("KRU14875","KRU14876","עשה ערימה, גדש","כנ״ל. מכות כ״ג ע״ב: ודילמא איערומא מיערמא.");
 assertRejectedPair("KRU00321","KRU00322","אהלות.","מין צמח");
 assertRejectedPair("KRU06415","KRU06416","כנ״ל 1. ירוש׳ בר׳ פ״ט י״ג ע״ג: אין עבר ההן זיקא בכסיל מחריב העולם.","חיבור וקישור");
 assertRejectedPair("KRU06415","KRU06416","כנ״ל 1. ירוש׳ בר׳ פ״ט י״ג ע״ג: אין עבר ההן זיקא בכסיל מחריב העולם.","חיוב, התחייבות");
