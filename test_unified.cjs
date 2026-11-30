@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,528,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,529,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4560,6 +4560,8 @@ const plantTwinsGloss=verifyPhaseOneAlternative('KRU19765','V00426','twins (of p
 assert.equal(plantTwinsGloss.text,'twins of plants (two grown together)','the shared Succah 36a plant-twins sense should display once with both source details');
 const moonWaningGloss=verifyPhaseOneAlternative('KRU15002','Q00076','the waning of the moon','the decrease of the moon');
 assert.equal(moonWaningGloss.text,'waning of the moon','the shared Pesiqta Rabbati lunar sense should display once');
+const keepEngagedGloss=verifyPhaseOneAlternative('KRU14686','P01052','to keep engaged','to engage, keep interested, entertain.');
+assert.equal(keepEngagedGloss.text,'to entertain, keep engaged','the shared Hifil Yoma I:7 sense should display once with both source details');
 verifyPhaseOneAlternative('KRU09555','K00843','a Babylonian festive time','Babylonian festive season');
 verifyPhaseOneAlternative('KRU20054','V00923','forbidden) fat','fat');
 verifyPhaseOneAlternative('KRU20069','V00947','a species of beet','beet');
