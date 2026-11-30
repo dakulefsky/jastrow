@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,516,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,517,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4531,6 +4531,7 @@ verifyPhaseOneAlternative('KRU06895','H00565',"turning","turning backward");
 verifyPhaseOneAlternative('KRU06464','G00490',"jet of water","jet");
 verifyPhaseOneAlternative('KRU19367','U01768',"a species of olives","rich olive");
 verifyPhaseOneAlternative('KRU18736','U00537',"open road","road");
+verifyPhaseOneAlternative('KRU18656','U00372',"to swim","swim");
 verifyPhaseOneAlternative('KRU09555','K00843','a Babylonian festive time','Babylonian festive season');
 verifyPhaseOneAlternative('KRU20054','V00923','forbidden) fat','fat');
 verifyPhaseOneAlternative('KRU20069','V00947','a species of beet','beet');
@@ -4695,3 +4696,10 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey("KRU19370","U01772","to go dow
 assert(U.rejectedSourceGlossPairs.has(decisionKey("KRU19421","U01871","to take","to cause to take, to give")), "Rejected: Krupnik's candidate is 'to take'; Jastrow's phrase is causative 'to cause to take/to give'. The causative and base-form actions must remain distinct.");
 assert(U.rejectedSourceGlossPairs.has(decisionKey("KRU19018","U01060","silk garment","silk.")), "Rejected: Jastrow names the material 'silk'; Krupnik names a garment made of silk. Material and finished object are different referents.");
 assert(U.deferredSourceGlossPairs.has(decisionKey("KRU18725","U00511","the best","best portion")), "Deferred: Jastrow's phrase is the noun 'best portion'; Krupnik's gloss is the superlative 'the best'. They may overlap in context, but the grammatical/referential distinction needs Phase 2 review.");
+
+assert(U.rejectedSourceGlossPairs.has(decisionKey("KRU17591","S01764","to cause to leap","to leap (with joined feet), jump; to be excited")), "Rejected: Krupnik's Hifil is causative 'to cause to leap'; Jastrow's candidate is the Qal sense 'to leap/jump'. Jastrow separately records its own Hifil sense, so this candidate crosses verbal stems.");
+assert(U.rejectedSourceGlossPairs.has(decisionKey("KRU18104","T00536","to cause to trust","to lean on; to trust; to be safe")), "Rejected: Krupnik's candidate is causative 'to cause to trust'; Jastrow's candidate is the base-form 'to lean on/to trust/to be safe'. The source records distinguish the valency.");
+assert(U.rejectedSourceGlossPairs.has(decisionKey("KRU18656","U00373","to cause to swim, to teach swimming","to roam, fly, swim, row")), "Rejected: Krupnik's Hifil means 'to cause to swim/teach swimming'; Jastrow's candidate is Qal 'to roam/fly/swim/row'. Causative and intransitive senses differ.");
+assert(U.rejectedSourceGlossPairs.has(decisionKey("KRU18656","U00372","to cause to swim, to teach swimming","to roam, fly, float, swim")), "Rejected: Krupnik's Hifil means 'to cause to swim/teach swimming'; Jastrow's candidate is Qal 'to roam/fly/float/swim'. Causative and intransitive senses differ.");
+assert(U.rejectedSourceGlossPairs.has(decisionKey("KRU18656","U00372","to swim","to cause to swim, teach swimming")), "Rejected: Jastrow's candidate is Hifil 'to cause to swim/teach swimming'; Krupnik's candidate is Qal 'to swim'. The two directions of action must remain separate.");
+assert(U.deferredSourceGlossPairs.has(decisionKey("KRU18656","U00373","to swim","to roam, fly, swim, row")), "Deferred: both glosses contain 'swim', but Jastrow's citations for this Qal sense concern floating/roaming and flying, while Krupnik's Qal gloss cites the Beitzah swimming-on-water passage that matches Jastrow's separate U00372 entry. Keep this cross-record candidate for Phase 2.");
