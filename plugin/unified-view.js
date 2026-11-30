@@ -2473,7 +2473,7 @@
   // Both cite Bava Metzia 29b for shaking a garment; map only this phrase.
   ["KRU12697","N00722","shaking of a garment","shaking"],
   // Both cite Avodah Zarah 30b for the wine's early fermentation/bubbling.
-  ["KRU19967","V00764","fermentation","bubbling, beginning fermentation"],
+  ["KRU19967","V00764","fermentation","beginning fermentation"],
   // Both identify the turnip-headed person in Bekhorot VII:1 (43b).
   ["KRU10399","L00655","one whose head is turnipshaped","one whose head is turnip-shaped","turnip-shaped head","turnip-shaped head"],
   // Both identify the mallet-headed person in Bekhorot VI:1.
@@ -3045,7 +3045,7 @@
   // Both cite Shabbat 31a and define the same leather travelling bag.
   ["KRU20111","V01015","leather bag","bag"],
   // Both give Hifil sense 2 and cite the same Yerushalmi Yevamot debate.
-  ["KRU20117","V01026","to debate","to resist, fight, wrestle in debate"],
+  ["KRU20117","V01026","to debate","wrestle in debate"],
 
   // Second conservative phase-one batch; source-scoped only.
   ["KRU18333","T00984","murder","case of murder","capital-murder-sense","capital-murder-sense"],

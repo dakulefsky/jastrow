@@ -79,7 +79,7 @@
     "reviewedSourceAlternativePairCount": 469,
     "reviewedSourceGlossPairCount": 1500,
     "manualReviewCandidates": 1122,
-    "note": "Candidate inventory regenerated from all 47,919 original source entries at validated commit aadd9739ebdbe8e3797d4305e87fcdf83df7324a. It contains 3,560 rows: 2,438 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 647 non-exact semantic candidates. 177 known false positives are rejected and 218 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,122 candidates (475 ambiguity-flagged exact plus 647 non-exact). This is a review inventory, not an approval list.",
+    "note": "Candidate inventory regenerated from all 47,919 original source entries at aadd9739ebdbe8e3797d4305e87fcdf83df7324a. It contains 3,560 rows: 2,438 guarded runtime exact-alternative matches, 475 ambiguity-flagged exact matches, and 647 non-exact semantic candidates. 177 known false positives are rejected and 218 uncertain or sense-boundary cases are deferred. Manual semantic review remains 1,122 candidates (475 ambiguity-flagged exact plus 647 non-exact).",
     "curatedSynonymFamilies": 23
   },
   "reviewedTranche": {
@@ -14490,6 +14490,22 @@
         "jastrowGloss": "planed board",
         "evidence": "Both entries cite Eruvin 101a for the same דחד שיפא door-board example; Jastrow's 'planed' detail describes the same board.",
         "safeguard": "Only Krupnik's first numbered 'board' sense is mapped; its vessel and mat senses remain separate."
+      },
+      {
+        "krupnik": "KRU13575",
+        "jastrow": "O00835",
+        "krupnikGloss": "declining",
+        "jastrowGloss": "declining an office",
+        "evidence": "Both original records cite Yerushalmi Berakhot V:9 for the same act of refusing or declining an office.",
+        "safeguard": "Exact source-pair alternative mapping only; no global 'declining' synonym rule."
+      },
+      {
+        "krupnik": "KRU13653",
+        "jastrow": "O00964",
+        "krupnikGloss": "clear",
+        "jastrowGloss": "clear water",
+        "evidence": "Both original records cite Tosefta Mikvaot III:4 for the clear-water sense.",
+        "safeguard": "Exact source-pair alternative mapping only; other senses of the headword remain independent."
       }
     ],
     "deferred": [
@@ -14515,7 +14531,14 @@
         "reason": "The generic crumb/piece gloss and the garment-specific piece may be related but are not proven equivalent by the different citations."
       }
     ],
-    "policy": "Use exact source-specific mappings only when the same reader-displayed sense is clear; preserve general/specific distinctions for Phase 2."
+    "policy": "Use exact source-specific mappings only when the same reader-displayed sense is clear; preserve general/specific distinctions for Phase 2.",
+    "validation": {
+      "commit": "aadd9739ebdbe8e3797d4305e87fcdf83df7324a",
+      "status": "checks-passed",
+      "readerPhraseCount": 1969,
+      "englishManualCandidates": 1122,
+      "hebrewManualCandidates": 329
+    }
   },
   "hebrewPhaseOneThirdReview": {
     "date": "2026-11-30",
@@ -14815,7 +14838,12 @@
     "addedReviewedNonSynonymPairs": 13,
     "previousReviewedNonSynonymPairs": 208,
     "newReviewedNonSynonymPairs": 221,
-    "note": "Thirteen clear Hebrew homonym, referent, or grammatical-sense mismatches were excluded from the synonym queue. No synonym merges were inferred from English metadata or shared headword forms. The existing twelve approved Hebrew synonym pairs and fifteen ambiguous deferrals remain unchanged; regenerate the candidate inventory to refresh totals."
+    "note": "Thirteen clear Hebrew homonym, referent, or grammatical-sense mismatches were excluded from the synonym queue. No synonym merges were inferred from English metadata or shared headword forms. The existing twelve approved Hebrew synonym pairs and fifteen ambiguous deferrals remain unchanged; regenerate the candidate inventory to refresh totals.",
+    "validation": {
+      "commit": "aadd9739ebdbe8e3797d4305e87fcdf83df7324a",
+      "status": "passed",
+      "manualCandidates": 329
+    }
   },
   "twentyFourthSemanticTranche": {
     "date": "2026-11-30",
@@ -14850,5 +14878,25 @@
     ],
     "deferred": [],
     "policy": "Accept only exact reader-emitted alternatives with matching source-context meaning; preserve broader or unrelated senses."
+  },
+  "phaseOneMappingScopeCorrection": {
+    "date": "2026-11-30",
+    "corrections": [
+      {
+        "krupnik": "KRU19967",
+        "jastrow": "V00764",
+        "previousJastrowGloss": "bubbling, beginning fermentation",
+        "correctedJastrowGloss": "beginning fermentation",
+        "reason": "The candidate inventory surfaced the exact sub-alternative that overlaps with 'fermentation'; the mapping is now restricted to that reader-displayed alternative."
+      },
+      {
+        "krupnik": "KRU20117",
+        "jastrow": "V01026",
+        "previousJastrowGloss": "to resist, fight, wrestle in debate",
+        "correctedJastrowGloss": "wrestle in debate",
+        "reason": "Only the debate-specific sub-alternative matches Krupnik's 'to debate'; the broader comma-separated action list is no longer treated as one indivisible synonym."
+      }
+    ],
+    "note": "The mapping-record count is unchanged. These edits narrow two source-scoped mappings to the exact alternative-level sense."
   }
 }

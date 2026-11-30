@@ -4526,7 +4526,7 @@ verifyPhaseOneAlternative('KRU09555','K00843','a Babylonian festive time','Babyl
 verifyPhaseOneAlternative('KRU20054','V00923','forbidden) fat','fat');
 verifyPhaseOneAlternative('KRU20069','V00947','a species of beet','beet');
 verifyPhaseOneAlternative('KRU20111','V01015','leather bag','bag');
-verifyPhaseOneAlternative('KRU20117','V01026','to debate','to resist, fight, wrestle in debate');
+verifyPhaseOneAlternative('KRU20117','V01026','to debate','wrestle in debate');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU07111','H00931','tenant on a fixed rent payable in kind','the fixed annual rent in kind')),
  'the tenant/rent cross-numbered false match must remain rejected');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU06226','G00034','slaughtering','slaughtering ceremony')),
@@ -4563,6 +4563,7 @@ assert(U.deferredSourceGlossPairs.has(decisionKey('KRU19167','U01380','to boil',
  
 // Third superficial English batch: same reader sense under the same headword.
 verifyPhaseOneAlternative('KRU09496','K00775','towards','directed towards');
+verifyPhaseOneAlternative('KRU19967','V00764','fermentation','beginning fermentation');
 verifyPhaseOneAlternative('KRU18989','U01002','board','planed board');
 // Both original records cite Yerushalmi Berakhot V:9 for declining an office.
 verifyPhaseOneAlternative('KRU13575','O00835','declining','declining an office');
@@ -4574,3 +4575,14 @@ assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18469','U00078','the week 
  'the specific circumcision week must remain distinct from the general week');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18185','T00660','crumb, piece','piece of a garment')),
  'the generic piece and garment-specific piece must remain deferred');
+
+ 
+// Comma-separated source glosses are mapped at the exact matching alternative.
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU19967','V00764','fermentation','beginning fermentation')),
+ 'only the beginning-fermentation alternative should be the explicit source-pair mapping');
+assert(!U.reviewedSourceAlternativePairs.has(decisionKey('KRU19967','V00764','fermentation','bubbling, beginning fermentation')),
+ 'the full comma-separated fermentation phrase must not be stored as one indivisible mapping');
+assert(U.reviewedSourceAlternativePairs.has(decisionKey('KRU20117','V01026','to debate','wrestle in debate')),
+ 'only the debate-specific alternative should be the explicit source-pair mapping');
+assert(!U.reviewedSourceAlternativePairs.has(decisionKey('KRU20117','V01026','to debate','to resist, fight, wrestle in debate')),
+ 'the full comma-separated action list must not be stored as one indivisible mapping');
