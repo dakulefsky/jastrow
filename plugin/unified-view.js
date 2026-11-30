@@ -10,7 +10,7 @@
   ['C01430::a marked-off space','the court of a burying place (the marked space into which the caverns open)'],
   // Jastrow's source identifies the place name and location outside the italicized headword phrase.
   ['C00155::gad yavan','Gad Javan (Greek Fortune) a town near Jerusalem'],
-  ['Q01943::to uncover one's self','to uncover oneself'],
+  ["Q01943::to uncover one's self","to uncover oneself"],
   // Jastrow brackets the omitted words "[fur of]" and identifies the animal as ermine.
   ['C00854::the weasel imported by the axeinoi','fur of the weasel (ermine) imported by the Axeinoi'],
   // Krupnik explicitly glosses the same Gen. R. s. 20 fur as ermine.
