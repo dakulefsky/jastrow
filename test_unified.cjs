@@ -2796,8 +2796,6 @@ assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU11621','M01807','a trader 
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU06892','H00561','to turn back','to cause to turn back, to cause to flee')),'intransitive and causative turn-back senses must remain distinct');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU01358','A02071','night','this evening, last night')),'the noun night and the adverbial time expression must remain distinct');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU07673','H01900','to close, to end','to close up')),'physical closing and liturgical ending must remain distinct senses');
-verifyPhaseOneAlternative('KRU15769','Q01396','to uncover oneself','to uncover');
-verifyPhaseOneAlternative('KRU16003','Q01821','paying','paying a debt.');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU06494','G00538','at times','times')),'ambiguous time/times candidates must remain deferred');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU14780','P01211',"to sting","to sting, prick")),'reviewed decision must remain deferred: P01211 / KRU14780');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU17632','S01839','a ceremony of severing family connections with a man who married beneath his social rank','cutting off, severing family connections; ḳ’tsatsah, a ceremony attending the sale of an heirloom to an outsider, and the marriage of a man beneath his social rank')),'the Ketzatzah partial-sense candidate must remain deferred until its exact clause is isolatable');
@@ -4524,6 +4522,8 @@ const verifyPhaseOneAlternative=(kr,jr,kg,jg)=>{
  assert(mergedPhaseOne[0].sources.some(source=>source.entry.r===jr)&&mergedPhaseOne[0].sources.some(source=>source.entry.r===kr),
   'both original source records must remain attached: '+kr+'/'+jr);
 };
+verifyPhaseOneAlternative('KRU15769','Q01396','to uncover oneself','to uncover');
+verifyPhaseOneAlternative('KRU16003','Q01821','paying','paying a debt.');
 verifyPhaseOneAlternative('KRU09555','K00843','a Babylonian festive time','Babylonian festive season');
 verifyPhaseOneAlternative('KRU20054','V00923','forbidden) fat','fat');
 verifyPhaseOneAlternative('KRU20069','V00947','a species of beet','beet');
