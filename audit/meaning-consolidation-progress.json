@@ -6,12 +6,12 @@
   "baseline": {
     "reviewedNonIdenticalGlossPairs": 917,
     "reviewedGlossEquivalenceGroups": 38,
-    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 519 retained alternative-level mappings (2,019 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
+    "realReaderPhraseExtractorAudit": "All 1,500 retained whole-gloss mappings and all 520 retained alternative-level mappings (2,020 total) are checked against original Krupnik glosses and the real Chromium JastrowReadingView.phrases extractor.",
     "distinctSensePolicy": "preserve distinct senses; never merge by headword or token overlap alone",
     "sourcePolicy": "each accepted mapping must be grounded in original source records and exact reader-displayed phrases",
     "exactGlossNormalization": "Deterministic canonical matching now consolidates complete gloss lists that differ only by punctuation, alternative order, leading articles, or coordinated active/passive infinitive markers; verb voice and word order within each alternative remain significant.",
     "reviewedSourceGlossPairCount": 1500,
-    "reviewedSourceAlternativePairCount": 519,
+    "reviewedSourceAlternativePairCount": 520,
     "alternativeLevelPolicy": "A source-scoped alternative mapping may consolidate one exact reader-emitted Jastrow phrase alternative with one alternative embedded in a longer Krupnik gloss. Unmatched alternatives and numbered senses remain separate unless independently reviewed; More detail retains the complete original source wording.",
     "curatedSynonymGroups": 23,
     "synonymGroupPolicy": "Curated synonym groups are grounded in explicit source gloss lists, scoped to the same headword, and merge only when every alternative on both sides belongs to the same group. Coordinated verb glosses may omit a repeated 'to'; the matcher restores it only when the first alternative is an infinitive, preserving noun/verb distinctions.",
@@ -14767,5 +14767,18 @@
       }
     ],
     "note": "One conservative English alternative mapping accepted after checking the exact original Yerushalmi Megillah citation and the real reader phrase extractor. The display correction repairs the phrase boundary without changing the stored source wording or creating a global synonym rule."
+  },
+  "fortySecondSemanticTranche": {
+    "date": "2026-11-30",
+    "accepted": [
+      {
+        "krupnik": "KRU04679",
+        "jastrow": "C01430",
+        "krupnikGloss": "the court of a burying place (the marked space into which the caverns open)",
+        "jastrowGloss": "a marked-off space",
+        "evidence": "Both entries cite Tosefta Oholot XV:7 for זו הגת, the court of a burying place into which the caverns open. Jastrow's source HTML explains the full court-of-burial-place sense after the italicized phrase 'a marked-off space'; Krupnik sense 1 gives the same full definition. The source-specific display correction restores that attested explanation, while Krupnik sense 2 'a vat-like excavation' remains separate."
+      }
+    ],
+    "note": "One conservative source-scoped English alternative mapping accepted from the exact Tosefta Oholot XV:7 citation. A display correction restores Jastrow's own explanatory wording and deduplicates the unified gloss; no whole-entry or global synonym merge was added."
   }
 }
