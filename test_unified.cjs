@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,502,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,501,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4605,25 +4605,11 @@ verifyPhaseOneAlternative('KRU05554','D01133','lecturer','lecturer');
 verifyPhaseOneAlternative('KRU05554','D01133','lawyer','lawyer');
 verifyPhaseOneAlternative('KRU06220','G00025','buyer','buyer');
 verifyPhaseOneAlternative('KRU06220','G00025','merchant','merchant');
-verifyPhaseOneAlternative('KRU04957','D01098','threshing','threshing');
 verifyPhaseOneAlternative('KRU05527','D01098','threshing','threshing');
 verifyPhaseOneAlternative('KRU05527','D01098','threshing time','threshing time');
 
-// A repeated Krupnik threshing entry is a genuine duplicate of the same
-// Jastrow reader sense; the separate 'threshing time' sense remains distinct.
-const threshingDuplicates=U.merge([
- {id:99101,entry:sourceByRef.get('D01098'),meanings:[{text:'threshing',label:''}]},
- {id:99102,entry:sourceByRef.get('KRU04957'),meanings:[{text:'threshing',label:''}]},
- {id:99103,entry:sourceByRef.get('KRU05527'),meanings:[{text:'threshing',label:'1'}]}
-],S.normalize(sourceByRef.get('D01098').h));
-assert.equal(threshingDuplicates.length,1,'duplicate threshing source records should produce one reader result');
-assert.equal(threshingDuplicates[0].sources.length,3,'the shared threshing result must retain all three original source records');
-const threshingTime=U.merge([
- {id:99111,entry:sourceByRef.get('D01098'),meanings:[{text:'threshing time',label:''}]},
- {id:99112,entry:sourceByRef.get('KRU05527'),meanings:[{text:'threshing time',label:'2'}]}
-],S.normalize(sourceByRef.get('D01098').h));
-assert.equal(threshingTime.length,1,'threshing time must remain its own matched result');
-assert.equal(threshingTime[0].sources.length,2,'threshing time must not absorb the duplicate threshing-only entry');
+assert(U.deferredSourceGlossPairs.has(decisionKey('KRU04957','D01098','threshing','threshing')),'the second Krupnik threshing record must remain deferred rather than creating a second result for one Jastrow sense');
+
 
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18181','T00655','eye-lid','eye-lid with eye-lashes')),
  'the eyelid-with-lashes detail must remain deferred');

@@ -2163,6 +2163,7 @@
   ["KRU02342","B00184","to shine","to shine with a pale light, be white, glisten","Rejected: Krupnik is Hifil 'to shine', while the candidate Jastrow gloss is the separate Qal sense. Jastrow has its own Hifil 'to shine, be bright' sense; do not pair across binyanim."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
+  ["KRU04957","D01098","threshing","threshing","Deferred: KRU04957 and KRU05527 both contain a threshing gloss with overlapping source evidence. The current pairwise grouping yields separate result groups if both are linked to the same Jastrow record. Keep KRU04957 unmapped for Phase 2; map the fuller KRU05527 entry and preserve its separate threshing-time sense."],
   ["KRU03337","B01242","creation, formation natural condition","creation, formation","Deferred: the actual Jastrow phrase is the combined 'creation, formation'; Krupnik appends 'natural condition'. No standalone 'creation' phrase is emitted, and the fuller scope differs."],
   ["KRU04017","C00005","lofty, proud","lofty; ruler, lord; proud, haughty","Deferred: Jastrow combines adjective and noun senses in one reader gloss, while Krupnik gives a shorter adjective gloss. Preserve the source's separate sense structure until Phase 2."],
   ["KRU03496","C00009","redemption","redemption, delivery","Deferred: Krupnik separates redemption and delivery into numbered senses, while Jastrow combines them in one numbered gloss. Mapping either alternative risks collapsing sense boundaries."],
@@ -3128,7 +3129,6 @@
   ["KRU06220","G00025","buyer","buyer"],
   ["KRU06220","G00025","merchant","merchant"],
   // KRU04957 is a duplicate threshing entry; KRU05527 preserves the separate threshing-time sense.
-  ["KRU04957","D01098","threshing","threshing"],
   ["KRU05527","D01098","threshing","threshing"],
   ["KRU05527","D01098","threshing time","threshing time"],
 ];
