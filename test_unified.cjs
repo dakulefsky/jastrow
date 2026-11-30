@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,469,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,470,'every source-scoped alternative match must be loaded');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
@@ -4569,6 +4569,8 @@ verifyPhaseOneAlternative('KRU18989','U01002','board','planed board');
 verifyPhaseOneAlternative('KRU13575','O00835','declining','declining an office');
 // Both original records cite Tosefta Mikvaot III:4 for clear water.
 verifyPhaseOneAlternative('KRU13653','O00964','clear','clear water');
+// Both entries cite Ketubot 57b for the same conditional defect/annulment rule.
+verifyPhaseOneAlternative('KRU13508','O00718','a condition the now-fulfillment of which annuls the agreement','an implicit condition the non-fulfillment of which annuls the agreement');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18181','T00655','eye-lid','eye-lid with eye-lashes')),
  'the eyelid-with-lashes detail must remain deferred');
 assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18469','U00078','the week of circumcision','a period of seven days, week')),
