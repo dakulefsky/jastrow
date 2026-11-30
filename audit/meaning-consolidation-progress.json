@@ -5891,6 +5891,39 @@
           "to cause to sin"
         ],
         "reason": "Rejected: Krupnik's base verb 'to sin' is intransitive; Jastrow's Hif. is causative 'to cause to sin'. These are different verbal stems and valencies."
+      },
+      {
+        "refs": [
+          "KRU12265",
+          "M03050"
+        ],
+        "glosses": [
+          "college, academy",
+          "the proceedings at college, subject of discussions"
+        ],
+        "reason": "Jastrow's numbered sense is the proceedings or subject discussed at a college; Krupnik's numbered sense is the college/academy institution itself. The same entries contain separate institution and discussion senses, so this cross-numbered pairing is not equivalent."
+      },
+      {
+        "refs": [
+          "KRU13570",
+          "O00825"
+        ],
+        "glosses": [
+          "the possessor of confiscated property",
+          "property confiscated by the Roman government"
+        ],
+        "reason": "Jastrow's gloss names the confiscated property, while Krupnik's numbered sense names the person possessing it. Object and possessor are different referents."
+      },
+      {
+        "refs": [
+          "KRU13570",
+          "O00825"
+        ],
+        "glosses": [
+          "the law concerning the purchase of confiscated property",
+          "property confiscated by the Roman government"
+        ],
+        "reason": "Jastrow's gloss names the confiscated property itself; Krupnik's numbered sense names the legal rule governing its purchase. The legal rule and the property are distinct meanings."
       }
     ],
     "deferredSourceGlossPairs": [
@@ -6665,6 +6698,46 @@
           "reason": "Deferred: Jastrow combines 'vanity' and 'idleness' in one reader gloss, while Krupnik separates them into distinct numbered senses. Do not merge the two meanings through a broad record-level gloss."
         }
       ]
+    },
+    "rejectedSourceGlossPairsAdded": 3,
+    "latestRejectedReview": {
+      "date": "2026-12-01",
+      "pairs": [
+        {
+          "refs": [
+            "KRU12265",
+            "M03050"
+          ],
+          "glosses": [
+            "college, academy",
+            "the proceedings at college, subject of discussions"
+          ],
+          "reason": "Jastrow's numbered sense is the proceedings or subject discussed at a college; Krupnik's numbered sense is the college/academy institution itself. The same entries contain separate institution and discussion senses, so this cross-numbered pairing is not equivalent."
+        },
+        {
+          "refs": [
+            "KRU13570",
+            "O00825"
+          ],
+          "glosses": [
+            "the possessor of confiscated property",
+            "property confiscated by the Roman government"
+          ],
+          "reason": "Jastrow's gloss names the confiscated property, while Krupnik's numbered sense names the person possessing it. Object and possessor are different referents."
+        },
+        {
+          "refs": [
+            "KRU13570",
+            "O00825"
+          ],
+          "glosses": [
+            "the law concerning the purchase of confiscated property",
+            "property confiscated by the Roman government"
+          ],
+          "reason": "Jastrow's gloss names the confiscated property itself; Krupnik's numbered sense names the legal rule governing its purchase. The legal rule and the property are distinct meanings."
+        }
+      ],
+      "rationale": "Three clear cross-numbered false positives rejected after checking the full original Jastrow and Krupnik entries. These are review-queue exclusions only; no dictionary meanings or runtime synonym mappings were changed."
     }
   },
   "thirtyEighthReviewedTranche": {
