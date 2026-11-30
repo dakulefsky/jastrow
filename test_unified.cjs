@@ -4181,6 +4181,7 @@ for(const [kr,jr,kg,jg] of [
  ['KRU15917','Q01672','first class','first'],
  ['KRU15955','Q01747','barley beer','beer'],
  ['KRU16068','Q01943','to pay','to pay a debt'],
+ ['KRU16068','Q01943','to uncover oneself','to uncover'],
  ['KRU14103','P00071','the Hebrew language','Hebrew'],
  ['KRU14196','P00079','to draw a circle','to draw'],
  ['KRU14289','P00380','old wine','old'],
