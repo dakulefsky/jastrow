@@ -6698,15 +6698,16 @@
       }
     ],
     "policy": "Rejected and deferred pairs are excluded from the pending discovery queue but remain recorded here with their source refs and rationale. Reconsider only with new source evidence.",
-    "reviewedSourceAlternativePairsAdded": 1,
+    "reviewedSourceAlternativePairsAdded": 2,
     "latestSourceAlternativeReview": {
       "date": "2026-12-01",
       "pairs": [
-        {"krupnik": "KRU10936", "jastrow": "M00695", "krupnikAlternative": "session", "jastrowAlternative": "session"}
+        {"krupnik": "KRU15861", "jastrow": "Q01569", "krupnikAlternative": "ware", "jastrowAlternative": "ware"},
+        {"krupnik": "KRU15861", "jastrow": "Q01569", "krupnikAlternative": "goods", "jastrowAlternative": "goods"}
       ],
-      "rationale": "One exact alternative-level pairing approved because the shared Bava Batra example defines a legal session. The neighboring seat gloss remains separate pending review."
+      "rationale": "Two exact phrase-level alternatives approved because both sources cite Bava Metzia 42a for investing money in merchandise/business."
     },
-    "deferredSourceGlossPairsAdded": 5,
+    "deferredSourceGlossPairsAdded": 7,
     "latestDeferredReview": {
       "date": "2026-12-01",
       "pairs": [
@@ -6734,9 +6735,19 @@
           "refs": ["KRU10936", "M00695"],
           "glosses": ["seat, session", "seat, dwelling; session"],
           "reason": "The shared Bava Batra 165b passage supports session, but does not establish the remaining seat alternative."
+        },
+        {
+          "refs": ["KRU06862", "H00517"],
+          "glosses": ["apple, apple-tree", "apple; apple-tree; apple-shaped ball, bell"],
+          "reason": "A second Krupnik record repeats the apple/apple-tree alternatives already mapped from KRU06977; compare both source records together before linking a duplicate entry."
+        },
+        {
+          "refs": ["KRU19612", "V00142"],
+          "glosses": ["to return; to do again", "to go back, return, do again"],
+          "reason": "The glosses align, but the entries do not yet provide a clear shared passage for this intransitive return sense."
         }
       ],
-      "rationale": "Five unresolved sense relationships retained for round two; exact accepted alternatives stay separately mapped."
+      "rationale": "Seven unresolved sense relationships retained for round two; exact accepted alternatives stay separately mapped."
     },
     "rejectedSourceGlossPairsAdded": 3,
     "latestRejectedReview": {
@@ -15449,6 +15460,43 @@
       }
     ],
     "note": "One additional source-specific agricultural term match accepted; no other low-overlap candidates from this slice were promoted without stronger source evidence."
+  },
+  "seventyThirdSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU15861",
+        "jastrow": "Q01569",
+        "krupnikGloss": "ware; goods",
+        "jastrowGloss": "ware; goods",
+        "evidence": "Both cite Bava Metzia 42a for the same advice to invest one third of one's money in פרגמטיא. The mappings apply only to the merchandise alternatives; Jastrow's separate business-activity sense remains distinct."
+      }
+    ],
+    "inventoryAfter": {
+      "sourceEntries": 47919,
+      "jastrowEntries": 32508,
+      "krupnikEntries": 15407,
+      "candidatePairs": 3403,
+      "ambiguityFlaggedExactCandidates": 414,
+      "nonExactSemanticCandidates": 543,
+      "rejectedKnownCandidates": 214,
+      "deferredKnownCandidates": 244
+    },
+    "roundTwoCandidates": [
+      {
+        "krupnik": "KRU06862",
+        "jastrow": "H00517",
+        "candidateGlosses": ["apple", "apple-tree"],
+        "reason": "A second Krupnik source record repeats alternatives already mapped from KRU06977; review both records together before merging the duplicate pair."
+      },
+      {
+        "krupnik": "KRU19612",
+        "jastrow": "V00142",
+        "candidateGlosses": ["return", "do again"],
+        "reason": "The glosses align, but the entries do not yet share a clear cited passage for this intransitive return sense."
+      }
+    ],
+    "note": "Two merchandise alternatives accepted from their shared Bava Metzia example. Duplicate apple records and the return sense remain queued for round two."
   },
   "seventySecondSemanticTranche": {
     "date": "2026-12-01",
