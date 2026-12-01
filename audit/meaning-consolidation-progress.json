@@ -15117,5 +15117,25 @@
       }
     ],
     "note": "This queue-only rejection does not alter the accepted runtime mapping or source display. Regenerate the inventory and rerun validations before updating candidate totals."
+  },
+  "fiftySixthSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU03048",
+        "jastrow": "B01017",
+        "krupnikGloss": "the keeper of the royal wardrobe",
+        "jastrowGloss": "the keeper of the",
+        "evidence": "Both original entries cite Pesikta Rabbati 10 for the keeper of the royal wardrobe. Jastrow italicizes the phrase in pieces around the parenthetical '(royal)', so the reader-emitted italic phrase alone is incomplete; Krupnik gives the complete occupational definition. The source-scoped mapping restores the complete meaning without changing the original source entry."
+      },
+      {
+        "krupnik": "KRU13687",
+        "jastrow": "O01030",
+        "krupnikGloss": "bakers of wheat flour",
+        "jastrowGloss": "bakers",
+        "evidence": "Both entries cite Avodah Zarah 39b and identify the Roman bakers of wheat flour. Jastrow italicizes only 'bakers' and leaves 'of wheat flour' outside italics, while Krupnik supplies the complete occupational gloss. The mapping is limited to these exact source records."
+      }
+    ],
+    "note": "Two high-confidence source-scoped occupational gloss matches added from identical cited passages. Inventory and validation must be regenerated on the resulting commit before updating current counts."
   }
 }
