@@ -1930,7 +1930,7 @@ assert.equal(howConsolidation[0].text,'how?, in what manner?, in what respect?',
 const cleanDecision=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
 const decisionKey=(a,b,x,y)=>[a,b].sort().join('|')+'::'+[cleanDecision(x),cleanDecision(y)].sort().join(' | ');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU00677','A01073','because of','is it because? do you mean to say?')),'the question sense of אטו must remain distinct from its causal sense');
-assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13403','O00538','grey colour','grey hair')),'Jastrow grey hair must not be merged with Krupnik grey colour');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU13403','O00538','grey colour','grey color, grey hair')),'Jastrow grey hair must not be re-queued against Krupnik grey colour');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU08173','I00642','to grow dim','to grow faint, to die out, be extinguished')),'the accepted lamp-dimming mapping must not reappear as a semantic candidate');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU11537','M01662','descendant of a bastard','descendant of a mamzer, belonging to the mamzer class')),'the accepted mamzer-descendant mapping must not reappear as a semantic candidate');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12279','M03073','to speak metaphorically','to speak mataphorically, recite a mashal')),'the accepted metaphorical-speaking mapping must not reappear as a semantic candidate');
