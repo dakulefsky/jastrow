@@ -6698,20 +6698,15 @@
       }
     ],
     "policy": "Rejected and deferred pairs are excluded from the pending discovery queue but remain recorded here with their source refs and rationale. Reconsider only with new source evidence.",
-    "reviewedSourceAlternativePairsAdded": 6,
+    "reviewedSourceAlternativePairsAdded": 1,
     "latestSourceAlternativeReview": {
       "date": "2026-12-01",
       "pairs": [
-        {"krupnik": "KRU03695", "jastrow": "C00255", "krupnikAlternative": "to bulge", "jastrowAlternative": "bulge"},
-        {"krupnik": "KRU15449", "jastrow": "Q00847", "krupnikAlternative": "explanation", "jastrowAlternative": "explanation"},
-        {"krupnik": "KRU15449", "jastrow": "Q00847", "krupnikAlternative": "commentary", "jastrowAlternative": "commentary"},
-        {"krupnik": "KRU15829", "jastrow": "Q01504", "krupnikAlternative": "split", "jastrowAlternative": "split"},
-        {"krupnik": "KRU15829", "jastrow": "Q01504", "krupnikAlternative": "crack", "jastrowAlternative": "crack"},
-        {"krupnik": "KRU19870", "jastrow": "V00590", "krupnikAlternative": "exalted", "jastrowAlternative": "exalted"}
+        {"krupnik": "KRU10936", "jastrow": "M00695", "krupnikAlternative": "session", "jastrowAlternative": "session"}
       ],
-      "rationale": "Six exact alternative-level pairings approved from matching source wording and citations. Where one source gloss contains multiple meanings, only supported alternatives are mapped; unrelated senses remain separate for the second review round."
+      "rationale": "One exact alternative-level pairing approved because the shared Bava Batra example defines a legal session. The neighboring seat gloss remains separate pending review."
     },
-    "deferredSourceGlossPairsAdded": 2,
+    "deferredSourceGlossPairsAdded": 5,
     "latestDeferredReview": {
       "date": "2026-12-01",
       "pairs": [
@@ -6724,11 +6719,26 @@
           "refs": ["KRU16807", "S00321"],
           "glosses": ["tunic", "a tunic with short sleeves"],
           "reason": "The entries cite different passages and the source evidence does not establish that they refer to the same garment sense."
+        },
+        {
+          "refs": ["KRU06259", "G00093"],
+          "glosses": ["crimson", "crimson; crocus; crimson"],
+          "reason": "The definitions overlap, but Jastrow also describes colored silk/material and the cited source numbering differs; compare source scope before mapping."
+        },
+        {
+          "refs": ["KRU12482", "N00359"],
+          "glosses": ["stranger, gentile", "strange; stranger; gentile"],
+          "reason": "The shared Shabbat 65b example concerns another person's body, not a person as a stranger; the other source examples differ."
+        },
+        {
+          "refs": ["KRU10936", "M00695"],
+          "glosses": ["seat, session", "seat, dwelling; session"],
+          "reason": "The shared Bava Batra 165b passage supports session, but does not establish the remaining seat alternative."
         }
       ],
-      "rationale": "Two unresolved but plausible sense relationships retained for the second review round."
+      "rationale": "Five unresolved sense relationships retained for round two; exact accepted alternatives stay separately mapped."
     },
-    "rejectedSourceGlossPairsAdded": 2,
+    "rejectedSourceGlossPairsAdded": 3,
     "latestRejectedReview": {
       "date": "2026-12-01",
       "pairs": [
@@ -6741,9 +6751,14 @@
           "refs": ["KRU17490", "S01590"],
           "glosses": ["drinking tubes", "drinking tubes, a cup with tubes for several persons to drink from"],
           "reason": "After the drinking-tubes alternative is mapped, the residual cup-with-tubes phrase names the container rather than the tubes themselves."
+        },
+        {
+          "refs": ["KRU15977", "Q01785"],
+          "glosses": ["profit, usufruct", "fruit, produce; fruition, usufruct; profit, interest"],
+          "reason": "Jastrow's usufruct is the legal right to enjoy property income; Krupnik's Peah I:1 example uses fruit/profit figuratively for reward in this world."
         }
       ],
-      "rationale": "One general-versus-specific false match and one component-versus-container false match rejected in the current conservative review."
+      "rationale": "The current review rejects a general-versus-specific pair, a component-versus-container pair, and a shared English gloss with distinct legal and figurative senses."
     }
   },
   "thirtyEighthReviewedTranche": {
@@ -15434,6 +15449,58 @@
       }
     ],
     "note": "One additional source-specific agricultural term match accepted; no other low-overlap candidates from this slice were promoted without stronger source evidence."
+  },
+  "seventySecondSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU10936",
+        "jastrow": "M00695",
+        "krupnikGloss": "session",
+        "jastrowGloss": "session",
+        "evidence": "Both cite Bava Batra 165b for במותב תלתא, the legal session of three judges. Only the session alternative is mapped."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU15977",
+        "jastrow": "Q01785",
+        "krupnikGloss": "profit, usufruct",
+        "jastrowGloss": "fruit, produce; fruition, usufruct; profit, interest",
+        "reason": "Jastrow uses usufruct for the legal right to enjoy income from property (Gittin 47b; Ketubot 9:1), while Krupnik's cited Peah I:1 passage uses fruit/profit figuratively for the reward of good deeds in this world."
+      }
+    ],
+    "roundTwoCandidates": [
+      {
+        "krupnik": "KRU06259",
+        "jastrow": "G00093",
+        "candidateGloss": "crimson",
+        "reason": "Jastrow includes crimson-colored silk/material while Krupnik's gloss is the color term; the definitions and cited source numbering need comparison before deciding whether the same sense is intended."
+      },
+      {
+        "krupnik": "KRU12482",
+        "jastrow": "N00359",
+        "candidateGloss": "stranger",
+        "reason": "The shared Shabbat 65b example describes another person's body, not a person as a stranger; compare the other examples before mapping."
+      },
+      {
+        "krupnik": "KRU10936",
+        "jastrow": "M00695",
+        "candidateGloss": "seat",
+        "reason": "The shared Bava Batra 165b context supports session, while the remaining seat alternative needs separate source support."
+      }
+    ],
+    "inventoryAfter": {
+      "sourceEntries": 47919,
+      "jastrowEntries": 32508,
+      "krupnikEntries": 15407,
+      "candidatePairs": 3406,
+      "ambiguityFlaggedExactCandidates": 417,
+      "nonExactSemanticCandidates": 543,
+      "rejectedKnownCandidates": 214,
+      "deferredKnownCandidates": 242
+    },
+    "note": "One narrowly supported session alternative accepted, one legal-versus-figurative false match rejected, and three neighboring candidates retained for round two."
   },
   "seventyFirstSemanticTranche": {
     "date": "2026-12-01",
