@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,536,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,540,'every source-scoped alternative match must be loaded');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
@@ -4557,6 +4557,15 @@ const zetaGloss=verifyPhaseOneAlternative('KRU06371','G00328','the Greek letter 
 assert.match(zetaGloss.text,/Greek letter Zeta/i,'the full Greek-letter definition should display');
 const anonymousPsalmGloss=verifyPhaseOneAlternative('KRU08931','J00744','an anonymous or titleless psalm','anonymous');
 assert.match(anonymousPsalmGloss.text,/anonymous or titleless psalm/i,'the full anonymous-psalm sense should display without absorbing the orphan sense');
+
+const travelGloss=verifyPhaseOneAlternative('KRU12825','N00944','marching das Fortziehen','moving, marching');
+assert.match(travelGloss.text,/moving, marching|marching das Fortziehen/i,'the travel/marching gloss should consolidate');
+const ctesiphonGloss=verifyPhaseOneAlternative('KRU17047','S00760','Ctesiphon on the bank of Tigris','Ctesiphon');
+assert.match(ctesiphonGloss.text,/Ctesiphon/i,'the same Ctesiphon place-name should consolidate');
+const dimmingGloss=verifyPhaseOneAlternative('KRU14633','A02037','to become dim','to grow dim');
+assert.match(dimmingGloss.text,/to (?:grow|become) dim/i,'the coals-dimming verb should consolidate');
+const partitionGloss=verifyPhaseOneAlternative('KRU14380','P00539','separation. deed of partiton','separation, deed of partition');
+assert.equal(partitionGloss.text,'separation, deed of partition','correct the obvious partition typo in the unified display');
 
 verifyPhaseOneAlternative('KRU15769','Q01396','to uncover oneself','to uncover');
 verifyPhaseOneAlternative('KRU16003','Q01821','paying','paying a debt.');
