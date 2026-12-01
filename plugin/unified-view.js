@@ -2506,6 +2506,7 @@
   ["KRU10936","M00695","seat, session","seat, dwelling; session","Deferred: the Bava Batra 165b example supports the mapped 'session' alternative, but does not establish that the remaining 'seat' alternative is the same sense. Keep it for round two."],
   ["KRU06862","H00517","apple, apple-tree","apple; apple-tree; apple-shaped ball, bell","Deferred: a second Krupnik record gives apple/apple-tree alternatives for the same Jastrow entry already mapped to KRU06977. Compare both Krupnik source records together before mapping the duplicate record to avoid a many-to-one grouping ambiguity."],
   ["KRU19612","V00142","to return; to do again","to go back, return, do again","Deferred: the candidate glosses align, but the entries' cited examples do not yet provide a clear shared passage for this intransitive return sense. Keep the exact pair for source comparison in round two."],
+  ["KRU03674","C00237","to cut, to scrape","to hollow out, scrape","Deferred: Jastrow's candidate is specifically a Pi'el sense, while Krupnik gives an unlabelled root-level gloss. The shared 'scrape' wording may cross grammatical-form or sense boundaries; compare the original forms before mapping."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -3391,6 +3392,8 @@
   // Both cite Bava Metzia 42a for money invested in merchandise/business.
   ["KRU15861","Q01569","ware","ware"],
   ["KRU15861","Q01569","goods","goods"],
+  // Both cite Sanhedrin 95b for the season when fruit ripens.
+  ["KRU02710","B01347","ripening","ripening"],
   // Both cite Sabbath 62b for drinking through these tubes.
   ["KRU17490","S01590","drinking tubes","drinking tubes"],
   // Both number leather thong as sense 2 and cite Kelim XVI:4.
