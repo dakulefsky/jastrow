@@ -143,6 +143,7 @@ const levirateBrotherInLaw=U.merge([
 assert.equal(levirateBrotherInLaw.length,1,'the source-reviewed Yevamot levirate role should consolidate');
 assert.equal(levirateBrotherInLaw[0].sources.length,2,'the reviewed levirate match must preserve both dictionary sources');
 assert.match(levirateBrotherInLaw[0].text,/husband's brother/,'the unified display must preserve the shared meaning');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU08415','J00058','husband’s brother, who in the case of his brother dying without issue marries his wife','husband’s brother, brother-in-law')),'the explanatory levirate clause must not reappear as a separate weak semantic candidate');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
