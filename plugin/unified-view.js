@@ -3316,6 +3316,17 @@
   // Both entries cite Yerushalmi Terumot II:1 for shrivelled fruit.
   ["KRU16530","R00590","shrivelled fruits","shrivelled fruit"],
 
+  // Both entries cite Leviticus Rabbah 5 for the same virgin-oil product.
+  ["KRU01571","A02373","virgin oil","oil that runs off without pressing, virgin oil"],
+  // Both entries cite Chullin 88b for the eye-lid pigment stibium.
+  ["KRU09256","K00238","a paint for the eye-lids","a powder used for painting the eye-lids, stibium"],
+  // Both entries cite Bava Batra II:6 for the legal category of a young bird found near its nest.
+  ["KRU12700","N00729","young bird","young birds found near their nests"],
+  // Both entries cite Yerushalmi Terumot X:47a for a vessel used to pickle fish.
+  ["KRU16656","S00032","a vessel for pickling","a vessel containing pressed or pickled substances, pressing pot"],
+  // Both entries cite Megillah 30b for the Haftarah read after the Pentateuch.
+  ["KRU06002","E00730","prophetic lessons read in Synagogue after the reading from the Pentateuch","Haftarah, prophetic lesson"],
+
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
