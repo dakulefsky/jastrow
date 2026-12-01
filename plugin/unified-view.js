@@ -2224,6 +2224,7 @@
   ["KRU09128","K00249","the planet Mercury","planet","Rejected: Jastrow gives the general celestial category 'planet', while Krupnik identifies the specific planet Mercury. A species is narrower than the general class and should remain distinct."],
   ["KRU17490","S01590","drinking tubes","drinking tubes, a cup with tubes for several persons to drink from","Rejected: the residual overlap pairs Krupnik's tubes with Jastrow's complete coordinated gloss. Jastrow's 'drinking tubes' alternative is already mapped; the remaining cup-with-tubes alternative names the container, not the tubes themselves."],
   ["KRU15977","Q01785","profit, usufruct","fruit, produce; fruition, usufruct; profit, interest","Rejected: Jastrow's usufruct is the legal right to enjoy property income (for example, Gittin 47b and Ketubot 9:1), while Krupnik's cited Peah I:1 example uses fruit/profit figuratively for the reward of good deeds in this world. The shared English gloss does not establish the same sense."],
+  ["KRU03321","B01239","sound, firm","sound, sure, evident","Rejected: Jastrow's sense 2 uses 'sound' to mean certain/evident, while Krupnik's sense 1 means physically firm or unbroken. Jastrow's sense 3, 'sound, firm', is the corresponding physical meaning."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU04957","D01098","threshing","threshing","Deferred: KRU04957 and KRU05527 both contain a threshing gloss with overlapping source evidence. The current pairwise grouping yields separate result groups if both are linked to the same Jastrow record. Keep KRU04957 unmapped for Phase 2; map the fuller KRU05527 entry and preserve its separate threshing-time sense."],
@@ -3394,6 +3395,9 @@
   ["KRU15861","Q01569","goods","goods"],
   // Both cite Sanhedrin 95b for the season when fruit ripens.
   ["KRU02710","B01347","ripening","ripening"],
+  // Both cite Yerushalmi Pesachim II:29b for what is certain/evident.
+  ["KRU03321","B01239","sure","sure"],
+  ["KRU03321","B01239","evident","evident"],
   // Both cite Sabbath 62b for drinking through these tubes.
   ["KRU17490","S01590","drinking tubes","drinking tubes"],
   // Both number leather thong as sense 2 and cite Kelim XVI:4.
