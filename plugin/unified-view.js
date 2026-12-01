@@ -3248,6 +3248,8 @@
   ["KRU15002","Q00076","the waning of the moon","the decrease of the moon"],
   // Both Hifil senses cite Yoma I:7 for keeping the officiating Kohen engaged/awake.
   ["KRU14686","P01052","to keep engaged","to engage, keep interested, entertain."],
+  // Both entries cite Yevamot III:9 for the levirate brother-in-law; Krupnik supplies the legal qualification of the same role.
+  ["KRU08415","J00058","husband’s brother, who in the case of his brother dying without issue marries his wife","husband’s brother"],
 
 ];
  const alternativePairsByRef=new Map();
