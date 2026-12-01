@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,558,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,559,'every source-scoped alternative match must be loaded');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
@@ -4612,6 +4612,9 @@ const picklingVesselGloss=verifyPhaseOneAlternative('KRU16656','S00032','a vesse
 assert.match(picklingVesselGloss.text,/vessel/i,'the fish-pickling vessel gloss should consolidate');
 const haftarahGloss=verifyPhaseOneAlternative('KRU06002','E00730','prophetic lessons read in Synagogue after the reading from the Pentateuch','Haftarah, prophetic lesson');
 assert.match(haftarahGloss.text,/prophetic lesson|Haftarah/i,'the Haftarah sense should consolidate without absorbing the farewell-address sense');
+
+const fieldGreensGloss=verifyPhaseOneAlternative('KRU11329','M01293','selecting the greens','selecting the green and tender onions in the bed');
+assert.match(fieldGreensGloss.text,/selecting the (?:greens|green)/i,'the Peah field-greens selection sense should consolidate');
 
 verifyPhaseOneAlternative('KRU15769','Q01396','to uncover oneself','to uncover');
 verifyPhaseOneAlternative('KRU16003','Q01821','paying','paying a debt.');
