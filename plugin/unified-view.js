@@ -11,6 +11,9 @@
   // Jastrow's source identifies the place name and location outside the italicized headword phrase.
   ['C00155::gad yavan','Gad Javan (Greek Fortune) a town near Jerusalem'],
   ["Q01943::to uncover one's self","to uncover oneself"],
+  // Normalize the reflexive spelling variants for the independently reviewed Ithpalp/Ithpeel sense.
+  ["KRU15603::to roll onself","to roll oneself"],
+  ["Q01116::to roll one's self","to roll oneself"],
   ['Q01339::to distribute','to distribute with the shovel'],
   ['T00986::a worm','grain worm'],
   ['KRU18709::rock','smooth rock'],
@@ -119,7 +122,7 @@
   if(/\b(?:hof|hofal|hophal)\b|הופעל|הופ׳/.test(value))return 'hofal';
   if(/\b(?:hit|hitpael)\b|התפעל|התפ׳/.test(value))return 'hitpael';
   if(/\b(?:pa|pael)\b|פַּעֵל/.test(value))return 'pael';
-  if(/\bithpeel\b|אתפעל|אתפ׳/.test(value))return 'ithpeel';
+  if(/\bithpeel\b|\bithpalp\b|אתפעל|אתפ׳/.test(value))return 'ithpeel';
   if(/\bithpaal\b|אתפעל/.test(value))return 'ithpaal';
   return clean(value);
  };
@@ -3319,7 +3322,7 @@
   // Both entries cite Leviticus Rabbah 5 for the same virgin-oil product.
   ["KRU01571","A02373","virgin oil","oil that runs off without pressing, virgin oil"],
   // Both entries cite Chullin 88b for the eye-lid pigment stibium.
-  ["KRU09256","K00238","a paint for the eye-lids","a powder used for painting the eye-lids, stibium"],
+  ["KRU09256","K00238","a paint for the eye-lids","a powder used for painting the eye-lids"],
   // Both entries cite Bava Batra II:6 for the legal category of a young bird found near its nest.
   ["KRU12700","N00729","young bird","young birds found near their nests"],
   // Both entries cite Yerushalmi Terumot X:47a for a vessel used to pickle fish.
