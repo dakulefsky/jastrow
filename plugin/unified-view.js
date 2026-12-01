@@ -2206,6 +2206,7 @@
   ["KRU18656","U00372","to cause to swim, to teach swimming","to roam, fly, float, swim","Rejected: Krupnik's Hifil means 'to cause to swim/teach swimming'; Jastrow's candidate is Qal 'to roam/fly/float/swim'. Causative and intransitive senses differ."],
   ["KRU18656","U00372","to swim","to cause to swim, teach swimming","Rejected: Jastrow's candidate is Hifil 'to cause to swim/teach swimming'; Krupnik's candidate is Qal 'to swim'. The two directions of action must remain separate."],
   ["KRU08415","J00058","husband’s brother, who in the case of his brother dying without issue marries his wife","husband’s brother, brother-in-law","Rejected as a separate candidate: the Krupnik clause after “husband’s brother” is the legal qualification of that same levirate relationship, not an independent second sense. The source-scoped alternative mapping already consolidates the shared reader phrase with the full Krupnik definition; do not re-queue the explanatory clause as a weak brother-only semantic match."],
+  ["KRU00677","A01073","because of","is it because? do you mean to say?","Rejected: this is a cross-numbered false match. Jastrow's question expressing surprise/indignation is sense 2, while Krupnik's 'because of' is its separate causal sense 2; the matching Jastrow causal sense 1 is already source-mapped. Shared wording around 'because' must not bridge the two numbered meanings."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU04957","D01098","threshing","threshing","Deferred: KRU04957 and KRU05527 both contain a threshing gloss with overlapping source evidence. The current pairwise grouping yields separate result groups if both are linked to the same Jastrow record. Keep KRU04957 unmapped for Phase 2; map the fuller KRU05527 entry and preserve its separate threshing-time sense."],
@@ -3256,6 +3257,9 @@
   ["KRU03048","B01017","the keeper of the royal wardrobe","the keeper of the"],
   // Both entries cite Avodah Zarah 39b for the Roman bakers of wheat flour; Jastrow italicizes only the occupational noun.
   ["KRU13687","O01030","bakers of wheat flour","bakers"],
+
+  // Both entries cite Pesikta Rabbati 14 for turning the head; Jastrow's object is outside the italicized verb gloss.
+  ["KRU15200","Q00429","to turn one's head","to turn, twist"],
 
 ];
  const alternativePairsByRef=new Map();
