@@ -2222,6 +2222,7 @@
   ["KRU12825","N00944","marching das Fortziehen","moving, marching","Queue-only suppression: this exact source pair is already consolidated by the reviewed mapping. The candidate builder re-queues the coordinated 'moving, marching' wording as a weak overlap even though both entries cite Menachot 95a for the same נסיעה phrase."],
   ["KRU14380","P00539","separation. deed of partiton","separation, deed of partition","Queue-only suppression: this exact source pair is already consolidated by the reviewed mapping. The remaining candidate is only the same deed-of-partition definition, with the original Krupnik typo corrected in the unified display."],
   ["KRU09128","K00249","the planet Mercury","planet","Rejected: Jastrow gives the general celestial category 'planet', while Krupnik identifies the specific planet Mercury. A species is narrower than the general class and should remain distinct."],
+  ["KRU17490","S01590","drinking tubes","drinking tubes, a cup with tubes for several persons to drink from","Rejected: the residual overlap pairs Krupnik's tubes with Jastrow's complete coordinated gloss. Jastrow's 'drinking tubes' alternative is already mapped; the remaining cup-with-tubes alternative names the container, not the tubes themselves."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU04957","D01098","threshing","threshing","Deferred: KRU04957 and KRU05527 both contain a threshing gloss with overlapping source evidence. The current pairwise grouping yields separate result groups if both are linked to the same Jastrow record. Keep KRU04957 unmapped for Phase 2; map the fuller KRU05527 entry and preserve its separate threshing-time sense."],
@@ -3359,6 +3360,17 @@
   ["KRU15856","Q01558","bad crop (through sprouting)","sprouting"],
   // Both describe the Temple's shofar-shaped donation boxes (Tosefta Shekalim III:2 / Shekalim VI).
   ["KRU18723","U00509","box","horn-shaped box"],
+  // Both cite Yerushalmi Berakhot I:2c / Genesis Rabbah 4 for solidifying water.
+  ["KRU04262","C00877","to congeal","to congeal"],
+  ["KRU04262","C00877","to become solid","become solid"],
+  // Both cite Sanhedrin 77a for the inverted vessel; limit this to the vessel sense.
+  ["KRU04033","C00622","huge vessel","a huge vessel"],
+  // Both cite Chullin 55b for the flat part of the spleen.
+  ["KRU16829","S00371","the flat part","flat part"],
+  // Both cite Sabbath 62b for drinking through these tubes.
+  ["KRU17490","S01590","drinking tubes","drinking tubes"],
+  // Both number leather thong as sense 2 and cite Kelim XVI:4.
+  ["KRU17119","S00889","leather thong","leather thong"],
 
 ];
  const alternativePairsByRef=new Map();
