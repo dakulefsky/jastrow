@@ -1,3 +1,7 @@
+# 1.11.26 — five source-backed English meaning matches
+
+The English unified dictionary now connects five additional Jastrow and Krupnik alternatives where their cited passages support the same specific meaning: a pounded-wheat delicacy, a finger-sized dwarf, a division/part, flax damage through sprouting, and a Temple donation box. Fuller source wording and separate sense boundaries remain visible. A general “planet” versus the specific planet Mercury stays distinct, and two uncertain pairs are deferred for later source review.
+
 # 1.11.25 — shared evidence-ranking rules across both editions
 
 The English and Hebrew plugins now use the same weighted evidence formula and confidence margin, including deduplicating multiple phrase hits for one meaning before selecting a recommendation. Language-specific tokenization, stop words, and morphology remain adapted to the corresponding Steinsaltz translation. A recommendation still requires one strong unique match in the selected paragraph; whole-daf evidence and close ties remain unmarked. No dictionary glosses or source records were changed.
