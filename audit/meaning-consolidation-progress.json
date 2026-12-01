@@ -15384,5 +15384,18 @@
       }
     ],
     "note": "Ten additional source-specific matches accepted from identical cited passages. Jastrow's separate alternatives and numbered senses remain separate; the two spelling fixes affect only unified display."
+  },
+  "sixtyThirdSemanticTranche": {
+    "date": "2026-12-01",
+    "rejected": [
+      {
+        "krupnik": "KRU13403",
+        "jastrow": "O00538",
+        "krupnikGloss": "grey colour",
+        "jastrowGloss": "grey hair",
+        "reason": "This is a cross-sense overlap. Jastrow's 'grey hair' is supported by its separate Yerushalmi Berakhot IV:7d example, while Krupnik's 'grey colour' cites Tosefta Negaim I:4 and matches Jastrow's already-mapped 'grey color' alternative. The grey-hair phrase must not be matched to the grey-colour sense."
+      }
+    ],
+    "note": "The exact grey-color alternative was accepted in the prior tranche; this rejects the residual grey-hair/grey-colour false candidate without altering that accepted mapping."
   }
 }
