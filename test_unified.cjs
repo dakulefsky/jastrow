@@ -142,7 +142,7 @@ const levirateBrotherInLaw=U.merge([
 ],'יבם');
 assert.equal(levirateBrotherInLaw.length,1,'the source-reviewed Yevamot levirate role should consolidate');
 assert.equal(levirateBrotherInLaw[0].sources.length,2,'the reviewed levirate match must preserve both dictionary sources');
-assert.match(levirateBrotherInLaw[0].text,/husband’s brother/,'the unified display must preserve the shared meaning');
+assert.match(levirateBrotherInLaw[0].text,/husband's brother/,'the unified display must preserve the shared meaning');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
