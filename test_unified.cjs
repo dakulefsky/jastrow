@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,533,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,536,'every source-scoped alternative match must be loaded');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
@@ -4550,6 +4550,13 @@ assert.match(bakersGloss.text,/bakers of wheat flour/i,'the complete baker occup
 
 const headTurningGloss=verifyPhaseOneAlternative('KRU15200','Q00429',"to turn one's head",'to turn, twist');
 assert.match(headTurningGloss.text,/turn one's head/i,'the source context should restore the object of the head-turning verb');
+
+const oliveTrimmingGloss=verifyPhaseOneAlternative('KRU02671','B00692','trimming the (olive) tree','trimming the');
+assert.match(oliveTrimmingGloss.text,/trimming the \(olive\) tree/i,'the parenthetical olive-tree object should be preserved');
+const zetaGloss=verifyPhaseOneAlternative('KRU06371','G00328','the Greek letter Zeta','Zeta');
+assert.match(zetaGloss.text,/Greek letter Zeta/i,'the full Greek-letter definition should display');
+const anonymousPsalmGloss=verifyPhaseOneAlternative('KRU08931','J00744','an anonymous or titleless psalm','anonymous');
+assert.match(anonymousPsalmGloss.text,/anonymous or titleless psalm/i,'the full anonymous-psalm sense should display without absorbing the orphan sense');
 
 verifyPhaseOneAlternative('KRU15769','Q01396','to uncover oneself','to uncover');
 verifyPhaseOneAlternative('KRU16003','Q01821','paying','paying a debt.');
