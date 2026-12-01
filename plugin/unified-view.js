@@ -3252,6 +3252,11 @@
   // Both entries cite Yevamot III:9 for the levirate brother-in-law; Krupnik supplies the legal qualification of the same role.
   ["KRU08415","J00058","husband’s brother, who in the case of his brother dying without issue marries his wife","husband’s brother"],
 
+  // Both entries cite Pesikta Rabbati 10 for the keeper of the royal wardrobe; Jastrow's italics split the gloss around the parenthetical adjective.
+  ["KRU03048","B01017","the keeper of the royal wardrobe","the keeper of the"],
+  // Both entries cite Avodah Zarah 39b for the Roman bakers of wheat flour; Jastrow italicizes only the occupational noun.
+  ["KRU13687","O01030","bakers of wheat flour","bakers"],
+
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
