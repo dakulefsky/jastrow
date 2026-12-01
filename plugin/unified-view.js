@@ -2509,6 +2509,7 @@
   ["KRU06862","H00517","apple, apple-tree","apple; apple-tree; apple-shaped ball, bell","Deferred: a second Krupnik record gives apple/apple-tree alternatives for the same Jastrow entry already mapped to KRU06977. Compare both Krupnik source records together before mapping the duplicate record to avoid a many-to-one grouping ambiguity."],
   ["KRU19612","V00142","to return; to do again","to go back, return, do again","Deferred: the candidate glosses align, but the entries' cited examples do not yet provide a clear shared passage for this intransitive return sense. Keep the exact pair for source comparison in round two."],
   ["KRU03674","C00237","to cut, to scrape","to hollow out, scrape","Deferred: Jastrow's candidate is specifically a Pi'el sense, while Krupnik gives an unlabelled root-level gloss. The shared 'scrape' wording may cross grammatical-form or sense boundaries; compare the original forms before mapping."],
+  ["KRU18601","U00299","to stay, to tarry, to stand still","to stand still, pause; to dwell, tarry","Deferred: the shared Shevuot II:3 example supports the mapped tarrying/staying alternative, but Jastrow's separate 'stand still' phrase is supported by Shevuot 17a, which Krupnik does not cite. Keep the full residual candidate for round two."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -3407,6 +3408,11 @@
   ["KRU13912","O01423","copyist","copyist"],
   // Both cite Chullin 44a for a grasp of the hand.
   ["KRU20002","V00821","grasp","grasp"],
+  // Both cite the weighing-overweight sense in Avot II (different numbering by edition).
+  ["KRU09844","K01257","to overbalance","to overbalance"],
+  ["KRU09844","K01257","to outweigh","to outweigh"],
+  // Both cite Shevuot II:3 for staying/tarrying through the prostration interval.
+  ["KRU18601","U00299","to tarry","tarry"],
   // Both cite Sabbath 62b for drinking through these tubes.
   ["KRU17490","S01590","drinking tubes","drinking tubes"],
   // Both number leather thong as sense 2 and cite Kelim XVI:4.
