@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,540,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,543,'every source-scoped alternative match must be loaded');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
@@ -4569,6 +4569,13 @@ const dimmingGloss=verifyPhaseOneAlternative('KRU14633','A02037','to become dim'
 assert.match(dimmingGloss.text,/to (?:grow|become) dim/i,'the coals-dimming verb should consolidate');
 const partitionGloss=verifyPhaseOneAlternative('KRU14380','P00539','separation. deed of partiton','separation, deed of partition');
 assert.equal(partitionGloss.text,'separation, deed of partition','correct the obvious partition typo in the unified display');
+
+const dimmingSenseGloss=verifyPhaseOneAlternative('KRU08173','I00642','to grow dim','to grow faint, to die out, be extinguished');
+assert.match(dimmingSenseGloss.text,/grow dim|grow faint/i,'the intransitive lamp-dimming sense should consolidate');
+const mamzerGloss=verifyPhaseOneAlternative('KRU11537','M01662','descendant of a bastard','descendant of a mamzer, belonging to the mamzer class');
+assert.match(mamzerGloss.text,/descendant of (?:a )?(?:mamzer|bastard)/i,'the mamzer/bastard descendant glosses should consolidate');
+const metaphorGloss=verifyPhaseOneAlternative('KRU12279','M03073','to speak metaphorically','to speak mataphorically, recite a mashal');
+assert.match(metaphorGloss.text,/to speak metaphorically/i,'the metaphorical-speaking gloss should display with corrected spelling');
 
 verifyPhaseOneAlternative('KRU15769','Q01396','to uncover oneself','to uncover');
 verifyPhaseOneAlternative('KRU16003','Q01821','paying','paying a debt.');
