@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,559,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,565,'every source-scoped alternative match must be loaded');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
@@ -4615,6 +4615,19 @@ assert.match(haftarahGloss.text,/prophetic lesson|Haftarah/i,'the Haftarah sense
 
 const fieldGreensGloss=verifyPhaseOneAlternative('KRU11329','M01293','selecting the greens','selecting the green and tender onions in the bed');
 assert.match(fieldGreensGloss.text,/selecting the (?:greens|green)/i,'the Peah field-greens selection sense should consolidate');
+
+const locustGenusGloss=verifyPhaseOneAlternative('KRU02152','A03308','genus of locust','a genus of edible locusts');
+assert.match(locustGenusGloss.text,/genus of (?:edible )?locust/i,'the Chullin edible-locust genus should consolidate');
+const shapelessMassGloss=verifyPhaseOneAlternative('KRU03830','C00398','a shapeless mass','lump, a shapeless or lifeless substance');
+assert.match(shapelessMassGloss.text,/shapeless mass|shapeless or lifeless substance/i,'the Niddah shapeless-mass sense should consolidate');
+const unfinishedVesselGloss=verifyPhaseOneAlternative('KRU03830','C00398','unfinished vessel','unfinished matter, a vessel wanting finishing');
+assert.match(unfinishedVesselGloss.text,/unfinished vessel|vessel wanting finishing/i,'the Sanhedrin unfinished-vessel sense should consolidate separately');
+const rollOneselfGloss=verifyPhaseOneAlternative('KRU15603','Q01116','to roll onself','to roll one’s self');
+assert.match(rollOneselfGloss.text,/roll oneself/i,'the reflexive Ithpalp/Ithpeel sense should consolidate');
+const tavGloss=verifyPhaseOneAlternative('KRU19762','V00423','the last letter of the alphabet','the letter Tav');
+assert.match(tavGloss.text,/letter Tav|last letter of the alphabet/i,'the Tav letter-name sense should consolidate');
+const warningGloss=verifyPhaseOneAlternative('KRU05987','E00714','warning','warning given to the owner of a mischievous animal');
+assert.match(warningGloss.text,/warning/i,'the Bava Kamma legal-warning sense should consolidate');
 
 verifyPhaseOneAlternative('KRU15769','Q01396','to uncover oneself','to uncover');
 verifyPhaseOneAlternative('KRU16003','Q01821','paying','paying a debt.');
