@@ -70,6 +70,7 @@
   ['H00665::that which is sqeezed in to fill a gap, repair, insertion','stopper, insertion (to fill a gap)'],
   ['KRU04552::to let the olives shrivel','to let the olive shrivel'],
   ['KRU14380::separation. deed of partiton','separation, deed of partition'],
+  ['M03073::to speak mataphorically, recite a mashal','to speak metaphorically, recite a mashal'],
   ['KRU16989::stomach of birds','the thick muscular stomach of birds, craw'],
   ['T00015::appearance in the temple, pilgrimage','appearance in the Temple (on the three festivals)'],
   ['B00794::to be early, produce first fruits','to be first in ripening'],
@@ -3280,6 +3281,13 @@
   ["KRU14633","A02037","to become dim","to grow dim"],
   // Both entries cite Bava Batra 29b for a deed of partition; correct Krupnik's obvious source typo in display.
   ["KRU14380","P00539","separation. deed of partiton","separation, deed of partition"],
+
+  // Both entries cite Shabbat I:3 for the lamp growing dim; the broader Jastrow gloss describes the same intransitive sense.
+  ["KRU08173","I00642","to grow dim","to grow faint, to die out, be extinguished"],
+  // Both entries cite Kiddushin IV:1 for a descendant of a mamzer/bastard.
+  ["KRU11537","M01662","descendant of a bastard","descendant of a mamzer, belonging to the mamzer class"],
+  // Both entries cite Targum Ezekiel 12:23 for speaking metaphorically; Jastrow's gloss contains a typographical error.
+  ["KRU12279","M03073","to speak metaphorically","to speak mataphorically, recite a mashal"],
 
 ];
  const alternativePairsByRef=new Map();
