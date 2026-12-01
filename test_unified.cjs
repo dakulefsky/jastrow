@@ -134,13 +134,6 @@ assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match 
 
 assert.equal(U.reviewedSourceAlternativePairs.size,532,'every source-scoped alternative match must be loaded');
 
-// Jastrow's italics split these complete glosses, while the cited source and
-// Krupnik wording identify the same specific occupations.
-const wardrobeGloss=verifyPhaseOneAlternative('KRU03048','B01017','the keeper of the royal wardrobe','the keeper of the');
-assert.match(wardrobeGloss.text,/keeper of the royal wardrobe/i,'the full wardrobe occupation should display');
-const bakersGloss=verifyPhaseOneAlternative('KRU13687','O01030','bakers of wheat flour','bakers');
-assert.match(bakersGloss.text,/bakers of wheat flour/i,'the complete baker occupation should display');
-
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
 const levirateBrotherInLaw=U.merge([
@@ -4547,6 +4540,13 @@ const verifyPhaseOneAlternative=(kr,jr,kg,jg)=>{
   'both original source records must remain attached: '+kr+'/'+jr);
  return mergedPhaseOne[0];
 };
+// Jastrow's italics split these complete glosses, while the cited source and
+// Krupnik wording identify the same specific occupations.
+const wardrobeGloss=verifyPhaseOneAlternative('KRU03048','B01017','the keeper of the royal wardrobe','the keeper of the');
+assert.match(wardrobeGloss.text,/keeper of the royal wardrobe/i,'the full wardrobe occupation should display');
+const bakersGloss=verifyPhaseOneAlternative('KRU13687','O01030','bakers of wheat flour','bakers');
+assert.match(bakersGloss.text,/bakers of wheat flour/i,'the complete baker occupation should display');
+
 verifyPhaseOneAlternative('KRU15769','Q01396','to uncover oneself','to uncover');
 verifyPhaseOneAlternative('KRU16003','Q01821','paying','paying a debt.');
 verifyPhaseOneAlternative('KRU12333','N00086',"leaves","leaves and flowers.");
