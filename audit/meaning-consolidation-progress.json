@@ -15478,6 +15478,72 @@
     ],
     "note": "One additional source-specific agricultural term match accepted; no other low-overlap candidates from this slice were promoted without stronger source evidence."
   },
+  "sixtyEighthSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU09910",
+        "jastrow": "K01365",
+        "krupnikGloss": "pounded wheat",
+        "jastrowGloss": "bread or pastry made of pounded wheat",
+        "evidence": "Both cite Midrash Tehillim to Psalm 15:1 for the pounded-wheat delicacy; Jastrow also cites Yalkut Psalm 664 and preserves the fuller pastry description."
+      },
+      {
+        "krupnik": "KRU01861",
+        "jastrow": "A02854",
+        "krupnikGloss": "dwarf",
+        "jastrowGloss": "dwarf of the smallest size",
+        "evidence": "Both cite Bekhorot 45b and describe a dwarf as small as a finger."
+      },
+      {
+        "krupnik": "KRU16400",
+        "jastrow": "R00356",
+        "krupnikGloss": "part",
+        "jastrowGloss": "part.—Pl.",
+        "evidence": "Both cite Targum Psalms 136:13 for parts/divisions; Jastrow's plural-form note remains intact."
+      },
+      {
+        "krupnik": "KRU15856",
+        "jastrow": "Q01558",
+        "krupnikGloss": "bad crop (through sprouting)",
+        "jastrowGloss": "sprouting",
+        "evidence": "Both cite Yerushalmi Taanit III:66d for flax threatened or damaged through sprouting; the distinct glosses are preserved."
+      },
+      {
+        "krupnik": "KRU18723",
+        "jastrow": "U00509",
+        "krupnikGloss": "box",
+        "jastrowGloss": "horn-shaped box",
+        "evidence": "Both entries identify the Temple donation boxes for contributions; Jastrow adds their horn shape and sacrificial function."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU09128",
+        "jastrow": "K00249",
+        "krupnikGloss": "the planet Mercury",
+        "jastrowGloss": "planet",
+        "reason": "Krupnik names a specific planet while Jastrow gives the general class; a subtype is not equivalent to its broader category."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU00466",
+        "jastrow": "A00688",
+        "krupnikGloss": "oath",
+        "jastrowGloss": "the act of administering an oath, swearing, imprecation",
+        "reason": "Both cite Targum Yerushalmi Leviticus V:4, but one describes the pledge and the other the act; source context has not established a one-to-one sense."
+      },
+      {
+        "krupnik": "KRU16807",
+        "jastrow": "S00321",
+        "krupnikGloss": "tunic",
+        "jastrowGloss": "a tunic with short sleeves",
+        "reason": "The entries cite different passages and the source evidence does not establish that they refer to the same garment sense."
+      }
+    ],
+    "note": "Five narrowly scoped alternative-level matches accepted with source citation support; one general-versus-specific false match rejected and two unresolved pairs deferred."
+  },
   "sixtySeventhSemanticTranche": {
     "date": "2026-12-01",
     "accepted": [
