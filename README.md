@@ -1,6 +1,6 @@
-# 1.11.26 — thirty source-backed English meaning matches
+# 1.11.26 — thirty-three source-backed English meaning matches
 
-The English unified dictionary now connects thirty additional Jastrow and Krupnik alternatives where source citations support the same specific meaning, including sure/evident, order/arrangement, scribe/copyist, a hand grasp, a pounded-wheat delicacy, a finger-sized dwarf, fruit ripening, apples and apple-trees, ware/goods, wall bulging, a legal session, an explanation/commentary, a split or crack, an exalted sense, drinking tubes, and a Temple donation box. Fuller source wording and separate sense boundaries remain visible. Jastrow's certainty sense of “sound” stays distinct from Krupnik's physical “sound, firm”; a general “planet” versus Mercury also stays distinct. Other uncertain boundaries are deferred for round two.
+The English unified dictionary now connects thirty-three additional Jastrow and Krupnik alternatives where source citations support the same specific meaning, including sure/evident, overbalance/outweigh, tarry, order/arrangement, scribe/copyist, a hand grasp, a pounded-wheat delicacy, a finger-sized dwarf, fruit ripening, apples and apple-trees, ware/goods, wall bulging, a legal session, an explanation/commentary, a split or crack, an exalted sense, drinking tubes, and a Temple donation box. Fuller source wording and separate sense boundaries remain visible. Jastrow's certainty sense of “sound” stays distinct from Krupnik's physical “sound, firm”; a general “planet” versus Mercury also stays distinct. Other uncertain boundaries are deferred for round two.
 
 # 1.11.25 — shared evidence-ranking rules across both editions
 
