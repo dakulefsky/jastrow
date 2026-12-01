@@ -132,7 +132,17 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,529,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,530,'every source-scoped alternative match must be loaded');
+
+// Both entries cite Yevamot III:9 for the same levirate brother-in-law.
+// The unified result keeps Krupnik's fuller legal qualification.
+const levirateBrotherInLaw=U.merge([
+ {id:99011,entry:{h:'יָבָם',r:'J00058'},meanings:[{text:'husband’s brother, brother-in-law',label:''}]},
+ {id:99012,entry:{h:'יָבָם',r:'KRU08415',source:'krupnik'},meanings:[{text:'husband’s brother, who in the case of his brother dying without issue marries his wife',label:''}]}
+],'יבם');
+assert.equal(levirateBrotherInLaw.length,1,'the source-reviewed Yevamot levirate role should consolidate');
+assert.equal(levirateBrotherInLaw[0].sources.length,2,'the reviewed levirate match must preserve both dictionary sources');
+assert.match(levirateBrotherInLaw[0].text,/husband’s brother/,'the unified display must preserve the shared meaning');
 
 // Both dictionaries cite Bava Metzia 29b for shaking a garment. The
 // source-scoped mapping joins the shorter Jastrow reader phrase to Krupnik's
