@@ -3308,7 +3308,7 @@
   // Both entries cite Exodus Rabbah 37 for the royal life-guard.
   ["KRU15919","Q01676","royal lifeguard","one of the royal life-guard"],
   // Both entries cite Tosefta Yevamot XIV:7 for Sidon in Phoenicia.
-  ["KRU16381","R00311","Sidon in Phoenicia","Zidon, Sidon (Zaidan)"],
+  ["KRU16381","R00311","Sidon in Phoenicia","Sidon (Zaidan)"],
   // Both entries cite Yerushalmi Terumot II:1 for shrivelled fruit.
   ["KRU16530","R00590","shrivelled fruits","shrivelled fruit"],
 
