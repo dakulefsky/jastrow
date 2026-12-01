@@ -15438,7 +15438,7 @@
         "krupnik": "KRU09256",
         "jastrow": "K00238",
         "krupnikGloss": "a paint for the eye-lids",
-        "jastrowGloss": "a powder used for painting the eye-lids, stibium",
+        "jastrowGloss": "a powder used for painting the eye-lids",
         "evidence": "Both entries cite Chullin 88b for השחור והכחול. Jastrow identifies the material as stibium and describes its use; Krupnik gives the concise eye-paint definition."
       },
       {
@@ -15530,6 +15530,12 @@
         "from": "to roll onself",
         "to": "to roll oneself",
         "reason": "Obvious spelling error in the English gloss."
+      },
+      {
+        "source": "Q01116",
+        "from": "to roll one’s self",
+        "to": "to roll oneself",
+        "reason": "Normalize the reflexive spelling in the reviewed Ithpalp/Ithpeel match."
       }
     ],
     "note": "Six additional source-specific mappings accepted. The two גולם senses are mapped independently with their separate citations; the reflexive roll mapping preserves the matching Ithpalp/Ithpeel grammatical form."
