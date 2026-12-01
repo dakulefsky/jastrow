@@ -1930,6 +1930,9 @@ assert.equal(howConsolidation[0].text,'how?, in what manner?, in what respect?',
 const cleanDecision=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
 const decisionKey=(a,b,x,y)=>[a,b].sort().join('|')+'::'+[cleanDecision(x),cleanDecision(y)].sort().join(' | ');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU00677','A01073','because of','is it because? do you mean to say?')),'the question sense of אטו must remain distinct from its causal sense');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU15200','Q00429',"to turn one's head",'to turn, twist')),'the accepted head-turning mapping must not reappear as a semantic candidate');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU12825','N00944','marching das Fortziehen','moving, marching')),'the accepted travel/marching mapping must not reappear as a semantic candidate');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU14380','P00539','separation. deed of partiton','separation, deed of partition')),'the accepted deed-of-partition mapping must not reappear as a semantic candidate');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU08415','J00058','husband’s brother, who in the case of his brother dying without issue marries his wife','husband’s brother, brother-in-law')),'the explanatory levirate clause must not reappear as a separate weak semantic candidate');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU02911','B00899',"to recieve blows","to receive blows")),'source-verified mapping should be registered for KRU02911/B00899');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU18262','T00833',"to set (jewels)","to set, enchase")),'source-verified mapping should be registered for KRU18262/T00833');
