@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,553,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,558,'every source-scoped alternative match must be loaded');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
@@ -4601,6 +4601,17 @@ const sidonGloss=verifyPhaseOneAlternative('KRU16381','R00311','Sidon in Phoenic
 assert.match(sidonGloss.text,/Sidon/i,'the source-backed Sidon place-name should consolidate');
 const shrivelledFruitGloss=verifyPhaseOneAlternative('KRU16530','R00590','shrivelled fruits','shrivelled fruit');
 assert.match(shrivelledFruitGloss.text,/shrivelled fruit/i,'the shrivelled-fruit gloss should consolidate');
+
+const virginOilGloss=verifyPhaseOneAlternative('KRU01571','A02373','virgin oil','oil that runs off without pressing, virgin oil');
+assert.match(virginOilGloss.text,/virgin oil/i,'the virgin-oil product gloss should consolidate');
+const stibiumGloss=verifyPhaseOneAlternative('KRU09256','K00238','a paint for the eye-lids','a powder used for painting the eye-lids, stibium');
+assert.match(stibiumGloss.text,/eye-lids/i,'the stibium eye-paint gloss should consolidate');
+const youngBirdGloss=verifyPhaseOneAlternative('KRU12700','N00729','young bird','young birds found near their nests');
+assert.match(youngBirdGloss.text,/young bird/i,'the young-bird legal category should consolidate');
+const picklingVesselGloss=verifyPhaseOneAlternative('KRU16656','S00032','a vessel for pickling','a vessel containing pressed or pickled substances, pressing pot');
+assert.match(picklingVesselGloss.text,/vessel/i,'the fish-pickling vessel gloss should consolidate');
+const haftarahGloss=verifyPhaseOneAlternative('KRU06002','E00730','prophetic lessons read in Synagogue after the reading from the Pentateuch','Haftarah, prophetic lesson');
+assert.match(haftarahGloss.text,/prophetic lesson|Haftarah/i,'the Haftarah sense should consolidate without absorbing the farewell-address sense');
 
 verifyPhaseOneAlternative('KRU15769','Q01396','to uncover oneself','to uncover');
 verifyPhaseOneAlternative('KRU16003','Q01821','paying','paying a debt.');
