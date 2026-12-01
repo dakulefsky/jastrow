@@ -1,3 +1,7 @@
+# 1.11.27 — six more source-reviewed meaning matches
+
+Six additional English Jastrow/Krupnik alternatives are connected: plaster, untie, heirloom, legitimacy, better/right conduct, and true. The review retains each entry's wording and citations; only the matched alternatives are linked. Broader or different numbered senses remain separate for a later pass.
+
 # 1.11.26 — thirty-three source-backed English meaning matches
 
 The English unified dictionary now connects thirty-three additional Jastrow and Krupnik alternatives where source citations support the same specific meaning, including sure/evident, overbalance/outweigh, tarry, order/arrangement, scribe/copyist, a hand grasp, a pounded-wheat delicacy, a finger-sized dwarf, fruit ripening, apples and apple-trees, ware/goods, wall bulging, a legal session, an explanation/commentary, a split or crack, an exalted sense, drinking tubes, and a Temple donation box. Fuller source wording and separate sense boundaries remain visible. Jastrow's certainty sense of “sound” stays distinct from Krupnik's physical “sound, firm”; a general “planet” versus Mercury also stays distinct. Other uncertain boundaries are deferred for round two.
