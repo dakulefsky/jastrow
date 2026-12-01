@@ -6698,95 +6698,82 @@
       }
     ],
     "policy": "Rejected and deferred pairs are excluded from the pending discovery queue but remain recorded here with their source refs and rationale. Reconsider only with new source evidence.",
-    "reviewedSourceAlternativePairsAdded": 5,
+    "reviewedSourceAlternativePairsAdded": 6,
     "latestSourceAlternativeReview": {
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "pairs": [
         {
-          "krupnik": "KRU01417",
-          "jastrow": "A02156",
-          "krupnikAlternative": "board",
-          "jastrowAlternative": "board"
+          "krupnik": "KRU04262",
+          "jastrow": "C00877",
+          "krupnikAlternative": "to congeal",
+          "jastrowAlternative": "to congeal"
         },
         {
-          "krupnik": "KRU12550",
-          "jastrow": "A02156",
-          "krupnikAlternative": "tray",
-          "jastrowAlternative": "tray"
+          "krupnik": "KRU04262",
+          "jastrow": "C00877",
+          "krupnikAlternative": "to become solid",
+          "jastrowAlternative": "become solid"
         },
         {
-          "krupnik": "KRU01919",
-          "jastrow": "A02935",
-          "krupnikAlternative": "rashness",
-          "jastrowAlternative": "rashness"
+          "krupnik": "KRU04033",
+          "jastrow": "C00622",
+          "krupnikAlternative": "huge vessel",
+          "jastrowAlternative": "a huge vessel"
         },
         {
-          "krupnik": "KRU02600",
-          "jastrow": "B00561",
-          "krupnikAlternative": "plunder",
-          "jastrowAlternative": "plunder"
+          "krupnik": "KRU16829",
+          "jastrow": "S00371",
+          "krupnikAlternative": "the flat part",
+          "jastrowAlternative": "flat part"
         },
         {
-          "krupnik": "KRU02608",
-          "jastrow": "B00561",
-          "krupnikAlternative": "spoil",
-          "jastrowAlternative": "spoil."
+          "krupnik": "KRU17490",
+          "jastrow": "S01590",
+          "krupnikAlternative": "drinking tubes",
+          "jastrowAlternative": "drinking tubes"
         },
         {
-          "krupnik": "KRU03575",
-          "jastrow": "C00112",
-          "krupnikAlternative": "a Giblean) balcony",
-          "jastrowAlternative": "Giblean"
+          "krupnik": "KRU17119",
+          "jastrow": "S00889",
+          "krupnikAlternative": "leather thong",
+          "jastrowAlternative": "leather thong"
         }
       ],
-      "rationale": "Approved only exact alternative-level pairings whose original source definitions/citations support the same sense. Where one source gloss contains multiple meanings, the pair registry maps each alternative separately so distinct numbered meanings remain separate in the reader."
+      "rationale": "Six exact alternative-level pairings approved from matching source citations or the same numbered source sense. Where one source gloss contains multiple meanings, only supported alternatives are mapped; unrelated senses remain separate for the second review round."
     },
-    "deferredSourceGlossPairsAdded": 1,
+    "deferredSourceGlossPairsAdded": 2,
     "latestDeferredReview": {
       "date": "2026-12-01",
       "pairs": [
         {
-          "refs": [
-            "KRU18405",
-            "T01122"
-          ],
-          "glosses": [
-            "to grow hot",
-            "to bubble, boil, be hot"
-          ],
-          "reason": "Jastrow's broad base-form Qal gloss includes bubbling/boiling and being hot, while Krupnik's candidate is a separate Hifil 'to grow hot' sense with different source examples. The close change-of-state wording is not enough to assign the same numbered sense safely."
+          "refs": ["KRU00466", "A00688"],
+          "glosses": ["oath", "the act of administering an oath, swearing, imprecation"],
+          "reason": "Both cite Targum Yerushalmi Leviticus V:4, but one describes the pledge and the other the act; the source context has not established a one-to-one sense."
+        },
+        {
+          "refs": ["KRU16807", "S00321"],
+          "glosses": ["tunic", "a tunic with short sleeves"],
+          "reason": "The entries cite different passages and the source evidence does not establish that they refer to the same garment sense."
         }
       ],
-      "rationale": "One close but not securely equivalent cross-form pair deferred for Phase 2."
+      "rationale": "Two unresolved but plausible sense relationships retained for the second review round."
     },
     "rejectedSourceGlossPairsAdded": 2,
     "latestRejectedReview": {
       "date": "2026-12-01",
       "pairs": [
         {
-          "refs": [
-            "KRU04069",
-            "C00663"
-          ],
-          "glosses": [
-            "Emperor Caius Caligula",
-            "Caius, Gaius"
-          ],
-          "reason": "The Jastrow sense 'Caius, Gaius' is a general gentile-name form used with Lucius; Krupnik's numbered sense is the specific Roman emperor Caligula. Both entries separately contain the Emperor Caius Caligula sense, so this cross-numbered pairing is false."
+          "refs": ["KRU09128", "K00249"],
+          "glosses": ["the planet Mercury", "planet"],
+          "reason": "Krupnik names a specific planet while Jastrow gives the general class; a subtype is not equivalent to the broader category."
         },
         {
-          "refs": [
-            "KRU04069",
-            "C00663"
-          ],
-          "glosses": [
-            "Caius, Gaius",
-            "Emperor Caius Caligula"
-          ],
-          "reason": "Krupnik's 'Caius, Gaius' is the general gentile-name form, while Jastrow's numbered sense is the specific Emperor Caius Caligula. The exact emperor sense is separately represented in both entries."
+          "refs": ["KRU17490", "S01590"],
+          "glosses": ["drinking tubes", "drinking tubes, a cup with tubes for several persons to drink from"],
+          "reason": "After the drinking-tubes alternative is mapped, the residual cup-with-tubes phrase names the container rather than the tubes themselves."
         }
       ],
-      "rationale": "Two cross-numbered proper-name false positives rejected after checking both entries' separate general-name and emperor senses."
+      "rationale": "One general-versus-specific false match and one component-versus-container false match rejected in the current conservative review."
     }
   },
   "thirtyEighthReviewedTranche": {
@@ -15477,6 +15464,93 @@
       }
     ],
     "note": "One additional source-specific agricultural term match accepted; no other low-overlap candidates from this slice were promoted without stronger source evidence."
+  },
+  "sixtyNinthSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU04262",
+        "jastrow": "C00877",
+        "krupnikGloss": "to congeal; to become solid",
+        "jastrowGloss": "to congeal; become solid",
+        "evidence": "Both cite Genesis Rabbah 4 for the intermediate drop of water solidifying. The two coordinated Jastrow alternatives map separately to Krupnik's same numbered sense."
+      },
+      {
+        "krupnik": "KRU04033",
+        "jastrow": "C00622",
+        "krupnikGloss": "huge vessel",
+        "jastrowGloss": "a huge vessel",
+        "evidence": "Both use the huge-vessel sense for the inverted vessel in Sanhedrin 77a. The mapping is limited to this alternative; roofing and other vessel descriptions remain distinct."
+      },
+      {
+        "krupnik": "KRU16829",
+        "jastrow": "S00371",
+        "krupnikGloss": "the flat part",
+        "jastrowGloss": "flat part",
+        "evidence": "Both cite Chullin 55b and specify the flat/thin side of the spleen. Jastrow's separate thinness sense is not absorbed."
+      },
+      {
+        "krupnik": "KRU17490",
+        "jastrow": "S01590",
+        "krupnikGloss": "drinking tubes",
+        "jastrowGloss": "drinking tubes",
+        "evidence": "Both cite Shabbat 62b for drinking through the קנישקנין; Jastrow's fuller description of the shared cup remains visible."
+      },
+      {
+        "krupnik": "KRU17119",
+        "jastrow": "S00889",
+        "krupnikGloss": "leather thong",
+        "jastrowGloss": "leather thong",
+        "evidence": "Both mark this as the leather-thong sense and cite Kelim XVI:4; the separate taking/acquiring sense remains distinct."
+      }
+    ],
+    "roundTwoCandidates": [
+      {
+        "krupnik": "KRU09891",
+        "jastrow": "K01339",
+        "candidateGloss": "to enlist in the army",
+        "reason": "The definitions overlap closely, but Jastrow labels the candidate Hifil and the source evidence in the entries does not yet isolate a shared citation for this specific alternative."
+      },
+      {
+        "krupnik": "KRU18601",
+        "jastrow": "U00299",
+        "candidateGloss": "to stand still",
+        "reason": "The broader entries also combine stay, tarry, dwell, and pause senses; review individual examples before mapping the overlapping phrase."
+      },
+      {
+        "krupnik": "KRU04033",
+        "jastrow": "C00622",
+        "candidateGloss": "tub",
+        "reason": "Although the lexical alternatives overlap, the cited uses range across roofing, beer tanks, and inverted vessels; only the huge-vessel alternative has been mapped in this pass."
+      },
+      {
+        "krupnik": "KRU17220",
+        "jastrow": "S01080",
+        "candidateGloss": "Roman emperor",
+        "reason": "Both give the same broad definition, but their cited examples differ; retain for a closer source-reference comparison."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU17490",
+        "jastrow": "S01590",
+        "krupnikGloss": "drinking tubes",
+        "jastrowGloss": "drinking tubes, a cup with tubes for several persons to drink from",
+        "reason": "After mapping Jastrow's 'drinking tubes' alternative, the residual candidate pairs Krupnik's tubes with Jastrow's full coordinated gloss. Its remaining cup-with-tubes alternative names the container, not the tubes themselves."
+      }
+    ],
+    "inventoryAfter": {
+      "sourceEntries": 47919,
+      "jastrowEntries": 32508,
+      "krupnikEntries": 15407,
+      "candidatePairs": 3412,
+      "runtimeRuleHandledCandidates": 2443,
+      "ambiguityFlaggedExactCandidates": 426,
+      "nonExactSemanticCandidates": 543,
+      "rejectedKnownCandidates": 213,
+      "deferredKnownCandidates": 239
+    },
+    "note": "Five source-scoped mappings accepted in this tranche. One component-versus-container false match was rejected, and four plausible candidates remain explicitly queued for the second review round rather than being promoted on gloss overlap alone."
   },
   "sixtyEighthSemanticTranche": {
     "date": "2026-12-01",
