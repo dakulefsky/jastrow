@@ -71,6 +71,8 @@
   ['KRU04552::to let the olives shrivel','to let the olive shrivel'],
   ['KRU14380::separation. deed of partiton','separation, deed of partition'],
   ['M03073::to speak mataphorically, recite a mashal','to speak metaphorically, recite a mashal'],
+  ['KRU19298::hypotecary obligation','hypothecary obligation'],
+  ['KRU18143::sleeping accomodation','sleeping accommodation'],
   ['KRU16989::stomach of birds','the thick muscular stomach of birds, craw'],
   ['T00015::appearance in the temple, pilgrimage','appearance in the Temple (on the three festivals)'],
   ['B00794::to be early, produce first fruits','to be first in ripening'],
@@ -3288,6 +3290,27 @@
   ["KRU11537","M01662","descendant of a bastard","descendant of a mamzer, belonging to the mamzer class"],
   // Both entries cite Targum Ezekiel 12:23 for speaking metaphorically; Jastrow's gloss contains a typographical error.
   ["KRU12279","M03073","to speak metaphorically","to speak mataphorically, recite a mashal"],
+
+  // Both entries cite Tosefta Negaim I:4 for the same grey-color appearance; Jastrow's separate grey-hair example remains distinct.
+  ["KRU13403","O00538","grey colour","grey color"],
+  // Both entries cite Bava Metzia 4b for the hypothecary obligation; normalize Krupnik's spelling in display.
+  ["KRU19298","U01630","hypotecary obligation","hypothecary obligation"],
+  // Both entries cite Tosefta Kelim Bava Batra IV:1 for the compartment of tefillin.
+  ["KRU17616","S01816","a compartment of the phylacteries","a compartment of the T’fillin"],
+  // Both entries cite Kelim XVIII:8 for the capsule of tefillin.
+  ["KRU17620","S01821","capsule of the phylacteries","the capsule of the T’fillin"],
+  // Both entries cite Yerushalmi Shabbat XX:17 for sleeping accommodation; correct Krupnik's spelling in display.
+  ["KRU18143","T00595","sleeping accomodation","sleeping accommodation"],
+  // Both entries cite Yerushalmi Avodah Zarah I for the same Greek apotropaic expression.
+  ["KRU00116","A00182","unbewitched","unbewitched! may no harm befall you!"],
+  // Both entries cite Eruvin V:1 for the semicircular turret in a city wall.
+  ["KRU14990","Q00046","semi-circular turret","semicircular turret"],
+  // Both entries cite Exodus Rabbah 37 for the royal life-guard.
+  ["KRU15919","Q01676","royal lifeguard","one of the royal life-guard"],
+  // Both entries cite Tosefta Yevamot XIV:7 for Sidon in Phoenicia.
+  ["KRU16381","R00311","Sidon in Phoenicia","Zidon, Sidon (Zaidan)"],
+  // Both entries cite Yerushalmi Terumot II:1 for shrivelled fruit.
+  ["KRU16530","R00590","shrivelled fruits","shrivelled fruit"],
 
 ];
  const alternativePairsByRef=new Map();
