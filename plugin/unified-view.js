@@ -1959,6 +1959,7 @@
  // proposing known false positives or unresolved cases.
  const sourceGlossDecisionKey=(a,b,x,y)=>[a,b].sort().join('|')+'::'+[clean(x),clean(y)].sort().join(' | ');
  const rejectedSourceGlossPairs=new Map([
+  ["KRU19742","V00402","crowfoot","root of crowfoot","Rejected: Jastrow defines the cited item specifically as the root of crowfoot, while Krupnik identifies the plant itself as crowfoot. A plant part and the whole plant are related but not synonymous; keep the source distinction."],
   ["KRU06997","H00736","necessaries of life","life, support; health","Rejected: Krupnik's entry is the compound expression חיי נפש ('necessaries of life'), not the general headword meaning 'life'. Jastrow cites חיי נפש as a phrase/example under the broader headword but does not define the headword itself as 'necessaries of life'."],
   ["KRU06827","H00443","to make clear, to make evident","to perforate; to be transparent, white, clear","Rejected: Jastrow's base-form phrase describes perforating/being transparent or clear; Krupnik's candidate is Piel causative ('to make clear, to make evident'). Jastrow separately records a Piel 'to make clear, evident' sense, which is the corresponding derived form."],
   ["KRU03873","C00445","to embolden one's heart, to become bold","to swell, be bold","Rejected: Jastrow's base-form sense is 'to swell, be bold'; Krupnik's candidate is the derived Hifil phrase 'to embolden one's heart, to become bold'. The matching Hifil alternative is separately source-mapped."],
