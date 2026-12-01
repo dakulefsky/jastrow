@@ -6698,16 +6698,15 @@
       }
     ],
     "policy": "Rejected and deferred pairs are excluded from the pending discovery queue but remain recorded here with their source refs and rationale. Reconsider only with new source evidence.",
-    "reviewedSourceAlternativePairsAdded": 2,
+    "reviewedSourceAlternativePairsAdded": 1,
     "latestSourceAlternativeReview": {
       "date": "2026-12-01",
       "pairs": [
-        {"krupnik": "KRU15861", "jastrow": "Q01569", "krupnikAlternative": "ware", "jastrowAlternative": "ware"},
-        {"krupnik": "KRU15861", "jastrow": "Q01569", "krupnikAlternative": "goods", "jastrowAlternative": "goods"}
+        {"krupnik": "KRU02710", "jastrow": "B01347", "krupnikAlternative": "ripening", "jastrowAlternative": "ripening"}
       ],
-      "rationale": "Two exact phrase-level alternatives approved because both sources cite Bava Metzia 42a for investing money in merchandise/business."
+      "rationale": "One exact phrase-level alternative approved because both sources cite Sanhedrin 95b for the season of fruit ripening."
     },
-    "deferredSourceGlossPairsAdded": 7,
+    "deferredSourceGlossPairsAdded": 8,
     "latestDeferredReview": {
       "date": "2026-12-01",
       "pairs": [
@@ -6745,9 +6744,14 @@
           "refs": ["KRU19612", "V00142"],
           "glosses": ["to return; to do again", "to go back, return, do again"],
           "reason": "The glosses align, but the entries do not yet provide a clear shared passage for this intransitive return sense."
+        },
+        {
+          "refs": ["KRU03674", "C00237"],
+          "glosses": ["to cut, to scrape", "to hollow out, scrape"],
+          "reason": "Jastrow's candidate is Pi'el while Krupnik's gloss is unlabelled; preserve the form distinction pending source review."
         }
       ],
-      "rationale": "Seven unresolved sense relationships retained for round two; exact accepted alternatives stay separately mapped."
+      "rationale": "Eight unresolved sense relationships retained for round two; exact accepted alternatives stay separately mapped."
     },
     "rejectedSourceGlossPairsAdded": 3,
     "latestRejectedReview": {
@@ -15460,6 +15464,38 @@
       }
     ],
     "note": "One additional source-specific agricultural term match accepted; no other low-overlap candidates from this slice were promoted without stronger source evidence."
+  },
+  "seventyFourthSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU02710",
+        "jastrow": "B01347",
+        "krupnikGloss": "ripening",
+        "jastrowGloss": "ripening",
+        "evidence": "Both cite Sanhedrin 95b for זמן בישול פירות, the season when fruit ripens. This maps only 'ripening'; cooking and prepared-dish senses stay distinct."
+      }
+    ],
+    "roundTwoCandidates": [
+      {
+        "krupnik": "KRU03674",
+        "jastrow": "C00237",
+        "candidateGloss": "scrape",
+        "reason": "Jastrow labels its phrase Pi'el, while Krupnik's corresponding gloss is unlabelled; the exact word overlap may cross a form or sense boundary."
+      }
+    ],
+    "inventoryAfter": {
+      "sourceEntries": 47919,
+      "jastrowEntries": 32508,
+      "krupnikEntries": 15407,
+      "candidatePairs": 3401,
+      "runtimeRuleHandledCandidates": 2448,
+      "ambiguityFlaggedExactCandidates": 410,
+      "nonExactSemanticCandidates": 543,
+      "rejectedKnownCandidates": 214,
+      "deferredKnownCandidates": 245
+    },
+    "note": "One exact ripening alternative accepted from its shared Sanhedrin citation. The scrape candidate remains deferred pending grammatical-form review."
   },
   "seventyThirdSemanticTranche": {
     "date": "2026-12-01",
