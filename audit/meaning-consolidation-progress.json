@@ -15294,5 +15294,95 @@
       }
     ],
     "note": "Three additional source-scoped matches accepted from matching lexical sense and source context. One spelling correction is display-only; original wording remains available in source detail."
+  },
+  "sixtySecondSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU13403",
+        "jastrow": "O00538",
+        "krupnikGloss": "grey colour",
+        "jastrowGloss": "grey color",
+        "evidence": "Both entries cite Tosefta Negaim I:4 for the same grey-color appearance (מראה סיבות). Jastrow's separate grey-hair example is retained as a distinct alternative."
+      },
+      {
+        "krupnik": "KRU19298",
+        "jastrow": "U01630",
+        "krupnikGloss": "hypotecary obligation",
+        "jastrowGloss": "hypothecary obligation",
+        "evidence": "Both entries cite Bava Metzia 4b for שעבוד קרקעות, the legal hypothecary obligation. The mapping is limited to this alternative in Jastrow's longer sense; pledge and landed-security wording remains available. Krupnik's obvious spelling error is corrected in unified display only."
+      },
+      {
+        "krupnik": "KRU17616",
+        "jastrow": "S01816",
+        "krupnikGloss": "a compartment of the phylacteries",
+        "jastrowGloss": "a compartment of the T’fillin",
+        "evidence": "Both entries cite Tosefta Kelim Bava Batra IV:1 for the compartment of tefillin. Jastrow's other senses for fig-harvest and packed figs remain separate."
+      },
+      {
+        "krupnik": "KRU17620",
+        "jastrow": "S01821",
+        "krupnikGloss": "capsule of the phylacteries",
+        "jastrowGloss": "the capsule of the T’fillin",
+        "evidence": "Both entries cite Kelim XVIII:8 for the capsule of tefillin. The mapping applies only to the fourth sense and leaves cutting, stipulation, and cut-fruit senses distinct."
+      },
+      {
+        "krupnik": "KRU18143",
+        "jastrow": "T00595",
+        "krupnikGloss": "sleeping accomodation",
+        "jastrowGloss": "sleeping accommodation",
+        "evidence": "Both entries cite Yerushalmi Shabbat XX:17 for sleeping accommodation (ריבעה בבי מדרשא). Krupnik's spelling error is corrected in unified display only."
+      },
+      {
+        "krupnik": "KRU00116",
+        "jastrow": "A00182",
+        "krupnikGloss": "unbewitched",
+        "jastrowGloss": "unbewitched! may no harm befall you!",
+        "evidence": "Both entries cite Yerushalmi Avodah Zarah I, end, 40b for the same Greek apotropaic expression ἀβάσκαντα / אבסקנטה."
+      },
+      {
+        "krupnik": "KRU14990",
+        "jastrow": "Q00046",
+        "krupnikGloss": "semi-circular turret",
+        "jastrowGloss": "semicircular turret",
+        "evidence": "Both entries cite Eruvin V:1 for the semicircular turret in a city wall. Jastrow's further description elaborates the same architectural feature."
+      },
+      {
+        "krupnik": "KRU15919",
+        "jastrow": "Q01676",
+        "krupnikGloss": "royal lifeguard",
+        "jastrowGloss": "one of the royal life-guard",
+        "evidence": "Both entries cite Exodus Rabbah 37 for a royal life-guard; the difference is only wording/spacing."
+      },
+      {
+        "krupnik": "KRU16381",
+        "jastrow": "R00311",
+        "krupnikGloss": "Sidon in Phoenicia",
+        "jastrowGloss": "Sidon (Zaidan)",
+        "evidence": "Both entries cite Tosefta Yevamot XIV:7 for the place-name Sidon in Phoenicia. Jastrow's entry also gives the variant Zaidan."
+      },
+      {
+        "krupnik": "KRU16530",
+        "jastrow": "R00590",
+        "krupnikGloss": "shrivelled fruits",
+        "jastrowGloss": "shrivelled fruit",
+        "evidence": "Both entries cite Yerushalmi Terumot II:1 for shrivelled fruit (דרך התפח לצמוק ואין דרך הצמק לתפוח)."
+      }
+    ],
+    "displayCorrections": [
+      {
+        "source": "KRU19298",
+        "from": "hypotecary obligation",
+        "to": "hypothecary obligation",
+        "reason": "Obvious spelling error in the English gloss."
+      },
+      {
+        "source": "KRU18143",
+        "from": "sleeping accomodation",
+        "to": "sleeping accommodation",
+        "reason": "Obvious spelling error in the English gloss."
+      }
+    ],
+    "note": "Ten additional source-specific matches accepted from identical cited passages. Jastrow's separate alternatives and numbered senses remain separate; the two spelling fixes affect only unified display."
   }
 }
