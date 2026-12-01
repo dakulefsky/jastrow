@@ -6698,14 +6698,17 @@
       }
     ],
     "policy": "Rejected and deferred pairs are excluded from the pending discovery queue but remain recorded here with their source refs and rationale. Reconsider only with new source evidence.",
-    "reviewedSourceAlternativePairsAdded": 2,
+    "reviewedSourceAlternativePairsAdded": 5,
     "latestSourceAlternativeReview": {
       "date": "2026-12-01",
       "pairs": [
-        {"krupnik": "KRU03321", "jastrow": "B01239", "krupnikAlternative": "sure", "jastrowAlternative": "sure"},
-        {"krupnik": "KRU03321", "jastrow": "B01239", "krupnikAlternative": "evident", "jastrowAlternative": "evident"}
+        {"krupnik": "KRU08025", "jastrow": "I00466", "krupnikAlternative": "order", "jastrowAlternative": "order"},
+        {"krupnik": "KRU08025", "jastrow": "I00466", "krupnikAlternative": "arrangement", "jastrowAlternative": "arrangement"},
+        {"krupnik": "KRU13912", "jastrow": "O01423", "krupnikAlternative": "scribe", "jastrowAlternative": "scribe"},
+        {"krupnik": "KRU13912", "jastrow": "O01423", "krupnikAlternative": "copyist", "jastrowAlternative": "copyist"},
+        {"krupnik": "KRU20002", "jastrow": "V00821", "krupnikAlternative": "grasp", "jastrowAlternative": "grasp"}
       ],
-      "rationale": "Two exact phrase-level alternatives approved because both entries cite Yerushalmi Pesachim II:29b for the sure/evident sense."
+      "rationale": "Five exact phrase-level alternatives approved where the same source examples support the order/arrangement, scribe/copyist, and hand-grasp senses."
     },
     "deferredSourceGlossPairsAdded": 8,
     "latestDeferredReview": {
@@ -6754,7 +6757,7 @@
       ],
       "rationale": "Eight unresolved sense relationships retained for round two; exact accepted alternatives stay separately mapped."
     },
-    "rejectedSourceGlossPairsAdded": 4,
+    "rejectedSourceGlossPairsAdded": 5,
     "latestRejectedReview": {
       "date": "2026-12-01",
       "pairs": [
@@ -6777,9 +6780,14 @@
           "refs": ["KRU03321", "B01239"],
           "glosses": ["sound, firm", "sound, sure, evident"],
           "reason": "Krupnik's sense 1 means physically firm/unbroken, while Jastrow's sense 2 uses sound to mean certain/evident."
+        },
+        {
+          "refs": ["KRU08025", "I00466"],
+          "glosses": ["order, arrangement", "order, array, order of battle; arrangement"],
+          "reason": "The residual candidate pairs Jastrow's specific military 'order of battle' with Krupnik's general order/arrangement sense."
         }
       ],
-      "rationale": "The current review rejects general-versus-specific, component-versus-container, legal-versus-figurative, and physical-versus-certainty false matches."
+      "rationale": "The current review rejects general-versus-specific, component-versus-container, legal-versus-figurative, physical-versus-certainty, and military-versus-general-order false matches."
     }
   },
   "thirtyEighthReviewedTranche": {
@@ -15470,6 +15478,85 @@
       }
     ],
     "note": "One additional source-specific agricultural term match accepted; no other low-overlap candidates from this slice were promoted without stronger source evidence."
+  },
+  "seventySixthSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU08025",
+        "jastrow": "I00466",
+        "krupnikGloss": "order; arrangement",
+        "jastrowGloss": "order; arrangement",
+        "evidence": "Both cite Exodus Rabbah 8 for bringing the plagues in the stated order. Only these alternatives are mapped; Jastrow's distinct 'order of battle' phrase remains separate."
+      },
+      {
+        "krupnik": "KRU13912",
+        "jastrow": "O01423",
+        "krupnikGloss": "scribe; copyist",
+        "jastrowGloss": "scribe; copyist",
+        "evidence": "Both cite Avodah Zarah 10a for the scribe/copyist expression. Jastrow's separately numbered teacher/scholar sense remains distinct."
+      },
+      {
+        "krupnik": "KRU20002",
+        "jastrow": "V00821",
+        "krupnikGloss": "grasp",
+        "jastrowGloss": "grasp",
+        "evidence": "Both cite Chullin 44a for כדי תפיסת יד, the space covered by a hand's grasp. The broader seizing/possession alternatives are not mapped."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU08025",
+        "jastrow": "I00466",
+        "krupnikGloss": "order, arrangement",
+        "jastrowGloss": "order, array, order of battle; arrangement",
+        "reason": "The residual candidate pairs Jastrow's specific military 'order of battle' alternative with Krupnik's general order/arrangement sense; the separate order and arrangement alternatives are already mapped."
+      }
+    ],
+    "roundTwoCandidates": [
+      {
+        "krupnik": "KRU08025",
+        "jastrow": "I00466",
+        "candidateGloss": "order of battle",
+        "reason": "This phrase is tied to army array and warfare; do not absorb it into the general order/arrangement mapping without a matching source passage."
+      },
+      {
+        "krupnik": "KRU13912",
+        "jastrow": "O01423",
+        "candidateGloss": "teacher",
+        "reason": "Jastrow and Krupnik number the teacher sense separately from scribe/copyist, and their cited examples differ."
+      },
+      {
+        "krupnik": "KRU20002",
+        "jastrow": "V00821",
+        "candidateGloss": "seizing",
+        "reason": "The shared Chullin citation supports hand-grasp extent, not necessarily legal possession or seizure."
+      },
+      {
+        "krupnik": "KRU10274",
+        "jastrow": "L00531",
+        "candidateGlosses": ["tongue", "language"],
+        "reason": "Jastrow's broader entry also covers bodily tongue, expression, meaning, and version; compare the source passages before mapping the overlapping words."
+      },
+      {
+        "krupnik": "KRU19878",
+        "jastrow": "V00601",
+        "candidateGlosses": ["teaching", "study"],
+        "reason": "The definitions overlap, but the entries cite different passages for instruction and study; check each alternative against its source context."
+      }
+    ],
+    "inventoryAfter": {
+      "sourceEntries": 47919,
+      "jastrowEntries": 32508,
+      "krupnikEntries": 15407,
+      "candidatePairs": 3397,
+      "runtimeRuleHandledCandidates": 2449,
+      "ambiguityFlaggedExactCandidates": 405,
+      "nonExactSemanticCandidates": 543,
+      "rejectedKnownCandidates": 216,
+      "deferredKnownCandidates": 245
+    },
+    "note": "Five phrase-level mappings accepted across three source pairs. One military-versus-general-order residual match was rejected; five adjacent senses remain separate for round two because their referents or source contexts differ."
   },
   "seventyFifthSemanticTranche": {
     "date": "2026-12-01",
