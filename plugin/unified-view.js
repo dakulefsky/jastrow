@@ -2221,6 +2221,7 @@
   ["KRU15200","Q00429","to turn one's head","to turn, twist","Queue-only suppression: this exact source pair is already consolidated by the reviewed mapping. The candidate builder splits Jastrow's coordinated 'to turn, twist' gloss and re-queues its 'to turn' fragment against the full Krupnik gloss; that fragment is not a new unresolved sense."],
   ["KRU12825","N00944","marching das Fortziehen","moving, marching","Queue-only suppression: this exact source pair is already consolidated by the reviewed mapping. The candidate builder re-queues the coordinated 'moving, marching' wording as a weak overlap even though both entries cite Menachot 95a for the same נסיעה phrase."],
   ["KRU14380","P00539","separation. deed of partiton","separation, deed of partition","Queue-only suppression: this exact source pair is already consolidated by the reviewed mapping. The remaining candidate is only the same deed-of-partition definition, with the original Krupnik typo corrected in the unified display."],
+  ["KRU09128","K00249","the planet Mercury","planet","Rejected: Jastrow gives the general celestial category 'planet', while Krupnik identifies the specific planet Mercury. A species is narrower than the general class and should remain distinct."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU04957","D01098","threshing","threshing","Deferred: KRU04957 and KRU05527 both contain a threshing gloss with overlapping source evidence. The current pairwise grouping yields separate result groups if both are linked to the same Jastrow record. Keep KRU04957 unmapped for Phase 2; map the fuller KRU05527 entry and preserve its separate threshing-time sense."],
@@ -2496,6 +2497,8 @@
   ["KRU12532","N00448","a nazarite for life","Nazarite","Deferred: 'a Nazarite for life' is a specific lifelong category, while Jastrow's candidate is the broader 'Nazarite'; the source citations differ. Do not treat a subtype as automatically interchangeable with the general category."],
   ["KRU18725","U00511","the best","best portion","Deferred: Jastrow's phrase is the noun 'best portion'; Krupnik's gloss is the superlative 'the best'. They may overlap in context, but the grammatical/referential distinction needs Phase 2 review."],
   ["KRU18656","U00373","to swim","to roam, fly, swim, row","Deferred: both glosses contain 'swim', but Jastrow's citations for this Qal sense concern floating/roaming and flying, while Krupnik's Qal gloss cites the Beitzah swimming-on-water passage that matches Jastrow's separate U00372 entry. Keep this cross-record candidate for Phase 2."],
+  ["KRU00466","A00688","oath","the act of administering an oath, swearing, imprecation","Deferred: the entries share Targum Yerushalmi Leviticus V:4, but Jastrow describes the act of administering/swaring an oath while Krupnik gives the pledge itself. Keep the action-versus-object distinction until the source context establishes a one-to-one sense."],
+  ["KRU16807","S00321","tunic","a tunic with short sleeves","Deferred: Jastrow cites Leviticus Rabbah 37 for a short-sleeved tunic, while Krupnik cites Yerushalmi Shabbat VI:8 for a garment called קולבין. The headword relation is plausible, but the cited uses do not yet establish that the same garment sense is intended."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -3345,6 +3348,17 @@
   ["KRU19762","V00423","the last letter of the alphabet","the letter Tav"],
   // Both entries cite Yerushalmi Bava Kamma II:2d for legal warning (העדאה).
   ["KRU05987","E00714","warning","warning given to the owner of a mischievous animal"],
+
+  // Both cite Midrash Tehillim to Psalm 15:1 for the same pounded-wheat delicacy.
+  ["KRU09910","K01365","pounded wheat","bread or pastry made of pounded wheat"],
+  // Both cite Bekhorot 45b for a dwarf as small as a finger.
+  ["KRU01861","A02854","dwarf","dwarf of the smallest size"],
+  // Both cite Targum Psalms 136:13 for the divisions/parts of the sea.
+  ["KRU16400","R00356","part","part.—Pl."],
+  // Both cite Yerushalmi Taanit III:66d for flax damaged by sprouting.
+  ["KRU15856","Q01558","bad crop (through sprouting)","sprouting"],
+  // Both describe the Temple's shofar-shaped donation boxes (Tosefta Shekalim III:2 / Shekalim VI).
+  ["KRU18723","U00509","box","horn-shaped box"],
 
 ];
  const alternativePairsByRef=new Map();
