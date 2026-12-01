@@ -3327,6 +3327,9 @@
   // Both entries cite Megillah 30b for the Haftarah read after the Pentateuch.
   ["KRU06002","E00730","prophetic lessons read in Synagogue after the reading from the Pentateuch","Haftarah, prophetic lesson"],
 
+  // Both entries cite Yerushalmi Peah III:17c for selecting tender onions/greens in the field.
+  ["KRU11329","M01293","selecting the greens","selecting the green and tender onions in the bed"],
+
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
