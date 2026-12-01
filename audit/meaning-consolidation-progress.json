@@ -15078,5 +15078,18 @@
       }
     ],
     "note": "One source-scoped Hifil equivalence accepted from the identical Yoma I:7 citation. Other Nithpael senses in the same source records remain separate."
+  },
+  "fiftyThirdSemanticTranche": {
+    "date": "2026-12-01",
+    "rejected": [
+      {
+        "krupnik": "KRU19742",
+        "jastrow": "V00402",
+        "krupnikGloss": "crowfoot",
+        "jastrowGloss": "root of crowfoot",
+        "reason": "The Jastrow source defines the cited item specifically as the root of crowfoot, while Krupnik identifies the plant itself as crowfoot. A plant part and the whole plant are related but not synonymous; preserve the distinction."
+      }
+    ],
+    "note": "One clear plant-part-versus-whole-plant false positive recorded in the discovery decision registry. Candidate inventory and validation must be regenerated on this commit before treating updated counts as current."
   }
 }
