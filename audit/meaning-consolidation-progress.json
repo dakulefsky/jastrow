@@ -15104,5 +15104,18 @@
       }
     ],
     "note": "One high-confidence source-scoped semantic equivalence added from the regenerated inventory. The exact shared Yevamot III:9 citation supports the same levirate relationship; retain Krupnik's fuller qualification in the unified display."
+  },
+  "fiftyFifthInventoryCleanup": {
+    "date": "2026-12-01",
+    "rejected": [
+      {
+        "krupnik": "KRU08415",
+        "jastrow": "J00058",
+        "krupnikGloss": "husband’s brother, who in the case of his brother dying without issue marries his wife",
+        "jastrowGloss": "husband’s brother, brother-in-law",
+        "reason": "The runtime already consolidates the exact shared reader phrase with Krupnik's fuller levirate definition. The candidate builder was separately surfacing a weak off-diagonal overlap between Jastrow's husband’s-brother phrase and Krupnik's explanatory relative clause. The clause qualifies the same legal relationship rather than defining a second sense, so reject only this exact full-gloss candidate."
+      }
+    ],
+    "note": "This queue-only rejection does not alter the accepted runtime mapping or source display. Regenerate the inventory and rerun validations before updating candidate totals."
   }
 }
