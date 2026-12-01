@@ -3413,6 +3413,18 @@
   ["KRU09844","K01257","to outweigh","to outweigh"],
   // Both cite Shevuot II:3 for staying/tarrying through the prostration interval.
   ["KRU18601","U00299","to tarry","tarry"],
+  // Both entries identify the same basic plastering action; their cited examples remain in the source records.
+  ["KRU07788","I00140","to plaster","to plaster"],
+  // Both cite Targum Ruth 4:8 for loosening/removing the shoe.
+  ["KRU08069","I00520","to untie","untie"],
+  // Both cite Leviticus Rabbah for the Law described as an heirloom.
+  ["KRU08847","J00621","heirloom","heirloom"],
+  // Both cite Kiddushin 72b for presumed legitimate descent.
+  ["KRU09884","K01329","legitimacy","legitimacy"],
+  // Both cite Lamentations Rabbah (R. Abba 2) for returning to the right conduct.
+  ["KRU10791","M00461","the right conduct","the right conduct"],
+  // Both cite Targum Deuteronomy 13:15 for the sense true/correct.
+  ["KRU09295","K00506","true","true"],
   // Both cite Sabbath 62b for drinking through these tubes.
   ["KRU17490","S01590","drinking tubes","drinking tubes"],
   // Both number leather thong as sense 2 and cite Kelim XVI:4.
