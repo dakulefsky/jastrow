@@ -15267,5 +15267,32 @@
       }
     ],
     "note": "These are not new semantic rejections: they suppress only residual inventory rows for already accepted source-scoped mappings. Runtime grouping and original source details remain unchanged."
+  },
+  "sixtyFirstSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU08173",
+        "jastrow": "I00642",
+        "krupnikGloss": "to grow dim",
+        "jastrowGloss": "to grow faint, to die out, be extinguished",
+        "evidence": "Both entries cite the same Yerushalmi Shabbat I:3 expression אילין בעיין דיטפי בוצינא, where the lamp is to grow dim. Jastrow's broader coordinated wording and Krupnik's concise gloss describe the same intransitive Qal sense; the mapping is source-scoped and does not affect the separate causative or Ithpeel senses."
+      },
+      {
+        "krupnik": "KRU11537",
+        "jastrow": "M01662",
+        "krupnikGloss": "descendant of a bastard",
+        "jastrowGloss": "descendant of a mamzer, belonging to the mamzer class",
+        "evidence": "Both entries cite Kiddushin IV:1 for a descendant of a mamzer. 'Bastard' is the English equivalent of mamzer here; the mapping does not merge the separate parent/legal-status senses."
+      },
+      {
+        "krupnik": "KRU12279",
+        "jastrow": "M03073",
+        "krupnikGloss": "to speak metaphorically",
+        "jastrowGloss": "to speak mataphorically, recite a mashal",
+        "evidence": "Both entries cite Targum Ezekiel 12:23 for the verb מתל in the sense of speaking in parables/metaphorically. Jastrow's 'mataphorically' is an obvious typographical error corrected only in the unified display; its separate senses 'to banter/sneer' and 'to compare' remain separate."
+      }
+    ],
+    "note": "Three additional source-scoped matches accepted from matching lexical sense and source context. One spelling correction is display-only; original wording remains available in source detail."
   }
 }
