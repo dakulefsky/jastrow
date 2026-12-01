@@ -4604,7 +4604,7 @@ assert.match(shrivelledFruitGloss.text,/shrivelled fruit/i,'the shrivelled-fruit
 
 const virginOilGloss=verifyPhaseOneAlternative('KRU01571','A02373','virgin oil','oil that runs off without pressing, virgin oil');
 assert.match(virginOilGloss.text,/virgin oil/i,'the virgin-oil product gloss should consolidate');
-const stibiumGloss=verifyPhaseOneAlternative('KRU09256','K00238','a paint for the eye-lids','a powder used for painting the eye-lids, stibium');
+const stibiumGloss=verifyPhaseOneAlternative('KRU09256','K00238','a paint for the eye-lids','a powder used for painting the eye-lids');
 assert.match(stibiumGloss.text,/eye-lids/i,'the stibium eye-paint gloss should consolidate');
 const youngBirdGloss=verifyPhaseOneAlternative('KRU12700','N00729','young bird','young birds found near their nests');
 assert.match(youngBirdGloss.text,/young bird/i,'the young-bird legal category should consolidate');
