@@ -73,7 +73,6 @@
   ['M03073::to speak mataphorically, recite a mashal','to speak metaphorically, recite a mashal'],
   ['KRU19298::hypotecary obligation','hypothecary obligation'],
   ['KRU18143::sleeping accomodation','sleeping accommodation'],
-  ['KRU15603::to roll onself','to roll oneself'],
   ['KRU16989::stomach of birds','the thick muscular stomach of birds, craw'],
   ['T00015::appearance in the temple, pilgrimage','appearance in the Temple (on the three festivals)'],
   ['B00794::to be early, produce first fruits','to be first in ripening'],
