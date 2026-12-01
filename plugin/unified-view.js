@@ -2223,6 +2223,7 @@
   ["KRU14380","P00539","separation. deed of partiton","separation, deed of partition","Queue-only suppression: this exact source pair is already consolidated by the reviewed mapping. The remaining candidate is only the same deed-of-partition definition, with the original Krupnik typo corrected in the unified display."],
   ["KRU09128","K00249","the planet Mercury","planet","Rejected: Jastrow gives the general celestial category 'planet', while Krupnik identifies the specific planet Mercury. A species is narrower than the general class and should remain distinct."],
   ["KRU17490","S01590","drinking tubes","drinking tubes, a cup with tubes for several persons to drink from","Rejected: the residual overlap pairs Krupnik's tubes with Jastrow's complete coordinated gloss. Jastrow's 'drinking tubes' alternative is already mapped; the remaining cup-with-tubes alternative names the container, not the tubes themselves."],
+  ["KRU15977","Q01785","profit, usufruct","fruit, produce; fruition, usufruct; profit, interest","Rejected: Jastrow's usufruct is the legal right to enjoy property income (for example, Gittin 47b and Ketubot 9:1), while Krupnik's cited Peah I:1 example uses fruit/profit figuratively for the reward of good deeds in this world. The shared English gloss does not establish the same sense."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU04957","D01098","threshing","threshing","Deferred: KRU04957 and KRU05527 both contain a threshing gloss with overlapping source evidence. The current pairwise grouping yields separate result groups if both are linked to the same Jastrow record. Keep KRU04957 unmapped for Phase 2; map the fuller KRU05527 entry and preserve its separate threshing-time sense."],
@@ -2500,6 +2501,9 @@
   ["KRU18656","U00373","to swim","to roam, fly, swim, row","Deferred: both glosses contain 'swim', but Jastrow's citations for this Qal sense concern floating/roaming and flying, while Krupnik's Qal gloss cites the Beitzah swimming-on-water passage that matches Jastrow's separate U00372 entry. Keep this cross-record candidate for Phase 2."],
   ["KRU00466","A00688","oath","the act of administering an oath, swearing, imprecation","Deferred: the entries share Targum Yerushalmi Leviticus V:4, but Jastrow describes the act of administering/swaring an oath while Krupnik gives the pledge itself. Keep the action-versus-object distinction until the source context establishes a one-to-one sense."],
   ["KRU16807","S00321","tunic","a tunic with short sleeves","Deferred: Jastrow cites Leviticus Rabbah 37 for a short-sleeved tunic, while Krupnik cites Yerushalmi Shabbat VI:8 for a garment called קולבין. The headword relation is plausible, but the cited uses do not yet establish that the same garment sense is intended."],
+  ["KRU06259","G00093","crimson","crimson; crocus; crimson","Deferred: the entries include a shared crimson-color idea but Jastrow also describes colored silk/material, and the cited source numbering differs. Compare the source passages and scope before mapping the color word."],
+  ["KRU12482","N00359","stranger, gentile","strange; stranger; gentile","Deferred: the shared Shabbat 65b citation concerns גופא נוכראה ('another person's body'), not a person as a stranger or gentile; the other examples differ. Review the source senses before mapping."],
+  ["KRU10936","M00695","seat, session","seat, dwelling; session","Deferred: the Bava Batra 165b example supports the mapped 'session' alternative, but does not establish that the remaining 'seat' alternative is the same sense. Keep it for round two."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
@@ -3380,6 +3384,8 @@
   ["KRU15829","Q01504","crack","crack"],
   // Both cite Targum Psalms 8:2 (Hebrew numbering: 8:10) for the exalted sense.
   ["KRU19870","V00590","exalted","exalted"],
+  // Both cite Bava Batra 165b for a legal session of three judges.
+  ["KRU10936","M00695","session","session"],
   // Both cite Sabbath 62b for drinking through these tubes.
   ["KRU17490","S01590","drinking tubes","drinking tubes"],
   // Both number leather thong as sense 2 and cite Kelim XVI:4.
