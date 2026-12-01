@@ -15464,5 +15464,18 @@
       }
     ],
     "note": "Five further source-specific gloss matches accepted from the same cited passages. Existing separate senses within each source entry remain distinct."
+  },
+  "sixtySixthSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU11329",
+        "jastrow": "M01293",
+        "krupnikGloss": "selecting the greens",
+        "jastrowGloss": "selecting the green and tender onions in the bed",
+        "evidence": "Both entries cite Yerushalmi Peah III:17c for מירוג and the same practice of thinning/selecting tender onion greens for market while leaving the drier ones for the threshing floor. Jastrow specifies the crop; Krupnik gives the concise action."
+      }
+    ],
+    "note": "One additional source-specific agricultural term match accepted; no other low-overlap candidates from this slice were promoted without stronger source evidence."
   }
 }
