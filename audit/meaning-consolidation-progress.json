@@ -6698,13 +6698,14 @@
       }
     ],
     "policy": "Rejected and deferred pairs are excluded from the pending discovery queue but remain recorded here with their source refs and rationale. Reconsider only with new source evidence.",
-    "reviewedSourceAlternativePairsAdded": 1,
+    "reviewedSourceAlternativePairsAdded": 2,
     "latestSourceAlternativeReview": {
       "date": "2026-12-01",
       "pairs": [
-        {"krupnik": "KRU02710", "jastrow": "B01347", "krupnikAlternative": "ripening", "jastrowAlternative": "ripening"}
+        {"krupnik": "KRU03321", "jastrow": "B01239", "krupnikAlternative": "sure", "jastrowAlternative": "sure"},
+        {"krupnik": "KRU03321", "jastrow": "B01239", "krupnikAlternative": "evident", "jastrowAlternative": "evident"}
       ],
-      "rationale": "One exact phrase-level alternative approved because both sources cite Sanhedrin 95b for the season of fruit ripening."
+      "rationale": "Two exact phrase-level alternatives approved because both entries cite Yerushalmi Pesachim II:29b for the sure/evident sense."
     },
     "deferredSourceGlossPairsAdded": 8,
     "latestDeferredReview": {
@@ -6753,7 +6754,7 @@
       ],
       "rationale": "Eight unresolved sense relationships retained for round two; exact accepted alternatives stay separately mapped."
     },
-    "rejectedSourceGlossPairsAdded": 3,
+    "rejectedSourceGlossPairsAdded": 4,
     "latestRejectedReview": {
       "date": "2026-12-01",
       "pairs": [
@@ -6771,9 +6772,14 @@
           "refs": ["KRU15977", "Q01785"],
           "glosses": ["profit, usufruct", "fruit, produce; fruition, usufruct; profit, interest"],
           "reason": "Jastrow's usufruct is the legal right to enjoy property income; Krupnik's Peah I:1 example uses fruit/profit figuratively for reward in this world."
+        },
+        {
+          "refs": ["KRU03321", "B01239"],
+          "glosses": ["sound, firm", "sound, sure, evident"],
+          "reason": "Krupnik's sense 1 means physically firm/unbroken, while Jastrow's sense 2 uses sound to mean certain/evident."
         }
       ],
-      "rationale": "The current review rejects a general-versus-specific pair, a component-versus-container pair, and a shared English gloss with distinct legal and figurative senses."
+      "rationale": "The current review rejects general-versus-specific, component-versus-container, legal-versus-figurative, and physical-versus-certainty false matches."
     }
   },
   "thirtyEighthReviewedTranche": {
@@ -15464,6 +15470,38 @@
       }
     ],
     "note": "One additional source-specific agricultural term match accepted; no other low-overlap candidates from this slice were promoted without stronger source evidence."
+  },
+  "seventyFifthSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU03321",
+        "jastrow": "B01239",
+        "krupnikGloss": "sure; evident",
+        "jastrowGloss": "sure; evident",
+        "evidence": "Both cite Yerushalmi Pesachim II:29b for the certainty/evidence sense. Only these alternatives from Jastrow's second sense are mapped."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU03321",
+        "jastrow": "B01239",
+        "krupnikGloss": "sound, firm",
+        "jastrowGloss": "sound, sure, evident",
+        "reason": "Krupnik sense 1 means physically firm/unbroken; Jastrow sense 2 uses sound to mean certain/evident. Jastrow's separate sense 3 is the physical match."
+      }
+    ],
+    "inventoryAfter": {
+      "sourceEntries": 47919,
+      "jastrowEntries": 32508,
+      "krupnikEntries": 15407,
+      "candidatePairs": 3399,
+      "ambiguityFlaggedExactCandidates": 408,
+      "nonExactSemanticCandidates": 543,
+      "rejectedKnownCandidates": 215,
+      "deferredKnownCandidates": 245
+    },
+    "note": "Two certainty alternatives accepted from their shared Yerushalmi citation; the surface overlap on 'sound' was rejected because the numbered senses differ."
   },
   "seventyFourthSemanticTranche": {
     "date": "2026-12-01",
