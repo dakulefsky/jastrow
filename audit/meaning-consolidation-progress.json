@@ -6698,60 +6698,18 @@
       }
     ],
     "policy": "Rejected and deferred pairs are excluded from the pending discovery queue but remain recorded here with their source refs and rationale. Reconsider only with new source evidence.",
-    "reviewedSourceAlternativePairsAdded": 8,
+    "reviewedSourceAlternativePairsAdded": 6,
     "latestSourceAlternativeReview": {
       "date": "2026-12-01",
       "pairs": [
-        {
-          "krupnik": "KRU04262",
-          "jastrow": "C00877",
-          "krupnikAlternative": "to congeal",
-          "jastrowAlternative": "to congeal"
-        },
-        {
-          "krupnik": "KRU04262",
-          "jastrow": "C00877",
-          "krupnikAlternative": "to become solid",
-          "jastrowAlternative": "become solid"
-        },
-        {
-          "krupnik": "KRU04033",
-          "jastrow": "C00622",
-          "krupnikAlternative": "huge vessel",
-          "jastrowAlternative": "a huge vessel"
-        },
-        {
-          "krupnik": "KRU16829",
-          "jastrow": "S00371",
-          "krupnikAlternative": "the flat part",
-          "jastrowAlternative": "flat part"
-        },
-        {
-          "krupnik": "KRU06977",
-          "jastrow": "H00517",
-          "krupnikAlternative": "apple",
-          "jastrowAlternative": "apple"
-        },
-        {
-          "krupnik": "KRU06977",
-          "jastrow": "H00517",
-          "krupnikAlternative": "apple-tree",
-          "jastrowAlternative": "apple-tree"
-        },
-        {
-          "krupnik": "KRU17490",
-          "jastrow": "S01590",
-          "krupnikAlternative": "drinking tubes",
-          "jastrowAlternative": "drinking tubes"
-        },
-        {
-          "krupnik": "KRU17119",
-          "jastrow": "S00889",
-          "krupnikAlternative": "leather thong",
-          "jastrowAlternative": "leather thong"
-        }
+        {"krupnik": "KRU03695", "jastrow": "C00255", "krupnikAlternative": "to bulge", "jastrowAlternative": "bulge"},
+        {"krupnik": "KRU15449", "jastrow": "Q00847", "krupnikAlternative": "explanation", "jastrowAlternative": "explanation"},
+        {"krupnik": "KRU15449", "jastrow": "Q00847", "krupnikAlternative": "commentary", "jastrowAlternative": "commentary"},
+        {"krupnik": "KRU15829", "jastrow": "Q01504", "krupnikAlternative": "split", "jastrowAlternative": "split"},
+        {"krupnik": "KRU15829", "jastrow": "Q01504", "krupnikAlternative": "crack", "jastrowAlternative": "crack"},
+        {"krupnik": "KRU19870", "jastrow": "V00590", "krupnikAlternative": "exalted", "jastrowAlternative": "exalted"}
       ],
-      "rationale": "Six exact alternative-level pairings approved from matching source citations or the same numbered source sense. Where one source gloss contains multiple meanings, only supported alternatives are mapped; unrelated senses remain separate for the second review round."
+      "rationale": "Six exact alternative-level pairings approved from matching source wording and citations. Where one source gloss contains multiple meanings, only supported alternatives are mapped; unrelated senses remain separate for the second review round."
     },
     "deferredSourceGlossPairsAdded": 2,
     "latestDeferredReview": {
@@ -15476,6 +15434,51 @@
       }
     ],
     "note": "One additional source-specific agricultural term match accepted; no other low-overlap candidates from this slice were promoted without stronger source evidence."
+  },
+  "seventyFirstSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU03695",
+        "jastrow": "C00255",
+        "krupnikGloss": "to bulge",
+        "jastrowGloss": "bulge",
+        "evidence": "Both define a wall inclining or bulging toward the public road in the Moed Katan source passage; the editions cite differing page numbers (Moed Katan 7a / 13a), which are preserved in the original entries."
+      },
+      {
+        "krupnik": "KRU15449",
+        "jastrow": "Q00847",
+        "krupnikGloss": "explanation; commentary",
+        "jastrowGloss": "explanation; commentary",
+        "evidence": "Both cite Bava Batra 52a for interpreting a person's declaration. Jastrow's separate directness/explicitness sense remains distinct."
+      },
+      {
+        "krupnik": "KRU15829",
+        "jastrow": "Q01504",
+        "krupnikGloss": "split; crack",
+        "jastrowGloss": "split; crack",
+        "evidence": "Both quote לא קשר ולא פקע for a crack in timber and also cite the split/crack caused in a bone in Pesachim 84b. Jastrow's separate splinter/fragment wording is not mapped."
+      },
+      {
+        "krupnik": "KRU19870",
+        "jastrow": "V00590",
+        "krupnikGloss": "exalted",
+        "jastrowGloss": "exalted",
+        "evidence": "Both cite Targum Psalms 8:2 (Hebrew verse numbering 8:10) for the exalted sense. Jastrow's separate suspended, high, and fortified alternatives remain distinct."
+      }
+    ],
+    "inventoryAfter": {
+      "sourceEntries": 47919,
+      "jastrowEntries": 32508,
+      "krupnikEntries": 15407,
+      "candidatePairs": 3410,
+      "runtimeRuleHandledCandidates": 2446,
+      "ambiguityFlaggedExactCandidates": 421,
+      "nonExactSemanticCandidates": 543,
+      "rejectedKnownCandidates": 213,
+      "deferredKnownCandidates": 239
+    },
+    "note": "Six narrow alternative-level mappings accepted across four source pairs. Remaining gloss alternatives are left unmerged where their scope is broader or evidence differs."
   },
   "seventiethSemanticTranche": {
     "date": "2026-12-01",
