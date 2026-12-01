@@ -15159,5 +15159,32 @@
       }
     ],
     "note": "One source-grounded head-turning match accepted and one numbered-sense false positive rejected. Regenerate candidate inventories and validations on the resulting commit before refreshing totals."
+  },
+  "fiftyEighthSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU02671",
+        "jastrow": "B00692",
+        "krupnikGloss": "trimming the (olive) tree",
+        "jastrowGloss": "trimming the",
+        "evidence": "Both entries cite Sifra B'har I for trimming the olive tree. Jastrow's italicized phrase is split around the parenthetical '(olive)' and final 'tree'; Krupnik supplies the complete phrase. The mapping is limited to Jastrow's numbered sense 2, leaving its separate splitting/chopping sense untouched."
+      },
+      {
+        "krupnik": "KRU06371",
+        "jastrow": "G00328",
+        "krupnikGloss": "the Greek letter Zeta",
+        "jastrowGloss": "Zeta",
+        "evidence": "Both entries cite Genesis Rabbah 14 and identify the Greek letter Zeta. Jastrow leaves 'the Greek letter' outside italics, while Krupnik includes it in the gloss. This is the same named letter, not a general Greek-letter category."
+      },
+      {
+        "krupnik": "KRU08931",
+        "jastrow": "J00744",
+        "krupnikGloss": "an anonymous or titleless psalm",
+        "jastrowGloss": "anonymous",
+        "evidence": "Both entries cite Avodah Zarah 24b for the same anonymous/titleless psalm. Jastrow's italicized adjective is only 'anonymous', with 'or titleless psalm' outside italics; Krupnik provides the full sense. The mapping applies only to the psalm sense and does not absorb the separate orphan meaning in either entry."
+      }
+    ],
+    "note": "Three source-scoped gloss restorations accepted where Jastrow's italics split the full definition. All retain source-specific boundaries and require phrase-extractor validation."
   }
 }
