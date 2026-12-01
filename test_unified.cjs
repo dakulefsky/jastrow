@@ -132,7 +132,14 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,530,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,532,'every source-scoped alternative match must be loaded');
+
+// Jastrow's italics split these complete glosses, while the cited source and
+// Krupnik wording identify the same specific occupations.
+const wardrobeGloss=verifyPhaseOneAlternative('KRU03048','B01017','the keeper of the royal wardrobe','the keeper of the');
+assert.match(wardrobeGloss.text,/keeper of the royal wardrobe/i,'the full wardrobe occupation should display');
+const bakersGloss=verifyPhaseOneAlternative('KRU13687','O01030','bakers of wheat flour','bakers');
+assert.match(bakersGloss.text,/bakers of wheat flour/i,'the complete baker occupation should display');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
