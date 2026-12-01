@@ -15220,5 +15220,32 @@
       }
     ],
     "note": "Four additional source-grounded matches accepted. The partition correction is display-only; original source wording remains accessible. Regenerate inventory and validation before updating current totals."
+  },
+  "sixtiethInventoryCleanup": {
+    "date": "2026-12-01",
+    "rejected": [
+      {
+        "krupnik": "KRU15200",
+        "jastrow": "Q00429",
+        "krupnikGloss": "to turn one's head",
+        "jastrowGloss": "to turn, twist",
+        "reason": "Queue-only suppression: this exact source pair is already consolidated by the reviewed mapping. The candidate builder splits Jastrow's coordinated gloss and re-queues its 'to turn' fragment against the full Krupnik gloss; that fragment is not a new unresolved sense."
+      },
+      {
+        "krupnik": "KRU12825",
+        "jastrow": "N00944",
+        "krupnikGloss": "marching das Fortziehen",
+        "jastrowGloss": "moving, marching",
+        "reason": "Queue-only suppression: this exact source pair is already consolidated by the reviewed mapping. Both entries cite Menachot 95a for the same נסיעה phrase; the candidate builder's residual weak overlap is not a new candidate."
+      },
+      {
+        "krupnik": "KRU14380",
+        "jastrow": "P00539",
+        "krupnikGloss": "separation. deed of partiton",
+        "jastrowGloss": "separation, deed of partition",
+        "reason": "Queue-only suppression: this exact source pair is already consolidated by the reviewed mapping. The residual candidate is the same deed-of-partition definition, with the original Krupnik typo corrected in the unified display."
+      }
+    ],
+    "note": "These are not new semantic rejections: they suppress only residual inventory rows for already accepted source-scoped mappings. Runtime grouping and original source details remain unchanged."
   }
 }
