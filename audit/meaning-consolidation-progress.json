@@ -15477,5 +15477,61 @@
       }
     ],
     "note": "One additional source-specific agricultural term match accepted; no other low-overlap candidates from this slice were promoted without stronger source evidence."
+  },
+  "sixtySeventhSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU02152",
+        "jastrow": "A03308",
+        "krupnikGloss": "genus of locust",
+        "jastrowGloss": "a genus of edible locusts",
+        "evidence": "Both entries cite Chullin 65b for אשכף, the same genus of edible locust."
+      },
+      {
+        "krupnik": "KRU03830",
+        "jastrow": "C00398",
+        "krupnikGloss": "a shapeless mass",
+        "jastrowGloss": "lump, a shapeless or lifeless substance",
+        "evidence": "Both entries cite Yerushalmi Niddah III:50d for the embryo as a shapeless mass. This maps only Jastrow's first numbered sense."
+      },
+      {
+        "krupnik": "KRU03830",
+        "jastrow": "C00398",
+        "krupnikGloss": "unfinished vessel",
+        "jastrowGloss": "unfinished matter, a vessel wanting finishing",
+        "evidence": "Both entries cite Sanhedrin 22b for גולם as an unfinished vessel. This is a separate second-sense mapping and does not merge the shapeless-mass sense."
+      },
+      {
+        "krupnik": "KRU15603",
+        "jastrow": "Q01116",
+        "krupnikGloss": "to roll onself",
+        "jastrowGloss": "to roll one’s self",
+        "evidence": "Both entries cite Targum Esther IV:1 for the same reflexive form אִתְפַּלְפֵּל (Jastrow Ithpalp, Krupnik Ithpeel). Krupnik's spelling is corrected in unified display only."
+      },
+      {
+        "krupnik": "KRU19762",
+        "jastrow": "V00423",
+        "krupnikGloss": "the last letter of the alphabet",
+        "jastrowGloss": "the letter Tav",
+        "evidence": "Both entries cite Shabbat 55a and identify Tav as the final letter of the Hebrew alphabet."
+      },
+      {
+        "krupnik": "KRU05987",
+        "jastrow": "E00714",
+        "krupnikGloss": "warning",
+        "jastrowGloss": "warning given to the owner of a mischievous animal",
+        "evidence": "Both entries cite Yerushalmi Bava Kamma II:2d for the legal warning/העדאה sense. Jastrow's separate testimony/deposition sense remains distinct."
+      }
+    ],
+    "displayCorrections": [
+      {
+        "source": "KRU15603",
+        "from": "to roll onself",
+        "to": "to roll oneself",
+        "reason": "Obvious spelling error in the English gloss."
+      }
+    ],
+    "note": "Six additional source-specific mappings accepted. The two גולם senses are mapped independently with their separate citations; the reflexive roll mapping preserves the matching Ithpalp/Ithpeel grammatical form."
   }
 }
