@@ -69,6 +69,7 @@
   ['KRU05597::watching ownerless objects','superintendence, watching ownerless objects'],
   ['H00665::that which is sqeezed in to fill a gap, repair, insertion','stopper, insertion (to fill a gap)'],
   ['KRU04552::to let the olives shrivel','to let the olive shrivel'],
+  ['KRU14380::separation. deed of partiton','separation, deed of partition'],
   ['KRU16989::stomach of birds','the thick muscular stomach of birds, craw'],
   ['T00015::appearance in the temple, pilgrimage','appearance in the Temple (on the three festivals)'],
   ['B00794::to be early, produce first fruits','to be first in ripening'],
@@ -3267,6 +3268,15 @@
   ["KRU06371","G00328","the Greek letter Zeta","Zeta"],
   // Both entries cite Avodah Zarah 24b for an anonymous/titleless psalm; Jastrow splits the phrase across italics.
   ["KRU08931","J00744","an anonymous or titleless psalm","anonymous"],
+
+  // Both entries cite Menachot 95a for נסיעה as marching/moving from place to place.
+  ["KRU12825","N00944","marching das Fortziehen","moving, marching"],
+  // Both entries cite the Targum to Genesis 10:10 for Ctesiphon on the Tigris.
+  ["KRU17047","S00760","Ctesiphon on the bank of Tigris","Ctesiphon"],
+  // Both entries cite the coals-dimming expression גחלים עממות for becoming dim.
+  ["KRU14633","A02037","to become dim","to grow dim"],
+  // Both entries cite Bava Batra 29b for a deed of partition; correct Krupnik's obvious source typo in display.
+  ["KRU14380","P00539","separation. deed of partiton","separation, deed of partition"],
 
 ];
  const alternativePairsByRef=new Map();
