@@ -3261,6 +3261,13 @@
   // Both entries cite Pesikta Rabbati 14 for turning the head; Jastrow's object is outside the italicized verb gloss.
   ["KRU15200","Q00429","to turn one's head","to turn, twist"],
 
+  // Both entries cite Sifra B'har I for trimming the olive tree; Jastrow splits the parenthetical object across italics.
+  ["KRU02671","B00692","trimming the (olive) tree","trimming the"],
+  // Both entries cite Genesis Rabbah 14 for the Greek letter Zeta; Jastrow italicizes only the letter's name.
+  ["KRU06371","G00328","the Greek letter Zeta","Zeta"],
+  // Both entries cite Avodah Zarah 24b for an anonymous/titleless psalm; Jastrow splits the phrase across italics.
+  ["KRU08931","J00744","an anonymous or titleless psalm","anonymous"],
+
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
