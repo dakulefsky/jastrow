@@ -1,6 +1,6 @@
-# 1.11.26 — five source-backed English meaning matches
+# 1.11.26 — eleven source-backed English meaning matches
 
-The English unified dictionary now connects five additional Jastrow and Krupnik alternatives where their cited passages support the same specific meaning: a pounded-wheat delicacy, a finger-sized dwarf, a division/part, flax damage through sprouting, and a Temple donation box. Fuller source wording and separate sense boundaries remain visible. A general “planet” versus the specific planet Mercury stays distinct, and two uncertain pairs are deferred for later source review.
+The English unified dictionary now connects eleven additional Jastrow and Krupnik alternatives where source citations support the same specific meaning, including a pounded-wheat delicacy, a finger-sized dwarf, a flat part, drinking tubes, a leather thong, and a Temple donation box. Coordinated glosses for solidifying and a huge-vessel alternative are mapped only at the supported phrase level. Fuller source wording and separate sense boundaries remain visible. A general “planet” versus the specific planet Mercury stays distinct; uncertain oath and garment pairs are deferred for round two.
 
 # 1.11.25 — shared evidence-ranking rules across both editions
 
