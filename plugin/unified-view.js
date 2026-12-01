@@ -3367,6 +3367,9 @@
   ["KRU04033","C00622","huge vessel","a huge vessel"],
   // Both cite Chullin 55b for the flat part of the spleen.
   ["KRU16829","S00371","the flat part","flat part"],
+  // Both cite Leviticus Rabbah 12 for חיזור as apple and apple-tree.
+  ["KRU06977","H00517","apple","apple"],
+  ["KRU06977","H00517","apple-tree","apple-tree"],
   // Both cite Sabbath 62b for drinking through these tubes.
   ["KRU17490","S01590","drinking tubes","drinking tubes"],
   // Both number leather thong as sense 2 and cite Kelim XVI:4.
