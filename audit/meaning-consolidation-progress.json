@@ -15423,5 +15423,46 @@
       }
     ],
     "note": "These suppress only residual inventory rows for source mappings already accepted in the preceding tranche; they do not change runtime meaning grouping."
+  },
+  "sixtyFifthSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU01571",
+        "jastrow": "A02373",
+        "krupnikGloss": "virgin oil",
+        "jastrowGloss": "oil that runs off without pressing, virgin oil",
+        "evidence": "Both entries cite Leviticus Rabbah 5 for שמן אסטכטון. Jastrow's explanatory phrase and Krupnik's concise 'virgin oil' identify the same product."
+      },
+      {
+        "krupnik": "KRU09256",
+        "jastrow": "K00238",
+        "krupnikGloss": "a paint for the eye-lids",
+        "jastrowGloss": "a powder used for painting the eye-lids, stibium",
+        "evidence": "Both entries cite Chullin 88b for השחור והכחול. Jastrow identifies the material as stibium and describes its use; Krupnik gives the concise eye-paint definition."
+      },
+      {
+        "krupnik": "KRU12700",
+        "jastrow": "N00729",
+        "krupnikGloss": "young bird",
+        "jastrowGloss": "young birds found near their nests",
+        "evidence": "Both entries cite Bava Batra II:6 (23b) for ניפול הנמצא בתוך חמשים אמה. The same legal category is described more fully by Jastrow."
+      },
+      {
+        "krupnik": "KRU16656",
+        "jastrow": "S00032",
+        "krupnikGloss": "a vessel for pickling",
+        "jastrowGloss": "a vessel containing pressed or pickled substances, pressing pot",
+        "evidence": "Both entries cite Yerushalmi Terumot X:47a for קבוטין של מורייס, pots of fish pickle. The two glosses describe the same vessel and use."
+      },
+      {
+        "krupnik": "KRU06002",
+        "jastrow": "E00730",
+        "krupnikGloss": "prophetic lessons read in Synagogue after the reading from the Pentateuch",
+        "jastrowGloss": "Haftarah, prophetic lesson",
+        "evidence": "Both entries cite Megillah 30b for the Haftarah reading. This mapping is limited to Jastrow's second numbered sense and does not merge the separate farewell-address sense."
+      }
+    ],
+    "note": "Five further source-specific gloss matches accepted from the same cited passages. Existing separate senses within each source entry remain distinct."
   }
 }
