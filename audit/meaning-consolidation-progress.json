@@ -6698,19 +6698,17 @@
       }
     ],
     "policy": "Rejected and deferred pairs are excluded from the pending discovery queue but remain recorded here with their source refs and rationale. Reconsider only with new source evidence.",
-    "reviewedSourceAlternativePairsAdded": 5,
+    "reviewedSourceAlternativePairsAdded": 3,
     "latestSourceAlternativeReview": {
       "date": "2026-12-01",
       "pairs": [
-        {"krupnik": "KRU08025", "jastrow": "I00466", "krupnikAlternative": "order", "jastrowAlternative": "order"},
-        {"krupnik": "KRU08025", "jastrow": "I00466", "krupnikAlternative": "arrangement", "jastrowAlternative": "arrangement"},
-        {"krupnik": "KRU13912", "jastrow": "O01423", "krupnikAlternative": "scribe", "jastrowAlternative": "scribe"},
-        {"krupnik": "KRU13912", "jastrow": "O01423", "krupnikAlternative": "copyist", "jastrowAlternative": "copyist"},
-        {"krupnik": "KRU20002", "jastrow": "V00821", "krupnikAlternative": "grasp", "jastrowAlternative": "grasp"}
+        {"krupnik": "KRU09844", "jastrow": "K01257", "krupnikAlternative": "to overbalance", "jastrowAlternative": "to overbalance"},
+        {"krupnik": "KRU09844", "jastrow": "K01257", "krupnikAlternative": "to outweigh", "jastrowAlternative": "to outweigh"},
+        {"krupnik": "KRU18601", "jastrow": "U00299", "krupnikAlternative": "to tarry", "jastrowAlternative": "tarry"}
       ],
-      "rationale": "Five exact phrase-level alternatives approved where the same source examples support the order/arrangement, scribe/copyist, and hand-grasp senses."
+      "rationale": "Three exact phrase-level alternatives approved: overbalance/outweigh from the same weighing example, and tarry from the shared Shevuot example."
     },
-    "deferredSourceGlossPairsAdded": 8,
+    "deferredSourceGlossPairsAdded": 9,
     "latestDeferredReview": {
       "date": "2026-12-01",
       "pairs": [
@@ -6753,9 +6751,14 @@
           "refs": ["KRU03674", "C00237"],
           "glosses": ["to cut, to scrape", "to hollow out, scrape"],
           "reason": "Jastrow's candidate is Pi'el while Krupnik's gloss is unlabelled; preserve the form distinction pending source review."
+        },
+        {
+          "refs": ["KRU18601", "U00299"],
+          "glosses": ["to stay, to tarry, to stand still", "to stand still, pause; to dwell, tarry"],
+          "reason": "The shared Shevuot II:3 example supports tarrying, but Jastrow's separate stand-still phrase is supported by a passage Krupnik does not cite."
         }
       ],
-      "rationale": "Eight unresolved sense relationships retained for round two; exact accepted alternatives stay separately mapped."
+      "rationale": "Nine unresolved sense relationships retained for round two; exact accepted alternatives stay separately mapped."
     },
     "rejectedSourceGlossPairsAdded": 5,
     "latestRejectedReview": {
@@ -15478,6 +15481,45 @@
       }
     ],
     "note": "One additional source-specific agricultural term match accepted; no other low-overlap candidates from this slice were promoted without stronger source evidence."
+  },
+  "seventySeventhSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU09844",
+        "jastrow": "K01257",
+        "krupnikGloss": "to overbalance; to outweigh",
+        "jastrowGloss": "to overbalance; to outweigh",
+        "evidence": "Both cite the same Avot weighing example (numbered II:8 in Jastrow and II:12 in Krupnik) where Rabbi Eliezer tips the scale; the alternative wording is identical."
+      },
+      {
+        "krupnik": "KRU18601",
+        "jastrow": "U00299",
+        "krupnikGloss": "to tarry",
+        "jastrowGloss": "tarry",
+        "evidence": "Both cite Shevuot II:3 for remaining in the Temple through the time needed for prostration. The mapping is limited to tarrying/staying."
+      }
+    ],
+    "roundTwoCandidates": [
+      {
+        "krupnik": "KRU18601",
+        "jastrow": "U00299",
+        "candidateGloss": "to stand still",
+        "reason": "Jastrow cites Shevuot 17a for walking slowly without standing still; Krupnik's cited Shevuot II:3 passage supports the separate tarry/stay sense."
+      }
+    ],
+    "inventoryAfter": {
+      "sourceEntries": 47919,
+      "jastrowEntries": 32508,
+      "krupnikEntries": 15407,
+      "candidatePairs": 3395,
+      "runtimeRuleHandledCandidates": 2449,
+      "ambiguityFlaggedExactCandidates": 403,
+      "nonExactSemanticCandidates": 543,
+      "rejectedKnownCandidates": 216,
+      "deferredKnownCandidates": 246
+    },
+    "note": "Three narrow alternative mappings accepted. The related stand-still gloss remains separate because its source example differs."
   },
   "seventySixthSemanticTranche": {
     "date": "2026-12-01",
