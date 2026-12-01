@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,532,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,533,'every source-scoped alternative match must be loaded');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
@@ -1929,6 +1929,7 @@ assert.equal(howConsolidation[0].text,'how?, in what manner?, in what respect?',
 
 const cleanDecision=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
 const decisionKey=(a,b,x,y)=>[a,b].sort().join('|')+'::'+[cleanDecision(x),cleanDecision(y)].sort().join(' | ');
+assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU00677','A01073','because of','is it because? do you mean to say?')),'the question sense of אטו must remain distinct from its causal sense');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU08415','J00058','husband’s brother, who in the case of his brother dying without issue marries his wife','husband’s brother, brother-in-law')),'the explanatory levirate clause must not reappear as a separate weak semantic candidate');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU02911','B00899',"to recieve blows","to receive blows")),'source-verified mapping should be registered for KRU02911/B00899');
 assert(U.reviewedSourceGlossPairs.has(decisionKey('KRU18262','T00833',"to set (jewels)","to set, enchase")),'source-verified mapping should be registered for KRU18262/T00833');
@@ -4546,6 +4547,9 @@ const wardrobeGloss=verifyPhaseOneAlternative('KRU03048','B01017','the keeper of
 assert.match(wardrobeGloss.text,/keeper of the royal wardrobe/i,'the full wardrobe occupation should display');
 const bakersGloss=verifyPhaseOneAlternative('KRU13687','O01030','bakers of wheat flour','bakers');
 assert.match(bakersGloss.text,/bakers of wheat flour/i,'the complete baker occupation should display');
+
+const headTurningGloss=verifyPhaseOneAlternative('KRU15200','Q00429',"to turn one's head",'to turn, twist');
+assert.match(headTurningGloss.text,/turn one's head/i,'the source context should restore the object of the head-turning verb');
 
 verifyPhaseOneAlternative('KRU15769','Q01396','to uncover oneself','to uncover');
 verifyPhaseOneAlternative('KRU16003','Q01821','paying','paying a debt.');
