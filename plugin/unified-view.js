@@ -3370,6 +3370,16 @@
   // Both cite Leviticus Rabbah 12 for חיזור as apple and apple-tree.
   ["KRU06977","H00517","apple","apple"],
   ["KRU06977","H00517","apple-tree","apple-tree"],
+  // Both cite Moed Katan 7a / 13a for a wall bulging toward the public domain.
+  ["KRU03695","C00255","to bulge","bulge"],
+  // Both cite Bava Batra 52a for explaining a person's declaration.
+  ["KRU15449","Q00847","explanation","explanation"],
+  ["KRU15449","Q00847","commentary","commentary"],
+  // Both cite Genesis Rabbah 94 for a split/crack in timber or bone.
+  ["KRU15829","Q01504","split","split"],
+  ["KRU15829","Q01504","crack","crack"],
+  // Both cite Targum Psalms 8:2 (Hebrew numbering: 8:10) for the exalted sense.
+  ["KRU19870","V00590","exalted","exalted"],
   // Both cite Sabbath 62b for drinking through these tubes.
   ["KRU17490","S01590","drinking tubes","drinking tubes"],
   // Both number leather thong as sense 2 and cite Kelim XVI:4.
