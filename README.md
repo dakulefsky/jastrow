@@ -1,6 +1,6 @@
-# 1.11.26 — thirteen source-backed English meaning matches
+# 1.11.26 — nineteen source-backed English meaning matches
 
-The English unified dictionary now connects thirteen additional Jastrow and Krupnik alternatives where source citations support the same specific meaning, including a pounded-wheat delicacy, a finger-sized dwarf, apples and apple-trees, a flat part, drinking tubes, a leather thong, and a Temple donation box. Coordinated glosses for solidifying and a huge-vessel alternative are mapped only at the supported phrase level. Fuller source wording and separate sense boundaries remain visible. A general “planet” versus Mercury stays distinct; uncertain oath, garment, and other boundaries are deferred for round two.
+The English unified dictionary now connects nineteen additional Jastrow and Krupnik alternatives where source citations support the same specific meaning, including a pounded-wheat delicacy, a finger-sized dwarf, apples and apple-trees, wall bulging, an explanation/commentary, a split or crack, an exalted sense, drinking tubes, and a Temple donation box. Fuller source wording and separate sense boundaries remain visible. A general “planet” versus Mercury stays distinct; uncertain oath, garment, bell, and other boundaries are deferred for round two.
 
 # 1.11.25 — shared evidence-ranking rules across both editions
 
