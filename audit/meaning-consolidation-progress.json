@@ -15091,5 +15091,18 @@
       }
     ],
     "note": "One clear plant-part-versus-whole-plant false positive recorded in the discovery decision registry. Candidate inventory and validation must be regenerated on this commit before treating updated counts as current."
+  },
+  "fiftyFourthSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU08415",
+        "jastrow": "J00058",
+        "krupnikGloss": "husband’s brother, who in the case of his brother dying without issue marries his wife",
+        "jastrowGloss": "husband’s brother",
+        "evidence": "Both entries identify the levirate brother-in-law. Jastrow cites Deuteronomy 25:5 and Yevamot III:9; Krupnik cites Yevamot III:9 for the same legal role. Krupnik's relative clause clarifies the qualification rather than introducing a different referent. The reviewed alternative-level mapping preserves the fuller explanation."
+      }
+    ],
+    "note": "One high-confidence source-scoped semantic equivalence added from the regenerated inventory. The exact shared Yevamot III:9 citation supports the same levirate relationship; retain Krupnik's fuller qualification in the unified display."
   }
 }
