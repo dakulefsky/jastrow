@@ -15186,5 +15186,39 @@
       }
     ],
     "note": "Three source-scoped gloss restorations accepted where Jastrow's italics split the full definition. All retain source-specific boundaries and require phrase-extractor validation."
+  },
+  "fiftyNinthSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU12825",
+        "jastrow": "N00944",
+        "krupnikGloss": "marching das Fortziehen",
+        "jastrowGloss": "moving, marching",
+        "evidence": "Both entries cite Menachot 95a for נְסִיעָה in the phrase בנסיעתו. Krupnik's German supplement das Fortziehen means moving away/departure; Jastrow's gloss 'moving, marching' describes the same movement."
+      },
+      {
+        "krupnik": "KRU17047",
+        "jastrow": "S00760",
+        "krupnikGloss": "Ctesiphon on the bank of Tigris",
+        "jastrowGloss": "Ctesiphon",
+        "evidence": "Both entries cite the Targum to Genesis 10:10 and identify the same city, Ctesiphon on the Tigris. Jastrow supplies the fuller geographic context outside its italicized place-name."
+      },
+      {
+        "krupnik": "KRU14633",
+        "jastrow": "A02037",
+        "krupnikGloss": "to become dim",
+        "jastrowGloss": "to grow dim",
+        "evidence": "Both entries gloss the same intransitive verb and cite the coals-dimming expression גחלים עממות (Jastrow also cites Shabbat 77b; Krupnik cites Shabbat 3:2). The difference between 'grow dim' and 'become dim' is a wording variant, not a distinct sense."
+      },
+      {
+        "krupnik": "KRU14380",
+        "jastrow": "P00539",
+        "krupnikGloss": "separation. deed of partiton",
+        "jastrowGloss": "separation, deed of partition",
+        "evidence": "Both entries cite Bava Batra 29b for the deed of partition (שטר חלוקה). The Krupnik English gloss contains an obvious typographical error 'partiton'; correct only the unified display to 'partition' while retaining the original source text in More detail."
+      }
+    ],
+    "note": "Four additional source-grounded matches accepted. The partition correction is display-only; original source wording remains accessible. Regenerate inventory and validation before updating current totals."
   }
 }
