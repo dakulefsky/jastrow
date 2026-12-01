@@ -6698,7 +6698,7 @@
       }
     ],
     "policy": "Rejected and deferred pairs are excluded from the pending discovery queue but remain recorded here with their source refs and rationale. Reconsider only with new source evidence.",
-    "reviewedSourceAlternativePairsAdded": 6,
+    "reviewedSourceAlternativePairsAdded": 8,
     "latestSourceAlternativeReview": {
       "date": "2026-12-01",
       "pairs": [
@@ -6725,6 +6725,18 @@
           "jastrow": "S00371",
           "krupnikAlternative": "the flat part",
           "jastrowAlternative": "flat part"
+        },
+        {
+          "krupnik": "KRU06977",
+          "jastrow": "H00517",
+          "krupnikAlternative": "apple",
+          "jastrowAlternative": "apple"
+        },
+        {
+          "krupnik": "KRU06977",
+          "jastrow": "H00517",
+          "krupnikAlternative": "apple-tree",
+          "jastrowAlternative": "apple-tree"
         },
         {
           "krupnik": "KRU17490",
@@ -15464,6 +15476,55 @@
       }
     ],
     "note": "One additional source-specific agricultural term match accepted; no other low-overlap candidates from this slice were promoted without stronger source evidence."
+  },
+  "seventiethSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU06977",
+        "jastrow": "H00517",
+        "krupnikGloss": "apple; apple-tree",
+        "jastrowGloss": "apple; apple-tree",
+        "evidence": "Both cite Leviticus Rabbah 12 for חזורא מתקרי חיזור and explicitly explain that the fruit's name is also applied to the tree. The two alternatives are mapped separately to preserve the shared source wording."
+      }
+    ],
+    "inventoryAfter": {
+      "sourceEntries": 47919,
+      "jastrowEntries": 32508,
+      "krupnikEntries": 15407,
+      "candidatePairs": 3411,
+      "ambiguityFlaggedExactCandidates": 425,
+      "nonExactSemanticCandidates": 543,
+      "rejectedKnownCandidates": 213,
+      "deferredKnownCandidates": 239
+    },
+    "roundTwoCandidates": [
+      {
+        "krupnik": "KRU06977",
+        "jastrow": "H00517",
+        "candidateGloss": "bell",
+        "reason": "The referent is plausible, but Jastrow cites Targum Exodus 25:33 while Krupnik cites Targum Jonathan Exodus 28:34; compare the textual references before mapping."
+      },
+      {
+        "krupnik": "KRU03395",
+        "jastrow": "B01338",
+        "candidateGlosses": ["naked", "in ecstacy"],
+        "reason": "Both list these as uncertain readings for the same Targum verse, but neither entry resolves the interpretation; retain the alternatives without selecting a shared meaning."
+      },
+      {
+        "krupnik": "KRU06532",
+        "jastrow": "G00634",
+        "candidateGlosses": ["pole", "gallows"],
+        "reason": "Jastrow groups both under one numbered sense while Krupnik separates pole and gallows into two numbered senses; mapping both could erase that source boundary."
+      },
+      {
+        "krupnik": "KRU09812",
+        "jastrow": "K01198",
+        "candidateGloss": "troop of siege",
+        "reason": "A second Krupnik record for the same headword and gloss also maps to this Jastrow entry. Review the duplicated source records together before creating a one-to-one grouping."
+      }
+    ],
+    "note": "Two additional alternative mappings accepted on matching Leviticus Rabbah evidence. Four neighboring candidates remain queued for round two because the sources leave their sense boundaries or references unresolved."
   },
   "sixtyNinthSemanticTranche": {
     "date": "2026-12-01",
