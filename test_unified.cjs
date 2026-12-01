@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,543,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,553,'every source-scoped alternative match must be loaded');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
@@ -4576,6 +4576,27 @@ const mamzerGloss=verifyPhaseOneAlternative('KRU11537','M01662','descendant of a
 assert.match(mamzerGloss.text,/descendant of (?:a )?(?:mamzer|bastard)/i,'the mamzer/bastard descendant glosses should consolidate');
 const metaphorGloss=verifyPhaseOneAlternative('KRU12279','M03073','to speak metaphorically','to speak mataphorically, recite a mashal');
 assert.match(metaphorGloss.text,/to speak metaphorically/i,'the metaphorical-speaking gloss should display with corrected spelling');
+
+const greyColourGloss=verifyPhaseOneAlternative('KRU13403','O00538','grey colour','grey color');
+assert.match(greyColourGloss.text,/grey colo[u]?r/i,'the grey-colour sense should consolidate without absorbing the separate grey-hair sense');
+const hypothecaryGloss=verifyPhaseOneAlternative('KRU19298','U01630','hypotecary obligation','hypothecary obligation');
+assert.equal(hypothecaryGloss.text,'hypothecary obligation','correct the source typo in the hypothecary-obligation display');
+const tefillinCompartmentGloss=verifyPhaseOneAlternative('KRU17616','S01816','a compartment of the phylacteries','a compartment of the T’fillin');
+assert.match(tefillinCompartmentGloss.text,/compartment of the (?:phylacteries|T’fillin)/i,'the compartment sense should consolidate');
+const tefillinCapsuleGloss=verifyPhaseOneAlternative('KRU17620','S01821','capsule of the phylacteries','the capsule of the T’fillin');
+assert.match(tefillinCapsuleGloss.text,/capsule of the (?:phylacteries|T’fillin)/i,'the capsule sense should consolidate');
+const sleepingGloss=verifyPhaseOneAlternative('KRU18143','T00595','sleeping accomodation','sleeping accommodation');
+assert.equal(sleepingGloss.text,'sleeping accommodation','correct the sleeping-accommodation spelling in display');
+const unbewitchedGloss=verifyPhaseOneAlternative('KRU00116','A00182','unbewitched','unbewitched! may no harm befall you!');
+assert.match(unbewitchedGloss.text,/unbewitched/i,'the shared apotropaic expression should consolidate');
+const turretGloss=verifyPhaseOneAlternative('KRU14990','Q00046','semi-circular turret','semicircular turret');
+assert.match(turretGloss.text,/semi.?circular turret/i,'the semicircular-turret sense should consolidate');
+const royalGuardGloss=verifyPhaseOneAlternative('KRU15919','Q01676','royal lifeguard','one of the royal life-guard');
+assert.match(royalGuardGloss.text,/royal life.?guard/i,'the royal lifeguard gloss should consolidate');
+const sidonGloss=verifyPhaseOneAlternative('KRU16381','R00311','Sidon in Phoenicia','Sidon (Zaidan)');
+assert.match(sidonGloss.text,/Sidon/i,'the source-backed Sidon place-name should consolidate');
+const shrivelledFruitGloss=verifyPhaseOneAlternative('KRU16530','R00590','shrivelled fruits','shrivelled fruit');
+assert.match(shrivelledFruitGloss.text,/shrivelled fruit/i,'the shrivelled-fruit gloss should consolidate');
 
 verifyPhaseOneAlternative('KRU15769','Q01396','to uncover oneself','to uncover');
 verifyPhaseOneAlternative('KRU16003','Q01821','paying','paying a debt.');
