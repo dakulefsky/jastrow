@@ -73,6 +73,7 @@
   ['M03073::to speak mataphorically, recite a mashal','to speak metaphorically, recite a mashal'],
   ['KRU19298::hypotecary obligation','hypothecary obligation'],
   ['KRU18143::sleeping accomodation','sleeping accommodation'],
+  ['KRU15603::to roll onself','to roll oneself'],
   ['KRU16989::stomach of birds','the thick muscular stomach of birds, craw'],
   ['T00015::appearance in the temple, pilgrimage','appearance in the Temple (on the three festivals)'],
   ['B00794::to be early, produce first fruits','to be first in ripening'],
@@ -3329,6 +3330,19 @@
 
   // Both entries cite Yerushalmi Peah III:17c for selecting tender onions/greens in the field.
   ["KRU11329","M01293","selecting the greens","selecting the green and tender onions in the bed"],
+
+  // Both entries cite Chullin 65b for the edible locust genus אשכף.
+  ["KRU02152","A03308","genus of locust","a genus of edible locusts"],
+  // Both entries cite Yerushalmi Niddah III:50d for the embryo as a shapeless mass.
+  ["KRU03830","C00398","a shapeless mass","lump, a shapeless or lifeless substance"],
+  // Both entries cite Sanhedrin 22b for an unfinished vessel (גולם).
+  ["KRU03830","C00398","unfinished vessel","unfinished matter, a vessel wanting finishing"],
+  // Both entries cite Targum Esther IV:1 for the Ithpalp/Ithpeel reflexive 'roll oneself' form.
+  ["KRU15603","Q01116","to roll onself","to roll one’s self"],
+  // Both entries cite Shabbat 55a for Tav as the final letter of the alphabet.
+  ["KRU19762","V00423","the last letter of the alphabet","the letter Tav"],
+  // Both entries cite Yerushalmi Bava Kamma II:2d for legal warning (העדאה).
+  ["KRU05987","E00714","warning","warning given to the owner of a mischievous animal"],
 
 ];
  const alternativePairsByRef=new Map();
