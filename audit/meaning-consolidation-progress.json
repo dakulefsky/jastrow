@@ -15137,5 +15137,27 @@
       }
     ],
     "note": "Two high-confidence source-scoped occupational gloss matches added from identical cited passages. Inventory and validation must be regenerated on the resulting commit before updating current counts."
+  },
+  "fiftySeventhSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU15200",
+        "jastrow": "Q00429",
+        "krupnikGloss": "to turn one's head",
+        "jastrowGloss": "to turn, twist",
+        "evidence": "Both entries cite Pesikta Rabbati XIV for the same action. Jastrow's source explicitly supplies '(the head)' outside the italicized verb gloss, while Krupnik's Hebrew הפך פניו and English gloss specify turning one's head. The source-scoped mapping restores the omitted object and does not merge Jastrow's separate Nifal 'to be twisted' sense."
+      }
+    ],
+    "rejected": [
+      {
+        "krupnik": "KRU00677",
+        "jastrow": "A01073",
+        "krupnikGloss": "because of",
+        "jastrowGloss": "is it because? do you mean to say?",
+        "reason": "This is a cross-numbered false match. Jastrow's question expressing surprise/indignation is sense 2, while Krupnik's 'because of' is its separate causal sense 2; the matching Jastrow causal sense 1 is already source-mapped. Shared wording around 'because' must not bridge the two numbered meanings."
+      }
+    ],
+    "note": "One source-grounded head-turning match accepted and one numbered-sense false positive rejected. Regenerate candidate inventories and validations on the resulting commit before refreshing totals."
   }
 }
