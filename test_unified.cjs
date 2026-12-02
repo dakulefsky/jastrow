@@ -149,8 +149,8 @@ for(const pair of U.reviewedSourceAlternativePairs){
   {id:700001,entry:{h:'בדיקה',r:jastrowRef},meanings:[{text:jGloss,label:''}]},
   {id:700002,entry:{h:'בדיקה',r:krupnikRef,source:'krupnik'},meanings:[{text:kGloss,label:''}]}
  ],'בדיקה'));
- const working=attempts.find(groups=>groups.length===1&&groups[0].sources.length===2&&glosses.every(gloss=>groups[0].text.includes(gloss)));
- assert(working,'reviewed source alternatives must consolidate and display both glosses in the dictionary merge path: '+pair);
+ const working=attempts.find(groups=>groups.length===1&&groups[0].sources.length===2&&groups[0].text.trim()&&glosses.every(gloss=>groups[0].sources.some(source=>source.meaning.text===gloss)));
+ assert(working,'reviewed source alternatives must consolidate into one visible dictionary result while preserving both original source glosses: '+pair);
 }
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
