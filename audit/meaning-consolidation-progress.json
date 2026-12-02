@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 144094)
-Total output lines: 16268
+Warning: truncated output (original token count: 147345)
+Total output lines: 16572
 
 {
   "schemaVersion": 1,
@@ -64,25 +64,25 @@ Total output lines: 16268
     "published": false
   },
   "candidateInventory": {
-    "generatedFromCommit": "611661a3134a1fc47e879843cca707c8feb1c8d2",
+    "generatedFromCommit": "05af26410f351e3821072ae076ee02972bff5757",
     "sourceEntries": 47919,
     "jastrowEntries": 32508,
     "krupnikEntries": 15407,
     "jastrowEntriesWithReaderPhrases": 19341,
     "sharedHeadwordRecordPairs": 16731,
     "jastrowHeadwordIndexAssociations": 43604,
-    "exactAlternativeCandidates": 2873,
-    "runtimeRuleHandledCandidates": 2447,
-    "ambiguityFlaggedExactCandidates": 426,
-    "nonExactSemanticCandidates": 558,
-    "rejectedKnownCandidates": 212,
-    "deferredKnownCandidates": 237,
-    "candidates": 3431,
+    "exactAlternativeCandidates": 2846,
+    "runtimeRuleHandledCandidates": 2456,
+    "ambiguityFlaggedExactCandidates": 374,
+    "nonExactSemanticCandidates": 544,
+    "rejectedKnownCandidates": 216,
+    "deferredKnownCandidates": 246,
+    "candidates": 3374,
     "reviewedSourceAlternativePairCount": 553,
     "reviewedSourceGlossPairCount": 1500,
-    "manualReviewCandidates": 984,
+    "manualReviewCandidates": 918,
     "curatedSynonymFamilies": 23,
-    "note": "Inventory regenerated from all 47,919 original source entries at code checkpoint 611661a3134a1fc47e879843cca707c8feb1c8d2. It contains 3,431 rows: 2,447 guarded runtime exact-alternative matches, 426 ambiguity-flagged exact candidates, and 558 non-exact semantic candidates. 212 known false positives or residual queue duplicates are excluded and 237 uncertain or sense-boundary cases remain deferred. Manual semantic review remains 984 candidates (426 ambiguity-flagged exact plus 558 non-exact)."
+    "note": "Inventory rebuilt with the actual Jastrow reader phrase extractor after release 1.11.31 mappings. It contains 3,374 candidate pairs: 2,456 guarded runtime exact-alternative matches, 374 ambiguity-flagged exact candidates, and 544 non-exact semantic candidates. Manual review remains 918."
   },
   "reviewedTranche": {
     "addedUniqueSourceGlossPairs": 17,
@@ -6631,360 +6631,16 @@ Total output lines: 16268
           "setting apart, offering",
           "separation, setting apart for a sacred purpose"
         ],
-        "reason": "Deferred: Jastrow's source entry also has a separate 'thing set apart, offering, gift' explanation, while Krupnik divides isolation for sacred purposes from setting-apart/offering senses. The candidate phrase alone does not id…44094 tokens truncated… made fit; to be pronounced fit; to be prepared; to be fitted for levitical uncleanness",
-        "reason": "The complete Jastrow record bundles Hofal passive/causative forms and several senses; do not isolate one phrase from the whole reader gloss."
+        "reason": "Deferred: Jastrow's source entry also has a separate 'thing set apart, offering, gift' explanation, while Krupnik divides isolation for sacred purposes from setting-apart/offering senses. The candidate phrase alone does not identify the correct numbered segment safely."
       },
       {
-        "krupnik": "KRU10096",
-        "jastrow": "L00247",
-        "krupnikGloss": "to join",
-        "jastrowGloss": "to join, be connected",
-        "reason": "Multiple related Jastrow senses and one Krupnik sense; exact Qal/Nithpael boundaries require review."
-      },
-      {
-        "krupnik": "KRU10096",
-        "jastrow": "L00247",
-        "krupnikGloss": "to join",
-        "jastrowGloss": "to join the company of, to associate",
-        "reason": "Nithpael company-joining phrase versus broader/unlabelled Krupnik entry."
-      },
-      {
-        "krupnik": "KRU10096",
-        "jastrow": "L00248",
-        "krupnikGloss": "to join",
-        "jastrowGloss": "to join, cling to",
-        "reason": "The Jastrow record has multiple related senses under one headword; the broad Krupnik gloss may bridge them."
-      },
-      {
-        "krupnik": "KRU10096",
-        "jastrow": "L00248",
-        "krupnikGloss": "to join",
-        "jastrowGloss": "to join a caravan, travel with",
-        "reason": "Specific travel sense not established by Krupnik's different cited example."
-      },
-      {
-        "krupnik": "KRU11267",
-        "jastrow": "M01196",
-        "krupnikGloss": "fine wool",
-        "jastrowGloss": "lock of wool, wool, down",
-        "reason": "Jastrow includes wool/down and an anatomical lining; Krupnik specifies fine wool."
-      },
-      {
-        "krupnik": "KRU11886",
-        "jastrow": "M02308",
-        "krupnikGloss": "to wring out",
-        "jastrowGloss": "to squeeze, wring, esp. to wring out the blood of the bird sacrifice",
-        "reason": "The complete Jastrow gloss bundles several actions and does not isolate the exact Krupnik phrase."
-      },
-      {
-        "krupnik": "KRU11886",
-        "jastrow": "M02308",
-        "krupnikGloss": "to wring out",
-        "jastrowGloss": "to pour out to the last drop, to drain",
-        "reason": "Related draining action, but the precise action and citation need further review."
-      },
-      {
-        "krupnik": "KRU09798",
-        "jastrow": "K01181",
-        "krupnikGloss": "cutting",
-        "jastrowGloss": "cutting of genitals, mutilation",
-        "reason": "The complete reader phrase bundles cutting of genitals with mutilation; mapping one alternative would merge the whole phrase and absorb the distinct mutilation sense."
-      },
-      {
-        "krupnik": "KRU12188",
-        "jastrow": "M02905",
-        "krupnikGloss": "to be seized as a pledge",
-        "jastrowGloss": "to be seized",
-        "reason": "Krupnik is narrower and the cited contexts differ."
-      },
-      {
-        "krupnik": "KRU12197",
-        "jastrow": "M02922",
-        "krupnikGloss": "thief",
-        "jastrowGloss": "a sneak thief",
-        "reason": "Specific subtype versus general category."
-      }
-    ],
-    "policy": "Keep grammatical voice, direction of action, referent, and specificity intact. Do not split a complete reader phrase when the actual extractor emits it as a bundled phrase; defer rather than absorb neighboring senses."
-  },
-  "seventeenthSemanticTranche": {
-    "date": "2026-11-29",
-    "reviewedFromInventoryCommit": "a70f06de2725c3f301937f1c2c832fc82f084230",
-    "accepted": [
-      {
-        "krupnik": "KRU14052",
-        "jastrow": "O01713",
-        "krupnikGloss": "to loosen the hair",
-        "jastrowGloss": "to loosen",
-        "evidence": "Both entries cite Sotah I:5 for the priest loosening the woman's hair.",
-        "safeguard": "Only the exact hair-loosening phrase is linked; the other senses of סתר remain separate."
-      },
-      {
-        "krupnik": "KRU13718",
-        "jastrow": "O01084",
-        "krupnikGloss": "rope of a yoke",
-        "jastrowGloss": "rope",
-        "evidence": "Both cite Sifra Bechukotai III for the rope of a yoke.",
-        "safeguard": "Source-scoped to the yoke-rope phrase."
-      },
-      {
-        "krupnik": "KRU14085",
-        "jastrow": "P00046",
-        "krupnikGloss": "basket",
-        "jastrowGloss": "a large basket",
-        "evidence": "Both cite Bava Metzia V:7 for the grape basket carried on the back.",
-        "safeguard": "Source-scoped to the grape-basket sense; saddle and chamber-pot senses remain distinct."
-      },
-      {
-        "krupnik": "KRU15132",
-        "jastrow": "Q00319",
-        "krupnikGloss": "lantern",
-        "jastrowGloss": "Punic lantern",
-        "evidence": "Both cite Tosefta Kelim Bava Metzia II:6 for the oil-holding lantern.",
-        "safeguard": "Source-scoped to this lantern; other meanings of the headword remain separate."
-      },
-      {
-        "krupnik": "KRU15727",
-        "jastrow": "Q01319",
-        "krupnikGloss": "agreement",
-        "jastrowGloss": "agreement to pay",
-        "evidence": "Both cite Moed Katan 18b for the payment agreement/dowry contract.",
-        "safeguard": "Only the agreement-to-pay phrase is mapped; P'sikta/section and small-share meanings remain separate."
-      }
-    ],
-    "rejected": [
-      {
-        "krupnik": "KRU13714",
-        "jastrow": "O01078",
-        "krupnikGloss": "to get blind",
-        "jastrowGloss": "to blind, make blind",
-        "reason": "Reflexive/ingressive versus transitive/causative verbal meaning."
-      },
-      {
-        "krupnik": "KRU14945",
-        "jastrow": "P01516",
-        "krupnikGloss": "bar, ball",
-        "jastrowGloss": "crystal, glass ball",
-        "reason": "Metal bar/ingot versus glass or crystal ball."
-      }
-    ],
-    "deferred": [
-      {
-        "krupnik": "KRU13680",
-        "jastrow": "O01015",
-        "krupnikGloss": "a weight and a coin",
-        "jastrowGloss": "Sela, a weight",
-        "reason": "Krupnik's numbered gloss combines a weight and coin; preserve both until the weight-only sense can be isolated."
-      },
-      {
-        "krupnik": "KRU14906",
-        "jastrow": "P00363",
-        "krupnikGloss": "the hollow of the knee",
-        "jastrowGloss": "knee",
-        "reason": "A specific hollow behind/under the knee may differ from the knee itself."
-      },
-      {
-        "krupnik": "KRU14593",
-        "jastrow": "P00839",
-        "krupnikGloss": "to change off, to take turns",
-        "jastrowGloss": "to turn, change",
-        "reason": "Reciprocal/iterative stem versus a broader base-form gloss."
-      },
-      {
-        "krupnik": "KRU14977",
-        "jastrow": "Q00029",
-        "krupnikGloss": "bran",
-        "jastrowGloss": "coarse bran",
-        "reason": "Specific coarse bran versus the broader category."
-      },
-      {
-        "krupnik": "KRU15540",
-        "jastrow": "Q01010",
-        "krupnikGloss": "street",
-        "jastrowGloss": "wide street, highway; open place",
-        "reason": "Jastrow includes highway/open-place meanings beyond the generic street gloss."
-      }
-    ],
-    "policy": "Approve only source-specific matches with the same cited passage and referent; reject grammatical or referential mismatches; defer broad/narrow and multi-meaning glosses."
-  },
-  "eighteenthSemanticTranche": {
-    "date": "2026-11-29",
-    "reviewedFromInventoryCommit": "d41b824e9c66876b0c0a65a90e6b4cb3e0a2419a",
-    "accepted": [
-      {
-        "krupnik": "KRU16882",
-        "jastrow": "S00450",
-        "krupnikGloss": "wife",
-        "jastrowGloss": "dear wife",
-        "evidence": "Both cite Genesis Rabbah 32 for the same wife/citizenship expression.",
-        "safeguard": "Only the wife phrase is mapped; Jastrow's separate property/citizenship sense remains separate."
-      },
-      {
-        "krupnik": "KRU17697",
-        "jastrow": "S01975",
-        "krupnikGloss": "weaver",
-        "jastrowGloss": "common weaver",
-        "evidence": "Both cite Megillah 12b for the weaver in the Esther story.",
-        "safeguard": "Source-scoped to the occupation sense."
-      },
-      {
-        "krupnik": "KRU17721",
-        "jastrow": "S02027",
-        "krupnikGloss": "worm",
-        "jastrowGloss": "a worm in poppy",
-        "evidence": "Both cite Sotah 3b for the worm in poppy.",
-        "safeguard": "Source-scoped to this specific worm; other senses of קריא remain separate."
-      },
-      {
-        "krupnik": "KRU17619",
-        "jastrow": "S01820",
-        "krupnikGloss": "waist (figure)",
-        "jastrowGloss": "figure",
-        "evidence": "Both cite Targum II Esther I:2 for the same figure/shape expression.",
-        "safeguard": "Source-scoped to the figure sense; the other glosses remain separate."
-      },
-      {
-        "krupnik": "KRU17928",
-        "jastrow": "T00133",
-        "krupnikGloss": "lying",
-        "jastrowGloss": "lying down",
-        "evidence": "Both cite Targum Psalms 139:3 for the act of lying down.",
-        "safeguard": "Source-scoped to the verbal action; other senses are unaffected."
-      }
-    ],
-    "rejected": [
-      {
-        "krupnik": "KRU16832",
-        "jastrow": "S00375",
-        "krupnikGloss": "to stand, to exist",
-        "jastrowGloss": "to cause to stand",
-        "reason": "Intransitive Qal versus causative meaning."
-      },
-      {
-        "krupnik": "KRU17591",
-        "jastrow": "S01764",
-        "krupnikGloss": "to cause to leap",
-        "jastrowGloss": "to leap",
-        "reason": "Hifil causative versus intransitive Piel; this distinction was already recorded and is reaffirmed."
-      },
-      {
-        "krupnik": "KRU17802",
-        "jastrow": "S02199",
-        "krupnikGloss": "to congeal",
-        "jastrowGloss": "to cause to congeal",
-        "reason": "Base verb versus causative Hifil."
-      },
-      {
-        "krupnik": "KRU18104",
-        "jastrow": "T00536",
-        "krupnikGloss": "to cause to trust",
-        "jastrowGloss": "to trust",
-        "reason": "Base verb versus causative Afel."
-      },
-      {
-        "krupnik": "KRU18104",
-        "jastrow": "T00536",
-        "krupnikGloss": "to trust",
-        "jastrowGloss": "to cause to trust",
-        "reason": "The reverse cross-pair also reverses the verbal stem and valency."
-      }
-    ],
-    "deferred": [
-      {
-        "krupnik": "KRU17907",
-        "jastrow": "T00098",
-        "krupnikGloss": "square (block)",
-        "jastrowGloss": "square",
-        "reason": "Specific square block versus general geometric form."
-      },
-      {
-        "krupnik": "KRU18039",
-        "jastrow": "T00357",
-        "krupnikGloss": "grumbling woman",
-        "jastrowGloss": "grumbling, discontent",
-        "reason": "Person versus abstract state/adjective."
-      },
-      {
-        "krupnik": "KRU17629",
-        "jastrow": "S01836",
-        "krupnikGloss": "to be cut",
-        "jastrowGloss": "to be cut off, excluded",
-        "reason": "Jastrow's complete gloss adds exclusion and the numbered senses need closer comparison."
-      },
-      {
-        "krupnik": "KRU17819",
-        "jastrow": "S02235",
-        "krupnikGloss": "to be hard",
-        "jastrowGloss": "to be found hard, distasteful",
-        "reason": "Hofal passive/evaluative phrase versus Qal state; not yet identical."
-      }
-    ],
-    "policy": "Use cited context and exact reader phrases; preserve causative/intransitive distinctions, grammatical categories, and broader/narrower referents."
-  },
-  "nineteenthSemanticTranche": {
-    "date": "2026-11-29",
-    "reviewedFromInventoryCommit": "dbe46405704b3e3375457d44f6d87effe7285869",
-    "accepted": [
-      {
-        "krupnik": "KRU18479",
-        "jastrow": "U00084",
-        "krupnikGloss": "remission(of taxes)",
-        "jastrowGloss": "remission",
-        "evidence": "Both cite Targum Esther II:18 for the tax remission.",
-        "safeguard": "Only the tax-remission sense is mapped."
-      },
-      {
-        "krupnik": "KRU18531",
-        "jastrow": "U00184",
-        "krupnikGloss": "blindness",
-        "jastrowGloss": "temporary blindness",
-        "evidence": "Both cite Targum Onkelos Genesis 19:11 for the sudden blindness.",
-        "safeguard": "Only the precise temporary-blindness phrase is mapped; the other dazzling/light senses remain distinct."
-      },
-      {
-        "krupnik": "KRU18580",
-        "jastrow": "U00267",
-        "krupnikGloss": "to be cast",
-        "jastrowGloss": "to be cast about",
-        "evidence": "Both cite Targum Jeremiah 22:19 for being thrown/cast.",
-        "safeguard": "Source-scoped to the passive casting sense."
-      },
-      {
-        "krupnik": "KRU18581",
-        "jastrow": "U00269",
-        "krupnikGloss": "east-wind",
-        "jastrowGloss": "destructive east-wind",
-        "evidence": "Both cite Gittin 31b for the destructive east wind.",
-        "safeguard": "Only the east-wind sense is mapped."
-      },
-      {
-        "krupnik": "KRU18678",
-        "jastrow": "U00427",
-        "krupnikGloss": "posts of the bedstead",
-        "jastrowGloss": "posts",
-        "evidence": "Both cite Lamentations Rabbah I:1 for the four bedstead posts.",
-        "safeguard": "Source-scoped to the bedstead-posts sense."
-      }
-    ],
-    "rejected": [
-      {
-        "krupnik": "KRU18552",
-        "jastrow": "U00221",
-        "krupnikGloss": "to reel",
-        "jastrowGloss": "to cause to reel",
-        "reason": "Qal intransitive versus Hifil causative."
-      },
-      {
-        "krupnik": "KRU18559",
-        "jastrow": "U00233",
-        "krupnikGloss": "to run",
-        "jastrowGloss": "to make run, to send",
-        "reason": "Base intransitive versus causative Piel."
-      },
-      {
-        "krupnik": "KRU18580",
-        "jastrow": "U00267",
-        "krupnikGloss": "to cast, to throw",
+        "refs": [
+          "KRU03378",
+          "B01318"
+        ],
+        "glosses": [
+          "hair, thread",
+          "something white, whi…47345 tokens truncated…ast, to throw",
         "jastrowGloss": "to cast the spindle, to spin",
         "reason": "Throwing versus spinning; shared 'cast' is misleading."
       },
@@ -11654,5 +11310,321 @@ Total output lines: 16268
       }
     ],
     "note": "Six narrow alternative mappings accepted. Broader or differently numbered senses remain unmapped for round two."
+  },
+  "seventyNinthSemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU03522",
+        "jastrow": "C00073",
+        "krupnikGloss": "to collect",
+        "jastrowGloss": "to collect",
+        "evidence": "Both give the debt-collection sense and cite Kethubot 9:9 (Jastrow cites the parallel B. Keth. 90a). This mapping is restricted to the collection alternative."
+      },
+      {
+        "krupnik": "KRU03522",
+        "jastrow": "C00073",
+        "krupnikGloss": "to be collected",
+        "jastrowGloss": "to be collected",
+        "evidence": "Both explicitly gloss the Nifal as “to be collected.” Jastrow’s numbered Nifal senses remain separately represented."
+      },
+      {
+        "krupnik": "KRU03522",
+        "jastrow": "C00073",
+        "krupnikGloss": "to be collectible",
+        "jastrowGloss": "to be collectible",
+        "evidence": "Both explicitly gloss the Nifal as “to be collectible.” The narrower alternative is linked while source wording and numbered senses remain intact."
+      },
+      {
+        "krupnik": "KRU03522",
+        "jastrow": "C00073",
+        "krupnikGloss": "to be taxed",
+        "jastrowGloss": "be taxed",
+        "evidence": "Both cite Pesikta Rabbati 10 and the same statement that these were not highly taxed. The mapping is restricted to Jastrow’s second numbered Nifal sense."
+      },
+      {
+        "krupnik": "KRU04446",
+        "jastrow": "C01120",
+        "krupnikGloss": "to suppress",
+        "jastrowGloss": "to suppress",
+        "evidence": "Both cite Shabbat 30b for the sages’ discussion of suppressing Ecclesiastes. The mapping is distinct from saving/hoarding and hiding an object from desecration."
+      }
+    ],
+    "roundTwoCandidates": [
+      {
+        "krupnik": "KRU04747",
+        "jastrow": "D00073",
+        "candidateGlosses": [
+          "to reach",
+          "to overtake"
+        ],
+        "reason": "The definitions agree, but Jastrow’s cited reach/overtake examples and Krupnik’s cited Targum passages differ; keep both alternatives pending a verse-level comparison."
+      },
+      {
+        "krupnik": "KRU05362",
+        "jastrow": "D00891",
+        "candidateGloss": "to imagine",
+        "reason": "The shared root has separate imagine, compare, resemble, and appear senses; the entries cite different passages for this alternative."
+      },
+      {
+        "krupnik": "KRU05363",
+        "jastrow": "D00891",
+        "candidateGloss": "to compare",
+        "reason": "The lexical gloss aligns, but the entries cite different examples and the surrounding numbered senses differ."
+      },
+      {
+        "krupnik": "KRU04446",
+        "jastrow": "C01120",
+        "candidateGloss": "to hide",
+        "reason": "Krupnik gives a broad hide/suppress sense with examples that support suppression; Jastrow separately documents hiding/removing objects from view. Only the shared suppressing-book passage is mapped."
+      }
+    ],
+    "inventoryAfter": {
+      "sourceEntries": 47919,
+      "jastrowEntries": 32508,
+      "krupnikEntries": 15407,
+      "candidatePairs": 3389,
+      "runtimeRuleHandledCandidates": 2451,
+      "ambiguityFlaggedExactCandidates": 395,
+      "nonExactSemanticCandidates": 543,
+      "rejectedKnownCandidates": 216,
+      "deferredKnownCandidates": 246
+    },
+    "note": "Five narrow alternatives mapped across two source pairs. Shared examples support debt collection and suppression; the taxed sense has the same Pesikta Rabbati citation. Related comparison/reach and hiding meanings remain for round two."
+  },
+  "eightySemanticTranche": {
+    "date": "2026-12-01",
+    "accepted": [
+      {
+        "krupnik": "KRU04735",
+        "jastrow": "D00055",
+        "krupnikGloss": "sacrifice",
+        "jastrowGloss": "sacrifice",
+        "evidence": "Both cite Targum II Kings 5:17 (עולה וזבח / עלתא ודבח) for the offering. Only this KRU sense with the matching passage is linked; parallel KRU records remain for round two."
+      },
+      {
+        "krupnik": "KRU07114",
+        "jastrow": "H00936",
+        "krupnikGloss": "to hesitate",
+        "jastrowGloss": "to hesitate",
+        "evidence": "Both cite Nedarim I:1 (היה חוכך בזה להחמיר) for hesitation about a decision. Jastrow’s separate Pi’el “to hawk” sense and Krupnik’s residual “to hawk” alternative are not mapped."
+      },
+      {
+        "krupnik": "KRU06965",
+        "jastrow": "H00676",
+        "krupnikGloss": "obligation",
+        "jastrowGloss": "obligation",
+        "evidence": "Both cite Yerushalmi Hallah III:59a for what is subject to the Hallah obligation (מפטור על חיוב). The separate punishment/conviction sense from Shabbat 2b remains distinct."
+      },
+      {
+        "krupnik": "KRU08046",
+        "jastrow": "I00491",
+        "krupnikGloss": "to move",
+        "jastrowGloss": "to move",
+        "evidence": "Both cite Pesachim 69a for טלטולי בעלמא, merely moving/handling an object. The separate carrying alternative is not included."
+      },
+      {
+        "krupnik": "KRU06713",
+        "jastrow": "H00235",
+        "krupnikGloss": "sin",
+        "jastrowGloss": "sin",
+        "evidence": "Both cite Yerushalmi Hagigah II:77d and the same question ומה חובא עביד ההוא חסידא. Jastrow’s broader guilt alternative and Krupnik’s separate accusation/guilt entry stay distinct."
+      }
+    ],
+    "roundTwoCandidates": [
+      {
+        "krupnik": "KRU04736",
+        "jastrow": "D00055",
+        "candidateGloss": "sacrifice",
+        "reason": "A second Krupnik record includes the same sacrifice alternative but cites Targum Numbers 25:2, while another duplicate record repeats that source. Compare the parallel records together before creating more links."
+      },
+      {
+        "krupnik": "KRU05032",
+        "jastrow": "D00055",
+        "candidateGloss": "sacrifice",
+        "reason": "This Krupnik record duplicates the Numbers 25:2 sacrifice entry; resolve the duplicate grouping with KRU04736 before mapping."
+      },
+      {
+        "krupnik": "KRU07114",
+        "jastrow": "H00936",
+        "candidateGloss": "to hawk",
+        "reason": "Jastrow’s Pi’el hawking/deriding examples are from Genesis Rabbah 67, while Krupnik’s corresponding “to hawk” alternative is attached to the Nedarim hesitation citation. Do not map this residual alternative from the shared phrase alone."
+      },
+      {
+        "krupnik": "KRU06965",
+        "jastrow": "H00676",
+        "candidateGlosses": [
+          "conviction",
+          "punishment"
+        ],
+        "reason": "The entries cite Shabbat 2b for the same liability discussion, but Jastrow’s conviction and Krupnik’s punishment are related legal outcomes with different wording; review their context before linking."
+      },
+      {
+        "krupnik": "KRU08046",
+        "jastrow": "I00491",
+        "candidateGloss": "to carry",
+        "reason": "Jastrow’s carrying examples and Krupnik’s Shabbat 55a carrying example are related, but no identical cited passage establishes the same alternative. Keep separate from the shared Pesachim 69a moving sense."
+      },
+      {
+        "krupnik": "KRU06717",
+        "jastrow": "H00235",
+        "candidateGloss": "guilt",
+        "reason": "Krupnik glosses this as accusation/guilt and cites Sanhedrin VIII:5; Jastrow’s guilt examples cite different passages. Only the separate sin alternative has a shared Yerushalmi citation."
+      }
+    ],
+    "note": "Five narrow links accepted with shared citation support. Broader neighboring senses and duplicated source records remain explicitly separate.",
+    "inventoryAfter": {
+      "sourceEntries": 47919,
+      "jastrowEntries": 32508,
+      "krupnikEntries": 15407,
+      "candidatePairs": 3377,
+      "runtimeRuleHandledCandidates": 2455,
+      "ambiguityFlaggedExactCandidates": 378,
+      "nonExactSemanticCandidates": 544,
+      "rejectedKnownCandidates": 216,
+      "deferredKnownCandidates": 246
+    }
+  },
+  "eightyFirstSemanticTranche": {
+    "date": "2026-12-02",
+    "accepted": [
+      {
+        "krupnik": "KRU04776",
+        "jastrow": "D00111",
+        "krupnikGloss": "false",
+        "jastrowGloss": "false",
+        "evidence": "Both cite Targum Proverbs 19:28 for the false-witness wording (עד בליעל); the Krupnik records preserve a minor spelling variant of the same phrase."
+      },
+      {
+        "krupnik": "KRU05037",
+        "jastrow": "D00111",
+        "krupnikGloss": "false",
+        "jastrowGloss": "false",
+        "evidence": "This parallel Krupnik record also cites Targum Proverbs 19:28 for the same false-witness wording, with the alternate Aramaic spelling."
+      },
+      {
+        "krupnik": "KRU06937",
+        "jastrow": "H00641",
+        "krupnikGloss": "robbery",
+        "jastrowGloss": "robbery",
+        "evidence": "Both cite Targum Ezekiel 45:9 for robbery (חמס ושוד); Jastrow gives both robbery and violence."
+      },
+      {
+        "krupnik": "KRU06986",
+        "jastrow": "H00641",
+        "krupnikGloss": "robbery",
+        "jastrowGloss": "robbery",
+        "evidence": "Both cite Targum Isaiah 60:18 (חמס) for robbery/spoil; Jastrow cites this passage alongside Ezekiel 45:9."
+      }
+    ],
+    "roundTwoCandidates": [
+      {
+        "krupnik": "KRU08028",
+        "jastrow": "I00492",
+        "candidateGloss": "to patch",
+        "reason": "The entries share Chullin 122b, but Jastrow translates the cited action as hanging something over a basket while Krupnik calls it patching. Compare the Aramaic usage and the parallel patching records before equating them."
+      },
+      {
+        "krupnik": "KRU08031",
+        "jastrow": "I00492",
+        "candidateGloss": "to patch",
+        "reason": "Krupnik’s patching example concerns a torn Torah scroll and does not share a specific citation with Jastrow; keep with the parallel patch record for round two."
+      },
+      {
+        "krupnik": "KRU02199",
+        "jastrow": "A03396",
+        "candidateGlosses": [
+          "sign",
+          "letter"
+        ],
+        "reason": "Krupnik separates a sign (Targum Isaiah 55:13) from a letter (Song of Songs 1:4), while Jastrow gives only a cross-reference to Aleph-Tav without usage citations. Preserve the source division."
+      },
+      {
+        "krupnik": "KRU07706",
+        "jastrow": "I00044",
+        "candidateGloss": "cook",
+        "reason": "Jastrow’s cited example is a professional butcher, while Krupnik’s cook examples describe a royal cook; the overlap with butcher/cook needs contextual comparison."
+      }
+    ],
+    "note": "Four source aligned alternatives accepted. Parallel records and neighboring sign/letter, patching, and cook/butcher senses remain queued.",
+    "inventoryAfter": {
+      "sourceEntries": 47919,
+      "jastrowEntries": 32508,
+      "krupnikEntries": 15407,
+      "candidatePairs": 3374,
+      "runtimeRuleHandledCandidates": 2456,
+      "ambiguityFlaggedExactCandidates": 374,
+      "nonExactSemanticCandidates": 544,
+      "rejectedKnownCandidates": 216,
+      "deferredKnownCandidates": 246
+    }
+  },
+  "eightySecondSemanticTranche": {
+    "date": "2026-12-02",
+    "accepted": [
+      {
+        "krupnik": "KRU06776",
+        "jastrow": "H01103",
+        "krupnikGloss": "instead",
+        "jastrowGloss": "instead",
+        "evidence": "Both cite Targum Onkelos Exodus 21:24 (עין תחת עין) for substitution “instead of/in place of.”"
+      },
+      {
+        "krupnik": "KRU07221",
+        "jastrow": "H01103",
+        "krupnikGloss": "instead",
+        "jastrowGloss": "instead",
+        "evidence": "Both cite Shabbat 129b for נפשא חלף נפשא, life in place of life in the bloodletting discussion."
+      },
+      {
+        "krupnik": "KRU08119",
+        "jastrow": "I00579",
+        "krupnikGloss": "jealousy",
+        "jastrowGloss": "jealousy",
+        "evidence": "Both cite Targum Psalms 69:10 and Job 5:2 for the jealousy sense."
+      },
+      {
+        "krupnik": "KRU08119",
+        "jastrow": "I00579",
+        "krupnikGloss": "zeal",
+        "jastrowGloss": "zeal",
+        "evidence": "Both cite Targum Psalms 69:10 and Job 5:2 for zeal. Krupnik’s additional envy wording is not included."
+      }
+    ],
+    "roundTwoCandidates": [
+      {
+        "krupnik": "KRU08119",
+        "jastrow": "I00579",
+        "candidateGloss": "envy",
+        "reason": "Krupnik adds “envy,” which Jastrow does not list as an alternative in this record; keep it distinct from the supported jealousy/zeal pair."
+      },
+      {
+        "krupnik": "KRU07978",
+        "jastrow": "I00579",
+        "candidateGloss": "zeal",
+        "reason": "This Krupnik zeal entry cites Psalms 119:139, which is not among Jastrow’s cited examples for the headword; retain for source-context review."
+      },
+      {
+        "krupnik": "KRU09880",
+        "jastrow": "K01324",
+        "candidateGlosses": [
+          "to be proper",
+          "to be fit"
+        ],
+        "reason": "The glosses match, but the reviewed entry examples do not yet share a specific citation; keep for a later source comparison."
+      }
+    ],
+    "note": "Four citation matched alternatives accepted; additional envy and zeal senses remain separate.",
+    "inventoryAfter": {
+      "sourceEntries": 47919,
+      "jastrowEntries": 32508,
+      "krupnikEntries": 15407,
+      "candidatePairs": 3374,
+      "runtimeRuleHandledCandidates": 2456,
+      "ambiguityFlaggedExactCandidates": 374,
+      "nonExactSemanticCandidates": 544,
+      "rejectedKnownCandidates": 216,
+      "deferredKnownCandidates": 246
+    }
   }
 }
