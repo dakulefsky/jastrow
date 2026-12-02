@@ -132,7 +132,27 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,565,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,622,'all reviewed source-scoped alternative matches, including the latest 57 additions, must be loaded');
+
+// Exercise every curated source-scoped alternative through the same merge path
+// used by the dictionary UI. This catches mappings that exist in audit metadata
+// but fail to join the actual displayed meanings.
+for(const pair of U.reviewedSourceAlternativePairs){
+ const [refs,glossText]=pair.split('::');
+ const [firstRef,secondRef]=refs.split('|');
+ const glosses=glossText.split(' | ');
+ assert.equal(glosses.length,2,'each source-scoped mapping must have two alternatives: '+pair);
+ const krupnikRef=[firstRef,secondRef].find(ref=>ref.startsWith('KRU'));
+ const jastrowRef=[firstRef,secondRef].find(ref=>!ref.startsWith('KRU'));
+ assert(krupnikRef&&jastrowRef,'each source-scoped mapping must pair Krupnik with Jastrow: '+pair);
+ const runtimeGroups=U.merge([
+  {id:700001,entry:{h:'בדיקה',r:jastrowRef},meanings:[{text:glosses.find(gloss=>gloss!==undefined),label:''}]},
+  {id:700002,entry:{h:'בדיקה',r:krupnikRef,source:'krupnik'},meanings:[{text:glosses.find(gloss=>gloss!==undefined && gloss!==null && gloss!=='' && gloss!==undefined && gloss===glossText.split(' | ')[0])===glosses[0]?glosses[1]:glosses[0],label:''}]}
+ ],'בדיקה');
+ assert.equal(runtimeGroups.length,1,'reviewed source alternatives must produce one dictionary result: '+pair);
+ assert.equal(runtimeGroups[0].sources.length,2,'the consolidated dictionary result must retain both source records: '+pair);
+ for(const gloss of glosses)assert(runtimeGroups[0].text.includes(gloss),'the unified dictionary display must preserve both reviewed alternatives: '+pair+' missing '+gloss);
+}
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
