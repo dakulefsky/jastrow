@@ -3425,6 +3425,38 @@
   ["KRU10791","M00461","the right conduct","the right conduct"],
   // Both cite Targum Deuteronomy 13:15 for the sense true/correct.
   ["KRU09295","K00506","true","true"],
+  // Both identify collection of a debt in the Kethubot 9:9 / 90a passage.
+  ["KRU03522","C00073","to collect","to collect"],
+  // Both list the collectible/collected sense; Jastrow's adjacent taxed sense remains separately mapped.
+  ["KRU03522","C00073","to be collected","to be collected"],
+  ["KRU03522","C00073","to be collectible","to be collectible"],
+  // Both cite Pesikta Rabbati 10 for the Nifal sense 'to be taxed'.
+  ["KRU03522","C00073","to be taxed","be taxed"],
+  // Both cite Shabbat 30b for suppressing Ecclesiastes.
+  ["KRU04446","C01120","to suppress","to suppress"],
+  // Both cite Targum II Kings 5:17 for the sacrifice offering; duplicate Krupnik records remain unlinked.
+  ["KRU04735","D00055","sacrifice","sacrifice"],
+  // Both cite Nedarim I:1 for hesitation; the distinct Pi'el 'hawk' meaning is not mapped.
+  ["KRU07114","H00936","to hesitate","to hesitate"],
+  // Both cite Yerushalmi Hallah III:59a for the obligation to give Hallah.
+  ["KRU06965","H00676","obligation","obligation"],
+  // Both cite Pesachim 69a for טלטולי בעלמא, a mere moving/handling.
+  ["KRU08046","I00491","to move","to move"],
+  // Both cite Yerushalmi Hagigah II:77d for the sin committed by the pious man.
+  ["KRU06713","H00235","sin","sin"],
+  // Both Krupnik variants cite Targum Proverbs 19:28 for the false-witness phrase.
+  ["KRU04776","D00111","false","false"],
+  ["KRU05037","D00111","false","false"],
+  // Both Krupnik citations (Ezekiel 45:9 and Isaiah 60:18) occur in Jastrow's same robbery/violence entry.
+  ["KRU06937","H00641","robbery","robbery"],
+  ["KRU06986","H00641","robbery","robbery"],
+  // Both cite Targum Exodus 21:24 for the law of like-for-like substitution.
+  ["KRU06776","H01103","instead","instead"],
+  // Both cite Shabbat 129b for life in place of life (bloodletting).
+  ["KRU07221","H01103","instead","instead"],
+  // Both cite Psalms 69:10 and Job 5:2 for jealousy/zeal; the envy alternative is left separate.
+  ["KRU08119","I00579","jealousy","jealousy"],
+  ["KRU08119","I00579","zeal","zeal"],
   // Both cite Sabbath 62b for drinking through these tubes.
   ["KRU17490","S01590","drinking tubes","drinking tubes"],
   // Both number leather thong as sense 2 and cite Kelim XVI:4.
