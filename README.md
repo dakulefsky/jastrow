@@ -1,3 +1,19 @@
+# 1.11.31 — four more citation matched meaning links
+
+Four additional links cover “instead” in two cited entries and “jealousy” / “zeal” in a third. The paired entries cite Targum Exodus 21:24, Shabbat 129b, Psalms 69:10, and Job 5:2 for these alternatives. “Envy” and neighboring records without matching examples remain separate.
+
+# 1.11.30 — four source aligned meaning links
+
+Four more alternatives are linked where the source citations align: two Krupnik false-witness records both cite Targum Proverbs 19:28, and two robbery records cite Ezekiel 45:9 and Isaiah 60:18, passages Jastrow also cites for robbery/violence. Each source record and citation remains available.
+
+# 1.11.29 — five more passage checked meaning links
+
+Five more English Jastrow/Krupnik alternatives now share source specific links: sacrifice, hesitation, obligation, moving, and sin. Each mapping is limited to the cited sense. The separate “hawk,” “carry,” “conviction,” “guilt,” and duplicate sacrifice records remain available for further review.
+
+# 1.11.28 — five more passage checked meaning links
+
+Five additional English Jastrow/Krupnik alternatives are connected: collecting, collected, collectible, taxed, and suppressing. For the collection entry, the collected/collectible/taxed alternatives remain mapped to their own Jastrow senses, including the shared Pesikta Rabbati citation for “taxed.” The source text and citations are unchanged.
+
 # 1.11.27 — six more source-reviewed meaning matches
 
 Six additional English Jastrow/Krupnik alternatives are connected: plaster, untie, heirloom, legitimacy, better/right conduct, and true. The review retains each entry's wording and citations; only the matched alternatives are linked. Broader or different numbered senses remain separate for a later pass.
