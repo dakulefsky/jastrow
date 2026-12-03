@@ -136,9 +136,15 @@ const annotateExactPairRisks=list=>{
  }
  for(const candidate of list){
   const matches=exactMatches(candidate),flags=[...(candidateFlags.get(candidate)||[])];
-  candidate.reviewFlags=flags;
-  candidate.reviewPriority=flags.length?'manual-ambiguity-review':matches.length?'handled-by-runtime-exact-alternative-rule':'semantic-review';
-  candidate.reviewStatus=flags.length||!matches.length?'pending-human-review':'handled-by-runtime-rule';
+  // A one-content-word match is too vulnerable to English polysemy to pass
+  // on string identity alone (e.g. "suit" as a legal claim vs accusation).
+  // Keep it in source-semantic review even when no structural collision was found.
+  const shortExactMatches=matches.filter(match=>tokens(match.jastrow).length<2||tokens(match.krupnik).length<2);
+  if(shortExactMatches.length)flags.push('single-token-exact-gloss-requires-source-semantic-review');
+  candidate.reviewFlags=[...new Set(flags)];
+  const structuralFlags=candidate.reviewFlags.filter(flag=>flag!=='single-token-exact-gloss-requires-source-semantic-review');
+  candidate.reviewPriority=structuralFlags.length?'manual-ambiguity-review':shortExactMatches.length?'single-token-source-semantic-review':matches.length?'exact-multiword-no-detected-ambiguity':'semantic-review';
+  candidate.reviewStatus=candidate.reviewFlags.length||!matches.length?'pending-human-review':'fast-track-eligible';
  }
  return list;
 };
@@ -150,6 +156,13 @@ const riskFixture=[
 annotateExactPairRisks(riskFixture);
 assert(riskFixture.every(item=>item.reviewFlags.includes('multiple-jastrow-senses-share-this-exact-alternative')),'repeated exact alternatives across distinct Jastrow senses must be flagged');
 assert(riskFixture.every(item=>item.reviewFlags.includes('conflicting-explicit-grammatical-labels')),'conflicting explicit grammatical labels must be flagged');
+const singleWordPolysemyFixture=[
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'suit',krupnik:'suit'},exactAlternativeMatches:[{jastrow:'suit',krupnik:'suit'}],jastrow:{ref:'J-SUIT',text:'plea, suit, claim',label:'',section:'1)',senseIndex:0},krupnik:{ref:'K-SUIT',text:'suit, accusation',label:'2'}}
+];
+annotateExactPairRisks(singleWordPolysemyFixture);
+assert(singleWordPolysemyFixture[0].reviewFlags.includes('single-token-exact-gloss-requires-source-semantic-review'),'single-word exact gloss matches must remain in human review because identical English words can encode distinct senses');
+assert.equal(singleWordPolysemyFixture[0].reviewStatus,'pending-human-review','single-word exact gloss matches must not be fast-tracked without source-semantic review');
+
 const splitAlternativeFixture=[
  {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb',senseIndex:0},krupnik:{ref:'K2',text:'to say',label:''}},
  {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to speak',krupnik:'to speak'},exactAlternativeMatches:[{jastrow:'to speak',krupnik:'to speak'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb',senseIndex:0},krupnik:{ref:'K3',text:'to speak',label:''}}
@@ -329,13 +342,15 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
  const list=[...candidates.values()];
  // Exact alternative matches with colliding source senses are explicitly flagged.
  annotateExactPairRisks(list);
- // Fast-track only exact alternative equivalences with no source-sense ambiguity.
- // Every other candidate stays in the human-review queue; lexical overlap alone
- // is never enough to consolidate a meaning.
- const automaticFastTrack=list.filter(candidate=>candidate.reviewStatus==='handled-by-runtime-rule');
+ // Accelerated-review eligibility requires an exact multi-content-word match
+ // and no detected source-sense ambiguity. Single-word exact matches stay in
+ // human review because identical English words can encode different senses.
+ // This is a queue-priority rule only: it does not approve or merge meanings.
+ const automaticFastTrack=list.filter(candidate=>candidate.reviewStatus==='fast-track-eligible');
  const manualReview=list.filter(candidate=>candidate.reviewStatus==='pending-human-review');
- assert(automaticFastTrack.every(candidate=>(candidate.exactAlternativeMatches||[]).length>0&&candidate.reviewFlags.length===0),
-  'automatic fast-track candidates must be exact alternative matches without ambiguity flags');
+ assert(automaticFastTrack.every(candidate=>(candidate.exactAlternativeMatches||[]).length>0&&candidate.reviewFlags.length===0&&
+  candidate.exactAlternativeMatches.every(match=>tokens(match.jastrow).length>=2&&tokens(match.krupnik).length>=2)),
+  'fast-track eligible candidates must have exact multi-content-word alternatives without ambiguity flags');
  assert(manualReview.every(candidate=>candidate.reviewFlags.length>0||!(candidate.exactAlternativeMatches||[]).length),
   'ambiguous exact matches and all non-exact semantic candidates must remain in human review');
  list.sort((a,b)=>b.jaccard-a.jaccard||b.overlap-a.overlap||b.sharedTerms.length-a.sharedTerms.length||a.headword.localeCompare(b.headword));
@@ -347,10 +362,10 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
    jastrowMeanings:'JastrowReadingView.phrases, the actual reader extractor',
    krupnikMeanings:'Original Krupnik gloss records',
    candidateRule:'Compare comma/semicolon-separated alternatives independently (respecting parenthetical commas); retain a candidate when any individual Jastrow/Krupnik alternative pair shares content terms with overlap coefficient >= 0.5; rank exact alternative matches first, then by best alternative-level Jaccard rather than whole-gloss overlap; exact complete gloss lists and individually reviewed source-alternative pairs are excluded; pointed-headword conflicts, explicit label conflicts, verb/noun mismatches, and active/passive infinitive mismatches are excluded; no fuzzy automatic merging',
-   limitations:'Lexical overlap is only a review hint. Shared terms can represent distinct senses; grammatical labels and source context require manual review.',
-   ambiguityFlags:'Exact alternative matches are flagged when the same source pair and exact alternative recur across multiple source senses or explicit grammatical labels. These are not auto-approved.'
+   limitations:'Lexical overlap is only a review hint. Shared terms can represent distinct senses; grammatical labels and source context require manual review. Exact one-content-word gloss matches remain in source-semantic review because English polysemy can make identical words misleading.',
+   ambiguityFlags:'Exact alternative matches are flagged when the same source pair and exact alternative recur across multiple source senses or explicit grammatical labels. One-content-word exact matches are also held for source-semantic review. Fast-track eligibility is a review priority only, never an approval or merge.'
   },
-  totals:{sourceEntries:entries.length,jastrowEntries:jastrow.length,krupnikEntries:krupnik.length,jastrowEntriesWithReaderPhrases:[...phrasesByRef.values()].filter(x=>x.length).length,sharedHeadwordRecordPairs:matchedRecordPairs.size,jastrowHeadwordIndexAssociations:[...byForm.values()].reduce((n,a)=>n+a.length,0),candidates:list.length,exactAlternativeCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length).length,runtimeRuleHandledCandidates:automaticFastTrack.length,automaticFastTrackCandidates:automaticFastTrack.length,manualReviewCandidates:manualReview.length,ambiguityFlaggedExactCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length&&x.reviewFlags.length).length,nonExactSemanticCandidates:list.filter(x=>!(x.exactAlternativeMatches||[]).length).length,rejectedKnownCandidates:rejectedCandidates.size,deferredKnownCandidates:deferredCandidates.size},
+  totals:{sourceEntries:entries.length,jastrowEntries:jastrow.length,krupnikEntries:krupnik.length,jastrowEntriesWithReaderPhrases:[...phrasesByRef.values()].filter(x=>x.length).length,sharedHeadwordRecordPairs:matchedRecordPairs.size,jastrowHeadwordIndexAssociations:[...byForm.values()].reduce((n,a)=>n+a.length,0),candidates:list.length,exactAlternativeCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length).length,fastTrackEligibleCandidates:automaticFastTrack.length,manualReviewCandidates:manualReview.length,sourceReviewRequiredExactCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length&&x.reviewFlags.length).length,nonExactSemanticCandidates:list.filter(x=>!(x.exactAlternativeMatches||[]).length).length,rejectedKnownCandidates:rejectedCandidates.size,deferredKnownCandidates:deferredCandidates.size},
   decisions:{rejected:[...rejectedCandidates.values()],deferred:[...deferredCandidates.values()]},
   candidates:list
  };
@@ -362,12 +377,12 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
   '- Jastrow entries with reader-extracted meanings: '+report.totals.jastrowEntriesWithReaderPhrases,
   '- Krupnik entries: '+report.totals.krupnikEntries,
   '- Candidate gloss pairs requiring human review: '+manualReview.length,
-  '- Automatic fast-track (exact alternatives, no ambiguity flags): '+automaticFastTrack.length,
-  '- Human review queue (ambiguous exact and non-exact matches): '+manualReview.length,
-  '- Exact alternative candidates flagged for manual ambiguity review: '+report.totals.ambiguityFlaggedExactCandidates,
+  '- Exact multi-word matches eligible for accelerated source review: '+automaticFastTrack.length,
+  '- Human review queue (single-word exact, ambiguous exact, and non-exact matches): '+manualReview.length,
+  '- Exact matches requiring source-semantic/ambiguity review: '+report.totals.sourceReviewRequiredExactCandidates,
   '- Non-exact semantic candidates still requiring human review: '+report.totals.nonExactSemanticCandidates,
   '',
-  'This is a discovery queue only. Nothing is automatically merged or approved.',
+  'This is a discovery queue only. Fast-track eligibility is not approval: no candidate is automatically merged or approved.',
   '',
   'Top candidate examples:',
   ...list.slice(0,15).map(x=>'- '+x.headword+' ('+x.jastrow.ref+' / '+x.krupnik.ref+'): “'+x.jastrow.text+'” ↔ “'+x.krupnik.text+'” ['+x.sharedTerms.join(', ')+']')
