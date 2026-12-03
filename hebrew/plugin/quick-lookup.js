@@ -56,7 +56,7 @@
   const index=items.findIndex((item,i)=>String(i)===String(best.id));
   if(index<0)return false;
   const item=items[index];
-  item.translationMatch=true;item.translationPhrase=best.matchedPhrase;
+  item.translationMatch=true;item.recommended=true;item.translationPhrase=best.matchedPhrase;
   item.translationMatchType=best.matchType;item.translationScope=evidence.scope;
   if(index>0)items.unshift(items.splice(index,1)[0]);
   return true;
