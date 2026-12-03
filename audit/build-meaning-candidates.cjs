@@ -235,15 +235,19 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
   const senseFixture=await page.evaluate(()=>{
    const body=document.createElement('div');
    body.innerHTML='<div class="sense"><i>same meaning</i></div><div class="sense"><i>same meaning</i></div>';
-   return JastrowReadingView.phrases(body);
+   return {
+    display:JastrowReadingView.phrases(body),
+    audit:JastrowReadingView.phrases(body,{preserveSourceSenses:true})
+   };
   });
-  assert.equal(senseFixture.length,2,'identical wording in two separate Jastrow source senses must not be deduplicated');
-  assert.notEqual(senseFixture[0].senseIndex,senseFixture[1].senseIndex,'each reader phrase must retain its source-sense block index');
+  assert.equal(senseFixture.display.length,1,'normal reader display should retain its existing duplicate-gloss suppression');
+  assert.equal(senseFixture.audit.length,2,'the audit mode must retain identical wording from separate source senses');
+  assert.notEqual(senseFixture.audit[0].senseIndex,senseFixture.audit[1].senseIndex,'each audit phrase must retain its source-sense block index');
   for(let start=0;start<jastrow.length;start+=250){
    const batch=jastrow.slice(start,start+250).map(e=>({r:e.r,html:e.html}));
    const extracted=await page.evaluate(batch=>batch.map(entry=>{
     const body=document.createElement('div');body.innerHTML=entry.html;
-    return {r:entry.r,phrases:JastrowReadingView.phrases(body).map(p=>({text:p.text,label:p.label||'',section:p.section||'',senseIndex:p.senseIndex}))};
+    return {r:entry.r,phrases:JastrowReadingView.phrases(body,{preserveSourceSenses:true}).map(p=>({text:p.text,label:p.label||'',section:p.section||'',senseIndex:p.senseIndex}))};
    }),batch);
    for(const item of extracted){if(item.phrases.some(p=>!Number.isInteger(p.senseIndex)))throw new Error('Jastrow reader phrases must retain their original source-sense index');phrasesByRef.set(item.r,item.phrases);}
   }
