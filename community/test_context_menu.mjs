@@ -34,7 +34,8 @@ async function testEnglish(){
 async function testHebrew(){
  const events=new Map(),calls=[],items=new Map();
  const root={
-  HebrewLookup:{selectionText:p=>p?.selection?.renderedSelectedText||p?.selectedText||'',lookup:()=>[{word:'נפקא',rid:'KRU0001'}]},
+  HebrewLookup:{selectionText:p=>p?.selection?.renderedSelectedText||p?.selectedText||'',lookup:()=>[{word:'נפקא',rid:'KRU0001'}],valid:()=>true,normalize:w=>w},
+  DictionaryQuick:{captureReaderContext:async selection=>selection,meanings:async()=>[{text:'משמעות קצרה',entry:{rid:'KRU0001'}}],applyOfflineRecommendation:async()=>false},
   Otzaria:{
    on:(name,fn)=>{if(!events.has(name))events.set(name,[]);events.get(name).push(fn);},
    call:async(method,args)=>{calls.push({method,args});if(method==='reader.addContextMenuItem')items.set(args.id,args);if(method==='reader.removeContextMenuItem')items.delete(args.id);return {success:true};}
@@ -46,7 +47,10 @@ async function testHebrew(){
  await settle();
  assert(items.has('aramaic-hebrew-lookup'),'Hebrew quick lookup must remain available');
  assert(![...items.keys()].some(id=>id.includes('community-vote')),'Hebrew voting submenu must not be registered');
- assert.equal(calls.filter(x=>x.method==='reader.addContextMenuItem').length,1,'Hebrew should register only the quick lookup menu item');
+ const hebrewAdds=calls.filter(x=>x.method==='reader.addContextMenuItem');
+ assert.equal(hebrewAdds.length,2,'Hebrew should install a safe fallback, then upgrade it to the quick lookup menu');
+ assert.equal(hebrewAdds[0].args.children[0].id,'aramaic-hebrew-full','Hebrew fallback should open the full dictionary');
+ assert.equal(hebrewAdds[1].args.children[0].id,'aramaic-hebrew-meaning-0','Hebrew should populate a native meaning submenu');
  assert(calls.some(x=>x.method==='reader.removeContextMenuItem'&&x.args.id==='aramaic-hebrew-community-votes'),'stale Hebrew voting submenu must be removed');
 }
 await testEnglish();
