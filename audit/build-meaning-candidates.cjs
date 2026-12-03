@@ -185,7 +185,9 @@ const alreadyReviewedSemanticMappings=[
  ['H01497|KRU07445','dates','a species of dates'],
  ['KRU11321|M01273','the joint','joint of plants'],
  ['KRU11070|M00902','a pile of debris','debris'],
- ['KRU11570|M01711','mechanic contrivance','contrivance']
+ ['KRU11570|M01711','mechanic contrivance','contrivance'],
+ ['KRU04607|C01329','friction (at sexual intercourse)','friction (at sexual intercourse)'],
+ ['KRU05479|D00356','staff, suite','a suite of graded officers']
 ];
 for(const [ids,jastrow,krupnik] of alreadyReviewedSemanticMappings){
  assert.equal(filterUnreviewedAlternativeMatches(ids,[{jastrow,krupnik}]).length,0,'source-reviewed semantic mappings must not reappear in the candidate queue: '+ids);
