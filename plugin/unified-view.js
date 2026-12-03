@@ -126,6 +126,29 @@
   if(/\bithpaal\b|אתפעל/.test(value))return 'ithpaal';
   return clean(value);
  };
+ const krupnikMorphologyMarker=/(?:\\b(?:Ithpe|Ithpa|Ithpal|Ithpo|Af|Pa|Pe|Hif|Hithpa|Nif|Pi|Pu|Hof|Pilp|Pol)\\.(?=\\s|[א-ת])|נפ׳|הפ׳|הופ׳|התפ׳|אפ׳|פיעל|פִּעֵל|פועל|פֻּעַל|הופעל|הפעיל|התפעל|נפעל)/gi;
+ const krupnikMeanings=entry=>{
+  const glosses=Array.isArray(entry?.glosses)?entry.glosses:[];
+  const source=String(entry?.html||'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/\\s+/g,' ').trim();
+  if(!source)return glosses.map(gloss=>({...gloss,sourceLabelResolved:!!gloss.label}));
+  const lower=source.toLowerCase();
+  krupnikMorphologyMarker.lastIndex=0;
+  const hasMarkers=krupnikMorphologyMarker.test(source);
+  krupnikMorphologyMarker.lastIndex=0;
+  let cursor=0,currentLabel='';
+  return glosses.map(gloss=>{
+   const needle=String(gloss.text||'').replace(/\\s+/g,' ').trim();
+   const at=needle?lower.indexOf(needle.toLowerCase(),cursor):-1;
+   if(at>=0){
+    const prefix=source.slice(cursor,at),markers=prefix.match(krupnikMorphologyMarker)||[];
+    if(markers.length)currentLabel=markers[markers.length-1];
+    cursor=at+needle.length;
+    return {...gloss,label:gloss.label||currentLabel,sourceLabelResolved:true};
+   }
+   return {...gloss,label:gloss.label||'',sourceLabelResolved:!!gloss.label||!hasMarkers};
+  });
+ };
+ const sameGrammaticalForm=(a,b)=>grammaticalStem(a)===grammaticalStem(b);
  const glossAlternatives=text=>{
   const out=[];let current='',depth=0;
   for(const ch of String(text||'')){
@@ -3568,6 +3591,9 @@
   if(!group.sources.every(s=>compatibleEntries(s.entry,item.entry,word)))return false;
   const crossSource=group.sources.some(source=>source.entry.source!==item.entry.source);
   const sourceReviewed=group.sources.some(source=>reviewedEquivalent(source,item)||reviewedGlossEquivalent(source,item));
+  // If only one dictionary identifies a grammatical stem, an exact English
+  // gloss is not enough to prove that the forms are equivalent.
+  if(crossSource&&!sameGrammaticalForm(group.form,itemForm)&&!sourceReviewed)return false;
   if(ambiguousJastrowForm&&crossSource&&!sourceReviewed)return false;
   return canonicalGlossKey(group.text)===canonicalGlossKey(item.meaning.text)||
    synonymKey(group.text)===synonymKey(item.meaning.text)||
@@ -3593,7 +3619,7 @@
    if(prepared.some(record=>record.entry.source!=='krupnik'&&record.entry.r!==jastrow.entry.r&&hasLookupForm(record.entry)))continue;
    if(!compatibleEntries(k.entry,jastrow.entry,word))continue;
    for(const jm of jastrow.meanings)for(const km of k.meanings){
-    if(!compatibleForm(stem(jm.label),stem(km.label)))continue;
+    if(!sameGrammaticalForm(jm.label,km.label)||km.sourceLabelResolved===false)continue;
     const jSegments=senseSegments(jm.text),kSegments=senseSegments(km.text);
     for(let ji=0;ji<jSegments.length;ji++)for(let ki=0;ki<kSegments.length;ki++){
      const jSegment=jSegments[ji],kSegment=kSegments[ki];
@@ -3634,6 +3660,7 @@
   return byRef;
  }
  function merge(records,word){
+  records=(records||[]).map(record=>record.entry?.source==='krupnik'?{...record,meanings:krupnikMeanings({...record.entry,glosses:record.meanings})}:record);
   const groups=[],dynamicPairsByRef=exactAlternativeMappings(records,word);
   const stripHomonym=value=>String(value||'').replace(/\s+(?:\d+|[IVXLCDM]+)$/i,'');
   const lookupBase=S.normalize(stripHomonym(word));
@@ -3732,5 +3759,5 @@
   if(withoutMeanings.length){const details=element('details',undefined,'scholarly-entry original-only');details.append(element('summary','Additional dictionary references'));withoutMeanings.forEach((r,i)=>details.append(sourceBlock({...r,meaning:{text:'',label:''}},i)));section.append(details);}
   return section;
  }
- const api={merge,render,compatible,synonymKey,sharesReviewedSynonym,canonicalGlossKey,alternativeMatchKey,reviewedGlossPairs,reviewedSourceGlossPairs,reviewedSourceAlternativePairs,rejectedSourceGlossPairs,deferredSourceGlossPairs,reviewedSourceGlossPairCount:reviewedSourceGlossPairs.size};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.DictionaryMeanings=api;
+ const api={merge,render,compatible,synonymKey,sharesReviewedSynonym,canonicalGlossKey,alternativeMatchKey,krupnikMeanings,sameGrammaticalForm,reviewedGlossPairs,reviewedSourceGlossPairs,reviewedSourceAlternativePairs,rejectedSourceGlossPairs,deferredSourceGlossPairs,reviewedSourceGlossPairCount:reviewedSourceGlossPairs.size};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.DictionaryMeanings=api;
 })(typeof window!=='undefined'?window:globalThis);
