@@ -23,10 +23,10 @@ const halakMerge=U.merge([
 ],'חָלַק');
 assert.equal(halakMerge.some(group=>group.sources.some(source=>source.entry.r==='H01112')&&group.sources.some(source=>source.entry.r==='KRU07227')),false,'a Jastrow base-form gloss must not auto-merge with a Krupnik Hifil gloss that happens to share the English words');
 const baseHalakMerge=U.merge([
- {id:1,entry:halakJastrow,meanings:[{text:'to make distinction',label:''}]},
+ {id:1,entry:{h:'חָלַק',r:'J-BASE-TEST',source:'jastrow'},meanings:[{text:'to make distinction',label:''}]},
  {id:2,entry:krupnikHalak,meanings:krupnikHalak.glosses}
 ],'חָלַק');
-assert.equal(baseHalakMerge.some(group=>group.sources.some(source=>source.entry.r==='H01112')&&group.sources.some(source=>source.entry.r==='KRU07227')),true,'matching unlabelled base-form glosses should still consolidate');
+assert.equal(baseHalakMerge.some(group=>group.sources.some(source=>source.entry.r==='J-BASE-TEST')&&group.sources.some(source=>source.entry.r==='KRU07227')),true,'matching unlabelled base-form glosses should still consolidate');
 const cleanGloss=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
 const displayCorrectionSource=fs.readFileSync(__dirname+'/plugin/unified-view.js','utf8').match(/const displayCorrections=new Map\(\[([\s\S]*?)\]\);/);
 assert(displayCorrectionSource,'display corrections must remain inspectable for normalization checks');
