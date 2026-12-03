@@ -1958,6 +1958,10 @@
   ["KRU03083","B01037","to desire, to require, to want","to ask, want, desire; to require"],
   // Both entries cite Targum Canticles II:11 and Job IX:11 for the base-form "pass by" sense.
   ["KRU07217","H01099","to pass by","to pass by, be gone"],
+  // Both entries cite Yevamot 75b for friction during intercourse.
+  ['KRU04607','C01329','friction (at sexual intercourse)','friction (at sexual intercourse)'],
+  // Both entries cite Numbers Rabbah 4 for Moses' attendant suite.
+  ['KRU05479','D00356','staff, suite','a suite of graded officers'],
  ].filter(pair=>Array.isArray(pair)&&pair.length===4).map(pair=>{const [a,b,x,y]=pair;return [a,b].sort().join('|')+'::'+[clean(x),clean(y)].sort().join(' | ');}));
  // Alternative-level matches are narrower than whole-gloss matches:
  // one shared sense can consolidate without absorbing neighboring meanings.
