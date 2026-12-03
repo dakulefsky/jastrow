@@ -3596,12 +3596,12 @@
   if(!group.sources.every(s=>compatibleEntries(s.entry,item.entry,word)))return false;
   const crossSource=group.sources.some(source=>source.entry.source!==item.entry.source);
   const sourceReviewed=group.sources.some(source=>reviewedEquivalent(source,item)||reviewedGlossEquivalent(source,item));
-  const krupnikSource=group.sources.find(source=>source.entry.source==='krupnik')||
-   (item.entry.source==='krupnik'?{meaning:item.sourceMeaning||item.meaning}:null);
-  const jastrowSource=group.sources.find(source=>source.entry.source!=='krupnik')||
-   (item.entry.source!=='krupnik'?{meaning:item.sourceMeaning||item.meaning}:null);
-  if(crossSource&&!sourceReviewed&&krupnikSource&&jastrowSource&&
-   needsKrupnikFormReview(jastrowSource.meaning.label,krupnikSource.meaning.label,krupnikSource.meaning.sourceLabelResolved))return false;
+  const krupnikMeanings=group.sources.filter(source=>source.entry.source==='krupnik').map(source=>source.meaning);
+  const jastrowMeanings=group.sources.filter(source=>source.entry.source!=='krupnik').map(source=>source.meaning);
+  if(item.entry.source==='krupnik')krupnikMeanings.push(item.sourceMeaning||item.meaning);
+  else jastrowMeanings.push(item.sourceMeaning||item.meaning);
+  if(crossSource&&!sourceReviewed&&krupnikMeanings.some(km=>jastrowMeanings.some(jm=>
+   needsKrupnikFormReview(jm.label,km.label,km.sourceLabelResolved))))return false;
   if(ambiguousJastrowForm&&crossSource&&!sourceReviewed)return false;
   return canonicalGlossKey(group.text)===canonicalGlossKey(item.meaning.text)||
    synonymKey(group.text)===synonymKey(item.meaning.text)||
