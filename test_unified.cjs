@@ -149,7 +149,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,583,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,585,'every source-scoped alternative match must be loaded');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
@@ -4908,4 +4908,10 @@ const verifyDuplicateSourceSenseGroup=(jRef,kRefs,jGloss,kGlosses)=>{
 };
 verifyDuplicateSourceSenseGroup('H00160',['KRU06667','KRU06952'],'limping, lame',['lame','lame']);
 verifyDuplicateSourceSenseGroup('D00547',['KRU04981','KRU05092'],'suspension, removal of a consecrated object from its purpose',['suspension, removal','suspension, removal']);
+
+
+ 
+// Additional clear Phase 1 source matches from identical cited passages.
+verifyPhaseOneAlternative('KRU16400','R00356','part','part.—Pl.');
+verifyPhaseOneAlternative('KRU19783','V00459','rising','rising column');
 
