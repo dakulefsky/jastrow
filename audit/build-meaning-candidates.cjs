@@ -63,11 +63,15 @@ const senseSegments=value=>{
 };
 const segmentIds=(ref,text,label,section,alternative,side)=>{
  const segments=senseSegments(text),out=[],target=U.alternativeMatchKey(alternative,text);
- for(let i=0;i<segments.length;i++)if(alternatives(segments[i]).some(value=>{
+ for(let i=0;i<segments.length;i++)for(const value of alternatives(segments[i])){
   const match=U.alternativeMatchKey(value,text);
-  return match.key===target.key&&match.voice===target.voice;
- })){
-  out.push(side==='j'?[ref,clean(text),stem(label),clean(section),i,clean(segments[i])].join('::'):[ref,clean(text),stem(label),i,clean(segments[i])].join('::'));
+  if(match.key===target.key&&match.voice===target.voice){
+   // Track the matched alternative, not the entire comma-separated gloss.
+   // This allows "letter, sign" to align independently with Krupnik's
+   // numbered "letter" and "sign" senses, while a repeated identical
+   // alternative in distinct source segments still receives distinct IDs.
+   out.push(side==='j'?[ref,clean(text),stem(label),clean(section),i,clean(value)].join('::'):[ref,clean(text),stem(label),i,clean(value)].join('::'));
+  }
  }
  return out;
 };
@@ -144,12 +148,18 @@ const riskFixture=[
 annotateExactPairRisks(riskFixture);
 assert(riskFixture.every(item=>item.reviewFlags.includes('multiple-jastrow-senses-share-this-exact-alternative')),'repeated exact alternatives across distinct Jastrow senses must be flagged');
 assert(riskFixture.every(item=>item.reviewFlags.includes('conflicting-explicit-grammatical-labels')),'conflicting explicit grammatical labels must be flagged');
-const oneToManyFixture=[
+const splitAlternativeFixture=[
  {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb'},krupnik:{ref:'K2',text:'to say',label:''}},
- {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to speak',krupnik:'to speak'},exactAlternativeMatches:[{jastrow:'to speak',krupnik:'to speak'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb'},krupnik:{ref:'K2',text:'to speak',label:''}}
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to speak',krupnik:'to speak'},exactAlternativeMatches:[{jastrow:'to speak',krupnik:'to speak'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb'},krupnik:{ref:'K3',text:'to speak',label:''}}
 ];
-annotateExactPairRisks(oneToManyFixture);
-assert(oneToManyFixture.every(item=>item.reviewFlags.includes('one-jastrow-sense-matches-multiple-krupnik-senses')),'one source phrase must not bridge two separate counterpart senses');
+annotateExactPairRisks(splitAlternativeFixture);
+assert(splitAlternativeFixture.every(item=>!item.reviewFlags.includes('one-jastrow-sense-matches-multiple-krupnik-senses')),'distinct alternatives in one comma-separated source gloss may align independently with distinct numbered counterpart senses');
+const repeatedAlternativeFixture=[
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J3',text:'to say',label:'',section:'verb'},krupnik:{ref:'K4',text:'to say',label:''}},
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J3',text:'to say',label:'Hif.',section:'verb'},krupnik:{ref:'K4',text:'to say',label:''}}
+];
+annotateExactPairRisks(repeatedAlternativeFixture);
+assert(repeatedAlternativeFixture.every(item=>item.reviewFlags.includes('multiple-jastrow-senses-share-this-exact-alternative')),'the same exact alternative repeated across distinct source senses must remain flagged');
 
 const reviewedCrossAlternatives=filterUnreviewedAlternativeMatches('C00536|KRU03954',[
  {jastrow:'circumcision',krupnik:'feast of circumcision'},
