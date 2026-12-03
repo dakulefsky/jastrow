@@ -3374,6 +3374,10 @@
   ["KRU04981","D00547","removal","removal of a consecrated object from its purpose","consecrated-removal-sense","consecrated-removal-sense"],
   ["KRU05092","D00547","suspension","suspension","consecrated-removal-sense","consecrated-removal-sense"],
   ["KRU05092","D00547","removal","removal of a consecrated object from its purpose","consecrated-removal-sense","consecrated-removal-sense"],
+  // Both cite Targum Psalms 136:13 for the same plural form meaning "parts".
+  ["KRU16400","R00356","part","part.—Pl."],
+  // Both cite Yoma 28b for the same rising-column phenomenon (timmur of moon/sun).
+  ["KRU19783","V00459","rising","rising column"],
   // Both entries cite Yerushalmi Bava Kamma II:2d for legal warning (העדאה).
   ["KRU05987","E00714","warning","warning given to the owner of a mischievous animal"],
 
