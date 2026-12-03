@@ -126,6 +126,8 @@ const annotateExactPairRisks=list=>{
   for(const match of group.matches){
    if(match.jIds.some(id=>jTargets.get(id)?.size>1))flags.push('one-jastrow-sense-matches-multiple-krupnik-senses');
    if(match.kIds.some(id=>kTargets.get(id)?.size>1))flags.push('one-krupnik-sense-matches-multiple-jastrow-senses');
+   if(match.candidate.krupnik.sourceLabelResolved===false)flags.push('krupnik-source-morphology-unresolved');
+   if(!U.sameGrammaticalForm(match.candidate.jastrow.label,match.candidate.krupnik.label))flags.push('conflicting-explicit-grammatical-labels');
   }
   for(const match of group.matches){
    if(!candidateFlags.has(match.candidate))candidateFlags.set(match.candidate,new Set());
@@ -263,7 +265,8 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
   for(const form of [k.h,...(k.alt||[])].map(S.normalize).filter(Boolean))for(const j of byForm.get(form)||[]){const forms=sharedForms(j,k);if(forms.length)matches.set(j.r,{entry:j,forms});}
   for(const {entry:j,forms} of matches.values()){
    matchedRecordPairs.add(j.r+'|'+k.r);
-   for(const jp of phrasesByRef.get(j.r)||[])for(const kg of k.glosses||[]){
+   const krupnikGlosses=U.krupnikMeanings(k);
+   for(const jp of phrasesByRef.get(j.r)||[])for(const kg of krupnikGlosses){
     const jt=tokens(jp.text),kt=tokens(kg.text);
     if(!jt.length||!kt.length||clean(jp.text)===clean(kg.text)||U.canonicalGlossKey(jp.text)===U.canonicalGlossKey(kg.text))continue;
     if(stem(jp.label)&&stem(kg.label)&&stem(jp.label)!==stem(kg.label))continue;
@@ -303,7 +306,7 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
      headword:j.h,
      sharedForms:forms,
      jastrow:{ref:j.r,headword:j.h,text:jp.text,label:jp.label,section:jp.section,senseIndex:jp.senseIndex},
-     krupnik:{ref:k.r,headword:k.h,text:kg.text,label:kg.label||''},
+     krupnik:{ref:k.r,headword:k.h,text:kg.text,label:kg.label||'',sourceLabelResolved:kg.sourceLabelResolved},
      // Preserve original entry context in the review artifact so semantic
      // decisions can be made against citations and neighboring source senses.
      sourceHtml:{jastrow:j.html,krupnik:k.html},
