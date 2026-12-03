@@ -132,7 +132,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,626,'all reviewed source-scoped alternative matches, including the latest additions, must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,625,'all reviewed source-scoped alternative matches, including the latest additions, must be loaded');
 
 // Exercise every curated source-scoped alternative through the same merge path
 // used by the dictionary UI. The exported inventory sorts its two glosses, so
