@@ -150,7 +150,7 @@ assert(riskFixture.every(item=>item.reviewFlags.includes('multiple-jastrow-sense
 assert(riskFixture.every(item=>item.reviewFlags.includes('conflicting-explicit-grammatical-labels')),'conflicting explicit grammatical labels must be flagged');
 const splitAlternativeFixture=[
  {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb',senseIndex:0},krupnik:{ref:'K2',text:'to say',label:''}},
- {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to speak',krupnik:'to speak'},exactAlternativeMatches:[{jastrow:'to speak',krupnik:'to speak'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb'},krupnik:{ref:'K3',text:'to speak',label:''}}
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to speak',krupnik:'to speak'},exactAlternativeMatches:[{jastrow:'to speak',krupnik:'to speak'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb',senseIndex:0},krupnik:{ref:'K3',text:'to speak',label:''}}
 ];
 annotateExactPairRisks(splitAlternativeFixture);
 assert(splitAlternativeFixture.every(item=>item.reviewFlags.includes('one-jastrow-sense-matches-multiple-krupnik-senses')),'one Jastrow source sense must remain flagged when its distinct alternatives point to multiple separate Krupnik senses');
