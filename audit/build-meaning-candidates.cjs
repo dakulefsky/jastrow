@@ -71,7 +71,7 @@ const segmentIds=(ref,text,label,section,senseIndex,alternative,side)=>{
   // structural identity so separate italic phrase fragments from one source
   // sense stay together, while genuinely separate .sense blocks stay apart.
   // Krupnik records retain their own numbered label and source gloss identity.
-  out.push(side==='j'?[ref,'sense:'+senseIndex,stem(label),clean(section)].join('::'):[ref,clean(label),clean(text),i].join('::'));
+  out.push(side==='j'?[ref,'sense:'+senseIndex,stem(label),clean(section),i].join('::'):[ref,clean(label),clean(text),i].join('::'));
  }
  return out;
 };
