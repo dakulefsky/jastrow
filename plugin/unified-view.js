@@ -130,7 +130,7 @@
  const krupnikMeanings=entry=>{
   const glosses=Array.isArray(entry?.glosses)?entry.glosses:[];
   const source=String(entry?.html||'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/\s+/g,' ').trim();
-  if(!source)return glosses.map(gloss=>({...gloss,sourceLabelResolved:!!gloss.label}));
+  if(!source)return glosses.map(gloss=>({...gloss,sourceLabelResolved:true}));
   const lower=source.toLowerCase();
   krupnikMorphologyMarker.lastIndex=0;
   const hasMarkers=krupnikMorphologyMarker.test(source);
