@@ -149,7 +149,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,585,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,589,'every source-scoped alternative match must be loaded');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
@@ -4914,4 +4914,14 @@ verifyDuplicateSourceSenseGroup('D00547',['KRU04981','KRU05092'],'suspension, re
 // Additional clear Phase 1 source matches from identical cited passages.
 verifyPhaseOneAlternative('KRU16400','R00356','part','part.—Pl.');
 verifyPhaseOneAlternative('KRU19783','V00459','rising','rising column');
+
+
+ 
+// Additional duplicate-source groups: same dictionary headword and same lexical sense.
+verifyPhaseOneAlternative('KRU06912','H00598','hump','hump');
+verifyPhaseOneAlternative('KRU06941','H00598','hump','hump');
+verifyPhaseOneAlternative('KRU06937','H00641','robbery','robbery');
+verifyPhaseOneAlternative('KRU06986','H00641','robbery','robbery');
+verifyDuplicateSourceSenseGroup('H00598',['KRU06912','KRU06941'],'hunch, hump',['hump','hump']);
+verifyDuplicateSourceSenseGroup('H00641',['KRU06937','KRU06986'],'robbery, violence',['robbery','robbery']);
 
