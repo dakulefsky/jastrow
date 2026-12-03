@@ -21,6 +21,8 @@ const stop=new Set(('a an the to of for in on with from by as and or is be are w
 const tokens=value=>[...new Set(clean(value).replace(/[^a-z0-9' -]/g,' ').split(/\s+/).filter(t=>t.length>=3&&!stop.has(t)))];
 // Used only for confidence gating: retain meaningful two-letter particles such as "up".
 const contentTokens=value=>[...new Set(clean(value).replace(/[^a-z0-9' -]/g,' ').split(/\s+/).filter(t=>t.length>=2&&!stop.has(t)))];
+const sourceSenseNumber=value=>{const match=String(value||'').match(/^\s*[—–-]?\s*(\d+)\s*[).]?/);return match?Number(match[1]):null;};
+const sameNumberedSourceSense=candidate=>{const j=sourceSenseNumber(candidate.jastrow?.section),k=sourceSenseNumber(candidate.krupnik?.label);return j!==null&&k!==null&&j===k;};
 const alternatives=value=>{
  const out=[];let current='',depth=0;
  for(const ch of String(value||'')){
@@ -142,10 +144,13 @@ const annotateExactPairRisks=list=>{
   // on string identity alone (e.g. "suit" as a legal claim vs accusation).
   // Keep it in source-semantic review even when no structural collision was found.
   const shortExactMatches=matches.filter(match=>contentTokens(match.jastrow).length<2||contentTokens(match.krupnik).length<2);
-  if(shortExactMatches.length)flags.push('single-token-exact-gloss-requires-source-semantic-review');
+  // An exact one-word match can enter the fast lane when both original
+  // dictionaries independently number it as the same source sense.
+  const numberedSenseAligned=shortExactMatches.length>0&&sameNumberedSourceSense(candidate);
+  if(shortExactMatches.length&&!numberedSenseAligned)flags.push('single-token-exact-gloss-requires-source-semantic-review');
   candidate.reviewFlags=[...new Set(flags)];
   const structuralFlags=candidate.reviewFlags.filter(flag=>flag!=='single-token-exact-gloss-requires-source-semantic-review');
-  candidate.reviewPriority=structuralFlags.length?'manual-ambiguity-review':shortExactMatches.length?'single-token-source-semantic-review':matches.length?'exact-multiword-no-detected-ambiguity':'semantic-review';
+  candidate.reviewPriority=structuralFlags.length?'manual-ambiguity-review':shortExactMatches.length&&!numberedSenseAligned?'single-token-source-semantic-review':matches.length?(numberedSenseAligned?'exact-numbered-sense-aligned':'exact-multiword-no-detected-ambiguity'):'semantic-review';
   candidate.reviewStatus=candidate.reviewFlags.length||!matches.length?'pending-human-review':'fast-track-eligible';
  }
  return list;
@@ -166,6 +171,13 @@ assert(singleWordPolysemyFixture[0].reviewFlags.includes('single-token-exact-glo
 assert.equal(singleWordPolysemyFixture[0].reviewStatus,'pending-human-review','single-word exact gloss matches must not be fast-tracked without source-semantic review');
 assert.equal(contentTokens('to put up').length,2,'meaningful short particles should count as part of a multi-word exact phrase');
 assert.equal(contentTokens('petition').length,1,'a single lexical gloss must still require source-semantic review');
+const numberedSenseFixture=[
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'bunch',krupnik:'bunch'},exactAlternativeMatches:[{jastrow:'bunch',krupnik:'bunch'}],jastrow:{ref:'J-BUNCH',text:'small bundle, bunch',label:'',section:'—4)',senseIndex:3},krupnik:{ref:'K-BUNCH',text:'bunch',label:'4'}}
+];
+annotateExactPairRisks(numberedSenseFixture);
+assert.equal(numberedSenseFixture[0].reviewStatus,'fast-track-eligible','a single-word exact match with matching original numbered source senses may enter accelerated review');
+assert.equal(sameNumberedSourceSense(numberedSenseFixture[0]),true,'the original Jastrow and Krupnik sense numbers must align exactly');
+
 
 const splitAlternativeFixture=[
  {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb',senseIndex:0},krupnik:{ref:'K2',text:'to say',label:''}},
@@ -353,7 +365,7 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
  const automaticFastTrack=list.filter(candidate=>candidate.reviewStatus==='fast-track-eligible');
  const manualReview=list.filter(candidate=>candidate.reviewStatus==='pending-human-review');
  assert(automaticFastTrack.every(candidate=>(candidate.exactAlternativeMatches||[]).length>0&&candidate.reviewFlags.length===0&&
-  candidate.exactAlternativeMatches.every(match=>contentTokens(match.jastrow).length>=2&&contentTokens(match.krupnik).length>=2)),
+  candidate.exactAlternativeMatches.every(match=>contentTokens(match.jastrow).length>=2&&contentTokens(match.krupnik).length>=2)||sameNumberedSourceSense(candidate)),
   'fast-track eligible candidates must have exact multi-content-word alternatives without ambiguity flags');
  assert(manualReview.every(candidate=>candidate.reviewFlags.length>0||!(candidate.exactAlternativeMatches||[]).length),
   'ambiguous exact matches and all non-exact semantic candidates must remain in human review');
