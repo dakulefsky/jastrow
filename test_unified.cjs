@@ -48,7 +48,8 @@ const sameJastrowSenseFragments=U.merge([
  {id:304,entry:{h:'בַּרְשָׁן',r:'K-SAME-SENSE',source:'krupnik',html:'<p>naked, in ecstacy</p>',glosses:[{text:'naked, in ecstacy',label:''}]},meanings:[{text:'naked, in ecstacy',label:''}]}
 ],'ברשן');
 assert.equal(sameJastrowSenseFragments.length,1,'separate reader phrase fragments from the same original Jastrow sense should still consolidate together');
-assert.equal(sameJastrowSenseFragments[0].sources.length,2,'the source-sense grouping must retain both dictionaries');
+assert.equal(sameJastrowSenseFragments[0].sources.length,3,'the source-sense grouping must retain both reader phrase fragments and the Krupnik record');
+assert.equal(sameJastrowSenseFragments[0].sources.filter(source=>source.entry.source==='krupnik').length,1,'the grouped source-sense result must retain the Krupnik record once');
 
 const cleanGloss=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
 const displayCorrectionSource=fs.readFileSync(__dirname+'/plugin/unified-view.js','utf8').match(/const displayCorrections=new Map\(\[([\s\S]*?)\]\);/);
