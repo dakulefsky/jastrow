@@ -3470,8 +3470,6 @@
   // Both cite Yoma 28b for the rising column of the sun/moon.
   ["KRU19783","V00459","rising","rising column"],
 
-  // Both entries describe friction during intercourse; the Jastrow HTML phrase is not italicized, so keep this as an alternative-level mapping.
-  ["KRU04607","C01329","friction (at sexual intercourse)","friction (at sexual intercourse)"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
