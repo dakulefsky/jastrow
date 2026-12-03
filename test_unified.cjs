@@ -4876,9 +4876,9 @@ const verifySeparateSourceSenses=(jRef,kRef,jGloss,kGlosses)=>{
   {id:9911,entry:j,meanings:[{text:jGloss,label:''}]},
   {id:9912,entry:k,meanings:kGlosses.map(text=>({text,label:''}))}
  ],S.normalize(j.h));
- assert.equal(meanings.length,kGlosses.length,'distinct numbered senses must remain separate: '+kRef+'/'+jRef);
- assert(meanings.every(item=>item.sources.some(source=>source.entry.r===jRef)&&item.sources.some(source=>source.entry.r===kRef)),
-  'each split sense must retain both source records: '+kRef+'/'+jRef);
+ const matched=meanings.filter(item=>item.sources.some(source=>source.entry.r===jRef)&&item.sources.some(source=>source.entry.r===kRef));
+ assert.equal(matched.length,kGlosses.length,'each separately numbered sense must have its own shared result: '+kRef+'/'+jRef);
+ assert.equal(meanings.length,kGlosses.length+1,'unmatched Jastrow alternatives must remain separate rather than being absorbed: '+kRef+'/'+jRef);
 };
 verifySeparateSourceSenses('D00073','KRU04747','to reach, overtake, attain to, obtain',['to reach','to overtake']);
 verifySeparateSourceSenses('H01690','KRU07556','incision, furrow, trench.',['trench','incision']);
