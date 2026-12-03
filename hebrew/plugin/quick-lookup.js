@@ -43,20 +43,20 @@
    selectedWord:group.items[0].selectedWord
   }));
  }
- async function applyOfflineRecommendation(word,items,selection,serial,epoch){
+ async function applyOfflineRecommendation(word,items,selection,serial=requestSerial,epoch=selectionRevision,isCurrent=()=>true){
   if(!selection||!root.SefariaEvidence?.compareTranslation)return false;
   const candidates=items.map((item,index)=>({id:String(index),text:item.hebrewMeaning||''})).filter(item=>item.text);
   if(!candidates.length)return false;
   // Do not depend on the background webview's in-memory cache. Load the bundled
   // Hebrew Steinsaltz passage locally in this webview after the instant result.
   const evidence=await root.SefariaEvidence.compareTranslation(word,candidates,selection);
-  if(serial!==requestSerial||epoch!==selectionRevision)return false;
+  if(serial!==requestSerial||epoch!==selectionRevision||!isCurrent())return false;
   const best=root.SefariaEvidence.bestContextualMatch?.(evidence);
   if(!best)return false;
   const index=items.findIndex((item,i)=>String(i)===String(best.id));
   if(index<0)return false;
   const item=items[index];
-  item.translationMatch=true;item.translationPhrase=best.matchedPhrase;
+  item.translationMatch=true;item.recommended=true;item.translationPhrase=best.matchedPhrase;
   item.translationMatchType=best.matchType;item.translationScope=evidence.scope;
   if(index>0)items.unshift(items.splice(index,1)[0]);
   return true;
@@ -92,12 +92,10 @@
     await root.Otzaria.call('ui.showMessage',{...payload,message:message(word,items,readerContext)});
   }catch(error){console.warn('Offline Hebrew recommendation unavailable',error);}
  }
- root.DictionaryQuick={meanings,message,show,sourceLabel,captureReaderContext};
+ root.DictionaryQuick={meanings,message,show,sourceLabel,captureReaderContext,applyOfflineRecommendation};
  if(root.Otzaria){
   root.Otzaria.on('reader.selection_changed',()=>{selectionRevision++;});
-  root.Otzaria.on('reader.context_menu_item_clicked',async p=>{
-  const word=root.HebrewLookup.selectionText(p);
-  if(p.itemId==='aramaic-hebrew-lookup'){await show(word,p);return;}
-  });
+  // The native Hebrew submenu is registered by availability.js. Clicking a
+  // child opens the full dictionary; no popup is emitted from the right-click.
  }
 })(typeof window==='undefined'?globalThis:window);

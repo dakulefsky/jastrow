@@ -50,10 +50,12 @@
     if(typeof corpus?.prepareDaf!=='function')return;
     const result=await corpus.prepareDaf(snapshot,()=>token===generation&&active);
     if(token===generation&&result?.ready===true){
-     // This background webview warms its own bundled-corpus cache. The
-     // right-click webview independently loads the same local passage after
-     // sending its immediate result; caches are not shared between webviews.
      preparedKey=key;
+     // Refresh the live native submenu after the background passage preparation.
+     // The foreground webview rechecks its own local cache and only adds a star
+     // when one Hebrew gloss has unique paragraph-level support.
+     try{await root.HebrewRefreshMenu?.({reference:snapshot.currentRef});}
+     catch(error){console.warn('Prepared Hebrew menu refresh skipped',error);}
     }
    }catch(error){
     if(token===generation)console.warn('Offline translation preparation skipped',error);

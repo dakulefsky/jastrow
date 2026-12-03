@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.2.0",
   "scripts": {
-    "test": "node test.cjs && node test_host.cjs && node test_quick.cjs",
+    "test": "node test.cjs && node test_host.cjs && node test_quick.cjs && node test_recommendation_refresh.cjs",
     "test:browser": "node test_browser.cjs"
   },
   "devDependencies": {
