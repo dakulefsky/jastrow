@@ -120,7 +120,7 @@
   if(/\b(?:pi|piel)\b|פיעל|פִּעֵל|פ׳/.test(value))return 'piel';
   if(/\b(?:pu|pual)\b|פועל|פֻּעַל/.test(value))return 'pual';
   if(/\b(?:hof|hofal|hophal)\b|הופעל|הופ׳/.test(value))return 'hofal';
-  if(/\b(?:hit|hitpael)\b|התפעל|התפ׳/.test(value))return 'hitpael';
+  if(/\b(?:hit|hithpa|hitpael)\b|התפעל|התפ׳/.test(value))return 'hitpael';
   if(/\b(?:pa|pael)\b|פַּעֵל/.test(value))return 'pael';
   if(/\bithpeel\b|\bithpalp\b|אתפעל|אתפ׳/.test(value))return 'ithpeel';
   if(/\bithpaal\b|אתפעל/.test(value))return 'ithpaal';
