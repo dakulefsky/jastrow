@@ -92,12 +92,10 @@
     await root.Otzaria.call('ui.showMessage',{...payload,message:message(word,items,readerContext)});
   }catch(error){console.warn('Offline Hebrew recommendation unavailable',error);}
  }
- root.DictionaryQuick={meanings,message,show,sourceLabel,captureReaderContext};
+ root.DictionaryQuick={meanings,message,show,sourceLabel,captureReaderContext,applyOfflineRecommendation};
  if(root.Otzaria){
   root.Otzaria.on('reader.selection_changed',()=>{selectionRevision++;});
-  root.Otzaria.on('reader.context_menu_item_clicked',async p=>{
-  const word=root.HebrewLookup.selectionText(p);
-  if(p.itemId==='aramaic-hebrew-lookup'){await show(word,p);return;}
-  });
+  // The native Hebrew submenu is registered by availability.js. Clicking a
+  // child opens the full dictionary; no popup is emitted from the right-click.
  }
 })(typeof window==='undefined'?globalThis:window);
