@@ -3365,6 +3365,15 @@
   ["KRU04776","D00111","false","false","false/deceitful sense","false/deceitful sense"],
   ["KRU05037","D00111","false","false","false/deceitful sense","false/deceitful sense"],
   // Two Krupnik source records give the same technical suspension/removal sense.
+  // Both Krupnik records give the same lame/limping sense under the same Jastrow entry.
+  ["KRU06667","H00160","lame","lame","lame-sense","lame-sense"],
+  ["KRU06952","H00160","lame","lame","lame-sense","lame-sense"],
+  // Both Krupnik records cite Kiddushin 7b for the same consecrated-object suspension/removal.
+  // Map both alternatives to one sense; leave Jastrow's separate disability sense untouched.
+  ["KRU04981","D00547","suspension","suspension","consecrated-removal-sense","consecrated-removal-sense"],
+  ["KRU04981","D00547","removal","removal of a consecrated object from its purpose","consecrated-removal-sense","consecrated-removal-sense"],
+  ["KRU05092","D00547","suspension","suspension","consecrated-removal-sense","consecrated-removal-sense"],
+  ["KRU05092","D00547","removal","removal of a consecrated object from its purpose","consecrated-removal-sense","consecrated-removal-sense"],
   // Both entries cite Yerushalmi Bava Kamma II:2d for legal warning (העדאה).
   ["KRU05987","E00714","warning","warning given to the owner of a mischievous animal"],
 
