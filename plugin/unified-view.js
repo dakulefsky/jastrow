@@ -2502,6 +2502,10 @@
   // Sanhedrin 95b supports ripening; Hullin 115b supports cooking. Keep the two senses separate.
   ["KRU02710","B01347","ripening","ripening"],
   ["KRU02710","B01347","cooking","cooking"],
+  // Both dictionaries use Moed Katan for the same wall leaning over the public road.
+  // Jastrow splits the description into alternatives; keep them in one shared wall-overhang sense.
+  ["KRU03695","C00255","to bulge","bulge","wall-overhang sense","wall-overhang sense"],
+  ["KRU03695","C00255","to hang over","to hang over","wall-overhang sense","wall-overhang sense"],
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
   ["KRU17170","S00988","cloth made of Cilician goat’s hair","cloth made of Cilician goat’s hair"],
   ["KRU17489","S01587","symbolical form of making an agreement binding","symbolical form of making an agreement binding"],

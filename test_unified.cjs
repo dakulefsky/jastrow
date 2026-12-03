@@ -19,6 +19,14 @@ const ripeningCooking=U.merge([
 assert.equal(ripeningCooking.length,2,'ripening and cooking must remain two distinct numbered senses');
 assert.deepEqual(ripeningCooking.map(group=>group.text).sort(),['cooking','ripening']);
 assert(ripeningCooking.every(group=>group.sources.length===2),'each distinct sense must retain both dictionary sources');
+assert(U.reviewedSourceAlternativePairs.has('C00255|KRU03695::bulge | to bulge'),'the wall-bulge alternative must be source-reviewed');
+assert(U.reviewedSourceAlternativePairs.has('C00255|KRU03695::to hang over | to hang over'),'the wall-overhang alternative must be source-reviewed');
+const wallOverhang=U.merge([
+ {id:9103,entry:sourceByRef.get('C00255'),meanings:[{text:'to swell, bulge; to hang over',label:''}]},
+ {id:9104,entry:sourceByRef.get('KRU03695'),meanings:[{text:'to bulge, to hang over',label:''}]}
+],'גָּהָה');
+assert.equal(wallOverhang.length,1,'the two descriptions of the same overhanging wall must consolidate as one sense');
+assert.equal(wallOverhang[0].sources.length,2,'the wall-overhang sense must retain both dictionary sources');
 const cleanGloss=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
 const displayCorrectionSource=fs.readFileSync(__dirname+'/plugin/unified-view.js','utf8').match(/const displayCorrections=new Map\(\[([\s\S]*?)\]\);/);
 assert(displayCorrectionSource,'display corrections must remain inspectable for normalization checks');
@@ -141,7 +149,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,567,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,569,'every source-scoped alternative match must be loaded');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
