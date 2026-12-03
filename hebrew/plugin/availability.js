@@ -9,8 +9,12 @@
   return text.length<=max?text:text.slice(0,Math.max(1,max-1)).replace(/[\\s,;:.—-]+$/,'')+'…';
  };
  function childTitle(item){
-  const text=compact(item.text,72);
-  return (item.recommended?'★ מומלץ · ':'')+text;
+  const selected=String(item.selectedWord||'').trim();
+  const spelling=String(item.entry?.word||'').trim();
+  const head=selected&&spelling&&root.HebrewLookup.normalize(selected)!==root.HebrewLookup.normalize(spelling)
+   ?selected+' · '+spelling:(spelling||selected);
+  const label=(item.recommended?'★ ':'')+(head?head+' — ':'')+compact(item.text,44);
+  return label.length<=100?label:label.slice(0,99).trimEnd()+'…';
  }
  function removeLegacyVotes(){
   return Promise.all([
