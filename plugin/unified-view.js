@@ -3378,6 +3378,12 @@
   ["KRU16400","R00356","part","part.—Pl."],
   // Both cite Yoma 28b for the same rising-column phenomenon (timmur of moon/sun).
   ["KRU19783","V00459","rising","rising column"],
+  // Both Krupnik records give the same camel-hump sense; one shares Jastrow's Hullin citation.
+  ["KRU06912","H00598","hump","hump","camel-hump-sense","camel-hump-sense"],
+  ["KRU06941","H00598","hump","hump","camel-hump-sense","camel-hump-sense"],
+  // Both Krupnik records gloss חטפא as robbery, with citations also represented in Jastrow.
+  ["KRU06937","H00641","robbery","robbery","robbery-sense","robbery-sense"],
+  ["KRU06986","H00641","robbery","robbery","robbery-sense","robbery-sense"],
   // Both entries cite Yerushalmi Bava Kamma II:2d for legal warning (העדאה).
   ["KRU05987","E00714","warning","warning given to the owner of a mischievous animal"],
 
