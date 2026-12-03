@@ -131,7 +131,7 @@
  const krupnikMeanings=entry=>{
   const glosses=Array.isArray(entry?.glosses)?entry.glosses:[];
   const source=String(entry?.html||'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/\s+/g,' ').trim();
-  if(!source)return glosses.map(gloss=>({...gloss,sourceLabelResolved:true}));
+  if(!source)return glosses.map(gloss=>({...gloss,sourceLabelResolved:true,sourceForm:''}));
   const lower=source.toLowerCase();
   krupnikMorphologyMarker.lastIndex=0;
   const hasMarkers=krupnikMorphologyMarker.test(source);
@@ -145,16 +145,17 @@
     if(markers.length)currentLabel=markers[markers.length-1];
     cursor=at+needle.length;
     const explicitForm=!!gloss.label&&grammaticalStem(stem(gloss.label))!==clean(stem(gloss.label));
-    const label=explicitForm?gloss.label:[gloss.label,currentLabel||(hasMarkers?'Base.':'')].filter(Boolean).join(' ');
-    return {...gloss,label,sourceLabelResolved:true};
+    const label=explicitForm?gloss.label:[gloss.label,currentLabel].filter(Boolean).join(' ');
+    const sourceForm=grammaticalStem(stem(label))||(hasMarkers&&!currentLabel?'base':'');
+    return {...gloss,label,sourceForm,sourceLabelResolved:true};
    }
    const explicitForm=!!gloss.label&&grammaticalStem(stem(gloss.label))!==clean(stem(gloss.label));
-   return {...gloss,label:gloss.label||'',sourceLabelResolved:explicitForm||!hasMarkers};
+   return {...gloss,label:gloss.label||'',sourceForm:explicitForm?grammaticalStem(stem(gloss.label)):'',sourceLabelResolved:explicitForm||!hasMarkers};
   });
  };
  const sameGrammaticalForm=(a,b)=>grammaticalStem(stem(a))===grammaticalStem(stem(b));
  const compatibleGrammaticalForms=(a,b)=>compatibleForm(stem(a),stem(b));
- const needsKrupnikFormReview=(jLabel,kLabel,sourceLabelResolved=true)=>{const kForm=grammaticalStem(stem(kLabel)),jForm=grammaticalStem(stem(jLabel));return sourceLabelResolved===false||!!kForm&&!jForm&&kForm!=='base';};
+ const needsKrupnikFormReview=(jLabel,kLabel,sourceLabelResolved=true,kSourceForm='')=>{const kForm=kSourceForm||grammaticalStem(stem(kLabel)),jForm=grammaticalStem(stem(jLabel));return sourceLabelResolved===false||!!kForm&&!jForm&&kForm!=='base'||kForm==='base'&&!!jForm&&jForm!=='base';};
  const glossAlternatives=text=>{
   const out=[];let current='',depth=0;
   for(const ch of String(text||'')){
@@ -3603,7 +3604,7 @@
   else jastrowMeanings.push(item.sourceMeaning||item.meaning);
   if(crossSource&&!sourceReviewed&&group.sources.some(source=>hasBlockedExactPair(source,item,blockedExactPairs)))return false;
   if(crossSource&&!sourceReviewed&&krupnikMeanings.some(km=>jastrowMeanings.some(jm=>
-   needsKrupnikFormReview(jm.label,km.label,km.sourceLabelResolved))))return false;
+   needsKrupnikFormReview(jm.label,km.label,km.sourceLabelResolved,km.sourceForm))))return false;
   if(ambiguousJastrowForm&&crossSource&&!sourceReviewed)return false;
   return canonicalGlossKey(group.text)===canonicalGlossKey(item.meaning.text)||
    synonymKey(group.text)===synonymKey(item.meaning.text)||
@@ -3629,7 +3630,7 @@
    if(prepared.some(record=>record.entry.source!=='krupnik'&&record.entry.r!==jastrow.entry.r&&hasLookupForm(record.entry)))continue;
    if(!compatibleEntries(k.entry,jastrow.entry,word))continue;
    for(const jm of jastrow.meanings)for(const km of k.meanings){
-    if(!compatibleForm(stem(jm.label),stem(km.label))||needsKrupnikFormReview(jm.label,km.label,km.sourceLabelResolved))continue;
+    if(!compatibleForm(stem(jm.label),stem(km.label))||needsKrupnikFormReview(jm.label,km.label,km.sourceLabelResolved,km.sourceForm))continue;
     const jSegments=senseSegments(jm.text),kSegments=senseSegments(km.text);
     for(let ji=0;ji<jSegments.length;ji++)for(let ki=0;ki<kSegments.length;ki++){
      const jSegment=jSegments[ji],kSegment=kSegments[ki];
