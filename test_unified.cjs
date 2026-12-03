@@ -10,6 +10,11 @@ for(const file of fs.readdirSync(dataDir).filter(n=>/^(?:chunk-\d+|krupnik-\d+)\
 }
 const sourceEntries=Object.values(c.window.JASTROW_CHUNKS).flatMap(chunk=>Object.values(chunk));
 const sourceByRef=new Map(sourceEntries.filter(entry=>entry.r).map(entry=>[entry.r,entry]));
+const krupnikSelfConduct=U.krupnikMeanings(sourceByRef.get('KRU12418')).find(item=>item.text==='to conduct o. s.');
+assert.equal(krupnikSelfConduct?.label,'התפ׳','Krupnik self-conduct gloss must inherit the original Hitpael source marker');
+assert.equal(krupnikSelfConduct?.sourceLabelResolved,true,'the self-conduct gloss must be located in the original Krupnik text');
+assert.equal(U.compatibleGrammaticalForms('Hithpa. מִתְנַהֵג',krupnikSelfConduct?.label),true,'Hithpael English and Hebrew markers must normalize to the same stem');
+assert.equal(U.needsKrupnikFormReview('Hithpa. מִתְנַהֵג',krupnikSelfConduct?.label,krupnikSelfConduct?.sourceLabelResolved),false,'matching explicit Hithpael labels must not be sent back for review');
 const krupnikHalak=sourceByRef.get('KRU07227');
 const enrichedHalak=U.krupnikMeanings(krupnikHalak);
 assert.equal(enrichedHalak.find(item=>item.text==='to make distinction')?.label,'','base-form Krupnik glosses must remain unlabelled');
