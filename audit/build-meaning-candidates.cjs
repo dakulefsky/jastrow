@@ -232,6 +232,13 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
  try{
   const page=await browser.newPage();
   await page.addScriptTag({path:path.join(__dirname,'../plugin/reading-view.js')});
+  const senseFixture=await page.evaluate(()=>{
+   const body=document.createElement('div');
+   body.innerHTML='<div class="sense"><i>same meaning</i></div><div class="sense"><i>same meaning</i></div>';
+   return JastrowReadingView.phrases(body);
+  });
+  assert.equal(senseFixture.length,2,'identical wording in two separate Jastrow source senses must not be deduplicated');
+  assert.notEqual(senseFixture[0].senseIndex,senseFixture[1].senseIndex,'each reader phrase must retain its source-sense block index');
   for(let start=0;start<jastrow.length;start+=250){
    const batch=jastrow.slice(start,start+250).map(e=>({r:e.r,html:e.html}));
    const extracted=await page.evaluate(batch=>batch.map(entry=>{
