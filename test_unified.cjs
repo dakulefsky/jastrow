@@ -10,6 +10,15 @@ for(const file of fs.readdirSync(dataDir).filter(n=>/^(?:chunk-\d+|krupnik-\d+)\
 }
 const sourceEntries=Object.values(c.window.JASTROW_CHUNKS).flatMap(chunk=>Object.values(chunk));
 const sourceByRef=new Map(sourceEntries.filter(entry=>entry.r).map(entry=>[entry.r,entry]));
+assert(U.reviewedSourceAlternativePairs.has('B01347|KRU02710::ripening | ripening'),'the ripening alternative must be source-reviewed');
+assert(U.reviewedSourceAlternativePairs.has('B01347|KRU02710::cooking | cooking'),'the cooking alternative must be source-reviewed');
+const ripeningCooking=U.merge([
+ {id:9101,entry:sourceByRef.get('B01347'),meanings:[{text:'ripening, cooking',label:''}]},
+ {id:9102,entry:sourceByRef.get('KRU02710'),meanings:[{text:'ripening',label:'1'},{text:'cooking',label:'2'}]}
+],'בישול');
+assert.equal(ripeningCooking.length,2,'ripening and cooking must remain two distinct numbered senses');
+assert.deepEqual(ripeningCooking.map(group=>group.text).sort(),['cooking','ripening']);
+assert(ripeningCooking.every(group=>group.sources.length===2),'each distinct sense must retain both dictionary sources');
 const cleanGloss=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
 const displayCorrectionSource=fs.readFileSync(__dirname+'/plugin/unified-view.js','utf8').match(/const displayCorrections=new Map\(\[([\s\S]*?)\]\);/);
 assert(displayCorrectionSource,'display corrections must remain inspectable for normalization checks');
