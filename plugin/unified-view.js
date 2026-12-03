@@ -143,12 +143,15 @@
     const prefix=source.slice(cursor,at),markers=prefix.match(krupnikMorphologyMarker)||[];
     if(markers.length)currentLabel=markers[markers.length-1];
     cursor=at+needle.length;
-    return {...gloss,label:gloss.label||currentLabel,sourceLabelResolved:true};
+    const explicitForm=!!gloss.label&&grammaticalStem(stem(gloss.label))!==clean(stem(gloss.label));
+    const label=explicitForm?gloss.label:[gloss.label,currentLabel].filter(Boolean).join(' ');
+    return {...gloss,label,sourceLabelResolved:true};
    }
-   return {...gloss,label:gloss.label||'',sourceLabelResolved:!!gloss.label||!hasMarkers};
+   const explicitForm=!!gloss.label&&grammaticalStem(stem(gloss.label))!==clean(stem(gloss.label));
+   return {...gloss,label:gloss.label||'',sourceLabelResolved:explicitForm||!hasMarkers};
   });
  };
- const sameGrammaticalForm=(a,b)=>grammaticalStem(a)===grammaticalStem(b);
+ const sameGrammaticalForm=(a,b)=>grammaticalStem(stem(a))===grammaticalStem(stem(b));
  const glossAlternatives=text=>{
   const out=[];let current='',depth=0;
   for(const ch of String(text||'')){
