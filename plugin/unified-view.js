@@ -3660,7 +3660,9 @@
   }
   const byRef=new Map();
   for(const pair of pairs.values()){
-   const labels=[...pair.jastrow.values(),...pair.krupnik.values()].map(item=>item.label).filter(Boolean);
+   // English Jastrow and Hebrew Krupnik labels can name the same stem differently
+   // (for example, "Hif." and "הפ׳"). Compare normalized grammatical classes.
+   const labels=[...pair.jastrow.values(),...pair.krupnik.values()].map(item=>grammaticalStem(stem(item.label))).filter(Boolean);
    const ambiguous=pair.jastrow.size!==1||pair.krupnik.size!==1||new Set(labels).size>1||
     pair.matches.some(match=>jTargets.get(match.jSegmentId)?.size>1||kTargets.get(match.kSegmentId)?.size>1);
    if(ambiguous){blockedPairs.add(pair.key);continue;}
