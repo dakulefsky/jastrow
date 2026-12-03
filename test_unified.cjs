@@ -149,7 +149,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,569,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,577,'every source-scoped alternative match must be loaded');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
@@ -4856,3 +4856,31 @@ assert(U.deferredSourceGlossPairs.has(decisionKey('KRU18405','T01122','to grow h
 
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU04069','C00663','Emperor Caius Caligula','Caius, Gaius')),'general Gaius must remain distinct from Emperor Caius Caligula');
 assert(U.rejectedSourceGlossPairs.has(decisionKey('KRU04069','C00663','Caius, Gaius','Emperor Caius Caligula')),'Emperor Caius Caligula must remain distinct from the general Gaius name');
+
+ 
+// Fourteenth Phase 1 tranche: preserve distinct numbered senses when Jastrow
+// combines gloss alternatives that Krupnik lists as separate numbered meanings.
+verifyPhaseOneAlternative('KRU04747','D00073','to reach','to reach');
+verifyPhaseOneAlternative('KRU04747','D00073','to overtake','overtake');
+verifyPhaseOneAlternative('KRU07556','H01690','trench','trench');
+verifyPhaseOneAlternative('KRU07556','H01690','incision','incision');
+verifyPhaseOneAlternative('KRU06532','G00634','pole','pole');
+verifyPhaseOneAlternative('KRU06532','G00634','gallows','gallows');
+verifyPhaseOneAlternative('KRU04776','D00111','false','false');
+verifyPhaseOneAlternative('KRU05037','D00111','false','false');
+
+const verifySeparateSourceSenses=(jRef,kRef,jGloss,kGlosses)=>{
+ const j=sourceByRef.get(jRef),k=sourceByRef.get(kRef);
+ assert(j&&k,'split-sense source records must exist: '+kRef+'/'+jRef);
+ const meanings=U.merge([
+  {id:9911,entry:j,meanings:[{text:jGloss,label:''}]},
+  {id:9912,entry:k,meanings:kGlosses.map(text=>({text,label:''}))}
+ ],S.normalize(j.h));
+ const matched=meanings.filter(item=>item.sources.some(source=>source.entry.r===jRef)&&item.sources.some(source=>source.entry.r===kRef));
+ assert.equal(matched.length,kGlosses.length,'each separately numbered sense must have its own shared result: '+kRef+'/'+jRef);
+ assert.equal(meanings.length,kGlosses.length+1,'unmatched Jastrow alternatives must remain separate rather than being absorbed: '+kRef+'/'+jRef);
+};
+verifySeparateSourceSenses('D00073','KRU04747','to reach, overtake, attain to, obtain',['to reach','to overtake']);
+verifySeparateSourceSenses('H01690','KRU07556','incision, furrow, trench.',['trench','incision']);
+verifySeparateSourceSenses('G00634','KRU06532','pole, scaffolding, gallows',['pole','gallows']);
+
