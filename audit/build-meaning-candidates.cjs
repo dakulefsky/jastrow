@@ -127,7 +127,7 @@ const annotateExactPairRisks=list=>{
    if(match.jIds.some(id=>jTargets.get(id)?.size>1))flags.push('one-jastrow-sense-matches-multiple-krupnik-senses');
    if(match.kIds.some(id=>kTargets.get(id)?.size>1))flags.push('one-krupnik-sense-matches-multiple-jastrow-senses');
    if(match.candidate.krupnik.sourceLabelResolved===false)flags.push('krupnik-source-morphology-unresolved');
-   if(!U.sameGrammaticalForm(match.candidate.jastrow.label,match.candidate.krupnik.label))flags.push('conflicting-explicit-grammatical-labels');
+   if(!U.compatibleGrammaticalForms(match.candidate.jastrow.label,match.candidate.krupnik.label)||U.needsKrupnikFormReview(match.candidate.jastrow.label,match.candidate.krupnik.label,match.candidate.krupnik.sourceLabelResolved))flags.push('conflicting-explicit-grammatical-labels');
   }
   for(const match of group.matches){
    if(!candidateFlags.has(match.candidate))candidateFlags.set(match.candidate,new Set());
