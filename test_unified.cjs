@@ -27,6 +27,11 @@ assert.equal(enrichedHalak.find(item=>item.text==='to make distinction')?.source
 assert.equal(enrichedHalak.find(item=>item.text==='to be smooth')?.label,'הפ׳','Krupnik source morphology must be recovered for the Hifil subentry');
 assert.equal(enrichedHalak.find(item=>item.text==='to be smooth')?.sourceLabelResolved,true,'a located gloss must have a resolved source position');
 assert.equal(U.sameGrammaticalForm('', 'הפ׳'),false,'an unknown source form must not be treated as an exact match to an explicit Hifil form');
+const krupnikGrind=U.krupnikMeanings(sourceByRef.get('KRU07878')).find(item=>item.text==='to cause to grind');
+assert.equal(krupnikGrind?.label,'הפ׳','Krupnik Hifil grind gloss must retain its original Hifil marker');
+assert.equal(krupnikGrind?.sourceForm,'hifil','Krupnik Hifil grind gloss must normalize to the Hifil stem');
+assert.equal(krupnikGrind?.sourceLabelResolved,true,'Krupnik Hifil grind gloss must be located in the source text');
+assert.equal(U.needsKrupnikFormReview('Hif. הִטְחִין',krupnikGrind?.label,krupnikGrind?.sourceLabelResolved,krupnikGrind?.sourceForm),false,'matching explicit Hifil source forms must remain eligible');
 const halakJastrow=sourceByRef.get('H01112');
 const halakMerge=U.merge([
  {id:1,entry:halakJastrow,meanings:[{text:'to be smooth, to be viscous',label:''}]},
