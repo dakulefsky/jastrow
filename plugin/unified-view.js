@@ -3386,6 +3386,12 @@
   ["KRU06986","H00641","robbery","robbery","robbery-sense","robbery-sense"],
   // The action sense cites Kelim VIII:9 in both sources; keep the separate location sense distinct.
   ["KRU19365","U01763","placing over the fire","placing over"],
+  // Both entries cite Shabbat III:1 for the same stove; Jastrow supplies the fuller description.
+  ["KRU09374","K00621","stove","a portable stove on feet"],
+  // Both entries cite Avodah Zarah 73a for the jet from a small bottle.
+  ["KRU14619","P00867","jet","continuous flow, jet"],
+  // Both entries cite Gittin 86a for the slave-sale formula excluding claims of liberation.
+  ["KRU07524","H01638","liberation","claims of liberation from slavery"],
   // Both entries cite Yerushalmi Bava Kamma II:2d for legal warning (העדאה).
   ["KRU05987","E00714","warning","warning given to the owner of a mischievous animal"],
 
