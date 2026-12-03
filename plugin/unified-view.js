@@ -3671,8 +3671,8 @@
  function hasBlockedExactPair(source,item,blockedPairs){
   if(source.entry.source===item.entry.source)return false;
   const sourceMeaning=source.meaning,itemMeaning=item.sourceMeaning||item.meaning;
-  const k=source.entry.source==='krupnik'?{...source,meaning:sourceMeaning}:item;
-  const j=source.entry.source==='krupnik'?item:{...source,meaning:sourceMeaning};
+  const k=source.entry.source==='krupnik'?{...source,meaning:sourceMeaning}:{...item,meaning:itemMeaning};
+  const j=source.entry.source==='krupnik'?{...item,meaning:itemMeaning}:{...source,meaning:sourceMeaning};
   if(k.entry.source!=='krupnik'||j.entry.source==='krupnik')return false;
   for(const ja of glossAlternatives(j.meaning.text))for(const ka of glossAlternatives(k.meaning.text)){
    const jm=alternativeMatchKey(ja,j.meaning.text),km=alternativeMatchKey(ka,k.meaning.text);
