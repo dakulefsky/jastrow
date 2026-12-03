@@ -149,7 +149,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,577,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,593,'every source-scoped alternative match must be loaded');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
@@ -4883,4 +4883,57 @@ const verifySeparateSourceSenses=(jRef,kRef,jGloss,kGlosses)=>{
 verifySeparateSourceSenses('D00073','KRU04747','to reach, overtake, attain to, obtain',['to reach','to overtake']);
 verifySeparateSourceSenses('H01690','KRU07556','incision, furrow, trench.',['trench','incision']);
 verifySeparateSourceSenses('G00634','KRU06532','pole, scaffolding, gallows',['pole','gallows']);
+
+
+ 
+// Fifteenth Phase 1 tranche: duplicate source records with one shared lexical sense.
+verifyPhaseOneAlternative('KRU06667','H00160','lame','lame');
+verifyPhaseOneAlternative('KRU06952','H00160','lame','lame');
+verifyPhaseOneAlternative('KRU04981','D00547','suspension','suspension');
+verifyPhaseOneAlternative('KRU04981','D00547','removal','removal of a consecrated object from its purpose');
+verifyPhaseOneAlternative('KRU05092','D00547','suspension','suspension');
+verifyPhaseOneAlternative('KRU05092','D00547','removal','removal of a consecrated object from its purpose');
+
+const verifyDuplicateSourceSenseGroup=(jRef,kRefs,jGloss,kGlosses)=>{
+ const j=sourceByRef.get(jRef),ks=kRefs.map(ref=>sourceByRef.get(ref));
+ assert(j&&ks.every(Boolean),'duplicate-sense source records must exist: '+kRefs.join('/'));
+ const meanings=U.merge([
+  {id:9921,entry:j,meanings:[{text:jGloss,label:''}]},
+  ...ks.map((entry,index)=>({id:9922+index,entry,meanings:[{text:kGlosses[index],label:''}]}))
+ ],S.normalize(j.h));
+ assert.equal(meanings.length,1,'duplicate source records must form one shared lexical sense: '+kRefs.join('/'));
+ assert(kRefs.every(ref=>meanings[0].sources.some(source=>source.entry.r===ref))&&
+  meanings[0].sources.some(source=>source.entry.r===jRef),
+  'the single shared result must retain every original source record: '+kRefs.join('/'));
+};
+verifyDuplicateSourceSenseGroup('H00160',['KRU06667','KRU06952'],'limping, lame',['lame','lame']);
+verifyDuplicateSourceSenseGroup('D00547',['KRU04981','KRU05092'],'suspension, removal of a consecrated object from its purpose',['suspension, removal','suspension, removal']);
+
+
+ 
+// Additional clear Phase 1 source matches from identical cited passages.
+verifyPhaseOneAlternative('KRU16400','R00356','part','part.—Pl.');
+verifyPhaseOneAlternative('KRU19783','V00459','rising','rising column');
+
+
+ 
+// Additional duplicate-source groups: same dictionary headword and same lexical sense.
+verifyPhaseOneAlternative('KRU06912','H00598','hump','hump');
+verifyPhaseOneAlternative('KRU06941','H00598','hump','hump');
+verifyPhaseOneAlternative('KRU06937','H00641','robbery','robbery');
+verifyPhaseOneAlternative('KRU06986','H00641','robbery','robbery');
+verifyDuplicateSourceSenseGroup('H00598',['KRU06912','KRU06941'],'hunch, hump',['hump','hump']);
+verifyDuplicateSourceSenseGroup('H00641',['KRU06937','KRU06986'],'robbery, violence',['robbery','robbery']);
+
+
+ 
+// The action of placing a pot over the fire is source-matched; the place/location sense stays separate.
+verifyPhaseOneAlternative('KRU19365','U01763','placing over the fire','placing over');
+
+
+ 
+// Additional same-passage Phase 1 matches with source-specific wording.
+verifyPhaseOneAlternative('KRU09374','K00621','stove','a portable stove on feet');
+verifyPhaseOneAlternative('KRU14619','P00867','jet','continuous flow, jet');
+verifyPhaseOneAlternative('KRU07524','H01638','liberation','claims of liberation from slavery');
 
