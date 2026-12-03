@@ -3384,6 +3384,8 @@
   // Both Krupnik records gloss חטפא as robbery, with citations also represented in Jastrow.
   ["KRU06937","H00641","robbery","robbery","robbery-sense","robbery-sense"],
   ["KRU06986","H00641","robbery","robbery","robbery-sense","robbery-sense"],
+  // The action sense cites Kelim VIII:9 in both sources; keep the separate location sense distinct.
+  ["KRU19365","U01763","placing over the fire","placing over"],
   // Both entries cite Yerushalmi Bava Kamma II:2d for legal warning (העדאה).
   ["KRU05987","E00714","warning","warning given to the owner of a mischievous animal"],
 
