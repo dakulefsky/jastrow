@@ -26,7 +26,7 @@
           if(parent){const b=Array.from(parent.children).find(n=>n.tagName==='B');if(b)label=b.textContent.trim();}
           const ownSection=Array.from(sense.children).find(n=>n.tagName==='B');
           const value={text,label,section:ownSection?.textContent.trim()||'',senseIndex,sourceIndex:originalItalics.indexOf(originals[copies.indexOf(italic)])};
-          if(!results.some(x=>x.text===text && x.label===label))results.push(value);
+          if(!results.some(x=>x.text===text && x.label===label && x.senseIndex===senseIndex))results.push(value);
           found=true;afterFirst='';
         }else if(found){
           if(reference?.classList.contains('citation'))break;
