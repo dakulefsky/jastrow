@@ -43,14 +43,14 @@
    selectedWord:group.items[0].selectedWord
   }));
  }
- async function applyOfflineRecommendation(word,items,selection,serial,epoch){
+ async function applyOfflineRecommendation(word,items,selection,serial=requestSerial,epoch=selectionRevision,isCurrent=()=>true){
   if(!selection||!root.SefariaEvidence?.compareTranslation)return false;
   const candidates=items.map((item,index)=>({id:String(index),text:item.hebrewMeaning||''})).filter(item=>item.text);
   if(!candidates.length)return false;
   // Do not depend on the background webview's in-memory cache. Load the bundled
   // Hebrew Steinsaltz passage locally in this webview after the instant result.
   const evidence=await root.SefariaEvidence.compareTranslation(word,candidates,selection);
-  if(serial!==requestSerial||epoch!==selectionRevision)return false;
+  if(serial!==requestSerial||epoch!==selectionRevision||!isCurrent())return false;
   const best=root.SefariaEvidence.bestContextualMatch?.(evidence);
   if(!best)return false;
   const index=items.findIndex((item,i)=>String(i)===String(best.id));
