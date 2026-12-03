@@ -3351,6 +3351,22 @@
   ["KRU15603","Q01116","to roll onself","to roll one’s self"],
   // Both entries cite Shabbat 55a for Tav as the final letter of the alphabet.
   ["KRU19762","V00423","the last letter of the alphabet","the letter Tav"],
+  // Jastrow combines the Hifil reach/overtake alternatives; Krupnik numbers them separately.
+  // Preserve the two source senses as separate unified results.
+  ["KRU04747","D00073","to reach","to reach"],
+  ["KRU04747","D00073","to overtake","overtake"],
+  // Jastrow sense 1 combines trench/incision; Krupnik distinguishes the two numbered senses.
+  ["KRU07556","H01690","trench","trench"],
+  ["KRU07556","H01690","incision","incision"],
+  // Jastrow sense 1 combines pole/gallows; Krupnik distinguishes the physical pole from the execution gallows.
+  ["KRU06532","G00634","pole","pole"],
+  ["KRU06532","G00634","gallows","gallows"],
+  // Both Krupnik records cite the same Proverbs false-witness gloss; group as one false/deceitful sense.
+  ["KRU04776","D00111","false","false","false/deceitful sense","false/deceitful sense"],
+  ["KRU05037","D00111","false","false","false/deceitful sense","false/deceitful sense"],
+  // Two Krupnik source records give the same technical suspension/removal sense.
+  ["KRU04981","D00547","suspension, removal","suspension, removal of a consecrated object from its purpose","consecrated-removal sense","consecrated-removal sense"],
+  ["KRU05092","D00547","suspension, removal","suspension, removal of a consecrated object from its purpose","consecrated-removal sense","consecrated-removal sense"],
   // Both entries cite Yerushalmi Bava Kamma II:2d for legal warning (העדאה).
   ["KRU05987","E00714","warning","warning given to the owner of a mischievous animal"],
 
