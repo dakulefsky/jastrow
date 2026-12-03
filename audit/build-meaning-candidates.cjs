@@ -298,7 +298,7 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
     const best=alternativeMatches[0];
     const exactAlternativeMatch=best.canonicalEquivalent;
     const tier=exactAlternativeMatch?'exact-alternative-match':best.jaccard>=0.75?'strong-alternative-overlap':best.jaccard>=0.5?'moderate-alternative-overlap':'weak-alternative-overlap';
-    const key=[j.r,k.r,clean(jp.text),clean(kg.text),clean(jp.label),clean(kg.label)].join('::');
+    const key=[j.r,k.r,jp.senseIndex,clean(jp.text),clean(kg.text),clean(jp.label),clean(kg.label)].join('::');
     candidates.set(key,{
      headword:j.h,
      sharedForms:forms,
