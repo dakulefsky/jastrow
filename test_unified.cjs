@@ -32,6 +32,24 @@ const baseHalakMerge=U.merge([
  {id:2,entry:krupnikHalak,meanings:krupnikHalak.glosses}
 ],'חָלַק');
 assert.equal(baseHalakMerge.some(group=>group.sources.some(source=>source.entry.r==='J-BASE-TEST')&&group.sources.some(source=>source.entry.r==='KRU07227')),true,'matching unlabelled base-form glosses should still consolidate');
+const duplicateJastrowSenseBlocked=U.merge([
+ {id:301,entry:{h:'אָמַר',r:'J-DUP-SENSE',source:'jastrow'},meanings:[
+  {text:'to say',label:'',senseIndex:0},
+  {text:'to say',label:'',senseIndex:1}
+ ]},
+ {id:302,entry:{h:'אָמַר',r:'K-DUP-SENSE',source:'krupnik',html:'<p>to say</p>',glosses:[{text:'to say',label:''}]},meanings:[{text:'to say',label:''}]}
+],'אָמַר');
+assert.equal(duplicateJastrowSenseBlocked.some(group=>group.sources.some(source=>source.entry.r==='J-DUP-SENSE')&&group.sources.some(source=>source.entry.r==='K-DUP-SENSE')),false,'an identical gloss repeated in two distinct Jastrow source senses must not auto-merge with one Krupnik sense');
+const sameJastrowSenseFragments=U.merge([
+ {id:303,entry:{h:'בַּרְשָׁן',r:'J-SAME-SENSE',source:'jastrow'},meanings:[
+  {text:'naked',label:'',senseIndex:0},
+  {text:'in ecstacy',label:'',senseIndex:0}
+ ]},
+ {id:304,entry:{h:'בַּרְשָׁן',r:'K-SAME-SENSE',source:'krupnik',html:'<p>naked, in ecstacy</p>',glosses:[{text:'naked, in ecstacy',label:''}]},meanings:[{text:'naked, in ecstacy',label:''}]}
+],'ברשן');
+assert.equal(sameJastrowSenseFragments.length,1,'separate reader phrase fragments from the same original Jastrow sense should still consolidate together');
+assert.equal(sameJastrowSenseFragments[0].sources.length,2,'the source-sense grouping must retain both dictionaries');
+
 const cleanGloss=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
 const displayCorrectionSource=fs.readFileSync(__dirname+'/plugin/unified-view.js','utf8').match(/const displayCorrections=new Map\(\[([\s\S]*?)\]\);/);
 assert(displayCorrectionSource,'display corrections must remain inspectable for normalization checks');
