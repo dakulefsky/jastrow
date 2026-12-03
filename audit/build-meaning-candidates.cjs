@@ -299,6 +299,15 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
  const list=[...candidates.values()];
  // Exact alternative matches with colliding source senses are explicitly flagged.
  annotateExactPairRisks(list);
+ // Fast-track only exact alternative equivalences with no source-sense ambiguity.
+ // Every other candidate stays in the human-review queue; lexical overlap alone
+ // is never enough to consolidate a meaning.
+ const automaticFastTrack=list.filter(candidate=>candidate.reviewStatus==='handled-by-runtime-rule');
+ const manualReview=list.filter(candidate=>candidate.reviewStatus==='pending-human-review');
+ assert(automaticFastTrack.every(candidate=>(candidate.exactAlternativeMatches||[]).length>0&&candidate.reviewFlags.length===0),
+  'automatic fast-track candidates must be exact alternative matches without ambiguity flags');
+ assert(manualReview.every(candidate=>candidate.reviewFlags.length>0||!(candidate.exactAlternativeMatches||[]).length),
+  'ambiguous exact matches and all non-exact semantic candidates must remain in human review');
  list.sort((a,b)=>b.jaccard-a.jaccard||b.overlap-a.overlap||b.sharedTerms.length-a.sharedTerms.length||a.headword.localeCompare(b.headword));
  const report={
   generatedBy:'audit/build-meaning-candidates.cjs',
@@ -311,7 +320,7 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
    limitations:'Lexical overlap is only a review hint. Shared terms can represent distinct senses; grammatical labels and source context require manual review.',
    ambiguityFlags:'Exact alternative matches are flagged when the same source pair and exact alternative recur across multiple source senses or explicit grammatical labels. These are not auto-approved.'
   },
-  totals:{sourceEntries:entries.length,jastrowEntries:jastrow.length,krupnikEntries:krupnik.length,jastrowEntriesWithReaderPhrases:[...phrasesByRef.values()].filter(x=>x.length).length,sharedHeadwordRecordPairs:matchedRecordPairs.size,jastrowHeadwordIndexAssociations:[...byForm.values()].reduce((n,a)=>n+a.length,0),candidates:list.length,exactAlternativeCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length).length,runtimeRuleHandledCandidates:list.filter(x=>x.reviewStatus==='handled-by-runtime-rule').length,ambiguityFlaggedExactCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length&&x.reviewFlags.length).length,nonExactSemanticCandidates:list.filter(x=>!(x.exactAlternativeMatches||[]).length).length,rejectedKnownCandidates:rejectedCandidates.size,deferredKnownCandidates:deferredCandidates.size},
+  totals:{sourceEntries:entries.length,jastrowEntries:jastrow.length,krupnikEntries:krupnik.length,jastrowEntriesWithReaderPhrases:[...phrasesByRef.values()].filter(x=>x.length).length,sharedHeadwordRecordPairs:matchedRecordPairs.size,jastrowHeadwordIndexAssociations:[...byForm.values()].reduce((n,a)=>n+a.length,0),candidates:list.length,exactAlternativeCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length).length,runtimeRuleHandledCandidates:automaticFastTrack.length,automaticFastTrackCandidates:automaticFastTrack.length,manualReviewCandidates:manualReview.length,ambiguityFlaggedExactCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length&&x.reviewFlags.length).length,nonExactSemanticCandidates:list.filter(x=>!(x.exactAlternativeMatches||[]).length).length,rejectedKnownCandidates:rejectedCandidates.size,deferredKnownCandidates:deferredCandidates.size},
   decisions:{rejected:[...rejectedCandidates.values()],deferred:[...deferredCandidates.values()]},
   candidates:list
  };
@@ -322,8 +331,9 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
   '',
   '- Jastrow entries with reader-extracted meanings: '+report.totals.jastrowEntriesWithReaderPhrases,
   '- Krupnik entries: '+report.totals.krupnikEntries,
-  '- Candidate gloss pairs requiring human review: '+list.length,
-  '- Exact alternative candidates handled by the guarded runtime rule: '+report.totals.runtimeRuleHandledCandidates,
+  '- Candidate gloss pairs requiring human review: '+manualReview.length,
+  '- Automatic fast-track (exact alternatives, no ambiguity flags): '+automaticFastTrack.length,
+  '- Human review queue (ambiguous exact and non-exact matches): '+manualReview.length,
   '- Exact alternative candidates flagged for manual ambiguity review: '+report.totals.ambiguityFlaggedExactCandidates,
   '- Non-exact semantic candidates still requiring human review: '+report.totals.nonExactSemanticCandidates,
   '',
