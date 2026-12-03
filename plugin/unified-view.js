@@ -126,10 +126,10 @@
   if(/\bithpaal\b|אתפעל/.test(value))return 'ithpaal';
   return clean(value);
  };
- const krupnikMorphologyMarker=/(?:\\b(?:Ithpe|Ithpa|Ithpal|Ithpo|Af|Pa|Pe|Hif|Hithpa|Nif|Pi|Pu|Hof|Pilp|Pol)\\.(?=\\s|[א-ת])|נפ׳|הפ׳|הופ׳|התפ׳|אפ׳|פיעל|פִּעֵל|פועל|פֻּעַל|הופעל|הפעיל|התפעל|נפעל)/gi;
+ const krupnikMorphologyMarker=/(?:\b(?:Ithpe|Ithpa|Ithpal|Ithpo|Af|Pa|Pe|Hif|Hithpa|Nif|Pi|Pu|Hof|Pilp|Pol)\.(?=\s|[א-ת])|נפ׳|הפ׳|הופ׳|התפ׳|אפ׳|פיעל|פִּעֵל|פועל|פֻּעַל|הופעל|הפעיל|התפעל|נפעל)/gi;
  const krupnikMeanings=entry=>{
   const glosses=Array.isArray(entry?.glosses)?entry.glosses:[];
-  const source=String(entry?.html||'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/\\s+/g,' ').trim();
+  const source=String(entry?.html||'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/\s+/g,' ').trim();
   if(!source)return glosses.map(gloss=>({...gloss,sourceLabelResolved:!!gloss.label}));
   const lower=source.toLowerCase();
   krupnikMorphologyMarker.lastIndex=0;
@@ -137,7 +137,7 @@
   krupnikMorphologyMarker.lastIndex=0;
   let cursor=0,currentLabel='';
   return glosses.map(gloss=>{
-   const needle=String(gloss.text||'').replace(/\\s+/g,' ').trim();
+   const needle=String(gloss.text||'').replace(/\s+/g,' ').trim();
    const at=needle?lower.indexOf(needle.toLowerCase(),cursor):-1;
    if(at>=0){
     const prefix=source.slice(cursor,at),markers=prefix.match(krupnikMorphologyMarker)||[];
