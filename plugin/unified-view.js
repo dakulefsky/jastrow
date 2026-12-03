@@ -3365,8 +3365,6 @@
   ["KRU04776","D00111","false","false","false/deceitful sense","false/deceitful sense"],
   ["KRU05037","D00111","false","false","false/deceitful sense","false/deceitful sense"],
   // Two Krupnik source records give the same technical suspension/removal sense.
-  ["KRU04981","D00547","suspension, removal","suspension, removal of a consecrated object from its purpose","consecrated-removal sense","consecrated-removal sense"],
-  ["KRU05092","D00547","suspension, removal","suspension, removal of a consecrated object from its purpose","consecrated-removal sense","consecrated-removal sense"],
   // Both entries cite Yerushalmi Bava Kamma II:2d for legal warning (העדאה).
   ["KRU05987","E00714","warning","warning given to the owner of a mischievous animal"],
 
