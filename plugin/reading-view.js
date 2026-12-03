@@ -3,7 +3,9 @@
   const grammar=/^(?:Ithpe|Ithpa|Ithpal|Ithpo|Af|Pa|Pe|Hif|Hithpa|Nif|Pi|Pu|Hof|Pilp|Pol|pass|act|part|inf|perf|imperf|ibid|ib|supra|infra|nazir)\.?$/i;
   function phrases(body){
     const results=[],originalItalics=[...body.querySelectorAll('i')];
-    for(const sense of body.querySelectorAll('.sense')){
+    const senses=[...body.querySelectorAll('.sense')];
+    for(let senseIndex=0;senseIndex<senses.length;senseIndex++){
+      const sense=senses[senseIndex];
       // Each nested sense is handled separately. Take only explicit italic phrases,
       // never paraphrase Jastrow or treat his example translations as definitions.
       const copy=sense.cloneNode(true);
@@ -23,7 +25,7 @@
           const parent=sense.parentElement.closest('.sense');
           if(parent){const b=Array.from(parent.children).find(n=>n.tagName==='B');if(b)label=b.textContent.trim();}
           const ownSection=Array.from(sense.children).find(n=>n.tagName==='B');
-          const value={text,label,section:ownSection?.textContent.trim()||'',sourceIndex:originalItalics.indexOf(originals[copies.indexOf(italic)])};
+          const value={text,label,section:ownSection?.textContent.trim()||'',senseIndex,sourceIndex:originalItalics.indexOf(originals[copies.indexOf(italic)])};
           if(!results.some(x=>x.text===text && x.label===label))results.push(value);
           found=true;afterFirst='';
         }else if(found){
