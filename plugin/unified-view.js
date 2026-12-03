@@ -114,6 +114,7 @@
   // Normalize equivalent English and Hebrew stem labels. The dictionaries
   // often name the same stem differently (e.g. "Hif." vs "הפ׳"), while the
   // inflected Hebrew form following the label naturally differs by headword.
+  if(/\b(?:base|qal|peal)\b/.test(value))return 'base';
   if(/\b(?:hif|hifil|hiph|hiphil)\b|הפ׳|הפעיל|הִפ׳/.test(value))return 'hifil';
   if(/\b(?:af|afel)\b|אפ׳|אפעיל/.test(value))return 'afel';
   if(/\b(?:nif|nifal)\b|נפ׳|נפעל/.test(value))return 'nifal';
@@ -144,7 +145,7 @@
     if(markers.length)currentLabel=markers[markers.length-1];
     cursor=at+needle.length;
     const explicitForm=!!gloss.label&&grammaticalStem(stem(gloss.label))!==clean(stem(gloss.label));
-    const label=explicitForm?gloss.label:[gloss.label,currentLabel].filter(Boolean).join(' ');
+    const label=explicitForm?gloss.label:[gloss.label,currentLabel||(hasMarkers?'Base.':'')].filter(Boolean).join(' ');
     return {...gloss,label,sourceLabelResolved:true};
    }
    const explicitForm=!!gloss.label&&grammaticalStem(stem(gloss.label))!==clean(stem(gloss.label));
@@ -153,7 +154,7 @@
  };
  const sameGrammaticalForm=(a,b)=>grammaticalStem(stem(a))===grammaticalStem(stem(b));
  const compatibleGrammaticalForms=(a,b)=>compatibleForm(stem(a),stem(b));
- const needsKrupnikFormReview=(jLabel,kLabel,sourceLabelResolved=true)=>sourceLabelResolved===false||!!grammaticalStem(stem(kLabel))&&!grammaticalStem(stem(jLabel));
+ const needsKrupnikFormReview=(jLabel,kLabel,sourceLabelResolved=true)=>{const kForm=grammaticalStem(stem(kLabel)),jForm=grammaticalStem(stem(jLabel));return sourceLabelResolved===false||!!kForm&&!jForm&&kForm!=='base';};
  const glossAlternatives=text=>{
   const out=[];let current='',depth=0;
   for(const ch of String(text||'')){
