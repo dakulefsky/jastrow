@@ -10,6 +10,23 @@ for(const file of fs.readdirSync(dataDir).filter(n=>/^(?:chunk-\d+|krupnik-\d+)\
 }
 const sourceEntries=Object.values(c.window.JASTROW_CHUNKS).flatMap(chunk=>Object.values(chunk));
 const sourceByRef=new Map(sourceEntries.filter(entry=>entry.r).map(entry=>[entry.r,entry]));
+const krupnikHalak=sourceByRef.get('KRU07227');
+const enrichedHalak=U.krupnikMeanings(krupnikHalak);
+assert.equal(enrichedHalak.find(item=>item.text==='to make distinction')?.label,'','base-form Krupnik glosses must remain unlabelled');
+assert.equal(enrichedHalak.find(item=>item.text==='to be smooth')?.label,'הפ׳','Krupnik source morphology must be recovered for the Hifil subentry');
+assert.equal(enrichedHalak.find(item=>item.text==='to be smooth')?.sourceLabelResolved,true,'a located gloss must have a resolved source position');
+assert.equal(U.sameGrammaticalForm('', 'הפ׳'),false,'an unknown source form must not be treated as an exact match to an explicit Hifil form');
+const halakJastrow=sourceByRef.get('H01112');
+const halakMerge=U.merge([
+ {id:1,entry:halakJastrow,meanings:[{text:'to be smooth, to be viscous',label:''}]},
+ {id:2,entry:krupnikHalak,meanings:krupnikHalak.glosses}
+],'חָלַק');
+assert.equal(halakMerge.some(group=>group.sources.some(source=>source.entry.r==='H01112')&&group.sources.some(source=>source.entry.r==='KRU07227')),false,'a Jastrow base-form gloss must not auto-merge with a Krupnik Hifil gloss that happens to share the English words');
+const baseHalakMerge=U.merge([
+ {id:1,entry:halakJastrow,meanings:[{text:'to make distinction',label:''}]},
+ {id:2,entry:krupnikHalak,meanings:krupnikHalak.glosses}
+],'חָלַק');
+assert.equal(baseHalakMerge.some(group=>group.sources.some(source=>source.entry.r==='H01112')&&group.sources.some(source=>source.entry.r==='KRU07227')),true,'matching unlabelled base-form glosses should still consolidate');
 const cleanGloss=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
 const displayCorrectionSource=fs.readFileSync(__dirname+'/plugin/unified-view.js','utf8').match(/const displayCorrections=new Map\(\[([\s\S]*?)\]\);/);
 assert(displayCorrectionSource,'display corrections must remain inspectable for normalization checks');
