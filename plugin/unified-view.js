@@ -3586,7 +3586,7 @@
   const first=grammaticalStem(a),second=grammaticalStem(b);
   return !first||!second||first===second;
  }
- function sameMeaning(group,item,word,ambiguousJastrowForm=false){
+ function sameMeaning(group,item,word,ambiguousJastrowForm=false,blockedExactPairs=new Set()){
   const itemForm=stem(item.meaning.label);
   if(!compatibleForm(group.form,itemForm))return false;
   // An explicitly reviewed source-pair mapping is authoritative for these exact
@@ -3600,6 +3600,7 @@
   const jastrowMeanings=group.sources.filter(source=>source.entry.source!=='krupnik').map(source=>source.meaning);
   if(item.entry.source==='krupnik')krupnikMeanings.push(item.sourceMeaning||item.meaning);
   else jastrowMeanings.push(item.sourceMeaning||item.meaning);
+  if(crossSource&&!sourceReviewed&&group.sources.some(source=>hasBlockedExactPair(source,item,blockedExactPairs)))return false;
   if(crossSource&&!sourceReviewed&&krupnikMeanings.some(km=>jastrowMeanings.some(jm=>
    needsKrupnikFormReview(jm.label,km.label,km.sourceLabelResolved))))return false;
   if(ambiguousJastrowForm&&crossSource&&!sourceReviewed)return false;
@@ -3608,7 +3609,7 @@
    sharesReviewedSynonym(group.text,item.meaning.text)||sourceReviewed;
  }
  function exactAlternativeMappings(records,word){
-  const pairs=new Map();
+  const pairs=new Map(),blockedPairs=new Set();
   const prepared=(records||[]).filter(record=>record.entry&&Array.isArray(record.meanings)).map(record=>{
    const lookupWord=record.lookupWord||word;
    return {...record,spelling:S.displayHeadword(record.entry,lookupWord)};
@@ -3631,7 +3632,7 @@
     const jSegments=senseSegments(jm.text),kSegments=senseSegments(km.text);
     for(let ji=0;ji<jSegments.length;ji++)for(let ki=0;ki<kSegments.length;ki++){
      const jSegment=jSegments[ji],kSegment=kSegments[ki];
-     const jSegmentId=[jastrow.entry.r,clean(jm.text),stem(jm.label),clean(jm.section),ji,clean(jSegment)].join('::');
+     const jSegmentId=[jastrow.entry.r,clean(jm.text),stem(jm.label),clean(jm.section),jm.senseIndex??'',ji,clean(jSegment)].join('::');
      const kSegmentId=[k.entry.r,clean(km.text),stem(km.label),ki,clean(kSegment)].join('::');
      for(const ja of glossAlternatives(jSegment))for(const ka of glossAlternatives(kSegment)){
       const jMatch=alternativeMatchKey(ja,jSegment),kMatch=alternativeMatchKey(ka,kSegment);
@@ -3659,17 +3660,31 @@
    const labels=[...pair.jastrow.values(),...pair.krupnik.values()].map(item=>item.label).filter(Boolean);
    const ambiguous=pair.jastrow.size!==1||pair.krupnik.size!==1||new Set(labels).size>1||
     pair.matches.some(match=>jTargets.get(match.jSegmentId)?.size>1||kTargets.get(match.kSegmentId)?.size>1);
-   if(ambiguous)continue;
+   if(ambiguous){blockedPairs.add(pair.key);continue;}
    for(const match of pair.matches)for(const [ref,own] of [[match.jRef,match.jAlt],[match.kRef,match.kAlt]]){
     if(!byRef.has(ref))byRef.set(ref,[]);
     byRef.get(ref).push({key:pair.key,own,exact:true});
    }
   }
-  return byRef;
+  return {byRef,blockedPairs};
+ }
+ function hasBlockedExactPair(source,item,blockedPairs){
+  if(source.entry.source===item.entry.source)return false;
+  const sourceMeaning=source.meaning,itemMeaning=item.sourceMeaning||item.meaning;
+  const k=source.entry.source==='krupnik'?{...source,meaning:sourceMeaning}:item;
+  const j=source.entry.source==='krupnik'?item:{...source,meaning:sourceMeaning};
+  if(k.entry.source!=='krupnik'||j.entry.source==='krupnik')return false;
+  for(const ja of glossAlternatives(j.meaning.text))for(const ka of glossAlternatives(k.meaning.text)){
+   const jm=alternativeMatchKey(ja,j.meaning.text),km=alternativeMatchKey(ka,k.meaning.text);
+   if(!jm.key||jm.key!==km.key||jm.voice!==km.voice)continue;
+   const key=[j.entry.r,k.entry.r].sort().join('|')+'::'+[clean(ja),clean(ka)].sort().join(' | ');
+   if(blockedPairs.has(key))return true;
+  }
+  return false;
  }
  function merge(records,word){
   records=(records||[]).map(record=>record.entry?.source==='krupnik'?{...record,meanings:krupnikMeanings({...record.entry,glosses:record.meanings})}:record);
-  const groups=[],dynamicPairsByRef=exactAlternativeMappings(records,word);
+  const groups=[],mappingResult=exactAlternativeMappings(records,word),dynamicPairsByRef=mappingResult.byRef,blockedExactPairs=mappingResult.blockedPairs;
   const stripHomonym=value=>String(value||'').replace(/\s+(?:\d+|[IVXLCDM]+)$/i,'');
   const lookupBase=S.normalize(stripHomonym(word));
   const matchingJastrowRefs=new Set(records.filter(record=>record.entry?.source!=='krupnik'&&[record.entry.h,...(record.entry.alt||[])].filter(Boolean).some(form=>S.normalize(stripHomonym(form))===lookupBase)).map(record=>record.entry.r));
@@ -3679,7 +3694,7 @@
    const matchingWord=lookupWord||word,spelling=S.displayHeadword(entry,matchingWord),sourceItem={id,entry,meaning,spelling};
    for(const bucket of meaningBuckets(entry.r,meaning,dynamicPairsByRef)){
     const item={...sourceItem,sourceMeaning:meaning,meaning:{...meaning,text:bucket.text},bucketKeys:bucket.bucketKeys||[]};
-    const matchingGroups=groups.filter(g=>sameMeaning(g,item,word,ambiguousJastrowForm));
+    const matchingGroups=groups.filter(g=>sameMeaning(g,item,word,ambiguousJastrowForm,blockedExactPairs));
     let group=matchingGroups[0];
     if(!group){group={text:bucket.text,form:stem(meaning.label),spelling,sources:[],displayAlternatives:[],bucketKeys:bucket.bucketKeys||[],rank:S.vowelRank(entry,matchingWord)};groups.push(group);}
     else if((item.bucketKeys||[]).length>1&&matchingGroups.length>1){
