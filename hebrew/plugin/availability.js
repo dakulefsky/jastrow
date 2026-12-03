@@ -36,6 +36,7 @@
   if(!eventText||eventText.length>100||!root.HebrewLookup.valid(eventText)){
    await host.call('reader.removeContextMenuItem',{id:'aramaic-hebrew-lookup'}).catch(()=>{});return;
   }
+  await removeLegacyVotes();
   let selection=payload,text=eventText;
   try{
    const current=await host.call('reader.getSelection');
