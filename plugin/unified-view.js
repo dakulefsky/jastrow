@@ -2498,6 +2498,10 @@
   ["KRU18656","U00373","to swim","to roam, fly, swim, row","Deferred: both glosses contain 'swim', but Jastrow's citations for this Qal sense concern floating/roaming and flying, while Krupnik's Qal gloss cites the Beitzah swimming-on-water passage that matches Jastrow's separate U00372 entry. Keep this cross-record candidate for Phase 2."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const reviewedSourceAlternativePairRecords=[
+  // Jastrow groups two alternatives; Krupnik splits them into numbered senses with matching source passages.
+  // Sanhedrin 95b supports ripening; Hullin 115b supports cooking. Keep the two senses separate.
+  ["KRU02710","B01347","ripening","ripening"],
+  ["KRU02710","B01347","cooking","cooking"],
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
   ["KRU17170","S00988","cloth made of Cilician goat’s hair","cloth made of Cilician goat’s hair"],
   ["KRU17489","S01587","symbolical form of making an agreement binding","symbolical form of making an agreement binding"],
