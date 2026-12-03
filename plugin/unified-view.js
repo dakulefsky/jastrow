@@ -3461,6 +3461,12 @@
   ["KRU17490","S01590","drinking tubes","drinking tubes"],
   // Both number leather thong as sense 2 and cite Kelim XVI:4.
   ["KRU17119","S00889","leather thong","leather thong"],
+  // Both cite Kelim VIII:8-9 for placing a pot over the fire.
+  ["KRU19365","U01763","placing over the fire","placing over"],
+  // Both cite Targum Yerushalmi Deuteronomy 29:17 for deep-rooted idolatry.
+  ["KRU19470","U01990","deep-rooted idolatry","deep-rooted"],
+  // Both cite Yoma 28b for the rising column of the sun/moon.
+  ["KRU19783","V00459","rising","rising column"],
 
 ];
  const alternativePairsByRef=new Map();
