@@ -62,7 +62,7 @@
    showWhen:{selectionContainsAny:variants},
    children:choices.map((item,i)=>({
     id:'aramaic-hebrew-meaning-'+i,title:childTitle(item),openPlugin:true,
-    param:{dictionaryWord:text,meaningIndex:i}
+    param:{dictionaryWord:text,meaningText:item.text}
    }))
   };
   if(hasMore)menuArgs.children.push({id:'aramaic-hebrew-more',title:'פתיחת המילון המלא למשמעויות נוספות',openPlugin:true,param:{dictionaryWord:text,showAll:true}});
