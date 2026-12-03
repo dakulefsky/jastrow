@@ -13,7 +13,7 @@
   const spelling=String(item.entry?.word||'').trim();
   const head=selected&&spelling&&root.HebrewLookup.normalize(selected)!==root.HebrewLookup.normalize(spelling)
    ?selected+' · '+spelling:(spelling||selected);
-  const label=(item.recommended?'★ ':'')+(head?head+' — ':'')+compact(item.text,44);
+  const label=(item.recommended?'★ מומלץ · ':'')+(head?head+' — ':'')+compact(item.text,44);
   return label.length<=100?label:label.slice(0,99).trimEnd()+'…';
  }
  function removeLegacyVotes(){
