@@ -75,7 +75,7 @@
    if(available.some(item=>item.translationMatch===true)){
     menuArgs.children=available.slice(0,hasMore?MAX_MENU_MEANINGS-1:MAX_MENU_MEANINGS).map((item,i)=>({
      id:'aramaic-hebrew-meaning-'+i,title:childTitle(item),openPlugin:true,
-     param:{dictionaryWord:text,meaningIndex:i}
+     param:{dictionaryWord:text,meaningText:item.text}
     }));
     if(hasMore)menuArgs.children.push({id:'aramaic-hebrew-more',title:'פתיחת המילון המלא למשמעויות נוספות',openPlugin:true,param:{dictionaryWord:text,showAll:true}});
     await host.call('reader.addContextMenuItem',menuArgs);
