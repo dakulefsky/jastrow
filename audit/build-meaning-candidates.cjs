@@ -19,6 +19,8 @@ const krupnik=entries.filter(e=>e.source==='krupnik'&&Array.isArray(e.glosses));
 const clean=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
 const stop=new Set(('a an the to of for in on with from by as and or is be are was were being been it its this that these those one some any all which could not have their them they he she his her we you your our who what where when why how into unto over under without before after during through around between while than then also only very more most less such same other another each every'.split(' ')));
 const tokens=value=>[...new Set(clean(value).replace(/[^a-z0-9' -]/g,' ').split(/\s+/).filter(t=>t.length>=3&&!stop.has(t)))];
+// Used only for confidence gating: retain meaningful two-letter particles such as "up".
+const contentTokens=value=>[...new Set(clean(value).replace(/[^a-z0-9' -]/g,' ').split(/\s+/).filter(t=>t.length>=2&&!stop.has(t)))];
 const alternatives=value=>{
  const out=[];let current='',depth=0;
  for(const ch of String(value||'')){
@@ -139,7 +141,7 @@ const annotateExactPairRisks=list=>{
   // A one-content-word match is too vulnerable to English polysemy to pass
   // on string identity alone (e.g. "suit" as a legal claim vs accusation).
   // Keep it in source-semantic review even when no structural collision was found.
-  const shortExactMatches=matches.filter(match=>tokens(match.jastrow).length<2||tokens(match.krupnik).length<2);
+  const shortExactMatches=matches.filter(match=>contentTokens(match.jastrow).length<2||contentTokens(match.krupnik).length<2);
   if(shortExactMatches.length)flags.push('single-token-exact-gloss-requires-source-semantic-review');
   candidate.reviewFlags=[...new Set(flags)];
   const structuralFlags=candidate.reviewFlags.filter(flag=>flag!=='single-token-exact-gloss-requires-source-semantic-review');
@@ -162,6 +164,8 @@ const singleWordPolysemyFixture=[
 annotateExactPairRisks(singleWordPolysemyFixture);
 assert(singleWordPolysemyFixture[0].reviewFlags.includes('single-token-exact-gloss-requires-source-semantic-review'),'single-word exact gloss matches must remain in human review because identical English words can encode distinct senses');
 assert.equal(singleWordPolysemyFixture[0].reviewStatus,'pending-human-review','single-word exact gloss matches must not be fast-tracked without source-semantic review');
+assert.equal(contentTokens('to put up').length,2,'meaningful short particles should count as part of a multi-word exact phrase');
+assert.equal(contentTokens('petition').length,1,'a single lexical gloss must still require source-semantic review');
 
 const splitAlternativeFixture=[
  {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb',senseIndex:0},krupnik:{ref:'K2',text:'to say',label:''}},
@@ -349,7 +353,7 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
  const automaticFastTrack=list.filter(candidate=>candidate.reviewStatus==='fast-track-eligible');
  const manualReview=list.filter(candidate=>candidate.reviewStatus==='pending-human-review');
  assert(automaticFastTrack.every(candidate=>(candidate.exactAlternativeMatches||[]).length>0&&candidate.reviewFlags.length===0&&
-  candidate.exactAlternativeMatches.every(match=>tokens(match.jastrow).length>=2&&tokens(match.krupnik).length>=2)),
+  candidate.exactAlternativeMatches.every(match=>contentTokens(match.jastrow).length>=2&&contentTokens(match.krupnik).length>=2)),
   'fast-track eligible candidates must have exact multi-content-word alternatives without ambiguity flags');
  assert(manualReview.every(candidate=>candidate.reviewFlags.length>0||!(candidate.exactAlternativeMatches||[]).length),
   'ambiguous exact matches and all non-exact semantic candidates must remain in human review');
