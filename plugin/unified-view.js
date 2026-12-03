@@ -152,6 +152,8 @@
   });
  };
  const sameGrammaticalForm=(a,b)=>grammaticalStem(stem(a))===grammaticalStem(stem(b));
+ const compatibleGrammaticalForms=(a,b)=>compatibleForm(stem(a),stem(b));
+ const needsKrupnikFormReview=(jLabel,kLabel,sourceLabelResolved=true)=>sourceLabelResolved===false||!!grammaticalStem(stem(kLabel))&&!grammaticalStem(stem(jLabel));
  const glossAlternatives=text=>{
   const out=[];let current='',depth=0;
   for(const ch of String(text||'')){
@@ -3594,9 +3596,12 @@
   if(!group.sources.every(s=>compatibleEntries(s.entry,item.entry,word)))return false;
   const crossSource=group.sources.some(source=>source.entry.source!==item.entry.source);
   const sourceReviewed=group.sources.some(source=>reviewedEquivalent(source,item)||reviewedGlossEquivalent(source,item));
-  // If only one dictionary identifies a grammatical stem, an exact English
-  // gloss is not enough to prove that the forms are equivalent.
-  if(crossSource&&!sameGrammaticalForm(group.form,itemForm)&&!sourceReviewed)return false;
+  const krupnikSource=group.sources.find(source=>source.entry.source==='krupnik')||
+   (item.entry.source==='krupnik'?{meaning:item.sourceMeaning||item.meaning}:null);
+  const jastrowSource=group.sources.find(source=>source.entry.source!=='krupnik')||
+   (item.entry.source!=='krupnik'?{meaning:item.sourceMeaning||item.meaning}:null);
+  if(crossSource&&!sourceReviewed&&krupnikSource&&jastrowSource&&
+   needsKrupnikFormReview(jastrowSource.meaning.label,krupnikSource.meaning.label,krupnikSource.meaning.sourceLabelResolved))return false;
   if(ambiguousJastrowForm&&crossSource&&!sourceReviewed)return false;
   return canonicalGlossKey(group.text)===canonicalGlossKey(item.meaning.text)||
    synonymKey(group.text)===synonymKey(item.meaning.text)||
@@ -3622,7 +3627,7 @@
    if(prepared.some(record=>record.entry.source!=='krupnik'&&record.entry.r!==jastrow.entry.r&&hasLookupForm(record.entry)))continue;
    if(!compatibleEntries(k.entry,jastrow.entry,word))continue;
    for(const jm of jastrow.meanings)for(const km of k.meanings){
-    if(!sameGrammaticalForm(jm.label,km.label)||km.sourceLabelResolved===false)continue;
+    if(!compatibleForm(stem(jm.label),stem(km.label))||needsKrupnikFormReview(jm.label,km.label,km.sourceLabelResolved))continue;
     const jSegments=senseSegments(jm.text),kSegments=senseSegments(km.text);
     for(let ji=0;ji<jSegments.length;ji++)for(let ki=0;ki<kSegments.length;ki++){
      const jSegment=jSegments[ji],kSegment=kSegments[ki];
@@ -3762,5 +3767,5 @@
   if(withoutMeanings.length){const details=element('details',undefined,'scholarly-entry original-only');details.append(element('summary','Additional dictionary references'));withoutMeanings.forEach((r,i)=>details.append(sourceBlock({...r,meaning:{text:'',label:''}},i)));section.append(details);}
   return section;
  }
- const api={merge,render,compatible,synonymKey,sharesReviewedSynonym,canonicalGlossKey,alternativeMatchKey,krupnikMeanings,sameGrammaticalForm,reviewedGlossPairs,reviewedSourceGlossPairs,reviewedSourceAlternativePairs,rejectedSourceGlossPairs,deferredSourceGlossPairs,reviewedSourceGlossPairCount:reviewedSourceGlossPairs.size};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.DictionaryMeanings=api;
+ const api={merge,render,compatible,synonymKey,sharesReviewedSynonym,canonicalGlossKey,alternativeMatchKey,krupnikMeanings,sameGrammaticalForm,compatibleGrammaticalForms,needsKrupnikFormReview,reviewedGlossPairs,reviewedSourceGlossPairs,reviewedSourceAlternativePairs,rejectedSourceGlossPairs,deferredSourceGlossPairs,reviewedSourceGlossPairCount:reviewedSourceGlossPairs.size};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.DictionaryMeanings=api;
 })(typeof window!=='undefined'?window:globalThis);
