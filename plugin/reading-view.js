@@ -1,7 +1,7 @@
 (function(root){
   'use strict';
   const grammar=/^(?:Ithpe|Ithpa|Ithpal|Ithpo|Af|Pa|Pe|Hif|Hithpa|Nif|Pi|Pu|Hof|Pilp|Pol|pass|act|part|inf|perf|imperf|ibid|ib|supra|infra|nazir)\.?$/i;
-  function phrases(body){
+  function phrases(body,{preserveSourceSenses=false}={}){
     const results=[],originalItalics=[...body.querySelectorAll('i')];
     const senses=[...body.querySelectorAll('.sense')];
     for(let senseIndex=0;senseIndex<senses.length;senseIndex++){
@@ -26,7 +26,8 @@
           if(parent){const b=Array.from(parent.children).find(n=>n.tagName==='B');if(b)label=b.textContent.trim();}
           const ownSection=Array.from(sense.children).find(n=>n.tagName==='B');
           const value={text,label,section:ownSection?.textContent.trim()||'',senseIndex,sourceIndex:originalItalics.indexOf(originals[copies.indexOf(italic)])};
-          if(!results.some(x=>x.text===text && x.label===label && x.senseIndex===senseIndex))results.push(value);
+          const duplicate=preserveSourceSenses?results.some(x=>x.text===text && x.label===label && x.senseIndex===senseIndex):results.some(x=>x.text===text && x.label===label);
+          if(!duplicate)results.push(value);
           found=true;afterFirst='';
         }else if(found){
           if(reference?.classList.contains('citation'))break;
