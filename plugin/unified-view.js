@@ -3632,7 +3632,8 @@
     const jSegments=senseSegments(jm.text),kSegments=senseSegments(km.text);
     for(let ji=0;ji<jSegments.length;ji++)for(let ki=0;ki<kSegments.length;ki++){
      const jSegment=jSegments[ji],kSegment=kSegments[ki];
-     const jSegmentId=[jastrow.entry.r,clean(jm.text),stem(jm.label),clean(jm.section),jm.senseIndex??'',ji,clean(jSegment)].join('::');
+     const jSourceSense=Number.isInteger(jm.senseIndex)?'sense:'+jm.senseIndex:'gloss:'+clean(jm.text);
+     const jSegmentId=[jastrow.entry.r,jSourceSense,stem(jm.label),clean(jm.section),ji].join('::');
      const kSegmentId=[k.entry.r,clean(km.text),stem(km.label),ki,clean(kSegment)].join('::');
      for(const ja of glossAlternatives(jSegment))for(const ka of glossAlternatives(kSegment)){
       const jMatch=alternativeMatchKey(ja,jSegment),kMatch=alternativeMatchKey(ka,kSegment);
