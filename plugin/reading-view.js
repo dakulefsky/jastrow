@@ -56,7 +56,7 @@
       const entry=(await load(index.entries[current].b))[current];
       if(!entry)throw Error('Missing dictionary entry');
       let body;
-      const meanings=entry.source==='krupnik'?(phrase?(index.phraseGlosses?.[current]||[]):entry.glosses):phrases(body=Object.assign(document.createElement('div'),{innerHTML:entry.html}));
+      const meanings=entry.source==='krupnik'?(phrase?(index.phraseGlosses?.[current]||[]):entry.glosses):phrases(body=Object.assign(document.createElement('div'),{innerHTML:entry.html}),{preserveSourceSenses:true});
       output.push({id:current,entry,meanings,lookupWord:query});
       if(meanings.length||phrase)return;
       if(!body){body=document.createElement('div');body.innerHTML=entry.html;}
