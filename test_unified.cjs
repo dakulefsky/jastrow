@@ -1545,7 +1545,8 @@ const ambiguousExactAlternative=U.merge([
   {text:'to become putrid; to smell badly',label:'Hif.'}
  ]}
 ],'סרח');
-assert.equal(ambiguousExactAlternative.length,3,'one exact gloss shared by multiple distinct source senses must not bridge those senses');
+assert.equal(ambiguousExactAlternative.length,4,'one exact gloss shared by multiple distinct source senses must not bridge those senses');
+assert.equal(ambiguousExactAlternative.some(group=>group.sources.some(source=>source.entry.r==='O01573')&&group.sources.some(source=>source.entry.r==='KRU13990')),false,'the ambiguous exact phrase must remain separate from the Krupnik record');
 
 const oneToManyExactAlternatives=U.merge([
  {id:114,entry:{h:'אָמַר',r:'KRU00031',source:'krupnik'},meanings:[
