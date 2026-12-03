@@ -149,7 +149,7 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,589,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,590,'every source-scoped alternative match must be loaded');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
@@ -4924,4 +4924,9 @@ verifyPhaseOneAlternative('KRU06937','H00641','robbery','robbery');
 verifyPhaseOneAlternative('KRU06986','H00641','robbery','robbery');
 verifyDuplicateSourceSenseGroup('H00598',['KRU06912','KRU06941'],'hunch, hump',['hump','hump']);
 verifyDuplicateSourceSenseGroup('H00641',['KRU06937','KRU06986'],'robbery, violence',['robbery','robbery']);
+
+
+ 
+// The action of placing a pot over the fire is source-matched; the place/location sense stays separate.
+verifyPhaseOneAlternative('KRU19365','U01763','placing over the fire','placing over');
 
