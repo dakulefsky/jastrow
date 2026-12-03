@@ -117,13 +117,13 @@
   if(/\b(?:hif|hifil|hiph|hiphil)\b|הפ׳|הפעיל|הִפ׳/.test(value))return 'hifil';
   if(/\b(?:af|afel)\b|אפ׳|אפעיל/.test(value))return 'afel';
   if(/\b(?:nif|nifal)\b|נפ׳|נפעל/.test(value))return 'nifal';
-  if(/\b(?:pi|piel)\b|פיעל|פִּעֵל|פ׳/.test(value))return 'piel';
-  if(/\b(?:pu|pual)\b|פועל|פֻּעַל/.test(value))return 'pual';
   if(/\b(?:hof|hofal|hophal)\b|הופעל|הופ׳/.test(value))return 'hofal';
   if(/\b(?:hit|hithpa|hitpael)\b|התפעל|התפ׳/.test(value))return 'hitpael';
-  if(/\b(?:pa|pael)\b|פַּעֵל/.test(value))return 'pael';
   if(/\bithpeel\b|\bithpalp\b|אתפעל|אתפ׳/.test(value))return 'ithpeel';
-  if(/\bithpaal\b|אתפעל/.test(value))return 'ithpaal';
+  if(/\bithpaal\b/.test(value))return 'ithpaal';
+  if(/\b(?:pi|piel)\b|פיעל|פִּעֵל|פ׳/.test(value))return 'piel';
+  if(/\b(?:pu|pual)\b|פועל|פֻּעַל/.test(value))return 'pual';
+  if(/\b(?:pa|pael)\b|פַּעֵל/.test(value))return 'pael';
   return clean(value);
  };
  const krupnikMorphologyMarker=/(?:\b(?:Ithpe|Ithpa|Ithpal|Ithpo|Af|Pa|Pe|Hif|Hithpa|Nif|Pi|Pu|Hof|Pilp|Pol)\.(?=\s|[א-ת])|נפ׳|הפ׳|הופ׳|התפ׳|אפ׳|פיעל|פִּעֵל|פועל|פֻּעַל|הופעל|הפעיל|התפעל|נפעל)/gi;
