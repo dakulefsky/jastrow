@@ -1,6 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id),el=(tag,text,cls)=>{const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;return n;};
-let recentLookups=[],trail=[],trailPosition=-1,activeReaderContext=null;
+let recentLookups=[],trail=[],trailPosition=-1,activeReaderContext=null,pendingMeaningText='';
 function readerSourceLabel(context){
  const s=context||{},ranges=[s.sourceRange,s.renderedRange,s.sections?.[0]?.sourceRange,s.sections?.[0]?.renderedRange];let ref='';
  for(const range of ranges)for(const value of [range?.ref,range?.currentRef,range?.reference])if(typeof value==='string'&&value.trim()){ref=value.trim();break;}
@@ -30,7 +30,8 @@ function renderMatches(records,word){
 let lastSearched='',searchSerial=0;
 async function search(q,record=true,preserveReaderContext=false){const serial=++searchSerial;lastSearched=String(q);if(!preserveReaderContext)activeReaderContext=null;$('query').value=q;const out=$('results');out.replaceChildren();$('clear').hidden=!q;if(!q.trim()){renderMatches([],'');$('status').textContent='';return;}if(String(q).trim().toLowerCase()==='who created this?'){renderMatches([],'');out.append(el('p','Daniel Avrahom','creator-easter-egg'));$('status').textContent='';return;}let records=HebrewLookup.lookup(q);renderMatches(records,q);$('status').textContent=records.length?'':!HebrewLookup.valid(q)?'יש להזין מילה או ביטוי באותיות עבריות.':'לא נמצא ערך למילה או לביטוי זה.';if(!records.length)return;if(record){recordTrail(q);rememberLookup(q);}
  if(activeReaderContext&&HebrewLookup.normalize(activeReaderContext.word)===HebrewLookup.normalize(q)){const origin=readerSourceLabel(activeReaderContext);if(origin)out.append(origin);}
- out.append(el('h2',q,'query-title'));const formMatch=records.find(e=>e.matchedForm);if(formMatch){const note=el('p','זוהתה צורה נטויה; הערך הבסיסי במילון: '+formMatch.word,'form-attestation');out.append(note);}const groupList=HebrewMeaningConsolidation.merge([{word:q,records}],q);
+ out.append(el('h2',q,'query-title'));const formMatch=records.find(e=>e.matchedForm);if(formMatch){const note=el('p','זוהתה צורה נטויה; הערך הבסיסי במילון: '+formMatch.word,'form-attestation');out.append(note);}let groupList=HebrewMeaningConsolidation.merge([{word:q,records}],q);
+ if(pendingMeaningText){const key=HebrewLookup.normalize(pendingMeaningText),index=groupList.findIndex(group=>HebrewLookup.normalize(group.text)===key);if(index>0)groupList=[groupList[index],...groupList.slice(0,index),...groupList.slice(index+1)];pendingMeaningText='';}
  const active=activeReaderContext&&HebrewLookup.normalize(activeReaderContext.word)===HebrewLookup.normalize(q)?activeReaderContext.selection:null;
  const cardsByGroup=new Map();
  let number=0;for(const [groupIndex,g] of groupList.entries()){const card=el('article','','meaning-card');card.append(el('span',String(++number),'number'),el('h3',g.word));const definition=el('p',g.text,'definition-text');card.append(definition);
@@ -64,7 +65,18 @@ document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.target.closest('input
 
 
 if(window.Otzaria){
- Otzaria.on('ui.messageClicked',p=>{const payload=p?.payload||{},word=payload.dictionaryWord;if(typeof word!=='string')return;const context=payload.readerContext&&typeof payload.readerContext==='object'?payload.readerContext:null;activeReaderContext=context?{word,selection:context}:null;search(word,true,!!context);});Otzaria.on('theme.changed',theme);Otzaria.on('plugin.boot',p=>{theme(p.theme);$('selected').hidden=false;});}
+ Otzaria.on('reader.context_menu_item_clicked',p=>{
+  if(!String(p?.itemId||'').startsWith('aramaic-hebrew-meaning-')&&!['aramaic-hebrew-more','aramaic-hebrew-full'].includes(p?.itemId))return;
+  const param=p?.param&&typeof p.param==='object'?p.param:{},word=typeof param.dictionaryWord==='string'?param.dictionaryWord:HebrewLookup.selectionText(p);
+  if(!word)return;
+  const selected=HebrewLookup.selectionText(p),context=p?.selection&&typeof p.selection==='object'?p.selection:p;
+  activeReaderContext=selected&&HebrewLookup.normalize(selected)===HebrewLookup.normalize(word)?{word,selection:context}:null;
+  pendingMeaningText=typeof param.meaningText==='string'?param.meaningText:'';
+  search(word,true,!!activeReaderContext);
+ });
+ Otzaria.on('ui.messageClicked',p=>{const payload=p?.payload||{},word=payload.dictionaryWord;if(typeof word!=='string')return;const context=payload.readerContext&&typeof payload.readerContext==='object'?payload.readerContext:null;activeReaderContext=context?{word,selection:context}:null;search(word,true,!!context);});
+ Otzaria.on('theme.changed',theme);Otzaria.on('plugin.boot',p=>{theme(p.theme);$('selected').hidden=false;});
+}
 function theme(t){const c=t?.colorScheme;if(c){for(const [k,v] of Object.entries({'color-surface':c.surface,'color-on-surface':c.onSurface,'color-surface-container':c.surfaceContainerHigh||c.surface,'color-muted':c.onSurfaceVariant,'color-outline':c.outline,'color-primary':c.primary,'color-on-primary':c.onPrimary}))if(v)document.documentElement.style.setProperty('--'+k,v);}if(t?.typography?.uiFontFamily)document.body.style.fontFamily=t.typography.uiFontFamily+',system-ui,sans-serif';}
 
 $('help-toggle').onclick=()=>{const open=$('help').hidden;$('help').hidden=!open;$('help-toggle').setAttribute('aria-expanded',String(open));};
