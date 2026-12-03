@@ -63,15 +63,15 @@ const senseSegments=value=>{
 };
 const segmentIds=(ref,text,label,section,alternative,side)=>{
  const segments=senseSegments(text),out=[],target=U.alternativeMatchKey(alternative,text);
- for(let i=0;i<segments.length;i++)for(const value of alternatives(segments[i])){
+ for(let i=0;i<segments.length;i++)if(alternatives(segments[i]).some(value=>{
   const match=U.alternativeMatchKey(value,text);
-  if(match.key===target.key&&match.voice===target.voice){
-   // Track the matched alternative, not the entire comma-separated gloss.
-   // This allows "letter, sign" to align independently with Krupnik's
-   // numbered "letter" and "sign" senses, while a repeated identical
-   // alternative in distinct source segments still receives distinct IDs.
-   out.push(side==='j'?[ref,clean(text),stem(label),clean(section),i,clean(value)].join('::'):[ref,clean(text),stem(label),i,clean(value)].join('::'));
-  }
+  return match.key===target.key&&match.voice===target.voice;
+ })){
+  // Identity is the source sense, not the particular gloss wording. Reader
+  // extraction may emit comma-separated alternatives as separate phrases;
+  // those still belong to the same source sense. Semicolon segments and
+  // explicit section/grammatical labels remain distinct.
+  out.push(side==='j'?[ref,stem(label),clean(section),i].join('::'):[ref,clean(label),clean(text),i].join('::'));
  }
  return out;
 };
@@ -153,7 +153,13 @@ const splitAlternativeFixture=[
  {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to speak',krupnik:'to speak'},exactAlternativeMatches:[{jastrow:'to speak',krupnik:'to speak'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb'},krupnik:{ref:'K3',text:'to speak',label:''}}
 ];
 annotateExactPairRisks(splitAlternativeFixture);
-assert(splitAlternativeFixture.every(item=>!item.reviewFlags.includes('one-jastrow-sense-matches-multiple-krupnik-senses')),'distinct alternatives in one comma-separated source gloss may align independently with distinct numbered counterpart senses');
+assert(splitAlternativeFixture.every(item=>item.reviewFlags.includes('one-jastrow-sense-matches-multiple-krupnik-senses')),'one Jastrow source sense must remain flagged when its distinct alternatives point to multiple separate Krupnik senses');
+const groupedAlternativeFixture=[
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'naked',krupnik:'naked'},exactAlternativeMatches:[{jastrow:'naked',krupnik:'naked'}],jastrow:{ref:'J4',text:'naked',label:'',section:''},krupnik:{ref:'K5',text:'naked, in ecstacy',label:''}},
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'in ecstacy',krupnik:'in ecstacy'},exactAlternativeMatches:[{jastrow:'in ecstacy',krupnik:'in ecstacy'}],jastrow:{ref:'J4',text:'in ecstacy',label:'',section:''},krupnik:{ref:'K5',text:'naked, in ecstacy',label:''}}
+];
+annotateExactPairRisks(groupedAlternativeFixture);
+assert(groupedAlternativeFixture.every(item=>!item.reviewFlags.includes('one-krupnik-sense-matches-multiple-jastrow-senses')),'separate reader phrases from the same unnumbered Jastrow source sense may align to alternatives within one Krupnik source sense');
 const repeatedAlternativeFixture=[
  {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J3',text:'to say',label:'',section:'verb'},krupnik:{ref:'K4',text:'to say',label:''}},
  {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J3',text:'to say',label:'Hif.',section:'verb'},krupnik:{ref:'K4',text:'to say',label:''}}
