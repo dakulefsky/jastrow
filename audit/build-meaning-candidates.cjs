@@ -61,17 +61,17 @@ const senseSegments=value=>{
  if(clean(current))out.push(current.trim());
  return out;
 };
-const segmentIds=(ref,text,label,section,alternative,side)=>{
+const segmentIds=(ref,text,label,section,senseIndex,alternative,side)=>{
  const segments=senseSegments(text),out=[],target=U.alternativeMatchKey(alternative,text);
  for(let i=0;i<segments.length;i++)if(alternatives(segments[i]).some(value=>{
   const match=U.alternativeMatchKey(value,text);
   return match.key===target.key&&match.voice===target.voice;
  })){
-  // Identity is the source sense, not the particular gloss wording. Reader
-  // extraction may emit comma-separated alternatives as separate phrases;
-  // those still belong to the same source sense. Semicolon segments and
-  // explicit section/grammatical labels remain distinct.
-  out.push(side==='j'?[ref,stem(label),clean(section),i].join('::'):[ref,clean(label),clean(text),i].join('::'));
+  // Jastrow's reader exposes the original .sense block index. Use that
+  // structural identity so separate italic phrase fragments from one source
+  // sense stay together, while genuinely separate .sense blocks stay apart.
+  // Krupnik records retain their own numbered label and source gloss identity.
+  out.push(side==='j'?[ref,'sense:'+senseIndex,stem(label),clean(section)].join('::'):[ref,clean(label),clean(text),i].join('::'));
  }
  return out;
 };
@@ -104,8 +104,8 @@ const annotateExactPairRisks=list=>{
   const key=[candidate.jastrow.ref,candidate.krupnik.ref].sort().join('|')+'::'+[clean(matched.jastrow),clean(matched.krupnik)].sort().join(' | ');
   if(!pairs.has(key))pairs.set(key,{jSegments:new Set(),kSegments:new Set(),jLabels:new Set(),kLabels:new Set(),matches:[]});
   const group=pairs.get(key);
-  const jIds=segmentIds(candidate.jastrow.ref,candidate.jastrow.text,candidate.jastrow.label,candidate.jastrow.section,matched.jastrow,'j');
-  const kIds=segmentIds(candidate.krupnik.ref,candidate.krupnik.text,candidate.krupnik.label,'',matched.krupnik,'k');
+  const jIds=segmentIds(candidate.jastrow.ref,candidate.jastrow.text,candidate.jastrow.label,candidate.jastrow.section,candidate.jastrow.senseIndex,matched.jastrow,'j');
+  const kIds=segmentIds(candidate.krupnik.ref,candidate.krupnik.text,candidate.krupnik.label,'',null,matched.krupnik,'k');
   for(const id of jIds)group.jSegments.add(id);
   for(const id of kIds)group.kSegments.add(id);
   if(stem(candidate.jastrow.label))group.jLabels.add(stem(candidate.jastrow.label));
@@ -141,28 +141,28 @@ const annotateExactPairRisks=list=>{
  return list;
 };
 const riskFixture=[
- {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to smell badly',krupnik:'to smell badly'},exactAlternativeMatches:[{jastrow:'to smell badly',krupnik:'to smell badly'}],jastrow:{ref:'J1',text:'to decay, to smell badly',label:'',section:'verb'},krupnik:{ref:'K1',text:'to smell badly',label:''}},
- {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to smell badly',krupnik:'to smell badly'},exactAlternativeMatches:[{jastrow:'to smell badly',krupnik:'to smell badly'}],jastrow:{ref:'J1',text:'to become putrid; to smell badly',label:'Hif.',section:'verb'},krupnik:{ref:'K1',text:'to smell badly',label:''}},
- {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to smell badly',krupnik:'to smell badly'},exactAlternativeMatches:[{jastrow:'to smell badly',krupnik:'to smell badly'}],jastrow:{ref:'J1',text:'to smell badly',label:'Pael.',section:'verb'},krupnik:{ref:'K1',text:'to smell badly',label:''}}
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to smell badly',krupnik:'to smell badly'},exactAlternativeMatches:[{jastrow:'to smell badly',krupnik:'to smell badly'}],jastrow:{ref:'J1',text:'to decay, to smell badly',label:'',section:'verb',senseIndex:0},krupnik:{ref:'K1',text:'to smell badly',label:''}},
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to smell badly',krupnik:'to smell badly'},exactAlternativeMatches:[{jastrow:'to smell badly',krupnik:'to smell badly'}],jastrow:{ref:'J1',text:'to become putrid; to smell badly',label:'Hif.',section:'verb',senseIndex:1},krupnik:{ref:'K1',text:'to smell badly',label:''}},
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to smell badly',krupnik:'to smell badly'},exactAlternativeMatches:[{jastrow:'to smell badly',krupnik:'to smell badly'}],jastrow:{ref:'J1',text:'to smell badly',label:'Pael.',section:'verb',senseIndex:2},krupnik:{ref:'K1',text:'to smell badly',label:''}}
 ];
 annotateExactPairRisks(riskFixture);
 assert(riskFixture.every(item=>item.reviewFlags.includes('multiple-jastrow-senses-share-this-exact-alternative')),'repeated exact alternatives across distinct Jastrow senses must be flagged');
 assert(riskFixture.every(item=>item.reviewFlags.includes('conflicting-explicit-grammatical-labels')),'conflicting explicit grammatical labels must be flagged');
 const splitAlternativeFixture=[
- {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb'},krupnik:{ref:'K2',text:'to say',label:''}},
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb',senseIndex:0},krupnik:{ref:'K2',text:'to say',label:''}},
  {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to speak',krupnik:'to speak'},exactAlternativeMatches:[{jastrow:'to speak',krupnik:'to speak'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb'},krupnik:{ref:'K3',text:'to speak',label:''}}
 ];
 annotateExactPairRisks(splitAlternativeFixture);
 assert(splitAlternativeFixture.every(item=>item.reviewFlags.includes('one-jastrow-sense-matches-multiple-krupnik-senses')),'one Jastrow source sense must remain flagged when its distinct alternatives point to multiple separate Krupnik senses');
 const groupedAlternativeFixture=[
- {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'naked',krupnik:'naked'},exactAlternativeMatches:[{jastrow:'naked',krupnik:'naked'}],jastrow:{ref:'J4',text:'naked',label:'',section:''},krupnik:{ref:'K5',text:'naked, in ecstacy',label:''}},
- {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'in ecstacy',krupnik:'in ecstacy'},exactAlternativeMatches:[{jastrow:'in ecstacy',krupnik:'in ecstacy'}],jastrow:{ref:'J4',text:'in ecstacy',label:'',section:''},krupnik:{ref:'K5',text:'naked, in ecstacy',label:''}}
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'naked',krupnik:'naked'},exactAlternativeMatches:[{jastrow:'naked',krupnik:'naked'}],jastrow:{ref:'J4',text:'naked',label:'',section:'',senseIndex:0},krupnik:{ref:'K5',text:'naked, in ecstacy',label:''}},
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'in ecstacy',krupnik:'in ecstacy'},exactAlternativeMatches:[{jastrow:'in ecstacy',krupnik:'in ecstacy'}],jastrow:{ref:'J4',text:'in ecstacy',label:'',section:'',senseIndex:0},krupnik:{ref:'K5',text:'naked, in ecstacy',label:''}}
 ];
 annotateExactPairRisks(groupedAlternativeFixture);
 assert(groupedAlternativeFixture.every(item=>!item.reviewFlags.includes('one-krupnik-sense-matches-multiple-jastrow-senses')),'separate reader phrases from the same unnumbered Jastrow source sense may align to alternatives within one Krupnik source sense');
 const repeatedAlternativeFixture=[
- {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J3',text:'to say',label:'',section:'verb'},krupnik:{ref:'K4',text:'to say',label:''}},
- {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J3',text:'to say',label:'Hif.',section:'verb'},krupnik:{ref:'K4',text:'to say',label:''}}
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J3',text:'to say',label:'',section:'verb',senseIndex:0},krupnik:{ref:'K4',text:'to say',label:''}},
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J3',text:'to say',label:'Hif.',section:'verb',senseIndex:1},krupnik:{ref:'K4',text:'to say',label:''}}
 ];
 annotateExactPairRisks(repeatedAlternativeFixture);
 assert(repeatedAlternativeFixture.every(item=>item.reviewFlags.includes('multiple-jastrow-senses-share-this-exact-alternative')),'the same exact alternative repeated across distinct source senses must remain flagged');
@@ -236,9 +236,9 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
    const batch=jastrow.slice(start,start+250).map(e=>({r:e.r,html:e.html}));
    const extracted=await page.evaluate(batch=>batch.map(entry=>{
     const body=document.createElement('div');body.innerHTML=entry.html;
-    return {r:entry.r,phrases:JastrowReadingView.phrases(body).map(p=>({text:p.text,label:p.label||'',section:p.section||''}))};
+    return {r:entry.r,phrases:JastrowReadingView.phrases(body).map(p=>({text:p.text,label:p.label||'',section:p.section||'',senseIndex:p.senseIndex}))};
    }),batch);
-   for(const item of extracted)phrasesByRef.set(item.r,item.phrases);
+   for(const item of extracted){if(item.phrases.some(p=>!Number.isInteger(p.senseIndex)))throw new Error('Jastrow reader phrases must retain their original source-sense index');phrasesByRef.set(item.r,item.phrases);}
   }
  }finally{await browser.close();}
  const byForm=new Map();
@@ -291,7 +291,7 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
     candidates.set(key,{
      headword:j.h,
      sharedForms:forms,
-     jastrow:{ref:j.r,headword:j.h,text:jp.text,label:jp.label,section:jp.section},
+     jastrow:{ref:j.r,headword:j.h,text:jp.text,label:jp.label,section:jp.section,senseIndex:jp.senseIndex},
      krupnik:{ref:k.r,headword:k.h,text:kg.text,label:kg.label||''},
      // Preserve original entry context in the review artifact so semantic
      // decisions can be made against citations and neighboring source senses.
