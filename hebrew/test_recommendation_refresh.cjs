@@ -48,7 +48,7 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
  const emit=async(name,payload)=>{for(const fn of events.get(name)||[])await fn(payload);};
  const waitFor=async(predicate,label)=>{for(let i=0;i<100;i++){const value=predicate();if(value)return value;await new Promise(resolve=>setImmediate(resolve));}throw Error('Timed out: '+label);};
  await emit('reader.selection_changed',selection);
- const first=await waitFor(()=>menus.find(x=>x.id==='aramaic-hebrew-lookup'&&x.children?.some(c=>c.param?.dictionaryWord==='נפקא מינה')),'initial native menu');
+ const first=await waitFor(()=>menus.find(x=>x.id==='aramaic-hebrew-lookup'&&x.children?.some(c=>c.id==='aramaic-hebrew-meaning-0')),'initial native menu');
  assert.equal(first.type,'submenu');
  assert(first.children.some(c=>c.title.includes('היוצא לנו מזה למעשה')));
  assert(!first.children.some(c=>c.title.includes('★ מומלץ')),'immediate choices must not be marked recommended');
