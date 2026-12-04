@@ -1,4 +1,4 @@
-# 1.11.32 — complete source gloss for the wall-overhang sense
+# 1.11.33 — source-checked Phase 1 consolidation\n\nForty additional Jastrow/Krupnik entry pairs are connected through 42 individually scoped alternative links. The pass preserves separate numbered senses, including the two distinct hollow-of-the-hand / hollow-of-the-sole meanings; the two suspended-judgment phrasings share one sense group. A proposed siege-related match was deliberately left separate because its citation points to a different numbered Jastrow sense. The source wording and citations remain intact in More detail.\n\n# 1.11.32 — complete source gloss for the wall-overhang sense
 
 The Jastrow and Krupnik entries for a wall leaning over the public road now consolidate as one result. The complete source glosses are linked in addition to their individually reviewed alternatives, while the original wording and citations remain available.
 
