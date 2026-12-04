@@ -1,3 +1,7 @@
+# 1.11.32 — complete source gloss for the wall-overhang sense
+
+The Jastrow and Krupnik entries for a wall leaning over the public road now consolidate as one result. The complete source glosses are linked in addition to their individually reviewed alternatives, while the original wording and citations remain available.
+
 # 1.11.31 — four more citation matched meaning links
 
 Four additional links cover “instead” in two cited entries and “jealousy” / “zeal” in a third. The paired entries cite Targum Exodus 21:24, Shabbat 129b, Psalms 69:10, and Job 5:2 for these alternatives. “Envy” and neighboring records without matching examples remain separate.
