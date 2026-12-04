@@ -15698,20 +15698,6 @@
         "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
       },
       {
-        "krupnik": "KRU19860",
-        "jastrow": "V00586",
-        "krupnikGloss": "to hold in suspense",
-        "jastrowGloss": "to hold in suspense",
-        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
-      },
-      {
-        "krupnik": "KRU19860",
-        "jastrow": "V00586",
-        "krupnikGloss": "to leave in doubt",
-        "jastrowGloss": "to leave in doubt",
-        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
-      },
-      {
         "krupnik": "KRU20025",
         "jastrow": "V00865",
         "krupnikGloss": "broken ground",
@@ -15847,6 +15833,15 @@
         "reason": "The identical short gloss masks a numbered-sense mismatch: Krupnik's cited Tosefta Avodah Zarah passage aligns with Jastrow's separate camp-of-besiegers sense, not the Jastrow troop-of-siege sense. No mapping added."
       }
     ],
-    "note": "Forty source-reviewed entry pairs were added as 42 alternative links. The two U01638 meanings remain separate; the two V00586 phrasings share one suspended-judgment target group. One superficially exact siege gloss was rejected after checking the numbered source citations."
+    "note": "Forty source-reviewed entry pairs were accepted: 40 alternative-level mappings plus one whole-gloss mapping. The two U01638 meanings remain separate; the V00586 suspended-judgment alternatives are linked as one complete source sense. One superficially exact siege gloss was rejected after checking the numbered source citations.",
+    "wholeGlossPairs": [
+      {
+        "krupnik": "KRU19860",
+        "jastrow": "V00586",
+        "krupnikGloss": "to hold in suspense, to leave in doubt",
+        "jastrowGloss": "to hold in suspense, leave undecided, leave in doubt; to be suspended",
+        "evidence": "Both source entries mark this as the same second numbered sense and cite Yoma 8:8 for suspension of judgment. The complete Jastrow reader phrase is emitted as one unit, so it is linked as a whole gloss rather than inventing a separate extracted phrase for 'leave in doubt'."
+      }
+    ]
   }
 }
