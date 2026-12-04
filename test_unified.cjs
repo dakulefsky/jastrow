@@ -78,7 +78,6 @@ const wallOverhang=U.merge([
  {id:9103,entry:sourceByRef.get('C00255'),meanings:[{text:'to swell, bulge; to hang over',label:''}]},
  {id:9104,entry:sourceByRef.get('KRU03695'),meanings:[{text:'to bulge, to hang over',label:''}]}
 ],'גָּהָה');
-console.log('WALL_OVERHANG_DEBUG',JSON.stringify(wallOverhang.map(group=>({text:group.text,bucketKeys:group.bucketKeys,sources:group.sources.map(source=>({ref:source.entry.r,text:source.meaning.text,label:source.meaning.label}))}))));
 assert.equal(wallOverhang.length,1,'the two descriptions of the same overhanging wall must consolidate as one sense');
 assert.equal(wallOverhang[0].sources.length,2,'the wall-overhang sense must retain both dictionary sources');
 const cleanGloss=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
