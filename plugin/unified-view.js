@@ -2543,6 +2543,8 @@
   // Jastrow splits the description into alternatives; keep them in one shared wall-overhang sense.
   ["KRU03695","C00255","to bulge","bulge","wall-overhang sense","wall-overhang sense"],
   ["KRU03695","C00255","to hang over","to hang over","wall-overhang sense","wall-overhang sense"],
+  // The original entries describe one physical wall condition; bind their complete glosses too.
+  ["KRU03695","C00255","to bulge, to hang over","to swell, bulge; to hang over","wall-overhang complete gloss","wall-overhang complete gloss"],
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
   ["KRU17170","S00988","cloth made of Cilician goat’s hair","cloth made of Cilician goat’s hair"],
   ["KRU17489","S01587","symbolical form of making an agreement binding","symbolical form of making an agreement binding"],
