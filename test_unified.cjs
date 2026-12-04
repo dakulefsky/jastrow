@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict'),S=require('./plugin/search.js'),U=require('./plugin/unified-view.js'),fs=require('node:fs'),vm=require('node:vm');
 const c={window:{}};vm.createContext(c);for(const n of ['index','attested-forms','ranking','krupnik-index','phrases'])vm.runInContext(fs.readFileSync(__dirname+'/plugin/data/'+n+'.js','utf8'),c);
 const index=c.window.JASTROW_INDEX;
-assert.equal(U.reviewedSourceGlossPairCount,1500,'every reviewed source gloss pair must be loaded; malformed adjacent array entries must not be silently dropped');
+assert.equal(U.reviewedSourceGlossPairCount,1501,'every reviewed source gloss pair must be loaded; malformed adjacent array entries must not be silently dropped');
 
 const dataDir=__dirname+'/plugin/data';
 c.window.JASTROW_CHUNKS={};
@@ -10,6 +10,59 @@ for(const file of fs.readdirSync(dataDir).filter(n=>/^(?:chunk-\d+|krupnik-\d+)\
 }
 const sourceEntries=Object.values(c.window.JASTROW_CHUNKS).flatMap(chunk=>Object.values(chunk));
 const sourceByRef=new Map(sourceEntries.filter(entry=>entry.r).map(entry=>[entry.r,entry]));
+const krupnikSelfConduct=U.krupnikMeanings(sourceByRef.get('KRU12418')).find(item=>item.text==='to conduct o. s.');
+assert.equal(krupnikSelfConduct?.label,'התפ׳','Krupnik self-conduct gloss must inherit the original Hitpael source marker');
+assert.equal(krupnikSelfConduct?.sourceLabelResolved,true,'the self-conduct gloss must be located in the original Krupnik text');
+const krupnikBaseSelfConduct=U.krupnikMeanings(sourceByRef.get('KRU12418')).find(item=>item.text==='to apply, to be wont to');
+assert.equal(krupnikBaseSelfConduct?.label,'','the inferred base form must not leak into the reader-facing grammatical label');
+assert.equal(krupnikBaseSelfConduct?.sourceForm,'base','an unmarked base-form section must be distinguished internally from later marked subentries');
+assert.equal(U.needsKrupnikFormReview('',krupnikBaseSelfConduct?.label,krupnikBaseSelfConduct?.sourceLabelResolved,krupnikBaseSelfConduct?.sourceForm),false,'an unmarked base form may still match an unlabelled Jastrow base form');
+assert.equal(U.needsKrupnikFormReview('Hif.','',true,krupnikBaseSelfConduct?.sourceForm),true,'a marked Hifil sense must not match the known base-form section');
+assert.equal(U.compatibleGrammaticalForms('Hithpa. מִתְנַהֵג',krupnikSelfConduct?.label),true,'Hithpael English and Hebrew markers must normalize to the same stem');
+assert.equal(U.needsKrupnikFormReview('Hithpa. מִתְנַהֵג',krupnikSelfConduct?.label,krupnikSelfConduct?.sourceLabelResolved,krupnikSelfConduct?.sourceForm),false,'matching explicit Hithpael labels must not be sent back for review');
+const krupnikHalak=sourceByRef.get('KRU07227');
+const enrichedHalak=U.krupnikMeanings(krupnikHalak);
+assert.equal(enrichedHalak.find(item=>item.text==='to make distinction')?.label,'','the unmarked Krupnik base section must not change the displayed source label');
+assert.equal(enrichedHalak.find(item=>item.text==='to make distinction')?.sourceForm,'base','the unmarked Krupnik base section must be identified internally when other binyanim occur in the same entry');
+assert.equal(enrichedHalak.find(item=>item.text==='to be smooth')?.label,'הפ׳','Krupnik source morphology must be recovered for the Hifil subentry');
+assert.equal(enrichedHalak.find(item=>item.text==='to be smooth')?.sourceLabelResolved,true,'a located gloss must have a resolved source position');
+assert.equal(U.sameGrammaticalForm('', 'הפ׳'),false,'an unknown source form must not be treated as an exact match to an explicit Hifil form');
+const krupnikGrind=U.krupnikMeanings(sourceByRef.get('KRU07878')).find(item=>item.text==='to cause to grind');
+assert.equal(krupnikGrind?.label,'הפ׳','Krupnik Hifil grind gloss must retain its original Hifil marker');
+assert.equal(krupnikGrind?.sourceForm,'hifil','Krupnik Hifil grind gloss must normalize to the Hifil stem');
+assert.equal(krupnikGrind?.sourceLabelResolved,true,'Krupnik Hifil grind gloss must be located in the source text');
+assert.equal(U.needsKrupnikFormReview('Hif. הִטְחִין',krupnikGrind?.label,krupnikGrind?.sourceLabelResolved,krupnikGrind?.sourceForm),false,'matching explicit Hifil source forms must remain eligible');
+const halakJastrow=sourceByRef.get('H01112');
+const halakMerge=U.merge([
+ {id:1,entry:halakJastrow,meanings:[{text:'to be smooth, to be viscous',label:''}]},
+ {id:2,entry:krupnikHalak,meanings:krupnikHalak.glosses}
+],'חָלַק');
+assert.equal(halakMerge.some(group=>group.sources.some(source=>source.entry.r==='H01112')&&group.sources.some(source=>source.entry.r==='KRU07227')),false,'a Jastrow base-form gloss must not auto-merge with a Krupnik Hifil gloss that happens to share the English words');
+const baseHalakMerge=U.merge([
+ {id:1,entry:{h:'חָלַק',r:'J-BASE-TEST',source:'jastrow'},meanings:[{text:'to make distinction',label:''}]},
+ {id:2,entry:krupnikHalak,meanings:krupnikHalak.glosses}
+],'חָלַק');
+assert.equal(baseHalakMerge.some(group=>group.sources.some(source=>source.entry.r==='J-BASE-TEST')&&group.sources.some(source=>source.entry.r==='KRU07227')),true,'matching unlabelled base-form glosses should still consolidate');
+const duplicateJastrowSenseBlocked=U.merge([
+ {id:301,entry:{h:'אָמַר',r:'J-DUP-SENSE',source:'jastrow'},meanings:[
+  {text:'to say',label:'',senseIndex:0},
+  {text:'to say',label:'',senseIndex:1}
+ ]},
+ {id:302,entry:{h:'אָמַר',r:'K-DUP-SENSE',source:'krupnik',html:'<p>to say</p>',glosses:[{text:'to say',label:''}]},meanings:[{text:'to say',label:''}]}
+],'אָמַר');
+assert.equal(duplicateJastrowSenseBlocked.some(group=>group.sources.some(source=>source.entry.r==='J-DUP-SENSE')&&group.sources.some(source=>source.entry.r==='K-DUP-SENSE')),false,'an identical gloss repeated in two distinct Jastrow source senses must not auto-merge with one Krupnik sense');
+const sameJastrowSenseFragments=U.merge([
+ {id:303,entry:{h:'בַּרְשָׁן',r:'J-SAME-SENSE',source:'jastrow'},meanings:[
+  {text:'naked',label:'',senseIndex:0},
+  {text:'in ecstacy',label:'',senseIndex:0}
+ ]},
+ {id:304,entry:{h:'בַּרְשָׁן',r:'K-SAME-SENSE',source:'krupnik',html:'<p>naked, in ecstacy</p>',glosses:[{text:'naked, in ecstacy',label:''}]},meanings:[{text:'naked, in ecstacy',label:''}]}
+],'ברשן');
+assert.equal(sameJastrowSenseFragments.length,1,'separate reader phrase fragments from the same original Jastrow sense should still consolidate together');
+assert.equal(sameJastrowSenseFragments[0].sources.length,3,'the source-sense grouping must retain both reader phrase fragments and the Krupnik record');
+assert.equal(sameJastrowSenseFragments[0].sources.filter(source=>source.entry.source==='krupnik').length,1,'the grouped source-sense result must retain the Krupnik record once');
+
+
 assert(U.reviewedSourceAlternativePairs.has('B01347|KRU02710::ripening | ripening'),'the ripening alternative must be source-reviewed');
 assert(U.reviewedSourceAlternativePairs.has('B01347|KRU02710::cooking | cooking'),'the cooking alternative must be source-reviewed');
 const ripeningCooking=U.merge([
@@ -850,7 +903,7 @@ const bubblingForth=U.merge([
 assert.equal(bubblingForth.length,1,'the same bubble/burst-forth verbal sense should consolidate');
 assert.equal(bubblingForth[0].sources.length,2,'both sources citing the same verbal usage should remain available');
 
-assert.equal(U.reviewedSourceGlossPairs.size,1500,'all source-specific whole-gloss mappings must be loaded');
+assert.equal(U.reviewedSourceGlossPairs.size,1501,'all source-specific whole-gloss mappings must be loaded');
 
 const houseAndPlace=U.merge([
  {id:2301,entry:{h:'בֵּי',r:'KRU02534',source:'krupnik'},meanings:[
@@ -1498,7 +1551,8 @@ const ambiguousExactAlternative=U.merge([
   {text:'to become putrid; to smell badly',label:'Hif.'}
  ]}
 ],'סרח');
-assert.equal(ambiguousExactAlternative.length,3,'one exact gloss shared by multiple distinct source senses must not bridge those senses');
+assert.equal(ambiguousExactAlternative.length,4,'one exact gloss shared by multiple distinct source senses must not bridge those senses');
+assert.equal(ambiguousExactAlternative.some(group=>group.sources.some(source=>source.entry.r==='O01573')&&group.sources.some(source=>source.entry.r==='KRU13990')),false,'the ambiguous exact phrase must remain separate from the Krupnik record');
 
 const oneToManyExactAlternatives=U.merge([
  {id:114,entry:{h:'אָמַר',r:'KRU00031',source:'krupnik'},meanings:[
