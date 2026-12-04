@@ -3563,8 +3563,8 @@
   ["KRU19483","U02025","shepherd's pipe","shepherd’s pipe"],
   ["KRU19540","U02140","to flow gently","flow gently"],
   ["KRU19584","V00088","to make profit","to make profit"],
-  ["KRU19860","V00586","to hold in suspense","to hold in suspense","suspended-judgment sense","suspended-judgment sense"],
-  ["KRU19860","V00586","to leave in doubt","to leave in doubt","suspended-judgment sense","suspended-judgment sense"],
+
+
   ["KRU20025","V00865","broken ground","broken ground"],
   ["KRU05627","E00081","shutting up","shutting up"],
   ["KRU06544","G00650","to put up","to put up"],
@@ -3598,7 +3598,10 @@
  // A narrowly scoped whole-gloss link may bind multiple displayed phrases
  // only when the original entries define one shared source sense.
  const reviewedWholeGlossPairRecords=[
-  ["KRU03695","C00255","to bulge, to hang over","to swell, bulge; to hang over"]
+  ["KRU03695","C00255","to bulge, to hang over","to swell, bulge; to hang over"],
+  // The extractor emits this numbered judgment sense as one complete phrase;
+  // preserve the three coordinated Jastrow readings as one source gloss.
+  ["KRU19860","V00586","to hold in suspense, to leave in doubt","to hold in suspense, leave undecided, leave in doubt; to be suspended"]
  ];
  const reviewedWholeGlossPairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedWholeGlossPairRecords){
