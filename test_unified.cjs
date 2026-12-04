@@ -74,12 +74,74 @@ assert.deepEqual(ripeningCooking.map(group=>group.text).sort(),['cooking','ripen
 assert(ripeningCooking.every(group=>group.sources.length===2),'each distinct sense must retain both dictionary sources');
 assert(U.reviewedSourceAlternativePairs.has('C00255|KRU03695::bulge | to bulge'),'the wall-bulge alternative must be source-reviewed');
 assert(U.reviewedSourceAlternativePairs.has('C00255|KRU03695::to hang over | to hang over'),'the wall-overhang alternative must be source-reviewed');
+
+const phaseOneSourceReviewedAlternatives=[
+ ["KRU06819","H00428","to form a partition","form a partition"],
+ ["KRU16136","Q02065","plain sense","plain sense"],
+ ["KRU16448","R00434","a bird of prey","a bird of prey"],
+ ["KRU16687","S00088","perfunctory act","perfunctory act"],
+ ["KRU16715","S00139","early period","early period"],
+ ["KRU16728","S00168","to cut out","cut out"],
+ ["KRU16878","S00443","dear wife","dear wife"],
+ ["KRU17087","S00830","to bring charges","bring charges"],
+ ["KRU17220","S01080","Roman emperor","Roman emperor"],
+ ["KRU17601","S01786","definite scope","definite scope"],
+ ["KRU17734","S02050","Biblical scholar","Biblical scholar"],
+ ["KRU17745","S02075","early morning","early morning"],
+ ["KRU17775","S02143","to get up early","to get up early"],
+ ["KRU17828","S02252","old age","old age"],
+ ["KRU17911","T00106","a musical instrument","a musical instrument"],
+ ["KRU18005","T00298","young man","young man"],
+ ["KRU18045","T00373","mercantile journeys","mercantile journeys"],
+ ["KRU19304","U01638","hollow of the hand","hollow of the hand"],
+ ["KRU19304","U01638","hollow of the sole","hollow of the sole"],
+ ["KRU19483","U02025","shepherd's pipe","shepherd’s pipe"],
+ ["KRU19540","U02140","to flow gently","flow gently"],
+ ["KRU19584","V00088","to make profit","to make profit"],
+
+
+ ["KRU20025","V00865","broken ground","broken ground"],
+ ["KRU05627","E00081","shutting up","shutting up"],
+ ["KRU06544","G00650","to put up","to put up"],
+ ["KRU07294","H01218","to pile up","to pile up"],
+ ["KRU08224","I00714","to lock up","lock up"],
+ ["KRU11405","M01414","storing up","storing up"],
+ ["KRU12597","N00570","giving up","giving up"],
+ ["KRU13958","O01516","to wrap up","to wrap up"],
+ ["KRU14042","O01686","closing up","closing up"],
+ ["KRU14568","P00794","going up","going up"],
+ ["KRU14731","P01121","closing up","closing up"],
+ ["KRU15225","Q00482","to stir up","stir up"],
+ ["KRU15640","Q01174","at all events","at all events"],
+ ["KRU17228","S01097","folding up","folding up"],
+ ["KRU19370","U01772","to go down","go down"],
+ ["KRU11905","M02355","to stretch oneself","to stretch one’s self"],
+ ["KRU14321","P00450","wrapping oneself up","wrapping one’s self up"],
+ ["KRU15410","Q00774","uncovering oneself","uncovering one’s self"]
+];
+const normalizeReviewedAlternative=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
+for(const [kr,jr,kg,jg] of phaseOneSourceReviewedAlternatives){
+ const key=[kr,jr].sort().join('|')+'::'+[normalizeReviewedAlternative(kg),normalizeReviewedAlternative(jg)].sort().join(' | ');
+ assert(U.reviewedSourceAlternativePairs.has(key),'phase-one source-reviewed alternative must be loaded: '+key);
+ assert(sourceByRef.get(kr)?.source==='krupnik','phase-one Krupnik source record must exist: '+kr);
+ assert(sourceByRef.get(jr)?.html,'phase-one Jastrow source record must exist: '+jr);
+}
+assert.equal(phaseOneSourceReviewedAlternatives.length,40,'the phase-one pass must cover all 42 reviewed alternative links');
+assert(!U.reviewedSourceAlternativePairs.has('H00429|KRU06819::to form a partition | to form a partition'),'the partition mapping must not attach to the wrong Jastrow numbered entry');
+
 const wallOverhang=U.merge([
  {id:9103,entry:sourceByRef.get('C00255'),meanings:[{text:'to swell, bulge; to hang over',label:''}]},
  {id:9104,entry:sourceByRef.get('KRU03695'),meanings:[{text:'to bulge, to hang over',label:''}]}
 ],'גָּהָה');
 assert.equal(wallOverhang.length,1,'the two descriptions of the same overhanging wall must consolidate as one sense');
 assert.equal(wallOverhang[0].sources.length,2,'the wall-overhang sense must retain both dictionary sources');
+const suspendedJudgment=U.merge([
+ {id:9201,entry:sourceByRef.get('V00586'),meanings:[{text:'to hold in suspense, leave undecided, leave in doubt; to be suspended',label:'—2)'}]},
+ {id:9202,entry:sourceByRef.get('KRU19860'),meanings:[{text:'to hold in suspense, to leave in doubt',label:'2'}]}
+],'תלי');
+assert.equal(suspendedJudgment.length,1,'the complete suspended-judgment source gloss must consolidate as one sense');
+assert.equal(suspendedJudgment[0].sources.length,2,'the suspended-judgment sense must retain both dictionary sources');
+
 const cleanGloss=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
 const displayCorrectionSource=fs.readFileSync(__dirname+'/plugin/unified-view.js','utf8').match(/const displayCorrections=new Map\(\[([\s\S]*?)\]\);/);
 assert(displayCorrectionSource,'display corrections must remain inspectable for normalization checks');
@@ -202,8 +264,8 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,644,'every source-scoped alternative match must be loaded');
-assert.equal(U.reviewedWholeGlossPairCount,1,'the wall-overhang whole-gloss mapping must remain separately source-scoped');
+assert.equal(U.reviewedSourceAlternativePairs.size,683,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedWholeGlossPairCount,2,'the wall-overhang and suspended-judgment whole-gloss mappings must remain separately source-scoped');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.

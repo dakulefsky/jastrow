@@ -2736,7 +2736,7 @@
   ["KRU06539","G00643","to make old","to make old"],
   ["KRU06581","G00720","leather bag","leather bag"],
   ["KRU06622","H00074","a dish of flour","a dish of flour"],
-  ["KRU06819","H00429","to form a partition","to form a partition"],
+  // Corrected after comparing the source citations: this Krupnik sense matches H00428 sense 3, not H00429 sense 2.
   ["KRU07168","H01021","to put in vinegar","put in vinegar"],
   ["KRU07191","H01060","putting off","putting off"],
   ["KRU07191","H01060","taking out","taking out"],
@@ -3540,6 +3540,49 @@
   // Both cite Yoma 28b for the rising column of the sun/moon.
   ["KRU19783","V00459","rising","rising column"],
 
+  // Phase 1: source-checked alternatives. Each link is scoped to the cited numbered sense.
+  ["KRU06819","H00428","to form a partition","form a partition"],
+  ["KRU16136","Q02065","plain sense","plain sense"],
+  ["KRU16448","R00434","a bird of prey","a bird of prey"],
+  ["KRU16687","S00088","perfunctory act","perfunctory act"],
+  ["KRU16715","S00139","early period","early period"],
+  ["KRU16728","S00168","to cut out","cut out"],
+  ["KRU16878","S00443","dear wife","dear wife"],
+  ["KRU17087","S00830","to bring charges","bring charges"],
+  ["KRU17220","S01080","Roman emperor","Roman emperor"],
+  ["KRU17601","S01786","definite scope","definite scope"],
+  ["KRU17734","S02050","Biblical scholar","Biblical scholar"],
+  ["KRU17745","S02075","early morning","early morning"],
+  ["KRU17775","S02143","to get up early","to get up early"],
+  ["KRU17828","S02252","old age","old age"],
+  ["KRU17911","T00106","a musical instrument","a musical instrument"],
+  ["KRU18005","T00298","young man","young man"],
+  ["KRU18045","T00373","mercantile journeys","mercantile journeys"],
+  ["KRU19304","U01638","hollow of the hand","hollow of the hand"],
+  ["KRU19304","U01638","hollow of the sole","hollow of the sole"],
+  ["KRU19483","U02025","shepherd's pipe","shepherd’s pipe"],
+  ["KRU19540","U02140","to flow gently","flow gently"],
+  ["KRU19584","V00088","to make profit","to make profit"],
+
+
+  ["KRU20025","V00865","broken ground","broken ground"],
+  ["KRU05627","E00081","shutting up","shutting up"],
+  ["KRU06544","G00650","to put up","to put up"],
+  ["KRU07294","H01218","to pile up","to pile up"],
+  ["KRU08224","I00714","to lock up","lock up"],
+  ["KRU11405","M01414","storing up","storing up"],
+  ["KRU12597","N00570","giving up","giving up"],
+  ["KRU13958","O01516","to wrap up","to wrap up"],
+  ["KRU14042","O01686","closing up","closing up"],
+  ["KRU14568","P00794","going up","going up"],
+  ["KRU14731","P01121","closing up","closing up"],
+  ["KRU15225","Q00482","to stir up","stir up"],
+  ["KRU15640","Q01174","at all events","at all events"],
+  ["KRU17228","S01097","folding up","folding up"],
+  ["KRU19370","U01772","to go down","go down"],
+  ["KRU11905","M02355","to stretch oneself","to stretch one’s self"],
+  ["KRU14321","P00450","wrapping oneself up","wrapping one’s self up"],
+  ["KRU15410","Q00774","uncovering oneself","uncovering one’s self"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
@@ -3555,7 +3598,10 @@
  // A narrowly scoped whole-gloss link may bind multiple displayed phrases
  // only when the original entries define one shared source sense.
  const reviewedWholeGlossPairRecords=[
-  ["KRU03695","C00255","to bulge, to hang over","to swell, bulge; to hang over"]
+  ["KRU03695","C00255","to bulge, to hang over","to swell, bulge; to hang over"],
+  // The extractor emits this numbered judgment sense as one complete phrase;
+  // preserve the three coordinated Jastrow readings as one source gloss.
+  ["KRU19860","V00586","to hold in suspense, to leave in doubt","to hold in suspense, leave undecided, leave in doubt; to be suspended"]
  ];
  const reviewedWholeGlossPairsByRef=new Map();
  for(const [kr,jr,kg,jg] of reviewedWholeGlossPairRecords){

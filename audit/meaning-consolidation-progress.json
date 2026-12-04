@@ -15539,5 +15539,309 @@
       }
     ],
     "note": "Six additional source-specific mappings accepted. The two גולם senses are mapped independently with their separate citations; the reflexive roll mapping preserves the matching Ithpalp/Ithpeel grammatical form."
+  },
+  "sixtyEighthSemanticTranche": {
+    "date": "2026-12-04",
+    "accepted": [
+      {
+        "krupnik": "KRU06819",
+        "jastrow": "H00428",
+        "krupnikGloss": "to form a partition",
+        "jastrowGloss": "form a partition",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU16136",
+        "jastrow": "Q02065",
+        "krupnikGloss": "plain sense",
+        "jastrowGloss": "plain sense",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU16448",
+        "jastrow": "R00434",
+        "krupnikGloss": "a bird of prey",
+        "jastrowGloss": "a bird of prey",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU16687",
+        "jastrow": "S00088",
+        "krupnikGloss": "perfunctory act",
+        "jastrowGloss": "perfunctory act",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU16715",
+        "jastrow": "S00139",
+        "krupnikGloss": "early period",
+        "jastrowGloss": "early period",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU16728",
+        "jastrow": "S00168",
+        "krupnikGloss": "to cut out",
+        "jastrowGloss": "cut out",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU16878",
+        "jastrow": "S00443",
+        "krupnikGloss": "dear wife",
+        "jastrowGloss": "dear wife",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU17087",
+        "jastrow": "S00830",
+        "krupnikGloss": "to bring charges",
+        "jastrowGloss": "bring charges",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU17220",
+        "jastrow": "S01080",
+        "krupnikGloss": "Roman emperor",
+        "jastrowGloss": "Roman emperor",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU17601",
+        "jastrow": "S01786",
+        "krupnikGloss": "definite scope",
+        "jastrowGloss": "definite scope",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU17734",
+        "jastrow": "S02050",
+        "krupnikGloss": "Biblical scholar",
+        "jastrowGloss": "Biblical scholar",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU17745",
+        "jastrow": "S02075",
+        "krupnikGloss": "early morning",
+        "jastrowGloss": "early morning",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU17775",
+        "jastrow": "S02143",
+        "krupnikGloss": "to get up early",
+        "jastrowGloss": "to get up early",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU17828",
+        "jastrow": "S02252",
+        "krupnikGloss": "old age",
+        "jastrowGloss": "old age",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU17911",
+        "jastrow": "T00106",
+        "krupnikGloss": "a musical instrument",
+        "jastrowGloss": "a musical instrument",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU18005",
+        "jastrow": "T00298",
+        "krupnikGloss": "young man",
+        "jastrowGloss": "young man",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU18045",
+        "jastrow": "T00373",
+        "krupnikGloss": "mercantile journeys",
+        "jastrowGloss": "mercantile journeys",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU19304",
+        "jastrow": "U01638",
+        "krupnikGloss": "hollow of the hand",
+        "jastrowGloss": "hollow of the hand",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU19304",
+        "jastrow": "U01638",
+        "krupnikGloss": "hollow of the sole",
+        "jastrowGloss": "hollow of the sole",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU19483",
+        "jastrow": "U02025",
+        "krupnikGloss": "shepherd's pipe",
+        "jastrowGloss": "shepherd’s pipe",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU19540",
+        "jastrow": "U02140",
+        "krupnikGloss": "to flow gently",
+        "jastrowGloss": "flow gently",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU19584",
+        "jastrow": "V00088",
+        "krupnikGloss": "to make profit",
+        "jastrowGloss": "to make profit",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU20025",
+        "jastrow": "V00865",
+        "krupnikGloss": "broken ground",
+        "jastrowGloss": "broken ground",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU05627",
+        "jastrow": "E00081",
+        "krupnikGloss": "shutting up",
+        "jastrowGloss": "shutting up",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU06544",
+        "jastrow": "G00650",
+        "krupnikGloss": "to put up",
+        "jastrowGloss": "to put up",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU07294",
+        "jastrow": "H01218",
+        "krupnikGloss": "to pile up",
+        "jastrowGloss": "to pile up",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU08224",
+        "jastrow": "I00714",
+        "krupnikGloss": "to lock up",
+        "jastrowGloss": "lock up",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU11405",
+        "jastrow": "M01414",
+        "krupnikGloss": "storing up",
+        "jastrowGloss": "storing up",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU12597",
+        "jastrow": "N00570",
+        "krupnikGloss": "giving up",
+        "jastrowGloss": "giving up",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU13958",
+        "jastrow": "O01516",
+        "krupnikGloss": "to wrap up",
+        "jastrowGloss": "to wrap up",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU14042",
+        "jastrow": "O01686",
+        "krupnikGloss": "closing up",
+        "jastrowGloss": "closing up",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU14568",
+        "jastrow": "P00794",
+        "krupnikGloss": "going up",
+        "jastrowGloss": "going up",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU14731",
+        "jastrow": "P01121",
+        "krupnikGloss": "closing up",
+        "jastrowGloss": "closing up",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU15225",
+        "jastrow": "Q00482",
+        "krupnikGloss": "to stir up",
+        "jastrowGloss": "stir up",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU15640",
+        "jastrow": "Q01174",
+        "krupnikGloss": "at all events",
+        "jastrowGloss": "at all events",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU17228",
+        "jastrow": "S01097",
+        "krupnikGloss": "folding up",
+        "jastrowGloss": "folding up",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU19370",
+        "jastrow": "U01772",
+        "krupnikGloss": "to go down",
+        "jastrowGloss": "go down",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU11905",
+        "jastrow": "M02355",
+        "krupnikGloss": "to stretch oneself",
+        "jastrowGloss": "to stretch one’s self",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU14321",
+        "jastrow": "P00450",
+        "krupnikGloss": "wrapping oneself up",
+        "jastrowGloss": "wrapping one’s self up",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      },
+      {
+        "krupnik": "KRU15410",
+        "jastrow": "Q00774",
+        "krupnikGloss": "uncovering oneself",
+        "jastrowGloss": "uncovering one’s self",
+        "evidence": "The original Jastrow and Krupnik source entries were checked. This mapping is limited to the displayed alternative and its corresponding source sense; other numbered meanings remain separate."
+      }
+    ],
+    "deferred": [
+      {
+        "krupnik": "KRU09853",
+        "jastrow": "K01198",
+        "krupnikGloss": "troop of siege",
+        "jastrowGloss": "troop of siege",
+        "reason": "The identical short gloss masks a numbered-sense mismatch: Krupnik's cited Tosefta Avodah Zarah passage aligns with Jastrow's separate camp-of-besiegers sense, not the Jastrow troop-of-siege sense. No mapping added."
+      }
+    ],
+    "note": "Forty source-reviewed entry pairs were accepted: 40 alternative-level mappings plus one whole-gloss mapping. The two U01638 meanings remain separate; the V00586 suspended-judgment alternatives are linked as one complete source sense. One superficially exact siege gloss was rejected after checking the numbered source citations.",
+    "wholeGlossPairs": [
+      {
+        "krupnik": "KRU19860",
+        "jastrow": "V00586",
+        "krupnikGloss": "to hold in suspense, to leave in doubt",
+        "jastrowGloss": "to hold in suspense, leave undecided, leave in doubt; to be suspended",
+        "evidence": "Both source entries mark this as the same second numbered sense and cite Yoma 8:8 for suspension of judgment. The complete Jastrow reader phrase is emitted as one unit, so it is linked as a whole gloss rather than inventing a separate extracted phrase for 'leave in doubt'."
+      }
+    ]
   }
 }
