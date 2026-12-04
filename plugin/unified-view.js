@@ -114,18 +114,48 @@
   // Normalize equivalent English and Hebrew stem labels. The dictionaries
   // often name the same stem differently (e.g. "Hif." vs "הפ׳"), while the
   // inflected Hebrew form following the label naturally differs by headword.
+  if(/\b(?:base|qal|peal)\b/.test(value))return 'base';
   if(/\b(?:hif|hifil|hiph|hiphil)\b|הפ׳|הפעיל|הִפ׳/.test(value))return 'hifil';
   if(/\b(?:af|afel)\b|אפ׳|אפעיל/.test(value))return 'afel';
   if(/\b(?:nif|nifal)\b|נפ׳|נפעל/.test(value))return 'nifal';
+  if(/\b(?:hof|hofal|hophal)\b|הופעל|הופ׳/.test(value))return 'hofal';
+  if(/\b(?:hit|hithpa|hitpael)\b|התפעל|התפ׳/.test(value))return 'hitpael';
+  if(/\bithpeel\b|\bithpalp\b|אתפעל|אתפ׳/.test(value))return 'ithpeel';
+  if(/\bithpaal\b/.test(value))return 'ithpaal';
   if(/\b(?:pi|piel)\b|פיעל|פִּעֵל|פ׳/.test(value))return 'piel';
   if(/\b(?:pu|pual)\b|פועל|פֻּעַל/.test(value))return 'pual';
-  if(/\b(?:hof|hofal|hophal)\b|הופעל|הופ׳/.test(value))return 'hofal';
-  if(/\b(?:hit|hitpael)\b|התפעל|התפ׳/.test(value))return 'hitpael';
   if(/\b(?:pa|pael)\b|פַּעֵל/.test(value))return 'pael';
-  if(/\bithpeel\b|\bithpalp\b|אתפעל|אתפ׳/.test(value))return 'ithpeel';
-  if(/\bithpaal\b|אתפעל/.test(value))return 'ithpaal';
   return clean(value);
  };
+ const krupnikMorphologyMarker=/(?:\b(?:Ithpe|Ithpa|Ithpal|Ithpo|Af|Pa|Pe|Hif|Hithpa|Nif|Pi|Pu|Hof|Pilp|Pol)\.(?=\s|[א-ת])|נפ׳|הפ׳|הופ׳|התפ׳|אפ׳|פיעל|פִּעֵל|פועל|פֻּעַל|הופעל|הפעיל|התפעל|נפעל)/gi;
+ const krupnikMeanings=entry=>{
+  const glosses=Array.isArray(entry?.glosses)?entry.glosses:[];
+  const source=String(entry?.html||'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/\s+/g,' ').trim();
+  if(!source)return glosses.map(gloss=>({...gloss,sourceLabelResolved:true,sourceForm:''}));
+  const lower=source.toLowerCase();
+  krupnikMorphologyMarker.lastIndex=0;
+  const hasMarkers=krupnikMorphologyMarker.test(source);
+  krupnikMorphologyMarker.lastIndex=0;
+  let cursor=0,currentLabel='';
+  return glosses.map(gloss=>{
+   const needle=String(gloss.text||'').replace(/\s+/g,' ').trim();
+   const at=needle?lower.indexOf(needle.toLowerCase(),cursor):-1;
+   if(at>=0){
+    const prefix=source.slice(cursor,at),markers=prefix.match(krupnikMorphologyMarker)||[];
+    if(markers.length)currentLabel=markers[markers.length-1];
+    cursor=at+needle.length;
+    const explicitForm=!!gloss.label&&grammaticalStem(stem(gloss.label))!==clean(stem(gloss.label));
+    const label=explicitForm?gloss.label:[gloss.label,currentLabel].filter(Boolean).join(' ');
+    const sourceForm=grammaticalStem(stem(label))||(hasMarkers&&!currentLabel?'base':'');
+    return {...gloss,label,sourceForm,sourceLabelResolved:true};
+   }
+   const explicitForm=!!gloss.label&&grammaticalStem(stem(gloss.label))!==clean(stem(gloss.label));
+   return {...gloss,label:gloss.label||'',sourceForm:explicitForm?grammaticalStem(stem(gloss.label)):'',sourceLabelResolved:explicitForm||!hasMarkers};
+  });
+ };
+ const sameGrammaticalForm=(a,b)=>grammaticalStem(stem(a))===grammaticalStem(stem(b));
+ const compatibleGrammaticalForms=(a,b)=>compatibleForm(stem(a),stem(b));
+ const needsKrupnikFormReview=(jLabel,kLabel,sourceLabelResolved=true,kSourceForm='')=>{const kForm=kSourceForm||grammaticalStem(stem(kLabel)),jForm=grammaticalStem(stem(jLabel));return sourceLabelResolved===false||!!kForm&&!jForm&&kForm!=='base'||kForm==='base'&&!!jForm&&jForm!=='base';};
  const glossAlternatives=text=>{
   const out=[];let current='',depth=0;
   for(const ch of String(text||'')){
@@ -1958,6 +1988,8 @@
   ["KRU03083","B01037","to desire, to require, to want","to ask, want, desire; to require"],
   // Both entries cite Targum Canticles II:11 and Job IX:11 for the base-form "pass by" sense.
   ["KRU07217","H01099","to pass by","to pass by, be gone"],
+  // Both entries cite Numbers Rabbah 4 for Moses' attendant suite.
+  ['KRU05479','D00356','staff, suite','a suite of graded officers'],
  ].filter(pair=>Array.isArray(pair)&&pair.length===4).map(pair=>{const [a,b,x,y]=pair;return [a,b].sort().join('|')+'::'+[clean(x),clean(y)].sort().join(' | ');}));
  // Alternative-level matches are narrower than whole-gloss matches:
  // one shared sense can consolidate without absorbing neighboring meanings.
@@ -2221,6 +2253,11 @@
   ["KRU15200","Q00429","to turn one's head","to turn, twist","Queue-only suppression: this exact source pair is already consolidated by the reviewed mapping. The candidate builder splits Jastrow's coordinated 'to turn, twist' gloss and re-queues its 'to turn' fragment against the full Krupnik gloss; that fragment is not a new unresolved sense."],
   ["KRU12825","N00944","marching das Fortziehen","moving, marching","Queue-only suppression: this exact source pair is already consolidated by the reviewed mapping. The candidate builder re-queues the coordinated 'moving, marching' wording as a weak overlap even though both entries cite Menachot 95a for the same נסיעה phrase."],
   ["KRU14380","P00539","separation. deed of partiton","separation, deed of partition","Queue-only suppression: this exact source pair is already consolidated by the reviewed mapping. The remaining candidate is only the same deed-of-partition definition, with the original Krupnik typo corrected in the unified display."],
+  ["KRU09128","K00249","the planet Mercury","planet","Rejected: Jastrow gives the general celestial category 'planet', while Krupnik identifies the specific planet Mercury. A species is narrower than the general class and should remain distinct."],
+  ["KRU17490","S01590","drinking tubes","drinking tubes, a cup with tubes for several persons to drink from","Rejected: the residual overlap pairs Krupnik's tubes with Jastrow's complete coordinated gloss. Jastrow's 'drinking tubes' alternative is already mapped; the remaining cup-with-tubes alternative names the container, not the tubes themselves."],
+  ["KRU15977","Q01785","profit, usufruct","fruit, produce; fruition, usufruct; profit, interest","Rejected: Jastrow's usufruct is the legal right to enjoy property income (for example, Gittin 47b and Ketubot 9:1), while Krupnik's cited Peah I:1 example uses fruit/profit figuratively for the reward of good deeds in this world. The shared English gloss does not establish the same sense."],
+  ["KRU03321","B01239","sound, firm","sound, sure, evident","Rejected: Jastrow's sense 2 uses 'sound' to mean certain/evident, while Krupnik's sense 1 means physically firm or unbroken. Jastrow's sense 3, 'sound, firm', is the corresponding physical meaning."],
+  ["KRU08025","I00466","order, arrangement","order, array, order of battle; arrangement","Rejected: the residual candidate pairs Jastrow's specific military 'order of battle' alternative with Krupnik's general order/arrangement sense. Only the separate order and arrangement alternatives were mapped."],
 ].map(([kr,jr,kg,jg,reason])=>[sourceGlossDecisionKey(kr,jr,kg,jg),reason]));
  const deferredSourceGlossPairs=new Map([
   ["KRU04957","D01098","threshing","threshing","Deferred: KRU04957 and KRU05527 both contain a threshing gloss with overlapping source evidence. The current pairwise grouping yields separate result groups if both are linked to the same Jastrow record. Keep KRU04957 unmapped for Phase 2; map the fuller KRU05527 entry and preserve its separate threshing-time sense."],
@@ -3395,6 +3432,114 @@
   // Both entries cite Yerushalmi Bava Kamma II:2d for legal warning (העדאה).
   ["KRU05987","E00714","warning","warning given to the owner of a mischievous animal"],
 
+  // Both cite Midrash Tehillim to Psalm 15:1 for the same pounded-wheat delicacy.
+  ["KRU09910","K01365","pounded wheat","bread or pastry made of pounded wheat"],
+  // Both cite Bekhorot 45b for a dwarf as small as a finger.
+  ["KRU01861","A02854","dwarf","dwarf of the smallest size"],
+  // Both cite Targum Psalms 136:13 for the divisions/parts of the sea.
+  ["KRU16400","R00356","part","part.—Pl."],
+  // Both cite Yerushalmi Taanit III:66d for flax damaged by sprouting.
+  ["KRU15856","Q01558","bad crop (through sprouting)","sprouting"],
+  // Both describe the Temple's shofar-shaped donation boxes (Tosefta Shekalim III:2 / Shekalim VI).
+  ["KRU18723","U00509","box","horn-shaped box"],
+  // Both cite Yerushalmi Berakhot I:2c / Genesis Rabbah 4 for solidifying water.
+  ["KRU04262","C00877","to congeal","to congeal"],
+  ["KRU04262","C00877","to become solid","become solid"],
+  // Both cite Sanhedrin 77a for the inverted vessel; limit this to the vessel sense.
+  ["KRU04033","C00622","huge vessel","a huge vessel"],
+  // Both cite Chullin 55b for the flat part of the spleen.
+  ["KRU16829","S00371","the flat part","flat part"],
+  // Both cite Leviticus Rabbah 12 for חיזור as apple and apple-tree.
+  ["KRU06977","H00517","apple","apple"],
+  ["KRU06977","H00517","apple-tree","apple-tree"],
+  // Both cite Moed Katan 7a / 13a for a wall bulging toward the public domain.
+  ["KRU03695","C00255","to bulge","bulge"],
+  // Both cite Bava Batra 52a for explaining a person's declaration.
+  ["KRU15449","Q00847","explanation","explanation"],
+  ["KRU15449","Q00847","commentary","commentary"],
+  // Both cite Genesis Rabbah 94 for a split/crack in timber or bone.
+  ["KRU15829","Q01504","split","split"],
+  ["KRU15829","Q01504","crack","crack"],
+  // Both cite Targum Psalms 8:2 (Hebrew numbering: 8:10) for the exalted sense.
+  ["KRU19870","V00590","exalted","exalted"],
+  // Both cite Bava Batra 165b for a legal session of three judges.
+  ["KRU10936","M00695","session","session"],
+  // Both cite Bava Metzia 42a for money invested in merchandise/business.
+  ["KRU15861","Q01569","ware","ware"],
+  ["KRU15861","Q01569","goods","goods"],
+  // Both cite Sanhedrin 95b for the season when fruit ripens.
+  ["KRU02710","B01347","ripening","ripening"],
+  // Both cite Yerushalmi Pesachim II:29b for what is certain/evident.
+  ["KRU03321","B01239","sure","sure"],
+  ["KRU03321","B01239","evident","evident"],
+  // Both cite Exodus Rabbah 8 for bringing the plagues in the stated order.
+  ["KRU08025","I00466","order","order"],
+  ["KRU08025","I00466","arrangement","arrangement"],
+  // Both cite Avodah Zarah 10a for the scribe/copyist phrase.
+  ["KRU13912","O01423","scribe","scribe"],
+  ["KRU13912","O01423","copyist","copyist"],
+  // Both cite Chullin 44a for a grasp of the hand.
+  ["KRU20002","V00821","grasp","grasp"],
+  // Both cite the weighing-overweight sense in Avot II (different numbering by edition).
+  ["KRU09844","K01257","to overbalance","to overbalance"],
+  ["KRU09844","K01257","to outweigh","to outweigh"],
+  // Both cite Shevuot II:3 for staying/tarrying through the prostration interval.
+  ["KRU18601","U00299","to tarry","tarry"],
+  // Both entries identify the same basic plastering action; their cited examples remain in the source records.
+  ["KRU07788","I00140","to plaster","to plaster"],
+  // Both cite Targum Ruth 4:8 for loosening/removing the shoe.
+  ["KRU08069","I00520","to untie","untie"],
+  // Both cite Leviticus Rabbah for the Law described as an heirloom.
+  ["KRU08847","J00621","heirloom","heirloom"],
+  // Both cite Kiddushin 72b for presumed legitimate descent.
+  ["KRU09884","K01329","legitimacy","legitimacy"],
+  // Both cite Lamentations Rabbah (R. Abba 2) for returning to the right conduct.
+  ["KRU10791","M00461","the right conduct","the right conduct"],
+  // Both cite Targum Deuteronomy 13:15 for the sense true/correct.
+  ["KRU09295","K00506","true","true"],
+  // Both identify collection of a debt in the Kethubot 9:9 / 90a passage.
+  ["KRU03522","C00073","to collect","to collect"],
+  // Both list the collectible/collected sense; Jastrow's adjacent taxed sense remains separately mapped.
+  ["KRU03522","C00073","to be collected","to be collected"],
+  ["KRU03522","C00073","to be collectible","to be collectible"],
+  // Both cite Pesikta Rabbati 10 for the Nifal sense 'to be taxed'.
+  ["KRU03522","C00073","to be taxed","be taxed"],
+  // Both cite Shabbat 30b for suppressing Ecclesiastes.
+  ["KRU04446","C01120","to suppress","to suppress"],
+  // Both cite Targum II Kings 5:17 for the sacrifice offering; duplicate Krupnik records remain unlinked.
+  ["KRU04735","D00055","sacrifice","sacrifice"],
+  // Both cite Nedarim I:1 for hesitation; the distinct Pi'el 'hawk' meaning is not mapped.
+  ["KRU07114","H00936","to hesitate","to hesitate"],
+  // Both cite Yerushalmi Hallah III:59a for the obligation to give Hallah.
+  ["KRU06965","H00676","obligation","obligation"],
+  // Both cite Pesachim 69a for טלטולי בעלמא, a mere moving/handling.
+  ["KRU08046","I00491","to move","to move"],
+  // Both cite Yerushalmi Hagigah II:77d for the sin committed by the pious man.
+  ["KRU06713","H00235","sin","sin"],
+  // Both Krupnik variants cite Targum Proverbs 19:28 for the false-witness phrase.
+  ["KRU04776","D00111","false","false"],
+  ["KRU05037","D00111","false","false"],
+  // Both Krupnik citations (Ezekiel 45:9 and Isaiah 60:18) occur in Jastrow's same robbery/violence entry.
+  ["KRU06937","H00641","robbery","robbery"],
+  ["KRU06986","H00641","robbery","robbery"],
+  // Both cite Targum Exodus 21:24 for the law of like-for-like substitution.
+  ["KRU06776","H01103","instead","instead"],
+  // Both cite Shabbat 129b for life in place of life (bloodletting).
+  ["KRU07221","H01103","instead","instead"],
+  // Both cite Psalms 69:10 and Job 5:2 for jealousy/zeal; the envy alternative is left separate.
+  ["KRU08119","I00579","jealousy","jealousy"],
+  ["KRU08119","I00579","zeal","zeal"],
+  // Both cite Sabbath 62b for drinking through these tubes.
+  ["KRU17490","S01590","drinking tubes","drinking tubes"],
+  // Both number leather thong as sense 2 and cite Kelim XVI:4.
+  ["KRU17119","S00889","leather thong","leather thong"],
+  // Both cite Kelim VIII:8-9 for placing a pot over the fire.
+  ["KRU19365","U01763","placing over the fire","placing over"],
+  // Both cite Targum Yerushalmi Deuteronomy 29:17 for deep-rooted idolatry.
+  ["KRU19470","U01990","deep-rooted idolatry","deep-rooted"],
+  // Both cite Yoma 28b for the rising column of the sun/moon.
+  ["KRU19783","V00459","rising","rising column"],
+
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
@@ -3483,7 +3628,7 @@
   const first=grammaticalStem(a),second=grammaticalStem(b);
   return !first||!second||first===second;
  }
- function sameMeaning(group,item,word,ambiguousJastrowForm=false){
+ function sameMeaning(group,item,word,ambiguousJastrowForm=false,blockedExactPairs=new Set()){
   const itemForm=stem(item.meaning.label);
   if(!compatibleForm(group.form,itemForm))return false;
   // An explicitly reviewed source-pair mapping is authoritative for these exact
@@ -3493,13 +3638,20 @@
   if(!group.sources.every(s=>compatibleEntries(s.entry,item.entry,word)))return false;
   const crossSource=group.sources.some(source=>source.entry.source!==item.entry.source);
   const sourceReviewed=group.sources.some(source=>reviewedEquivalent(source,item)||reviewedGlossEquivalent(source,item));
+  const krupnikMeanings=group.sources.filter(source=>source.entry.source==='krupnik').map(source=>source.meaning);
+  const jastrowMeanings=group.sources.filter(source=>source.entry.source!=='krupnik').map(source=>source.meaning);
+  if(item.entry.source==='krupnik')krupnikMeanings.push(item.sourceMeaning||item.meaning);
+  else jastrowMeanings.push(item.sourceMeaning||item.meaning);
+  if(crossSource&&!sourceReviewed&&group.sources.some(source=>hasBlockedExactPair(source,item,blockedExactPairs)))return false;
+  if(crossSource&&!sourceReviewed&&krupnikMeanings.some(km=>jastrowMeanings.some(jm=>
+   needsKrupnikFormReview(jm.label,km.label,km.sourceLabelResolved,km.sourceForm))))return false;
   if(ambiguousJastrowForm&&crossSource&&!sourceReviewed)return false;
   return canonicalGlossKey(group.text)===canonicalGlossKey(item.meaning.text)||
    synonymKey(group.text)===synonymKey(item.meaning.text)||
    sharesReviewedSynonym(group.text,item.meaning.text)||sourceReviewed;
  }
  function exactAlternativeMappings(records,word){
-  const pairs=new Map();
+  const pairs=new Map(),blockedPairs=new Set();
   const prepared=(records||[]).filter(record=>record.entry&&Array.isArray(record.meanings)).map(record=>{
    const lookupWord=record.lookupWord||word;
    return {...record,spelling:S.displayHeadword(record.entry,lookupWord)};
@@ -3518,11 +3670,12 @@
    if(prepared.some(record=>record.entry.source!=='krupnik'&&record.entry.r!==jastrow.entry.r&&hasLookupForm(record.entry)))continue;
    if(!compatibleEntries(k.entry,jastrow.entry,word))continue;
    for(const jm of jastrow.meanings)for(const km of k.meanings){
-    if(!compatibleForm(stem(jm.label),stem(km.label)))continue;
+    if(!compatibleForm(stem(jm.label),stem(km.label))||needsKrupnikFormReview(jm.label,km.label,km.sourceLabelResolved,km.sourceForm))continue;
     const jSegments=senseSegments(jm.text),kSegments=senseSegments(km.text);
     for(let ji=0;ji<jSegments.length;ji++)for(let ki=0;ki<kSegments.length;ki++){
      const jSegment=jSegments[ji],kSegment=kSegments[ki];
-     const jSegmentId=[jastrow.entry.r,clean(jm.text),stem(jm.label),clean(jm.section),ji,clean(jSegment)].join('::');
+     const jSourceSense=Number.isInteger(jm.senseIndex)?'sense:'+jm.senseIndex:'gloss:'+clean(jm.text);
+     const jSegmentId=[jastrow.entry.r,jSourceSense,stem(jm.label),clean(jm.section),ji].join('::');
      const kSegmentId=[k.entry.r,clean(km.text),stem(km.label),ki,clean(kSegment)].join('::');
      for(const ja of glossAlternatives(jSegment))for(const ka of glossAlternatives(kSegment)){
       const jMatch=alternativeMatchKey(ja,jSegment),kMatch=alternativeMatchKey(ka,kSegment);
@@ -3547,19 +3700,36 @@
   }
   const byRef=new Map();
   for(const pair of pairs.values()){
-   const labels=[...pair.jastrow.values(),...pair.krupnik.values()].map(item=>item.label).filter(Boolean);
+   // English Jastrow and Hebrew Krupnik labels can name the same stem differently
+   // (for example, "Hif." and "הפ׳"). Compare normalized grammatical classes.
+   const labels=[...pair.jastrow.values(),...pair.krupnik.values()].map(item=>grammaticalStem(stem(item.label))).filter(Boolean);
    const ambiguous=pair.jastrow.size!==1||pair.krupnik.size!==1||new Set(labels).size>1||
     pair.matches.some(match=>jTargets.get(match.jSegmentId)?.size>1||kTargets.get(match.kSegmentId)?.size>1);
-   if(ambiguous)continue;
+   if(ambiguous){blockedPairs.add(pair.key);continue;}
    for(const match of pair.matches)for(const [ref,own] of [[match.jRef,match.jAlt],[match.kRef,match.kAlt]]){
     if(!byRef.has(ref))byRef.set(ref,[]);
     byRef.get(ref).push({key:pair.key,own,exact:true});
    }
   }
-  return byRef;
+  return {byRef,blockedPairs};
+ }
+ function hasBlockedExactPair(source,item,blockedPairs){
+  if(source.entry.source===item.entry.source)return false;
+  const sourceMeaning=source.meaning,itemMeaning=item.sourceMeaning||item.meaning;
+  const k=source.entry.source==='krupnik'?{...source,meaning:sourceMeaning}:{...item,meaning:itemMeaning};
+  const j=source.entry.source==='krupnik'?{...item,meaning:itemMeaning}:{...source,meaning:sourceMeaning};
+  if(k.entry.source!=='krupnik'||j.entry.source==='krupnik')return false;
+  for(const ja of glossAlternatives(j.meaning.text))for(const ka of glossAlternatives(k.meaning.text)){
+   const jm=alternativeMatchKey(ja,j.meaning.text),km=alternativeMatchKey(ka,k.meaning.text);
+   if(!jm.key||jm.key!==km.key||jm.voice!==km.voice)continue;
+   const key=[j.entry.r,k.entry.r].sort().join('|')+'::'+[clean(ja),clean(ka)].sort().join(' | ');
+   if(blockedPairs.has(key))return true;
+  }
+  return false;
  }
  function merge(records,word){
-  const groups=[],dynamicPairsByRef=exactAlternativeMappings(records,word);
+  records=(records||[]).map(record=>record.entry?.source==='krupnik'?{...record,meanings:krupnikMeanings({...record.entry,glosses:record.meanings})}:record);
+  const groups=[],mappingResult=exactAlternativeMappings(records,word),dynamicPairsByRef=mappingResult.byRef,blockedExactPairs=mappingResult.blockedPairs;
   const stripHomonym=value=>String(value||'').replace(/\s+(?:\d+|[IVXLCDM]+)$/i,'');
   const lookupBase=S.normalize(stripHomonym(word));
   const matchingJastrowRefs=new Set(records.filter(record=>record.entry?.source!=='krupnik'&&[record.entry.h,...(record.entry.alt||[])].filter(Boolean).some(form=>S.normalize(stripHomonym(form))===lookupBase)).map(record=>record.entry.r));
@@ -3569,7 +3739,7 @@
    const matchingWord=lookupWord||word,spelling=S.displayHeadword(entry,matchingWord),sourceItem={id,entry,meaning,spelling};
    for(const bucket of meaningBuckets(entry.r,meaning,dynamicPairsByRef)){
     const item={...sourceItem,sourceMeaning:meaning,meaning:{...meaning,text:bucket.text},bucketKeys:bucket.bucketKeys||[]};
-    const matchingGroups=groups.filter(g=>sameMeaning(g,item,word,ambiguousJastrowForm));
+    const matchingGroups=groups.filter(g=>sameMeaning(g,item,word,ambiguousJastrowForm,blockedExactPairs));
     let group=matchingGroups[0];
     if(!group){group={text:bucket.text,form:stem(meaning.label),spelling,sources:[],displayAlternatives:[],bucketKeys:bucket.bucketKeys||[],rank:S.vowelRank(entry,matchingWord)};groups.push(group);}
     else if((item.bucketKeys||[]).length>1&&matchingGroups.length>1){
@@ -3657,5 +3827,5 @@
   if(withoutMeanings.length){const details=element('details',undefined,'scholarly-entry original-only');details.append(element('summary','Additional dictionary references'));withoutMeanings.forEach((r,i)=>details.append(sourceBlock({...r,meaning:{text:'',label:''}},i)));section.append(details);}
   return section;
  }
- const api={merge,render,compatible,synonymKey,sharesReviewedSynonym,canonicalGlossKey,alternativeMatchKey,reviewedGlossPairs,reviewedSourceGlossPairs,reviewedSourceAlternativePairs,rejectedSourceGlossPairs,deferredSourceGlossPairs,reviewedSourceGlossPairCount:reviewedSourceGlossPairs.size};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.DictionaryMeanings=api;
+ const api={merge,render,compatible,synonymKey,sharesReviewedSynonym,canonicalGlossKey,alternativeMatchKey,krupnikMeanings,sameGrammaticalForm,compatibleGrammaticalForms,needsKrupnikFormReview,reviewedGlossPairs,reviewedSourceGlossPairs,reviewedSourceAlternativePairs,rejectedSourceGlossPairs,deferredSourceGlossPairs,reviewedSourceGlossPairCount:reviewedSourceGlossPairs.size};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.DictionaryMeanings=api;
 })(typeof window!=='undefined'?window:globalThis);
