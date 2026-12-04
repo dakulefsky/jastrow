@@ -2543,8 +2543,6 @@
   // Jastrow splits the description into alternatives; keep them in one shared wall-overhang sense.
   ["KRU03695","C00255","to bulge","bulge","wall-overhang sense","wall-overhang sense"],
   ["KRU03695","C00255","to hang over","to hang over","wall-overhang sense","wall-overhang sense"],
-  // The original entries describe one physical wall condition; bind their complete glosses too.
-  ["KRU03695","C00255","to bulge, to hang over","to swell, bulge; to hang over","wall-overhang complete gloss","wall-overhang complete gloss"],
   ["KRU04451","C01128","to sigh heavily under an attack of angina pectoris","to sigh heavily under an attack of angina pectoris"],
   ["KRU17170","S00988","cloth made of Cilician goat’s hair","cloth made of Cilician goat’s hair"],
   ["KRU17489","S01587","symbolical form of making an agreement binding","symbolical form of making an agreement binding"],
@@ -3554,6 +3552,19 @@
  const reviewedSourceAlternativePairs=new Set(reviewedSourceAlternativePairRecords.map(([kr,jr,kg,jg])=>
   [kr,jr].sort().join('|')+'::'+[clean(kg),clean(jg)].sort().join(' | ')
  ));
+ // A narrowly scoped whole-gloss link may bind multiple displayed phrases
+ // only when the original entries define one shared source sense.
+ const reviewedWholeGlossPairRecords=[
+  ["KRU03695","C00255","to bulge, to hang over","to swell, bulge; to hang over"]
+ ];
+ const reviewedWholeGlossPairsByRef=new Map();
+ for(const [kr,jr,kg,jg] of reviewedWholeGlossPairRecords){
+  const key=[kr,jr].sort().join('|')+'::'+[clean(kg),clean(jg)].sort().join(' | ');
+  for(const [ref,own] of [[kr,kg],[jr,jg]]){
+   if(!reviewedWholeGlossPairsByRef.has(ref))reviewedWholeGlossPairsByRef.set(ref,[]);
+   reviewedWholeGlossPairsByRef.get(ref).push({key,own});
+  }
+ }
  const senseSegments=text=>{
   const out=[];let current='',depth=0;
   for(const ch of String(text||'')){
@@ -3565,6 +3576,8 @@
   return out;
  };
  function meaningBuckets(ref,meaning,dynamicPairsByRef){
+  const wholeGlossMatches=(reviewedWholeGlossPairsByRef.get(ref)||[]).filter(mapping=>clean(meaning.text)===clean(mapping.own));
+  if(wholeGlossMatches.length)return [{text:meaning.text,bucketKeys:wholeGlossMatches.map(mapping=>mapping.key),bucketId:'reviewed-whole-gloss:'+ref+':'+clean(meaning.label)}];
   const segments=senseSegments(meaning.text),reviewedMappings=alternativePairsByRef.get(ref)||[],dynamicMappings=dynamicPairsByRef?.get(ref)||[],mappings=[...reviewedMappings,...dynamicMappings],buckets=[];
   // An explicitly reviewed complete source phrase may itself contain a semicolon.
   // Honor that source-scoped decision before treating semicolons as sense boundaries.
@@ -3829,5 +3842,5 @@
   if(withoutMeanings.length){const details=element('details',undefined,'scholarly-entry original-only');details.append(element('summary','Additional dictionary references'));withoutMeanings.forEach((r,i)=>details.append(sourceBlock({...r,meaning:{text:'',label:''}},i)));section.append(details);}
   return section;
  }
- const api={merge,render,compatible,synonymKey,sharesReviewedSynonym,canonicalGlossKey,alternativeMatchKey,krupnikMeanings,sameGrammaticalForm,compatibleGrammaticalForms,needsKrupnikFormReview,reviewedGlossPairs,reviewedSourceGlossPairs,reviewedSourceAlternativePairs,rejectedSourceGlossPairs,deferredSourceGlossPairs,reviewedSourceGlossPairCount:reviewedSourceGlossPairs.size};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.DictionaryMeanings=api;
+ const api={merge,render,compatible,synonymKey,sharesReviewedSynonym,canonicalGlossKey,alternativeMatchKey,krupnikMeanings,sameGrammaticalForm,compatibleGrammaticalForms,needsKrupnikFormReview,reviewedGlossPairs,reviewedSourceGlossPairs,reviewedSourceAlternativePairs,reviewedWholeGlossPairCount:reviewedWholeGlossPairRecords.length,rejectedSourceGlossPairs,deferredSourceGlossPairs,reviewedSourceGlossPairCount:reviewedSourceGlossPairs.size};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.DictionaryMeanings=api;
 })(typeof window!=='undefined'?window:globalThis);
