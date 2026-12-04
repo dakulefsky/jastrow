@@ -1,9 +1,11 @@
 (function(root){
   'use strict';
   const grammar=/^(?:Ithpe|Ithpa|Ithpal|Ithpo|Af|Pa|Pe|Hif|Hithpa|Nif|Pi|Pu|Hof|Pilp|Pol|pass|act|part|inf|perf|imperf|ibid|ib|supra|infra|nazir)\.?$/i;
-  function phrases(body){
+  function phrases(body,{preserveSourceSenses=false}={}){
     const results=[],originalItalics=[...body.querySelectorAll('i')];
-    for(const sense of body.querySelectorAll('.sense')){
+    const senses=[...body.querySelectorAll('.sense')];
+    for(let senseIndex=0;senseIndex<senses.length;senseIndex++){
+      const sense=senses[senseIndex];
       // Each nested sense is handled separately. Take only explicit italic phrases,
       // never paraphrase Jastrow or treat his example translations as definitions.
       const copy=sense.cloneNode(true);
@@ -23,8 +25,9 @@
           const parent=sense.parentElement.closest('.sense');
           if(parent){const b=Array.from(parent.children).find(n=>n.tagName==='B');if(b)label=b.textContent.trim();}
           const ownSection=Array.from(sense.children).find(n=>n.tagName==='B');
-          const value={text,label,section:ownSection?.textContent.trim()||'',sourceIndex:originalItalics.indexOf(originals[copies.indexOf(italic)])};
-          if(!results.some(x=>x.text===text && x.label===label))results.push(value);
+          const value={text,label,section:ownSection?.textContent.trim()||'',senseIndex,sourceIndex:originalItalics.indexOf(originals[copies.indexOf(italic)])};
+          const duplicate=preserveSourceSenses?results.some(x=>x.text===text && x.label===label && x.senseIndex===senseIndex):results.some(x=>x.text===text && x.label===label);
+          if(!duplicate)results.push(value);
           found=true;afterFirst='';
         }else if(found){
           if(reference?.classList.contains('citation'))break;
@@ -53,7 +56,7 @@
       const entry=(await load(index.entries[current].b))[current];
       if(!entry)throw Error('Missing dictionary entry');
       let body;
-      const meanings=entry.source==='krupnik'?(phrase?(index.phraseGlosses?.[current]||[]):entry.glosses):phrases(body=Object.assign(document.createElement('div'),{innerHTML:entry.html}));
+      const meanings=entry.source==='krupnik'?(phrase?(index.phraseGlosses?.[current]||[]):entry.glosses):phrases(body=Object.assign(document.createElement('div'),{innerHTML:entry.html}),{preserveSourceSenses:true});
       output.push({id:current,entry,meanings,lookupWord:query});
       if(meanings.length||phrase)return;
       if(!body){body=document.createElement('div');body.innerHTML=entry.html;}
