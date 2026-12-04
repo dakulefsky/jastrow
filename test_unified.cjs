@@ -119,7 +119,7 @@ const phaseOneSourceReviewedAlternatives=[
  ["KRU14321","P00450","wrapping oneself up","wrapping one’s self up"],
  ["KRU15410","Q00774","uncovering oneself","uncovering one’s self"]
 ];
-const normalizeReviewedAlternative=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\\s]+$/,'').trim().replace(/\\s+/g,' ');
+const normalizeReviewedAlternative=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
 for(const [kr,jr,kg,jg] of phaseOneSourceReviewedAlternatives){
  const key=[kr,jr].sort().join('|')+'::'+[normalizeReviewedAlternative(kg),normalizeReviewedAlternative(jg)].sort().join(' | ');
  assert(U.reviewedSourceAlternativePairs.has(key),'phase-one source-reviewed alternative must be loaded: '+key);
