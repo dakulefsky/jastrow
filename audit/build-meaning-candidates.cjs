@@ -19,6 +19,10 @@ const krupnik=entries.filter(e=>e.source==='krupnik'&&Array.isArray(e.glosses));
 const clean=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
 const stop=new Set(('a an the to of for in on with from by as and or is be are was were being been it its this that these those one some any all which could not have their them they he she his her we you your our who what where when why how into unto over under without before after during through around between while than then also only very more most less such same other another each every'.split(' ')));
 const tokens=value=>[...new Set(clean(value).replace(/[^a-z0-9' -]/g,' ').split(/\s+/).filter(t=>t.length>=3&&!stop.has(t)))];
+// Used only for confidence gating: retain meaningful two-letter particles such as "up".
+const contentTokens=value=>[...new Set(clean(value).replace(/[^a-z0-9' -]/g,' ').split(/\s+/).filter(t=>t.length>=2&&!stop.has(t)))];
+const sourceSenseNumber=value=>{const match=String(value||'').match(/^\s*[—–-]?\s*(\d+)\s*[).]?/);return match?Number(match[1]):null;};
+const sameNumberedSourceSense=candidate=>{const j=sourceSenseNumber(candidate.jastrow?.section),k=sourceSenseNumber(candidate.krupnik?.label);return j!==null&&k!==null&&j===k;};
 const alternatives=value=>{
  const out=[];let current='',depth=0;
  for(const ch of String(value||'')){
@@ -61,13 +65,17 @@ const senseSegments=value=>{
  if(clean(current))out.push(current.trim());
  return out;
 };
-const segmentIds=(ref,text,label,section,alternative,side)=>{
+const segmentIds=(ref,text,label,section,senseIndex,alternative,side)=>{
  const segments=senseSegments(text),out=[],target=U.alternativeMatchKey(alternative,text);
  for(let i=0;i<segments.length;i++)if(alternatives(segments[i]).some(value=>{
   const match=U.alternativeMatchKey(value,text);
   return match.key===target.key&&match.voice===target.voice;
  })){
-  out.push(side==='j'?[ref,clean(text),stem(label),clean(section),i,clean(segments[i])].join('::'):[ref,clean(text),stem(label),i,clean(segments[i])].join('::'));
+  // Jastrow's reader exposes the original .sense block index. Use that
+  // structural identity so separate italic phrase fragments from one source
+  // sense stay together, while genuinely separate .sense blocks stay apart.
+  // Krupnik records retain their own numbered label and source gloss identity.
+  out.push(side==='j'?[ref,'sense:'+senseIndex,stem(label),clean(section),i].join('::'):[ref,clean(label),clean(text),i].join('::'));
  }
  return out;
 };
@@ -100,8 +108,8 @@ const annotateExactPairRisks=list=>{
   const key=[candidate.jastrow.ref,candidate.krupnik.ref].sort().join('|')+'::'+[clean(matched.jastrow),clean(matched.krupnik)].sort().join(' | ');
   if(!pairs.has(key))pairs.set(key,{jSegments:new Set(),kSegments:new Set(),jLabels:new Set(),kLabels:new Set(),matches:[]});
   const group=pairs.get(key);
-  const jIds=segmentIds(candidate.jastrow.ref,candidate.jastrow.text,candidate.jastrow.label,candidate.jastrow.section,matched.jastrow,'j');
-  const kIds=segmentIds(candidate.krupnik.ref,candidate.krupnik.text,candidate.krupnik.label,'',matched.krupnik,'k');
+  const jIds=segmentIds(candidate.jastrow.ref,candidate.jastrow.text,candidate.jastrow.label,candidate.jastrow.section,candidate.jastrow.senseIndex,matched.jastrow,'j');
+  const kIds=segmentIds(candidate.krupnik.ref,candidate.krupnik.text,candidate.krupnik.label,'',null,matched.krupnik,'k');
   for(const id of jIds)group.jSegments.add(id);
   for(const id of kIds)group.kSegments.add(id);
   if(stem(candidate.jastrow.label))group.jLabels.add(stem(candidate.jastrow.label));
@@ -122,6 +130,8 @@ const annotateExactPairRisks=list=>{
   for(const match of group.matches){
    if(match.jIds.some(id=>jTargets.get(id)?.size>1))flags.push('one-jastrow-sense-matches-multiple-krupnik-senses');
    if(match.kIds.some(id=>kTargets.get(id)?.size>1))flags.push('one-krupnik-sense-matches-multiple-jastrow-senses');
+   if(match.candidate.krupnik.sourceLabelResolved===false)flags.push('krupnik-source-morphology-unresolved');
+   if(!U.compatibleGrammaticalForms(match.candidate.jastrow.label,match.candidate.krupnik.label)||U.needsKrupnikFormReview(match.candidate.jastrow.label,match.candidate.krupnik.label,match.candidate.krupnik.sourceLabelResolved,match.candidate.krupnik.sourceForm))flags.push('conflicting-explicit-grammatical-labels');
   }
   for(const match of group.matches){
    if(!candidateFlags.has(match.candidate))candidateFlags.set(match.candidate,new Set());
@@ -130,26 +140,63 @@ const annotateExactPairRisks=list=>{
  }
  for(const candidate of list){
   const matches=exactMatches(candidate),flags=[...(candidateFlags.get(candidate)||[])];
-  candidate.reviewFlags=flags;
-  candidate.reviewPriority=flags.length?'manual-ambiguity-review':matches.length?'handled-by-runtime-exact-alternative-rule':'semantic-review';
-  candidate.reviewStatus=flags.length||!matches.length?'pending-human-review':'handled-by-runtime-rule';
+  // A one-content-word match is too vulnerable to English polysemy to pass
+  // on string identity alone (e.g. "suit" as a legal claim vs accusation).
+  // Keep it in source-semantic review even when no structural collision was found.
+  const shortExactMatches=matches.filter(match=>contentTokens(match.jastrow).length<2||contentTokens(match.krupnik).length<2);
+  // An exact one-word match can enter the fast lane when both original
+  // dictionaries independently number it as the same source sense.
+  const numberedSenseAligned=shortExactMatches.length>0&&sameNumberedSourceSense(candidate);
+  if(shortExactMatches.length&&!numberedSenseAligned)flags.push('single-token-exact-gloss-requires-source-semantic-review');
+  candidate.reviewFlags=[...new Set(flags)];
+  const structuralFlags=candidate.reviewFlags.filter(flag=>flag!=='single-token-exact-gloss-requires-source-semantic-review');
+  candidate.reviewPriority=structuralFlags.length?'manual-ambiguity-review':shortExactMatches.length&&!numberedSenseAligned?'single-token-source-semantic-review':matches.length?(numberedSenseAligned?'exact-numbered-sense-aligned':'exact-multiword-no-detected-ambiguity'):'semantic-review';
+  candidate.reviewStatus=candidate.reviewFlags.length||!matches.length?'pending-human-review':'fast-track-eligible';
  }
  return list;
 };
 const riskFixture=[
- {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to smell badly',krupnik:'to smell badly'},exactAlternativeMatches:[{jastrow:'to smell badly',krupnik:'to smell badly'}],jastrow:{ref:'J1',text:'to decay, to smell badly',label:'',section:'verb'},krupnik:{ref:'K1',text:'to smell badly',label:''}},
- {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to smell badly',krupnik:'to smell badly'},exactAlternativeMatches:[{jastrow:'to smell badly',krupnik:'to smell badly'}],jastrow:{ref:'J1',text:'to become putrid; to smell badly',label:'Hif.',section:'verb'},krupnik:{ref:'K1',text:'to smell badly',label:''}},
- {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to smell badly',krupnik:'to smell badly'},exactAlternativeMatches:[{jastrow:'to smell badly',krupnik:'to smell badly'}],jastrow:{ref:'J1',text:'to smell badly',label:'Pael.',section:'verb'},krupnik:{ref:'K1',text:'to smell badly',label:''}}
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to smell badly',krupnik:'to smell badly'},exactAlternativeMatches:[{jastrow:'to smell badly',krupnik:'to smell badly'}],jastrow:{ref:'J1',text:'to decay, to smell badly',label:'',section:'verb',senseIndex:0},krupnik:{ref:'K1',text:'to smell badly',label:''}},
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to smell badly',krupnik:'to smell badly'},exactAlternativeMatches:[{jastrow:'to smell badly',krupnik:'to smell badly'}],jastrow:{ref:'J1',text:'to become putrid; to smell badly',label:'Hif.',section:'verb',senseIndex:1},krupnik:{ref:'K1',text:'to smell badly',label:''}},
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to smell badly',krupnik:'to smell badly'},exactAlternativeMatches:[{jastrow:'to smell badly',krupnik:'to smell badly'}],jastrow:{ref:'J1',text:'to smell badly',label:'Pael.',section:'verb',senseIndex:2},krupnik:{ref:'K1',text:'to smell badly',label:''}}
 ];
 annotateExactPairRisks(riskFixture);
 assert(riskFixture.every(item=>item.reviewFlags.includes('multiple-jastrow-senses-share-this-exact-alternative')),'repeated exact alternatives across distinct Jastrow senses must be flagged');
 assert(riskFixture.every(item=>item.reviewFlags.includes('conflicting-explicit-grammatical-labels')),'conflicting explicit grammatical labels must be flagged');
-const oneToManyFixture=[
- {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb'},krupnik:{ref:'K2',text:'to say',label:''}},
- {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to speak',krupnik:'to speak'},exactAlternativeMatches:[{jastrow:'to speak',krupnik:'to speak'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb'},krupnik:{ref:'K2',text:'to speak',label:''}}
+const singleWordPolysemyFixture=[
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'suit',krupnik:'suit'},exactAlternativeMatches:[{jastrow:'suit',krupnik:'suit'}],jastrow:{ref:'J-SUIT',text:'plea, suit, claim',label:'',section:'1)',senseIndex:0},krupnik:{ref:'K-SUIT',text:'suit, accusation',label:'2'}}
 ];
-annotateExactPairRisks(oneToManyFixture);
-assert(oneToManyFixture.every(item=>item.reviewFlags.includes('one-jastrow-sense-matches-multiple-krupnik-senses')),'one source phrase must not bridge two separate counterpart senses');
+annotateExactPairRisks(singleWordPolysemyFixture);
+assert(singleWordPolysemyFixture[0].reviewFlags.includes('single-token-exact-gloss-requires-source-semantic-review'),'single-word exact gloss matches must remain in human review because identical English words can encode distinct senses');
+assert.equal(singleWordPolysemyFixture[0].reviewStatus,'pending-human-review','single-word exact gloss matches must not be fast-tracked without source-semantic review');
+assert.equal(contentTokens('to put up').length,2,'meaningful short particles should count as part of a multi-word exact phrase');
+assert.equal(contentTokens('petition').length,1,'a single lexical gloss must still require source-semantic review');
+const numberedSenseFixture=[
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'bunch',krupnik:'bunch'},exactAlternativeMatches:[{jastrow:'bunch',krupnik:'bunch'}],jastrow:{ref:'J-BUNCH',text:'small bundle, bunch',label:'',section:'—4)',senseIndex:3},krupnik:{ref:'K-BUNCH',text:'bunch',label:'4'}}
+];
+annotateExactPairRisks(numberedSenseFixture);
+assert.equal(numberedSenseFixture[0].reviewStatus,'fast-track-eligible','a single-word exact match with matching original numbered source senses may enter accelerated review');
+assert.equal(sameNumberedSourceSense(numberedSenseFixture[0]),true,'the original Jastrow and Krupnik sense numbers must align exactly');
+
+
+const splitAlternativeFixture=[
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb',senseIndex:0},krupnik:{ref:'K2',text:'to say',label:''}},
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to speak',krupnik:'to speak'},exactAlternativeMatches:[{jastrow:'to speak',krupnik:'to speak'}],jastrow:{ref:'J2',text:'to say, to speak',label:'',section:'verb',senseIndex:0},krupnik:{ref:'K3',text:'to speak',label:''}}
+];
+annotateExactPairRisks(splitAlternativeFixture);
+assert(splitAlternativeFixture.every(item=>item.reviewFlags.includes('one-jastrow-sense-matches-multiple-krupnik-senses')),'one Jastrow source sense must remain flagged when its distinct alternatives point to multiple separate Krupnik senses');
+const groupedAlternativeFixture=[
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'naked',krupnik:'naked'},exactAlternativeMatches:[{jastrow:'naked',krupnik:'naked'}],jastrow:{ref:'J4',text:'naked',label:'',section:'',senseIndex:0},krupnik:{ref:'K5',text:'naked, in ecstacy',label:''}},
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'in ecstacy',krupnik:'in ecstacy'},exactAlternativeMatches:[{jastrow:'in ecstacy',krupnik:'in ecstacy'}],jastrow:{ref:'J4',text:'in ecstacy',label:'',section:'',senseIndex:0},krupnik:{ref:'K5',text:'naked, in ecstacy',label:''}}
+];
+annotateExactPairRisks(groupedAlternativeFixture);
+assert(groupedAlternativeFixture.every(item=>!item.reviewFlags.includes('one-krupnik-sense-matches-multiple-jastrow-senses')),'separate reader phrases from the same unnumbered Jastrow source sense may align to alternatives within one Krupnik source sense');
+const repeatedAlternativeFixture=[
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J3',text:'to say',label:'',section:'verb',senseIndex:0},krupnik:{ref:'K4',text:'to say',label:''}},
+ {exactAlternativeMatch:true,bestAlternativeMatch:{jastrow:'to say',krupnik:'to say'},exactAlternativeMatches:[{jastrow:'to say',krupnik:'to say'}],jastrow:{ref:'J3',text:'to say',label:'Hif.',section:'verb',senseIndex:1},krupnik:{ref:'K4',text:'to say',label:''}}
+];
+annotateExactPairRisks(repeatedAlternativeFixture);
+assert(repeatedAlternativeFixture.every(item=>item.reviewFlags.includes('multiple-jastrow-senses-share-this-exact-alternative')),'the same exact alternative repeated across distinct source senses must remain flagged');
 
 const reviewedCrossAlternatives=filterUnreviewedAlternativeMatches('C00536|KRU03954',[
  {jastrow:'circumcision',krupnik:'feast of circumcision'},
@@ -216,13 +263,24 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
  try{
   const page=await browser.newPage();
   await page.addScriptTag({path:path.join(__dirname,'../plugin/reading-view.js')});
+  const senseFixture=await page.evaluate(()=>{
+   const body=document.createElement('div');
+   body.innerHTML='<div class="sense"><i>same meaning</i></div><div class="sense"><i>same meaning</i></div>';
+   return {
+    display:JastrowReadingView.phrases(body),
+    audit:JastrowReadingView.phrases(body,{preserveSourceSenses:true})
+   };
+  });
+  assert.equal(senseFixture.display.length,1,'normal reader display should retain its existing duplicate-gloss suppression');
+  assert.equal(senseFixture.audit.length,2,'the audit mode must retain identical wording from separate source senses');
+  assert.notEqual(senseFixture.audit[0].senseIndex,senseFixture.audit[1].senseIndex,'each audit phrase must retain its source-sense block index');
   for(let start=0;start<jastrow.length;start+=250){
    const batch=jastrow.slice(start,start+250).map(e=>({r:e.r,html:e.html}));
    const extracted=await page.evaluate(batch=>batch.map(entry=>{
     const body=document.createElement('div');body.innerHTML=entry.html;
-    return {r:entry.r,phrases:JastrowReadingView.phrases(body).map(p=>({text:p.text,label:p.label||'',section:p.section||''}))};
+    return {r:entry.r,phrases:JastrowReadingView.phrases(body,{preserveSourceSenses:true}).map(p=>({text:p.text,label:p.label||'',section:p.section||'',senseIndex:p.senseIndex}))};
    }),batch);
-   for(const item of extracted)phrasesByRef.set(item.r,item.phrases);
+   for(const item of extracted){if(item.phrases.some(p=>!Number.isInteger(p.senseIndex)))throw new Error('Jastrow reader phrases must retain their original source-sense index');phrasesByRef.set(item.r,item.phrases);}
   }
  }finally{await browser.close();}
  const byForm=new Map();
@@ -236,7 +294,8 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
   for(const form of [k.h,...(k.alt||[])].map(S.normalize).filter(Boolean))for(const j of byForm.get(form)||[]){const forms=sharedForms(j,k);if(forms.length)matches.set(j.r,{entry:j,forms});}
   for(const {entry:j,forms} of matches.values()){
    matchedRecordPairs.add(j.r+'|'+k.r);
-   for(const jp of phrasesByRef.get(j.r)||[])for(const kg of k.glosses||[]){
+   const krupnikGlosses=U.krupnikMeanings(k);
+   for(const jp of phrasesByRef.get(j.r)||[])for(const kg of krupnikGlosses){
     const jt=tokens(jp.text),kt=tokens(kg.text);
     if(!jt.length||!kt.length||clean(jp.text)===clean(kg.text)||U.canonicalGlossKey(jp.text)===U.canonicalGlossKey(kg.text))continue;
     if(stem(jp.label)&&stem(kg.label)&&stem(jp.label)!==stem(kg.label))continue;
@@ -271,12 +330,12 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
     const best=alternativeMatches[0];
     const exactAlternativeMatch=best.canonicalEquivalent;
     const tier=exactAlternativeMatch?'exact-alternative-match':best.jaccard>=0.75?'strong-alternative-overlap':best.jaccard>=0.5?'moderate-alternative-overlap':'weak-alternative-overlap';
-    const key=[j.r,k.r,clean(jp.text),clean(kg.text),clean(jp.label),clean(kg.label)].join('::');
+    const key=[j.r,k.r,jp.senseIndex,clean(jp.text),clean(kg.text),clean(jp.label),clean(kg.label)].join('::');
     candidates.set(key,{
      headword:j.h,
      sharedForms:forms,
-     jastrow:{ref:j.r,headword:j.h,text:jp.text,label:jp.label,section:jp.section},
-     krupnik:{ref:k.r,headword:k.h,text:kg.text,label:kg.label||''},
+     jastrow:{ref:j.r,headword:j.h,text:jp.text,label:jp.label,section:jp.section,senseIndex:jp.senseIndex},
+     krupnik:{ref:k.r,headword:k.h,text:kg.text,label:kg.label||'',sourceLabelResolved:kg.sourceLabelResolved,sourceForm:kg.sourceForm},
      // Preserve original entry context in the review artifact so semantic
      // decisions can be made against citations and neighboring source senses.
      sourceHtml:{jastrow:j.html,krupnik:k.html},
@@ -299,6 +358,17 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
  const list=[...candidates.values()];
  // Exact alternative matches with colliding source senses are explicitly flagged.
  annotateExactPairRisks(list);
+ // Accelerated-review eligibility requires an exact multi-content-word match
+ // and no detected source-sense ambiguity. Single-word exact matches stay in
+ // human review because identical English words can encode different senses.
+ // This is a queue-priority rule only: it does not approve or merge meanings.
+ const automaticFastTrack=list.filter(candidate=>candidate.reviewStatus==='fast-track-eligible');
+ const manualReview=list.filter(candidate=>candidate.reviewStatus==='pending-human-review');
+ assert(automaticFastTrack.every(candidate=>(candidate.exactAlternativeMatches||[]).length>0&&candidate.reviewFlags.length===0&&
+  candidate.exactAlternativeMatches.every(match=>contentTokens(match.jastrow).length>=2&&contentTokens(match.krupnik).length>=2)||sameNumberedSourceSense(candidate)),
+  'fast-track eligible candidates must have exact multi-content-word alternatives without ambiguity flags');
+ assert(manualReview.every(candidate=>candidate.reviewFlags.length>0||!(candidate.exactAlternativeMatches||[]).length),
+  'ambiguous exact matches and all non-exact semantic candidates must remain in human review');
  list.sort((a,b)=>b.jaccard-a.jaccard||b.overlap-a.overlap||b.sharedTerms.length-a.sharedTerms.length||a.headword.localeCompare(b.headword));
  const report={
   generatedBy:'audit/build-meaning-candidates.cjs',
@@ -308,10 +378,10 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
    jastrowMeanings:'JastrowReadingView.phrases, the actual reader extractor',
    krupnikMeanings:'Original Krupnik gloss records',
    candidateRule:'Compare comma/semicolon-separated alternatives independently (respecting parenthetical commas); retain a candidate when any individual Jastrow/Krupnik alternative pair shares content terms with overlap coefficient >= 0.5; rank exact alternative matches first, then by best alternative-level Jaccard rather than whole-gloss overlap; exact complete gloss lists and individually reviewed source-alternative pairs are excluded; pointed-headword conflicts, explicit label conflicts, verb/noun mismatches, and active/passive infinitive mismatches are excluded; no fuzzy automatic merging',
-   limitations:'Lexical overlap is only a review hint. Shared terms can represent distinct senses; grammatical labels and source context require manual review.',
-   ambiguityFlags:'Exact alternative matches are flagged when the same source pair and exact alternative recur across multiple source senses or explicit grammatical labels. These are not auto-approved.'
+   limitations:'Lexical overlap is only a review hint. Shared terms can represent distinct senses; grammatical labels and source context require manual review. Exact one-content-word gloss matches remain in source-semantic review because English polysemy can make identical words misleading.',
+   ambiguityFlags:'Exact alternative matches are flagged when the same source pair and exact alternative recur across multiple source senses or explicit grammatical labels. One-content-word exact matches are also held for source-semantic review. Fast-track eligibility is a review priority only, never an approval or merge.'
   },
-  totals:{sourceEntries:entries.length,jastrowEntries:jastrow.length,krupnikEntries:krupnik.length,jastrowEntriesWithReaderPhrases:[...phrasesByRef.values()].filter(x=>x.length).length,sharedHeadwordRecordPairs:matchedRecordPairs.size,jastrowHeadwordIndexAssociations:[...byForm.values()].reduce((n,a)=>n+a.length,0),candidates:list.length,exactAlternativeCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length).length,runtimeRuleHandledCandidates:list.filter(x=>x.reviewStatus==='handled-by-runtime-rule').length,ambiguityFlaggedExactCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length&&x.reviewFlags.length).length,nonExactSemanticCandidates:list.filter(x=>!(x.exactAlternativeMatches||[]).length).length,rejectedKnownCandidates:rejectedCandidates.size,deferredKnownCandidates:deferredCandidates.size},
+  totals:{sourceEntries:entries.length,jastrowEntries:jastrow.length,krupnikEntries:krupnik.length,jastrowEntriesWithReaderPhrases:[...phrasesByRef.values()].filter(x=>x.length).length,sharedHeadwordRecordPairs:matchedRecordPairs.size,jastrowHeadwordIndexAssociations:[...byForm.values()].reduce((n,a)=>n+a.length,0),candidates:list.length,exactAlternativeCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length).length,fastTrackEligibleCandidates:automaticFastTrack.length,manualReviewCandidates:manualReview.length,sourceReviewRequiredExactCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length&&x.reviewFlags.length).length,nonExactSemanticCandidates:list.filter(x=>!(x.exactAlternativeMatches||[]).length).length,rejectedKnownCandidates:rejectedCandidates.size,deferredKnownCandidates:deferredCandidates.size},
   decisions:{rejected:[...rejectedCandidates.values()],deferred:[...deferredCandidates.values()]},
   candidates:list
  };
@@ -322,12 +392,13 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
   '',
   '- Jastrow entries with reader-extracted meanings: '+report.totals.jastrowEntriesWithReaderPhrases,
   '- Krupnik entries: '+report.totals.krupnikEntries,
-  '- Candidate gloss pairs requiring human review: '+list.length,
-  '- Exact alternative candidates handled by the guarded runtime rule: '+report.totals.runtimeRuleHandledCandidates,
-  '- Exact alternative candidates flagged for manual ambiguity review: '+report.totals.ambiguityFlaggedExactCandidates,
+  '- Candidate gloss pairs requiring human review: '+manualReview.length,
+  '- Exact multi-word matches eligible for accelerated source review: '+automaticFastTrack.length,
+  '- Human review queue (single-word exact, ambiguous exact, and non-exact matches): '+manualReview.length,
+  '- Exact matches requiring source-semantic/ambiguity review: '+report.totals.sourceReviewRequiredExactCandidates,
   '- Non-exact semantic candidates still requiring human review: '+report.totals.nonExactSemanticCandidates,
   '',
-  'This is a discovery queue only. Nothing is automatically merged or approved.',
+  'This is a discovery queue only. Fast-track eligibility is not approval: no candidate is automatically merged or approved.',
   '',
   'Top candidate examples:',
   ...list.slice(0,15).map(x=>'- '+x.headword+' ('+x.jastrow.ref+' / '+x.krupnik.ref+'): “'+x.jastrow.text+'” ↔ “'+x.krupnik.text+'” ['+x.sharedTerms.join(', ')+']')
