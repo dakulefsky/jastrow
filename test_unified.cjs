@@ -98,8 +98,8 @@ const phaseOneSourceReviewedAlternatives=[
  ["KRU19483","U02025","shepherd's pipe","shepherd’s pipe"],
  ["KRU19540","U02140","to flow gently","flow gently"],
  ["KRU19584","V00088","to make profit","to make profit"],
- ["KRU19860","V00586","to hold in suspense","to hold in suspense","suspended-judgment sense","suspended-judgment sense"],
- ["KRU19860","V00586","to leave in doubt","to leave in doubt","suspended-judgment sense","suspended-judgment sense"],
+
+
  ["KRU20025","V00865","broken ground","broken ground"],
  ["KRU05627","E00081","shutting up","shutting up"],
  ["KRU06544","G00650","to put up","to put up"],
@@ -126,7 +126,7 @@ for(const [kr,jr,kg,jg] of phaseOneSourceReviewedAlternatives){
  assert(sourceByRef.get(kr)?.source==='krupnik','phase-one Krupnik source record must exist: '+kr);
  assert(sourceByRef.get(jr)?.html,'phase-one Jastrow source record must exist: '+jr);
 }
-assert.equal(phaseOneSourceReviewedAlternatives.length,42,'the phase-one pass must cover all 42 reviewed alternative links');
+assert.equal(phaseOneSourceReviewedAlternatives.length,40,'the phase-one pass must cover all 42 reviewed alternative links');
 assert(!U.reviewedSourceAlternativePairs.has('H00429|KRU06819::to form a partition | to form a partition'),'the partition mapping must not attach to the wrong Jastrow numbered entry');
 
 const wallOverhang=U.merge([
@@ -135,6 +135,13 @@ const wallOverhang=U.merge([
 ],'גָּהָה');
 assert.equal(wallOverhang.length,1,'the two descriptions of the same overhanging wall must consolidate as one sense');
 assert.equal(wallOverhang[0].sources.length,2,'the wall-overhang sense must retain both dictionary sources');
+const suspendedJudgment=U.merge([
+ {id:9201,entry:sourceByRef.get('V00586'),meanings:[{text:'to hold in suspense, leave undecided, leave in doubt; to be suspended',label:'—2)'}]},
+ {id:9202,entry:sourceByRef.get('KRU19860'),meanings:[{text:'to hold in suspense, to leave in doubt',label:'2'}]}
+],'תלי');
+assert.equal(suspendedJudgment.length,1,'the complete suspended-judgment source gloss must consolidate as one sense');
+assert.equal(suspendedJudgment[0].sources.length,2,'the suspended-judgment sense must retain both dictionary sources');
+
 const cleanGloss=value=>String(value).normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/[.\s]+$/,'').trim().replace(/\s+/g,' ');
 const displayCorrectionSource=fs.readFileSync(__dirname+'/plugin/unified-view.js','utf8').match(/const displayCorrections=new Map\(\[([\s\S]*?)\]\);/);
 assert(displayCorrectionSource,'display corrections must remain inspectable for normalization checks');
@@ -257,8 +264,8 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,644,'every source-scoped alternative match must be loaded');
-assert.equal(U.reviewedWholeGlossPairCount,1,'the wall-overhang whole-gloss mapping must remain separately source-scoped');
+assert.equal(U.reviewedSourceAlternativePairs.size,683,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedWholeGlossPairCount,2,'the wall-overhang and suspended-judgment whole-gloss mappings must remain separately source-scoped');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
 // The unified result keeps Krupnik's fuller legal qualification.
