@@ -1,3 +1,7 @@
+# 1.11.36 — source-checked consolidation, fourth pass
+
+Thirty-seven additional exact alternatives across 28 Jastrow/Krupnik entry pairs are connected to their source-numbered senses. This includes castration/irregularity, proximity, absorption, declining, empty, young, depth/cunning, oppression, tracing, scales, strap, iron bar/ball/lantern, defective, blow, pure, solution/cud, persuasion, dross, chips, collection, bundle, uncovering, parting, kernel, flat/level, clarification, and call/name. Distinct numbered meanings remain separate; alternatives are grouped only within a shared numbered sense. The Otzaria display title remains **ארמית לאנגלית**.
+
 # 1.11.35 — another source-checked consolidation pass
 
 Twenty-four additional alternative links across 21 Jastrow/Krupnik entry pairs are now tied to their source-numbered senses, including story-teller, conquest/ascent, cloak, sale, tongs, wreath/crown, combine, synagogue, sweeping, surrounding, quaffing, attachment, concealed, chair, stroke, seated, ford, entrance, excrement/expense, and finding. Separate meanings remain separate; alternatives are grouped only when both dictionaries place them in the same numbered sense.
