@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "com.kulefsky.jastrow",
   "name": "ארמית לאנגלית",
-  "version": "1.11.34",
+  "version": "1.11.35",
   "description": "Offline Aramaic and rabbinic Hebrew dictionary with evidence-based contextual recommendations.",
   "author": "DanTheMan",
   "stability": "beta",
