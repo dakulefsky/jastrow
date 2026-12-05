@@ -1,3 +1,7 @@
+# 1.11.37 — source-checked consolidation, fifth pass
+
+Thirty-two additional source-reviewed alternative links are added across 28 Jastrow/Krupnik entry pairs. This batch covers reptile/emotion, plenty, distance, strap, staff, resting, reeling/erring, flow, branch, compromise, beauty, refuge, slanting, rivulet, report, detaching, ban, idiocy, crushing, fracture/misfortune, refutation, addition, twin-sister, wonder/sign, hanging, integrity, and tray. The tests explicitly keep the distinct numbered senses apart and group only the alternatives that belong to the same source sense. The Otzaria display name remains **ארמית לאנגלית**.
+
 # 1.11.36 — source-checked consolidation, fourth pass
 
 Thirty-seven additional exact alternatives across 28 Jastrow/Krupnik entry pairs are connected to their source-numbered senses. This includes castration/irregularity, proximity, absorption, declining, empty, young, depth/cunning, oppression, tracing, scales, strap, iron bar/ball/lantern, defective, blow, pure, solution/cud, persuasion, dross, chips, collection, bundle, uncovering, parting, kernel, flat/level, clarification, and call/name. Distinct numbered meanings remain separate; alternatives are grouped only within a shared numbered sense. The Otzaria display title remains **ארמית לאנגלית**.
