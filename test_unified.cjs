@@ -289,7 +289,31 @@ const phaseTwoOwlMole=U.merge([
 assert.equal(phaseTwoOwlMole.length,2,'owl and mole must remain separate numbered meanings');
 assert(phaseTwoOwlMole.every(group=>group.sources.length===2),'each owl/mole meaning must retain both source entries');
 
-assert.equal(U.reviewedSourceAlternativePairs.size,723,'every source-scoped alternative match must be loaded');
+
+const phaseThreeSourceReviewedAlternatives=[["KRU09020","K00105","story-teller","story-teller"],["KRU09287","K00486","conquest","conquest"],["KRU09287","K00486","ascent","ascent"],["KRU09346","K00582","cloak","cloak"],["KRU09374","K00620","sale","sale"],["KRU09421","K00681","tongs","tongs"],["KRU09469","K00734","wreath","wreath","wreath-crown-sense","wreath-crown-sense"],["KRU09469","K00734","crown","crown","wreath-crown-sense","wreath-crown-sense"],["KRU09486","K00759","combine","to combine"],["KRU09565","K00857","synagogue","synagogue"],["KRU09585","K00881","to sweep","to sweep"],["KRU09802","K01186","to surround","to surround"],["KRU09877","K01310","shake","to shake"],["KRU10027","L00131","quaffing","quaffing"],["KRU10850","M00548","attachment","attachment"],["KRU10859","M00564","concealed","concealed"],["KRU10937","M00697","chair","chair"],["KRU11098","M00950","stroke","stroke"],["KRU11210","M01105","seated","seated"],["KRU11752","M02059","ford","ford"],["KRU11793","M02139","entrance","entrance"],["KRU11850","M02241","excrement","excrement"],["KRU11850","M02241","expense","expense"],["KRU11888","M02312","finding","finding"]];
+for(const [kr,jr,kg,jg] of phaseThreeSourceReviewedAlternatives){
+ const key=[kr,jr].sort().join('|')+'::'+[normalizeReviewedAlternative(kg),normalizeReviewedAlternative(jg)].sort().join(' | ');
+ assert(U.reviewedSourceAlternativePairs.has(key),'phase-three source-reviewed alternative must be loaded: '+key);
+ assert(sourceByRef.get(kr)?.source==='krupnik','phase-three Krupnik source record must exist: '+kr);
+ assert(sourceByRef.get(jr)?.html,'phase-three Jastrow source record must exist: '+jr);
+}
+assert.equal(phaseThreeSourceReviewedAlternatives.length,24,'the phase-three pass must contain 24 source-checked alternatives');
+
+const phaseThreeWreathCrown=U.merge([
+ {id:94001,entry:sourceByRef.get('K00734'),meanings:[{text:'wreath, crown',label:'1)'}]},
+ {id:94002,entry:sourceByRef.get('KRU09469'),meanings:[{text:'wreath, crown',label:'1'}]}
+],'כליל');
+assert.equal(phaseThreeWreathCrown.length,1,'wreath and crown must stay grouped in the same numbered sense');
+assert.equal(phaseThreeWreathCrown[0].sources.length,2,'the wreath/crown sense must retain both dictionary sources');
+
+const phaseThreeConquestAscent=U.merge([
+ {id:94003,entry:sourceByRef.get('K00486'),meanings:[{text:'conquest',label:'1)'},{text:'ascent',label:'—2)'}]},
+ {id:94004,entry:sourceByRef.get('KRU09287'),meanings:[{text:'conquest',label:'1'},{text:'ascent',label:'2'}]}
+],'כיבוש');
+assert.equal(phaseThreeConquestAscent.length,2,'conquest and ascent must remain separate numbered senses');
+assert(phaseThreeConquestAscent.every(group=>group.sources.length===2),'each conquest/ascent sense must retain both dictionary sources');
+
+assert.equal(U.reviewedSourceAlternativePairs.size,747,'every source-scoped alternative match must be loaded');
 assert.equal(U.reviewedWholeGlossPairCount,2,'the wall-overhang and suspended-judgment whole-gloss mappings must remain separately source-scoped');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
