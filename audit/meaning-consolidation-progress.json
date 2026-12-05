@@ -16319,5 +16319,270 @@
       }
     ],
     "note": "Twenty-four source-reviewed alternative links across 21 entry pairs. The two meanings of conquest/ascent and excrement/expense remain separate. Wreath/crown is grouped only because both dictionaries place them in the same numbered sense."
+  },
+  "seventySecondSemanticTranche": {
+    "date": "2026-12-05",
+    "accepted": [
+      {
+        "krupnik": "KRU13581",
+        "jastrow": "O00841",
+        "krupnikGloss": "castration",
+        "jastrowGloss": "castration",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU13581",
+        "jastrow": "O00841",
+        "krupnikGloss": "irregularity",
+        "jastrowGloss": "irregularity",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU13725",
+        "jastrow": "O01091",
+        "krupnikGloss": "proximity",
+        "jastrowGloss": "proximity",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU13847",
+        "jastrow": "O01313",
+        "krupnikGloss": "absorb",
+        "jastrowGloss": "to absorb",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU13961",
+        "jastrow": "O01520",
+        "krupnikGloss": "declining",
+        "jastrowGloss": "declining",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU14011",
+        "jastrow": "O01624",
+        "krupnikGloss": "empty",
+        "jastrowGloss": "empty",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU14236",
+        "jastrow": "P00255",
+        "krupnikGloss": "young",
+        "jastrowGloss": "young",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU14248",
+        "jastrow": "P00284",
+        "krupnikGloss": "depth",
+        "jastrowGloss": "depth",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU14248",
+        "jastrow": "P00284",
+        "krupnikGloss": "cunning",
+        "jastrowGloss": "cunning",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU14571",
+        "jastrow": "P00806",
+        "krupnikGloss": "doing",
+        "jastrowGloss": "doing",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU14726",
+        "jastrow": "P01114",
+        "krupnikGloss": "to oppress",
+        "jastrowGloss": "to oppress",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU14745",
+        "jastrow": "P01143",
+        "krupnikGloss": "to trace",
+        "jastrowGloss": "to trace",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU14882",
+        "jastrow": "P01404",
+        "krupnikGloss": "scales",
+        "jastrowGloss": "scales",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU14903",
+        "jastrow": "P01445",
+        "krupnikGloss": "strap",
+        "jastrowGloss": "strap",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU14945",
+        "jastrow": "P01515",
+        "krupnikGloss": "bar",
+        "jastrowGloss": "bar",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU14945",
+        "jastrow": "P01515",
+        "krupnikGloss": "ball",
+        "jastrowGloss": "ball",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU14945",
+        "jastrow": "P01515",
+        "krupnikGloss": "lantern",
+        "jastrowGloss": "lantern",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU14990",
+        "jastrow": "Q00047",
+        "krupnikGloss": "defective",
+        "jastrowGloss": "defective",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU15629",
+        "jastrow": "Q00103",
+        "krupnikGloss": "blow",
+        "jastrowGloss": "blow",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU15257",
+        "jastrow": "Q00523",
+        "krupnikGloss": "pure",
+        "jastrowGloss": "pure",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU15471",
+        "jastrow": "Q00887",
+        "krupnikGloss": "solution",
+        "jastrowGloss": "solution",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU15471",
+        "jastrow": "Q00887",
+        "krupnikGloss": "cud",
+        "jastrowGloss": "cud",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU15473",
+        "jastrow": "Q00892",
+        "krupnikGloss": "persuasion",
+        "jastrowGloss": "persuasion",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU15688",
+        "jastrow": "Q01244",
+        "krupnikGloss": "dross",
+        "jastrowGloss": "dross",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU15689",
+        "jastrow": "Q01247",
+        "krupnikGloss": "chips",
+        "jastrowGloss": "chips",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU15722",
+        "jastrow": "Q01312",
+        "krupnikGloss": "part",
+        "jastrowGloss": "part",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU15722",
+        "jastrow": "Q01312",
+        "krupnikGloss": "collection",
+        "jastrowGloss": "collection",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU15815",
+        "jastrow": "Q01488",
+        "krupnikGloss": "a strap",
+        "jastrowGloss": "strap",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU15815",
+        "jastrow": "Q01488",
+        "krupnikGloss": "bundle",
+        "jastrowGloss": "bundle",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU16003",
+        "jastrow": "Q01821",
+        "krupnikGloss": "uncovering",
+        "jastrowGloss": "uncovering",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU16011",
+        "jastrow": "Q01839",
+        "krupnikGloss": "parting",
+        "jastrowGloss": "parting",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU16085",
+        "jastrow": "Q01979",
+        "krupnikGloss": "kernel",
+        "jastrowGloss": "kernel",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU16131",
+        "jastrow": "Q02054",
+        "krupnikGloss": "flat",
+        "jastrowGloss": "flat",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU16131",
+        "jastrow": "Q02054",
+        "krupnikGloss": "level",
+        "jastrowGloss": "level",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU16369",
+        "jastrow": "R00283",
+        "krupnikGloss": "to clarify",
+        "jastrowGloss": "to clarify",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU16305",
+        "jastrow": "R00171",
+        "krupnikGloss": "to call",
+        "jastrowGloss": "to call",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      },
+      {
+        "krupnik": "KRU16305",
+        "jastrow": "R00171",
+        "krupnikGloss": "name",
+        "jastrowGloss": "to name",
+        "evidence": "The original numbered senses and source passages were checked. The mapping is limited to this exact alternative; other senses remain separate."
+      }
+    ],
+    "note": "Thirty-seven source-reviewed alternative links across 28 entry pairs. Depth/cunning, castration/irregularity, bar/ball/lantern, solution/cud, and strap/bundle remain separate where numbered senses differ. Shared numbered-sense alternatives are grouped only where explicitly specified."
   }
 }
