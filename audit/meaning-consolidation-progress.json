@@ -15843,5 +15843,303 @@
         "evidence": "Both source entries mark this as the same second numbered sense and cite Yoma 8:8 for suspension of judgment. The complete Jastrow reader phrase is emitted as one unit, so it is linked as a whole gloss rather than inventing a separate extracted phrase for 'leave in doubt'."
       }
     ]
+  },
+  "sixtyNinthSemanticTranche": {
+    "date": "2026-12-05",
+    "accepted": [
+      {
+        "krupnik": "KRU01692",
+        "jastrow": "A02598",
+        "krupnikGloss": "face",
+        "jastrowGloss": "face",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU01853",
+        "jastrow": "A02846",
+        "krupnikGloss": "tuber",
+        "jastrowGloss": "tuber",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU02245",
+        "jastrow": "B00016",
+        "krupnikGloss": "owl",
+        "jastrowGloss": "owl",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU02245",
+        "jastrow": "B00016",
+        "krupnikGloss": "mole",
+        "jastrowGloss": "mole",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU02296",
+        "jastrow": "B00105",
+        "krupnikGloss": "liar",
+        "jastrowGloss": "liar",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU02416",
+        "jastrow": "B00321",
+        "krupnikGloss": "pitcher.",
+        "jastrowGloss": "pitcher",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU02505",
+        "jastrow": "B00488",
+        "krupnikGloss": "pot-ladle",
+        "jastrowGloss": "pot-ladle",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU02672",
+        "jastrow": "B00693",
+        "krupnikGloss": "examination",
+        "jastrowGloss": "examination",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU03186",
+        "jastrow": "B01100",
+        "krupnikGloss": "compromise",
+        "jastrowGloss": "to compromise",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU03393",
+        "jastrow": "B01337",
+        "krupnikGloss": "pureness",
+        "jastrowGloss": "pureness",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU03684",
+        "jastrow": "C00245",
+        "krupnikGloss": "to fence in",
+        "jastrowGloss": "to fence in",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU03752",
+        "jastrow": "C00303",
+        "krupnikGloss": "wall",
+        "jastrowGloss": "wall",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU03813",
+        "jastrow": "C00381",
+        "krupnikGloss": "head",
+        "jastrowGloss": "head",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU03891",
+        "jastrow": "C00461",
+        "krupnikGloss": "vine",
+        "jastrowGloss": "vine",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU03962",
+        "jastrow": "C00545",
+        "krupnikGloss": "piece",
+        "jastrowGloss": "piece",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU04087",
+        "jastrow": "C00681",
+        "krupnikGloss": "shearing",
+        "jastrowGloss": "shearing",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU04436",
+        "jastrow": "C01102",
+        "krupnikGloss": "fallacy",
+        "jastrowGloss": "fallacy",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU04857",
+        "jastrow": "D00220",
+        "krupnikGloss": "treading",
+        "jastrowGloss": "treading",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU04927",
+        "jastrow": "D00326",
+        "krupnikGloss": "exactly",
+        "jastrowGloss": "exactly",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU04987",
+        "jastrow": "D00408",
+        "krupnikGloss": "thrusting",
+        "jastrowGloss": "thrusting",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU05170",
+        "jastrow": "D00636",
+        "krupnikGloss": "law",
+        "jastrowGloss": "law",
+        "krupnikTargetGroup": "law-decision-sense",
+        "jastrowTargetGroup": "law-decision-sense",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU05170",
+        "jastrow": "D00636",
+        "krupnikGloss": "decision",
+        "jastrowGloss": "decision",
+        "krupnikTargetGroup": "law-decision-sense",
+        "jastrowTargetGroup": "law-decision-sense",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU05586",
+        "jastrow": "E00017",
+        "krupnikGloss": "confirmation",
+        "jastrowGloss": "confirmation",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU05615",
+        "jastrow": "E00058",
+        "krupnikGloss": "telling",
+        "jastrowGloss": "telling",
+        "krupnikTargetGroup": "telling-evidence-sense",
+        "jastrowTargetGroup": "telling-evidence-sense",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU05615",
+        "jastrow": "E00058",
+        "krupnikGloss": "evidence",
+        "jastrowGloss": "evidence",
+        "krupnikTargetGroup": "telling-evidence-sense",
+        "jastrowTargetGroup": "telling-evidence-sense",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU06138",
+        "jastrow": "E00957",
+        "krupnikGloss": "permission",
+        "jastrowGloss": "permission",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU06195",
+        "jastrow": "F00083",
+        "krupnikGloss": "rose",
+        "jastrowGloss": "rose",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU06265",
+        "jastrow": "G00106",
+        "krupnikGloss": "moon",
+        "jastrowGloss": "moon",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU06282",
+        "jastrow": "G00132",
+        "krupnikGloss": "provision",
+        "jastrowGloss": "provision",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU06423",
+        "jastrow": "G00416",
+        "krupnikGloss": "wreath",
+        "jastrowGloss": "wreath",
+        "krupnikTargetGroup": "wreath-rim-sense",
+        "jastrowTargetGroup": "wreath-rim-sense",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU06423",
+        "jastrow": "G00416",
+        "krupnikGloss": "rim",
+        "jastrowGloss": "rim",
+        "krupnikTargetGroup": "wreath-rim-sense",
+        "jastrowTargetGroup": "wreath-rim-sense",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU06443",
+        "jastrow": "G00464",
+        "krupnikGloss": "remembrance",
+        "jastrowGloss": "remembrance",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU06448",
+        "jastrow": "G00472",
+        "krupnikGloss": "source",
+        "jastrowGloss": "source",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU06743",
+        "jastrow": "H00300",
+        "krupnikGloss": "embroidery",
+        "jastrowGloss": "embroidery",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU06815",
+        "jastrow": "H00422",
+        "krupnikGloss": "coating",
+        "jastrowGloss": "coating",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU06841",
+        "jastrow": "H00473",
+        "krupnikGloss": "venomous",
+        "jastrowGloss": "venomous",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU06957",
+        "jastrow": "H00666",
+        "krupnikGloss": "renovation",
+        "jastrowGloss": "renovation",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU07011",
+        "jastrow": "H00772",
+        "krupnikGloss": "specification",
+        "jastrowGloss": "specification",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU07032",
+        "jastrow": "H00800",
+        "krupnikGloss": "warming",
+        "jastrowGloss": "warming",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      },
+      {
+        "krupnik": "KRU07032",
+        "jastrow": "H00800",
+        "krupnikGloss": "excitement",
+        "jastrowGloss": "excitement",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered meaning and matching source passage or explicit sense definition. The link is limited to this exact alternative; unrelated numbered senses remain distinct."
+      }
+    ],
+    "note": "Forty exact alternative links across 35 source pairs. Distinct numbered meanings were retained (including owl/mole and other multi-sense entries); alternatives sharing one numbered sense were grouped only where both source entries support that grouping."
   }
 }

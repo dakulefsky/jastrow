@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "id": "com.kulefsky.jastrow",
-  "name": "Aramaic → Eng.",
-  "version": "1.11.33",
+  "name": "ארמית לאנגלית",
+  "version": "1.11.34",
   "description": "Offline Aramaic and rabbinic Hebrew dictionary with evidence-based contextual recommendations.",
   "author": "DanTheMan",
   "stability": "beta",
@@ -23,7 +23,7 @@
   ],
   "contributes": {
     "toolTab": {
-      "title": "Aramaic → Eng.",
+      "title": "ארמית לאנגלית",
       "order": 900,
       "defaultPinned": true,
       "iconName": "book_24_regular"
@@ -38,7 +38,7 @@
         {
           "id": "jastrow-lookup",
           "type": "submenu",
-          "title": "Aramaic → Eng.",
+          "title": "ארמית לאנגלית",
           "icon": "alef_with_score_24_regular",
           "children": [
             {
