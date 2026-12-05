@@ -1,3 +1,7 @@
+# 1.11.35 — another source-checked consolidation pass
+
+Twenty-four additional alternative links across 21 Jastrow/Krupnik entry pairs are now tied to their source-numbered senses, including story-teller, conquest/ascent, cloak, sale, tongs, wreath/crown, combine, synagogue, sweeping, surrounding, quaffing, attachment, concealed, chair, stroke, seated, ford, entrance, excrement/expense, and finding. Separate meanings remain separate; alternatives are grouped only when both dictionaries place them in the same numbered sense.
+
 # 1.11.34 — additional source-checked consolidation
 
 The plugin is now titled **ארמית לאנגלית** (“Aramaic to English”) in the Otzaria tab and right-click menu. Forty more source-scoped alternatives across 35 numbered Jastrow/Krupnik entry pairs are linked, with distinct numbered meanings preserved. Multi-phrase matches such as law/decision, telling/evidence, and wreath/rim remain grouped only where both dictionaries place them in the same numbered sense.
