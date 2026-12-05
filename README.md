@@ -1,3 +1,7 @@
+# 1.11.38 — source-checked consolidation, sixth pass
+
+Seventeen additional alternative links across 16 Jastrow/Krupnik entry pairs are tied to the same numbered senses in the original sources. This pass covers crushed matter, spontaneous growth, deposit after inundation, drawing out, long and thin, dull-minded woman, market price, completeness/frankness, repetition, stench, fermentation, seizing, firmness, gate, use, and reply. Regression tests ensure that distinct senses such as completeness/frankness and rivulet/deposit remain separate. The plugin's Otzaria title remains **ארמית לאנגלית**.
+
 # 1.11.37 — source-checked consolidation, fifth pass
 
 Thirty-two additional source-reviewed alternative links are added across 28 Jastrow/Krupnik entry pairs. This batch covers reptile/emotion, plenty, distance, strap, staff, resting, reeling/erring, flow, branch, compromise, beauty, refuge, slanting, rivulet, report, detaching, ban, idiocy, crushing, fracture/misfortune, refutation, addition, twin-sister, wonder/sign, hanging, integrity, and tray. The tests explicitly keep the distinct numbered senses apart and group only the alternatives that belong to the same source sense. The Otzaria display name remains **ארמית לאנגלית**.

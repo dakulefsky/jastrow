@@ -16818,5 +16818,130 @@
       }
     ],
     "note": "Thirty-two source-reviewed alternative links across 28 entry pairs. Reptile/emotion, reeling/erring, fracture/misfortune and other multi-sense entries preserve distinct senses. Wonder/sign are grouped only within the shared second numbered sense."
+  },
+  "seventyFourthSemanticTranche": {
+    "date": "2026-12-05",
+    "accepted": [
+      {
+        "krupnik": "KRU18183",
+        "jastrow": "T00658",
+        "krupnikGloss": "crushed matter",
+        "jastrowGloss": "crushed matter",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU18504",
+        "jastrow": "U00132",
+        "krupnikGloss": "spontaneous growth",
+        "jastrowGloss": "spontaneous growth",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU19107",
+        "jastrow": "U01250",
+        "krupnikGloss": "deposit after inundation",
+        "jastrowGloss": "deposit after inundation",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU19085",
+        "jastrow": "U01290",
+        "krupnikGloss": "to draw out",
+        "jastrowGloss": "to draw out",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU19201",
+        "jastrow": "U01430",
+        "krupnikGloss": "long and thin",
+        "jastrowGloss": "long and thin",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU19319",
+        "jastrow": "U01669",
+        "krupnikGloss": "a dull-minded woman",
+        "jastrowGloss": "a dull-minded woman",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU19329",
+        "jastrow": "U01686",
+        "krupnikGloss": "market price",
+        "jastrowGloss": "market price",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU19913",
+        "jastrow": "V00679",
+        "krupnikGloss": "completeness",
+        "jastrowGloss": "completeness",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU19913",
+        "jastrow": "V00679",
+        "krupnikGloss": "frankness",
+        "jastrowGloss": "frankness",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU19954",
+        "jastrow": "V00743",
+        "krupnikGloss": "to repeat",
+        "jastrowGloss": "to repeat",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU19961",
+        "jastrow": "V00753",
+        "krupnikGloss": "stench",
+        "jastrowGloss": "stench",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU19968",
+        "jastrow": "V00765",
+        "krupnikGloss": "ferment",
+        "jastrowGloss": "to ferment",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU20002",
+        "jastrow": "V00821",
+        "krupnikGloss": "seizing",
+        "jastrowGloss": "seizing",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU20032",
+        "jastrow": "V00882",
+        "krupnikGloss": "firm",
+        "jastrowGloss": "firm",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU20121",
+        "jastrow": "V01031",
+        "krupnikGloss": "gate",
+        "jastrowGloss": "gate",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU20159",
+        "jastrow": "V01097",
+        "krupnikGloss": "use",
+        "jastrowGloss": "use",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      },
+      {
+        "krupnik": "KRU20172",
+        "jastrow": "V01117",
+        "krupnikGloss": "reply",
+        "jastrowGloss": "reply",
+        "evidence": "Original Jastrow and Krupnik entries were checked for the same numbered sense and cited passage. This mapping is limited to the exact alternative."
+      }
+    ],
+    "note": "Seventeen source-reviewed alternative links across 16 entry pairs. Completeness/frankness and rivulet/deposit after inundation remain distinct numbered meanings."
   }
 }

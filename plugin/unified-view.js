@@ -3724,6 +3724,25 @@
   ["KRU19869","V00589","hanging","hanging"],
   ["KRU19909","V00669","integrity","integrity"],
   ["KRU19910","V00671","tray","tray"],
+  // Phase 6: remaining clear numbered-sense matches confirmed in both original entries.
+  // Existing meanings on multi-sense headwords remain separate.
+  ["KRU18183","T00658","crushed matter","crushed matter"],
+  ["KRU18504","U00132","spontaneous growth","spontaneous growth"],
+  ["KRU19107","U01250","deposit after inundation","deposit after inundation"],
+  ["KRU19085","U01290","to draw out","to draw out"],
+  ["KRU19201","U01430","long and thin","long and thin"],
+  ["KRU19319","U01669","a dull-minded woman","a dull-minded woman"],
+  ["KRU19329","U01686","market price","market price"],
+  ["KRU19913","V00679","completeness","completeness"],
+  ["KRU19913","V00679","frankness","frankness"],
+  ["KRU19954","V00743","to repeat","to repeat"],
+  ["KRU19961","V00753","stench","stench"],
+  ["KRU19968","V00765","ferment","to ferment"],
+  ["KRU20002","V00821","seizing","seizing"],
+  ["KRU20032","V00882","firm","firm"],
+  ["KRU20121","V01031","gate","gate"],
+  ["KRU20159","V01097","use","use"],
+  ["KRU20172","V01117","reply","reply"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
