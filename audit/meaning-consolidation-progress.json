@@ -16584,5 +16584,239 @@
       }
     ],
     "note": "Thirty-seven source-reviewed alternative links across 28 entry pairs. Depth/cunning, castration/irregularity, bar/ball/lantern, solution/cud, and strap/bundle remain separate where numbered senses differ. Shared numbered-sense alternatives are grouped only where explicitly specified."
+  },
+  "seventyThirdSemanticTranche": {
+    "date": "2026-12-05",
+    "accepted": [
+      {
+        "krupnik": "KRU18108",
+        "jastrow": "T00542",
+        "krupnikGloss": "reptile",
+        "jastrowGloss": "reptile",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU18108",
+        "jastrow": "T00542",
+        "krupnikGloss": "emotion",
+        "jastrowGloss": "emotion",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU18133",
+        "jastrow": "T00586",
+        "krupnikGloss": "plenty",
+        "jastrowGloss": "plenty",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU18160",
+        "jastrow": "T00620",
+        "krupnikGloss": "distance",
+        "jastrowGloss": "distance",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU18330",
+        "jastrow": "T00977",
+        "krupnikGloss": "strap",
+        "jastrowGloss": "strap",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU18867",
+        "jastrow": "U00105",
+        "krupnikGloss": "staff",
+        "jastrowGloss": "staff",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU18508",
+        "jastrow": "U00138",
+        "krupnikGloss": "resting",
+        "jastrowGloss": "resting",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU18552",
+        "jastrow": "U00222",
+        "krupnikGloss": "to reel",
+        "jastrowGloss": "to reel",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU18552",
+        "jastrow": "U00222",
+        "krupnikGloss": "to err",
+        "jastrowGloss": "to err",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU18561",
+        "jastrow": "U00234",
+        "krupnikGloss": "flow",
+        "jastrowGloss": "to flow",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU18661",
+        "jastrow": "U00386",
+        "krupnikGloss": "branch",
+        "jastrowGloss": "branch",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU18684",
+        "jastrow": "U00440",
+        "krupnikGloss": "compromise",
+        "jastrowGloss": "compromise",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU18725",
+        "jastrow": "U00511",
+        "krupnikGloss": "beauty",
+        "jastrowGloss": "beauty",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU18902",
+        "jastrow": "U00844",
+        "krupnikGloss": "refuge",
+        "jastrowGloss": "refuge",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU18999",
+        "jastrow": "U01019",
+        "krupnikGloss": "slanting",
+        "jastrowGloss": "slanting",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19107",
+        "jastrow": "U01250",
+        "krupnikGloss": "rivulet",
+        "jastrowGloss": "rivulet",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19209",
+        "jastrow": "U01442",
+        "krupnikGloss": "report",
+        "jastrowGloss": "report",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19219",
+        "jastrow": "U01454",
+        "krupnikGloss": "detach",
+        "jastrowGloss": "to detach",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19259",
+        "jastrow": "U01553",
+        "krupnikGloss": "ban",
+        "jastrowGloss": "ban",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19318",
+        "jastrow": "U01667",
+        "krupnikGloss": "idiot",
+        "jastrowGloss": "idiot",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19353",
+        "jastrow": "U01735",
+        "krupnikGloss": "to crush",
+        "jastrowGloss": "to crush",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19560",
+        "jastrow": "V00047",
+        "krupnikGloss": "fracture",
+        "jastrowGloss": "fracture",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19560",
+        "jastrow": "V00047",
+        "krupnikGloss": "misfortune",
+        "jastrowGloss": "misfortune",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19572",
+        "jastrow": "V00072",
+        "krupnikGloss": "fracture",
+        "jastrowGloss": "fracture",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19577",
+        "jastrow": "V00076",
+        "krupnikGloss": "refutation",
+        "jastrowGloss": "refutation",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19660",
+        "jastrow": "V00246",
+        "krupnikGloss": "addition",
+        "jastrowGloss": "addition",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19766",
+        "jastrow": "V00428",
+        "krupnikGloss": "twin-sister",
+        "jastrowGloss": "twin-sister",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19781",
+        "jastrow": "V00456",
+        "krupnikGloss": "wonder",
+        "jastrowGloss": "wonder",
+        "krupnikTargetGroup": "wonder-sign-sense",
+        "jastrowTargetGroup": "wonder-sign-sense",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19781",
+        "jastrow": "V00456",
+        "krupnikGloss": "sign",
+        "jastrowGloss": "sign",
+        "krupnikTargetGroup": "wonder-sign-sense",
+        "jastrowTargetGroup": "wonder-sign-sense",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19869",
+        "jastrow": "V00589",
+        "krupnikGloss": "hanging",
+        "jastrowGloss": "hanging",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19909",
+        "jastrow": "V00669",
+        "krupnikGloss": "integrity",
+        "jastrowGloss": "integrity",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      },
+      {
+        "krupnik": "KRU19910",
+        "jastrow": "V00671",
+        "krupnikGloss": "tray",
+        "jastrowGloss": "tray",
+        "evidence": "Original Jastrow and Krupnik source entries were checked for the same numbered sense and cited passage. The mapping is restricted to this exact alternative."
+      }
+    ],
+    "note": "Thirty-two source-reviewed alternative links across 28 entry pairs. Reptile/emotion, reeling/erring, fracture/misfortune and other multi-sense entries preserve distinct senses. Wonder/sign are grouped only within the shared second numbered sense."
   }
 }
