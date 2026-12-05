@@ -3625,6 +3625,32 @@
   ["KRU07011","H00772","specification","specification"],
   ["KRU07032","H00800","warming","warming"],
   ["KRU07032","H00800","excitement","excitement"],
+  // Phase 3: additional numbered senses verified against the original source entries.
+  // Each mapping is restricted to the cited meaning; paired senses remain distinct.
+  ["KRU09020","K00105","story-teller","story-teller"],
+  ["KRU09287","K00486","conquest","conquest"],
+  ["KRU09287","K00486","ascent","ascent"],
+  ["KRU09346","K00582","cloak","cloak"],
+  ["KRU09374","K00620","sale","sale"],
+  ["KRU09421","K00681","tongs","tongs"],
+  ["KRU09469","K00734","wreath","wreath","wreath-crown-sense","wreath-crown-sense"],
+  ["KRU09469","K00734","crown","crown","wreath-crown-sense","wreath-crown-sense"],
+  ["KRU09486","K00759","combine","to combine"],
+  ["KRU09565","K00857","synagogue","synagogue"],
+  ["KRU09585","K00881","to sweep","to sweep"],
+  ["KRU09802","K01186","to surround","to surround"],
+  ["KRU09877","K01310","shake","to shake"],
+  ["KRU10027","L00131","quaffing","quaffing"],
+  ["KRU10850","M00548","attachment","attachment"],
+  ["KRU10859","M00564","concealed","concealed"],
+  ["KRU10937","M00697","chair","chair"],
+  ["KRU11098","M00950","stroke","stroke"],
+  ["KRU11210","M01105","seated","seated"],
+  ["KRU11752","M02059","ford","ford"],
+  ["KRU11793","M02139","entrance","entrance"],
+  ["KRU11850","M02241","excrement","excrement"],
+  ["KRU11850","M02241","expense","expense"],
+  ["KRU11888","M02312","finding","finding"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){

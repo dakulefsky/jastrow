@@ -16141,5 +16141,183 @@
       }
     ],
     "note": "Forty exact alternative links across 35 source pairs. Distinct numbered meanings were retained (including owl/mole and other multi-sense entries); alternatives sharing one numbered sense were grouped only where both source entries support that grouping."
+  },
+  "seventiethSemanticTranche": {
+    "date": "2026-12-05",
+    "accepted": [
+      {
+        "krupnik": "KRU09020",
+        "jastrow": "K00105",
+        "krupnikGloss": "story-teller",
+        "jastrowGloss": "story-teller",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU09287",
+        "jastrow": "K00486",
+        "krupnikGloss": "conquest",
+        "jastrowGloss": "conquest",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU09287",
+        "jastrow": "K00486",
+        "krupnikGloss": "ascent",
+        "jastrowGloss": "ascent",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU09346",
+        "jastrow": "K00582",
+        "krupnikGloss": "cloak",
+        "jastrowGloss": "cloak",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU09374",
+        "jastrow": "K00620",
+        "krupnikGloss": "sale",
+        "jastrowGloss": "sale",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU09421",
+        "jastrow": "K00681",
+        "krupnikGloss": "tongs",
+        "jastrowGloss": "tongs",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU09469",
+        "jastrow": "K00734",
+        "krupnikGloss": "wreath",
+        "jastrowGloss": "wreath",
+        "krupnikTargetGroup": "wreath-crown-sense",
+        "jastrowTargetGroup": "wreath-crown-sense",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU09469",
+        "jastrow": "K00734",
+        "krupnikGloss": "crown",
+        "jastrowGloss": "crown",
+        "krupnikTargetGroup": "wreath-crown-sense",
+        "jastrowTargetGroup": "wreath-crown-sense",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU09486",
+        "jastrow": "K00759",
+        "krupnikGloss": "combine",
+        "jastrowGloss": "to combine",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU09565",
+        "jastrow": "K00857",
+        "krupnikGloss": "synagogue",
+        "jastrowGloss": "synagogue",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU09585",
+        "jastrow": "K00881",
+        "krupnikGloss": "to sweep",
+        "jastrowGloss": "to sweep",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU09802",
+        "jastrow": "K01186",
+        "krupnikGloss": "to surround",
+        "jastrowGloss": "to surround",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU09877",
+        "jastrow": "K01310",
+        "krupnikGloss": "shake",
+        "jastrowGloss": "to shake",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU10027",
+        "jastrow": "L00131",
+        "krupnikGloss": "quaffing",
+        "jastrowGloss": "quaffing",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU10850",
+        "jastrow": "M00548",
+        "krupnikGloss": "attachment",
+        "jastrowGloss": "attachment",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU10859",
+        "jastrow": "M00564",
+        "krupnikGloss": "concealed",
+        "jastrowGloss": "concealed",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU10937",
+        "jastrow": "M00697",
+        "krupnikGloss": "chair",
+        "jastrowGloss": "chair",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU11098",
+        "jastrow": "M00950",
+        "krupnikGloss": "stroke",
+        "jastrowGloss": "stroke",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU11210",
+        "jastrow": "M01105",
+        "krupnikGloss": "seated",
+        "jastrowGloss": "seated",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU11752",
+        "jastrow": "M02059",
+        "krupnikGloss": "ford",
+        "jastrowGloss": "ford",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU11793",
+        "jastrow": "M02139",
+        "krupnikGloss": "entrance",
+        "jastrowGloss": "entrance",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU11850",
+        "jastrow": "M02241",
+        "krupnikGloss": "excrement",
+        "jastrowGloss": "excrement",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU11850",
+        "jastrow": "M02241",
+        "krupnikGloss": "expense",
+        "jastrowGloss": "expense",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      },
+      {
+        "krupnik": "KRU11888",
+        "jastrow": "M02312",
+        "krupnikGloss": "finding",
+        "jastrowGloss": "finding",
+        "evidence": "Original source entries were checked for the same numbered sense and a matching cited passage. The mapping is exact and source-scoped; other numbered senses on these entries remain separate."
+      }
+    ],
+    "note": "Twenty-four source-reviewed alternative links across 21 entry pairs. The two meanings of conquest/ascent and excrement/expense remain separate. Wreath/crown is grouped only because both dictionaries place them in the same numbered sense."
   }
 }
