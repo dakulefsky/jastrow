@@ -1,3 +1,7 @@
+# 1.11.34 — additional source-checked consolidation
+
+The plugin is now titled **ארמית לאנגלית** (“Aramaic to English”) in the Otzaria tab and right-click menu. Forty more source-scoped alternatives across 35 numbered Jastrow/Krupnik entry pairs are linked, with distinct numbered meanings preserved. Multi-phrase matches such as law/decision, telling/evidence, and wreath/rim remain grouped only where both dictionaries place them in the same numbered sense.
+
 # 1.11.33 — source-checked Phase 1 consolidation\n\nForty additional Jastrow/Krupnik entry pairs are connected through 40 individually scoped alternative links and one complete source-gloss pairing. The pass preserves separate numbered senses, including the two distinct hollow-of-the-hand / hollow-of-the-sole meanings; the suspended-judgment alternatives are linked as one complete source sense because the reader phrase extractor emits them together. A proposed siege-related match was deliberately left separate because its citation points to a different numbered Jastrow sense. The source wording and citations remain intact in More detail.\n\n# 1.11.32 — complete source gloss for the wall-overhang sense
 
 The Jastrow and Krupnik entries for a wall leaning over the public road now consolidate as one result. The complete source glosses are linked in addition to their individually reviewed alternatives, while the original wording and citations remain available.
