@@ -398,7 +398,24 @@ const phaseSixRivuletDeposit=U.merge([
 assert.equal(phaseSixRivuletDeposit.length,2,'rivulet and deposit after inundation must remain separate numbered senses');
 assert(phaseSixRivuletDeposit.every(group=>group.sources.length===2),'each rivulet/deposit sense must retain both dictionary sources');
 
-assert.equal(U.reviewedSourceAlternativePairs.size,833,'every source-scoped alternative match must be loaded');
+
+const phaseSevenSourceReviewedAlternatives=[["KRU02435","B00359","health","health"],["KRU05687","E00203","thanksgiving","thanksgiving"],["KRU05155","D00620","state-tax","state-tax"],["KRU06879","H00545","return","return"],["KRU06892","H00561","to surround","to surround"],["KRU07145","H00990","rust","rust"],["KRU07173","H01029","sweet","to be sweet"],["KRU07399","H01409","scab","scab"],["KRU07567","H01712","breaking in","breaking in"],["KRU07618","H01820","dark","dark"],["KRU07817","I00185","load","load"],["KRU08239","I00439","confusion","confusion"],["KRU19913","V00679","completeness","completeness"],["KRU19913","V00679","frankness","frankness"],["KRU19954","V00743","to repeat","to repeat"],["KRU19961","V00753","stench","stench"],["KRU19968","V00765","ferment","to ferment"],["KRU20002","V00821","seizing","seizing"],["KRU20032","V00882","firm","firm"],["KRU20121","V01031","gate","gate"],["KRU20159","V01097","use","use"],["KRU20172","V01117","reply","reply"]];
+for(const [kr,jr,kg,jg] of phaseSevenSourceReviewedAlternatives){
+ const key=[kr,jr].sort().join('|')+'::'+[normalizeReviewedAlternative(kg),normalizeReviewedAlternative(jg)].sort().join(' | ');
+ assert(U.reviewedSourceAlternativePairs.has(key),'phase-seven source-reviewed alternative must be loaded: '+key);
+ assert(sourceByRef.get(kr)?.source==='krupnik','phase-seven Krupnik source record must exist: '+kr);
+ assert(sourceByRef.get(jr)?.html,'phase-seven Jastrow source record must exist: '+jr);
+}
+assert.equal(phaseSevenSourceReviewedAlternatives.length,22,'the phase-seven pass must contain 22 source-checked alternatives');
+
+const phaseSevenCompletenessFrankness=U.merge([
+ {id:98001,entry:sourceByRef.get('V00679'),meanings:[{text:'completeness',label:'1)'},{text:'frankness',label:'—2)'}]},
+ {id:98002,entry:sourceByRef.get('KRU19913'),meanings:[{text:'completeness',label:'1'},{text:'frankness',label:'2'}]}
+],'תמימות');
+assert.equal(phaseSevenCompletenessFrankness.length,2,'completeness and frankness must remain distinct numbered meanings');
+assert(phaseSevenCompletenessFrankness.every(group=>group.sources.length===2),'both completeness/frankness senses must retain both dictionary sources');
+
+assert.equal(U.reviewedSourceAlternativePairs.size,845,'every source-scoped alternative match must be loaded');
 assert.equal(U.reviewedWholeGlossPairCount,2,'the wall-overhang and suspended-judgment whole-gloss mappings must remain separately source-scoped');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.

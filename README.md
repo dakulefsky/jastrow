@@ -1,3 +1,7 @@
+# 1.11.39 — source-checked consolidation, seventh pass
+
+Twenty-two additional source-scoped alternative links across 21 Jastrow/Krupnik entry pairs are added after checking the original numbered senses and shared citations. This batch covers health, thanksgiving, state-tax, return, surrounding, rust, sweetness, scab, breaking in, darkness, load, confusion, completeness/frankness, repetition, stench, fermentation, seizing, firmness, gate, use, and reply. Completeness and frankness remain separate numbered senses. The Otzaria display title remains **ארמית לאנגלית**.
+
 # 1.11.38 — source-checked consolidation, sixth pass
 
 Seventeen additional alternative links across 16 Jastrow/Krupnik entry pairs are tied to the same numbered senses in the original sources. This pass covers crushed matter, spontaneous growth, deposit after inundation, drawing out, long and thin, dull-minded woman, market price, completeness/frankness, repetition, stench, fermentation, seizing, firmness, gate, use, and reply. Regression tests ensure that distinct senses such as completeness/frankness and rivulet/deposit remain separate. The plugin's Otzaria title remains **ארמית לאנגלית**.
