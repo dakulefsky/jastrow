@@ -313,7 +313,38 @@ const phaseThreeConquestAscent=U.merge([
 assert.equal(phaseThreeConquestAscent.length,2,'conquest and ascent must remain separate numbered senses');
 assert(phaseThreeConquestAscent.every(group=>group.sources.length===2),'each conquest/ascent sense must retain both dictionary sources');
 
-assert.equal(U.reviewedSourceAlternativePairs.size,747,'every source-scoped alternative match must be loaded');
+
+const phaseFourSourceReviewedAlternatives=[["KRU13581","O00841","castration","castration"],["KRU13581","O00841","irregularity","irregularity"],["KRU13725","O01091","proximity","proximity"],["KRU13847","O01313","absorb","to absorb"],["KRU13961","O01520","declining","declining"],["KRU14011","O01624","empty","empty"],["KRU14236","P00255","young","young"],["KRU14248","P00284","depth","depth"],["KRU14248","P00284","cunning","cunning"],["KRU14571","P00806","doing","doing"],["KRU14726","P01114","to oppress","to oppress"],["KRU14745","P01143","to trace","to trace"],["KRU14882","P01404","scales","scales"],["KRU14903","P01445","strap","strap"],["KRU14945","P01515","bar","bar","iron-bar-sense","iron-bar-sense"],["KRU14945","P01515","ball","ball","iron-bar-sense","iron-bar-sense"],["KRU14945","P01515","lantern","lantern"],["KRU14990","Q00047","defective","defective"],["KRU15629","Q00103","blow","blow"],["KRU15257","Q00523","pure","pure"],["KRU15471","Q00887","solution","solution"],["KRU15471","Q00887","cud","cud"],["KRU15473","Q00892","persuasion","persuasion"],["KRU15688","Q01244","dross","dross"],["KRU15689","Q01247","chips","chips"],["KRU15722","Q01312","part","part"],["KRU15722","Q01312","collection","collection"],["KRU15815","Q01488","a strap","strap"],["KRU15815","Q01488","bundle","bundle"],["KRU16003","Q01821","uncovering","uncovering"],["KRU16011","Q01839","parting","parting"],["KRU16085","Q01979","kernel","kernel"],["KRU16131","Q02054","flat","flat","flat-level-sense","flat-level-sense"],["KRU16131","Q02054","level","level","flat-level-sense","flat-level-sense"],["KRU16369","R00283","to clarify","to clarify"],["KRU16305","R00171","to call","to call","call-name-sense","call-name-sense"],["KRU16305","R00171","name","to name","call-name-sense","call-name-sense"]];
+for(const [kr,jr,kg,jg] of phaseFourSourceReviewedAlternatives){
+ const key=[kr,jr].sort().join('|')+'::'+[normalizeReviewedAlternative(kg),normalizeReviewedAlternative(jg)].sort().join(' | ');
+ assert(U.reviewedSourceAlternativePairs.has(key),'phase-four source-reviewed alternative must be loaded: '+key);
+ assert(sourceByRef.get(kr)?.source==='krupnik','phase-four Krupnik source record must exist: '+kr);
+ assert(sourceByRef.get(jr)?.html,'phase-four Jastrow source record must exist: '+jr);
+}
+assert.equal(phaseFourSourceReviewedAlternatives.length,37,'the phase-four pass must contain 37 source-checked alternatives');
+
+const phaseFourIron=U.merge([
+ {id:95001,entry:sourceByRef.get('P01515'),meanings:[{text:'bar, ball',label:'1)'},{text:'lantern',label:'2)'}]},
+ {id:95002,entry:sourceByRef.get('KRU14945'),meanings:[{text:'bar, ball',label:'1'},{text:'lantern',label:'2'}]}
+],'עששית');
+assert.equal(phaseFourIron.length,2,'iron bar/ball and lantern must remain separate numbered senses');
+assert(phaseFourIron.every(group=>group.sources.length===2),'each iron-object sense must retain both dictionary sources');
+
+const phaseFourDepthCunning=U.merge([
+ {id:95003,entry:sourceByRef.get('P00284'),meanings:[{text:'depth',label:'1)'},{text:'cunning',label:'—2)'}]},
+ {id:95004,entry:sourceByRef.get('KRU14248'),meanings:[{text:'depth',label:'1'},{text:'cunning',label:'2'}]}
+],'עומקא');
+assert.equal(phaseFourDepthCunning.length,2,'depth and cunning must remain separate numbered senses');
+assert(phaseFourDepthCunning.every(group=>group.sources.length===2),'each depth/cunning sense must retain both dictionary sources');
+
+const phaseFourCallName=U.merge([
+ {id:95005,entry:sourceByRef.get('R00171'),meanings:[{text:'to call, name',label:'3)'}]},
+ {id:95006,entry:sourceByRef.get('KRU16305'),meanings:[{text:'to call, to name',label:'3'}]}
+],'צווח');
+assert.equal(phaseFourCallName.length,1,'call/name alternatives must group within the shared third numbered sense');
+assert.equal(phaseFourCallName[0].sources.length,2,'the call/name sense must retain both dictionary sources');
+
+assert.equal(U.reviewedSourceAlternativePairs.size,784,'every source-scoped alternative match must be loaded');
 assert.equal(U.reviewedWholeGlossPairCount,2,'the wall-overhang and suspended-judgment whole-gloss mappings must remain separately source-scoped');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
