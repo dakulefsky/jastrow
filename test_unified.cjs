@@ -264,7 +264,32 @@ const nounVerbMismatch=U.merge([
 assert.equal(nounVerbMismatch.length,2,'a noun and an infinitive must not match merely because the leading "to" is normalized');
 
 
-assert.equal(U.reviewedSourceAlternativePairs.size,683,'every source-scoped alternative match must be loaded');
+
+const phaseTwoSourceReviewedAlternatives=[["KRU01692","A02598","face","face"],["KRU01853","A02846","tuber","tuber"],["KRU02245","B00016","owl","owl"],["KRU02245","B00016","mole","mole"],["KRU02296","B00105","liar","liar"],["KRU02416","B00321","pitcher.","pitcher"],["KRU02505","B00488","pot-ladle","pot-ladle"],["KRU02672","B00693","examination","examination"],["KRU03186","B01100","compromise","to compromise"],["KRU03393","B01337","pureness","pureness"],["KRU03684","C00245","to fence in","to fence in"],["KRU03752","C00303","wall","wall"],["KRU03813","C00381","head","head"],["KRU03891","C00461","vine","vine"],["KRU03962","C00545","piece","piece"],["KRU04087","C00681","shearing","shearing"],["KRU04436","C01102","fallacy","fallacy"],["KRU04857","D00220","treading","treading"],["KRU04927","D00326","exactly","exactly"],["KRU04987","D00408","thrusting","thrusting"],["KRU05170","D00636","law","law","law-decision-sense","law-decision-sense"],["KRU05170","D00636","decision","decision","law-decision-sense","law-decision-sense"],["KRU05586","E00017","confirmation","confirmation"],["KRU05615","E00058","telling","telling","telling-evidence-sense","telling-evidence-sense"],["KRU05615","E00058","evidence","evidence","telling-evidence-sense","telling-evidence-sense"],["KRU06138","E00957","permission","permission"],["KRU06195","F00083","rose","rose"],["KRU06265","G00106","moon","moon"],["KRU06282","G00132","provision","provision"],["KRU06423","G00416","wreath","wreath","wreath-rim-sense","wreath-rim-sense"],["KRU06423","G00416","rim","rim","wreath-rim-sense","wreath-rim-sense"],["KRU06443","G00464","remembrance","remembrance"],["KRU06448","G00472","source","source"],["KRU06743","H00300","embroidery","embroidery"],["KRU06815","H00422","coating","coating"],["KRU06841","H00473","venomous","venomous"],["KRU06957","H00666","renovation","renovation"],["KRU07011","H00772","specification","specification"],["KRU07032","H00800","warming","warming"],["KRU07032","H00800","excitement","excitement"]];
+for(const [kr,jr,kg,jg] of phaseTwoSourceReviewedAlternatives){
+ const key=[kr,jr].sort().join('|')+'::'+[normalizeReviewedAlternative(kg),normalizeReviewedAlternative(jg)].sort().join(' | ');
+ assert(U.reviewedSourceAlternativePairs.has(key),'phase-two source-reviewed alternative must be loaded: '+key);
+ assert(sourceByRef.get(kr)?.source==='krupnik','phase-two Krupnik source record must exist: '+kr);
+ assert(sourceByRef.get(jr)?.html,'phase-two Jastrow source record must exist: '+jr);
+}
+assert.equal(phaseTwoSourceReviewedAlternatives.length,40,'the phase-two pass must contain 40 source-checked alternatives');
+
+// These alternatives are multiple phrasings of one numbered source sense.
+const phaseTwoLawDecision=U.merge([
+ {id:93001,entry:sourceByRef.get('D00636'),meanings:[{text:'law, decision',label:'1)'}]},
+ {id:93002,entry:sourceByRef.get('KRU05170'),meanings:[{text:'law, decision, court-session',label:'1'}]}
+],'דין');
+assert.equal(phaseTwoLawDecision.length,1,'law and decision must remain grouped as one numbered sense');
+assert.equal(phaseTwoLawDecision[0].sources.length,2,'the law/decision sense must retain both dictionary sources');
+
+const phaseTwoOwlMole=U.merge([
+ {id:93003,entry:sourceByRef.get('B00016'),meanings:[{text:'owl',label:'1)'},{text:'mole',label:'—2)'}]},
+ {id:93004,entry:sourceByRef.get('KRU02245'),meanings:[{text:'owl',label:'1'},{text:'mole',label:'2'}]}
+],'באות');
+assert.equal(phaseTwoOwlMole.length,2,'owl and mole must remain separate numbered meanings');
+assert(phaseTwoOwlMole.every(group=>group.sources.length===2),'each owl/mole meaning must retain both source entries');
+
+assert.equal(U.reviewedSourceAlternativePairs.size,723,'every source-scoped alternative match must be loaded');
 assert.equal(U.reviewedWholeGlossPairCount,2,'the wall-overhang and suspended-judgment whole-gloss mappings must remain separately source-scoped');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
