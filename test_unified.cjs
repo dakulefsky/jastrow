@@ -344,7 +344,37 @@ const phaseFourCallName=U.merge([
 assert.equal(phaseFourCallName.length,1,'call/name alternatives must group within the shared third numbered sense');
 assert.equal(phaseFourCallName[0].sources.length,2,'the call/name sense must retain both dictionary sources');
 
-assert.equal(U.reviewedSourceAlternativePairs.size,784,'every source-scoped alternative match must be loaded');
+
+const phaseFiveSourceReviewedAlternatives=[["KRU18108","T00542","reptile","reptile"],["KRU18108","T00542","emotion","emotion"],["KRU18133","T00586","plenty","plenty"],["KRU18160","T00620","distance","distance"],["KRU18330","T00977","strap","strap"],["KRU18867","U00105","staff","staff"],["KRU18508","U00138","resting","resting"],["KRU18552","U00222","to reel","to reel"],["KRU18552","U00222","to err","to err"],["KRU18561","U00234","flow","to flow"],["KRU18661","U00386","branch","branch"],["KRU18684","U00440","compromise","compromise"],["KRU18725","U00511","beauty","beauty"],["KRU18902","U00844","refuge","refuge"],["KRU18999","U01019","slanting","slanting"],["KRU19107","U01250","rivulet","rivulet"],["KRU19209","U01442","report","report"],["KRU19219","U01454","detach","to detach"],["KRU19259","U01553","ban","ban"],["KRU19318","U01667","idiot","idiot"],["KRU19353","U01735","to crush","to crush"],["KRU19560","V00047","fracture","fracture"],["KRU19560","V00047","misfortune","misfortune"],["KRU19572","V00072","fracture","fracture"],["KRU19577","V00076","refutation","refutation"],["KRU19660","V00246","addition","addition"],["KRU19766","V00428","twin-sister","twin-sister"],["KRU19781","V00456","wonder","wonder","wonder-sign-sense","wonder-sign-sense"],["KRU19781","V00456","sign","sign","wonder-sign-sense","wonder-sign-sense"],["KRU19869","V00589","hanging","hanging"],["KRU19909","V00669","integrity","integrity"],["KRU19910","V00671","tray","tray"]];
+for(const [kr,jr,kg,jg] of phaseFiveSourceReviewedAlternatives){
+ const key=[kr,jr].sort().join('|')+'::'+[normalizeReviewedAlternative(kg),normalizeReviewedAlternative(jg)].sort().join(' | ');
+ assert(U.reviewedSourceAlternativePairs.has(key),'phase-five source-reviewed alternative must be loaded: '+key);
+ assert(sourceByRef.get(kr)?.source==='krupnik','phase-five Krupnik source record must exist: '+kr);
+ assert(sourceByRef.get(jr)?.html,'phase-five Jastrow source record must exist: '+jr);
+}
+assert.equal(phaseFiveSourceReviewedAlternatives.length,32,'the phase-five pass must contain 32 source-checked alternatives');
+
+const phaseFiveWonderSign=U.merge([
+ {id:96001,entry:sourceByRef.get('V00456'),meanings:[{text:'wonder, sign',label:'2)'}]},
+ {id:96002,entry:sourceByRef.get('KRU19781'),meanings:[{text:'wonder, sign',label:'2'}]}
+],'תימה');
+assert.equal(phaseFiveWonderSign.length,1,'wonder and sign must group within the same second numbered sense');
+assert.equal(phaseFiveWonderSign[0].sources.length,2,'the wonder/sign sense must retain both dictionary sources');
+
+const phaseFiveFractureMisfortune=U.merge([
+ {id:96003,entry:sourceByRef.get('V00047'),meanings:[{text:'fracture',label:'1)'},{text:'misfortune',label:'—2)'}]},
+ {id:96004,entry:sourceByRef.get('KRU19560'),meanings:[{text:'fracture',label:'1'},{text:'misfortune',label:'2'}]}
+],'תביר');
+assert.equal(phaseFiveFractureMisfortune.length,2,'fracture and misfortune must remain separate numbered senses');
+assert(phaseFiveFractureMisfortune.every(group=>group.sources.length===2),'each fracture/misfortune sense must retain both dictionary sources');
+
+const phaseFiveReelErr=U.merge([
+ {id:96005,entry:sourceByRef.get('U00222'),meanings:[{text:'to reel',label:'1)'},{text:'to err',label:'—2)'}]},
+ {id:96006,entry:sourceByRef.get('KRU18552'),meanings:[{text:'to reel',label:'1'},{text:'to err',label:'2'}]}
+],'שגי');
+assert.equal(phaseFiveReelErr.length,2,'reeling and erring must remain separate numbered senses');
+
+assert.equal(U.reviewedSourceAlternativePairs.size,816,'every source-scoped alternative match must be loaded');
 assert.equal(U.reviewedWholeGlossPairCount,2,'the wall-overhang and suspended-judgment whole-gloss mappings must remain separately source-scoped');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
