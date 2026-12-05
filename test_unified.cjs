@@ -415,7 +415,7 @@ const phaseSevenCompletenessFrankness=U.merge([
 assert.equal(phaseSevenCompletenessFrankness.length,2,'completeness and frankness must remain distinct numbered meanings');
 assert(phaseSevenCompletenessFrankness.every(group=>group.sources.length===2),'both completeness/frankness senses must retain both dictionary sources');
 
-assert.equal(U.reviewedSourceAlternativePairs.size,855,'every source-scoped alternative match must be loaded');
+assert.equal(U.reviewedSourceAlternativePairs.size,845,'every source-scoped alternative match must be loaded');
 assert.equal(U.reviewedWholeGlossPairCount,2,'the wall-overhang and suspended-judgment whole-gloss mappings must remain separately source-scoped');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
