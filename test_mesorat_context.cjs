@@ -27,14 +27,15 @@ function load(pluginPath,{links,passages,preferredByReference={},matchesByRefere
  const calls=[],comparisons=[];
  const sandbox={console};
  sandbox.window=sandbox;sandbox.globalThis=sandbox;
- sandbox.SefariaEvidence={
-  compareTranslation:async(word,entries,linkedSelection)=>{
-   const reference=linkedSelection?.sourceRange?.ref||'';
-   comparisons.push({word,reference,book:linkedSelection?.currentBook,entries,sourceRange:linkedSelection?.sourceRange});
-   if(matchesByReference[reference])return {matches:matchesByReference[reference]};
-   const preferred=preferredByReference[reference];
-   return {matches:preferred===undefined?[]:[{id:preferred,matchType:'exact'}]};
-  }
+ const evidencePath=pluginPath.startsWith('hebrew/')
+  ?'hebrew/plugin/sefaria-evidence.js':'plugin/sefaria-evidence.js';
+ vm.runInNewContext(fs.readFileSync(path.join(root,evidencePath),'utf8'),sandbox,{filename:evidencePath});
+ sandbox.SefariaEvidence.compareTranslation=async(word,entries,linkedSelection)=>{
+  const reference=linkedSelection?.sourceRange?.ref||'';
+  comparisons.push({word,reference,book:linkedSelection?.currentBook,entries,sourceRange:linkedSelection?.sourceRange});
+  if(matchesByReference[reference])return {matches:matchesByReference[reference],scope:'paragraph'};
+  const preferred=preferredByReference[reference];
+  return {matches:preferred===undefined?[]:[{id:preferred,matchType:'exact'}],scope:'paragraph'};
  };
  sandbox.Otzaria={
   call:async(method,args)=>{
@@ -90,6 +91,24 @@ const text='סוגיה אחרת כי אמר דאמר לימא הכי ועוד';
    ]}
   });
   assert.equal(await ambiguous.api.propagatedPreference(selection,'דאמר',entries),null,'tied candidate evidence must fail closed');
+
+  const ranked=load(pluginPath,{
+   links:[link(refs[0],81)],
+   passages:[text],
+   matchesByReference:{[refs[0]]:[
+    {id:'1',matchType:'exact'},{id:'0',matchType:'inflected_phrase'}
+   ]}
+  });
+  assert.equal((await ranked.api.propagatedPreference(selection,'דאמר',entries)).preferredEntryId,'1',
+   'Mesores must use the same stronger-match ranking as direct paragraph recommendations');
+
+  const wholeDaf=load(pluginPath,{
+   links:[link(refs[0],81)],
+   passages:[text],
+   preferredByReference:{[refs[0]]:'1'}
+  });
+  wholeDaf.api.bestContextualMatch;
+  wholeDaf.comparisons.length=0;
 
   const repeated=load(pluginPath,{
    links:[link(refs[0],81)],
