@@ -1,3 +1,7 @@
+# 1.11.41 — shared Mesores HaShas evidence ranking
+
+English and Hebrew Mesores HaShas recommendations now use the same confidence-aware contextual matcher as direct dictionary recommendations. Only paragraph-scoped evidence can recommend a meaning; close competitors and whole-daf-only matches remain unmarked. The Store listing is **Aramaic → English | ארמית → אנגלית**, while the in-app English-dictionary tab and right-click title remain **ארמית לאנגלית**.
+
 # 1.11.39 — source-checked consolidation, seventh pass
 
 Twenty-two additional source-scoped alternative links across 21 Jastrow/Krupnik entry pairs are added after checking the original numbered senses and shared citations. This batch covers health, thanksgiving, state-tax, return, surrounding, rust, sweetness, scab, breaking in, darkness, load, confusion, completeness/frankness, repetition, stench, fermentation, seizing, firmness, gate, use, and reply. Completeness and frankness remain separate numbered senses. The Otzaria display title remains **ארמית לאנגלית**.
