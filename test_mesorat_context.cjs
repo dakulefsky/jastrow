@@ -23,7 +23,7 @@ const link=(reference,line,extra={})=>({
  targetSource:'o',
  ...extra
 });
-function load(pluginPath,{links,passages,preferredByReference={},matchesByReference={},truncated=false,contentTruncated=false}={}){
+function load(pluginPath,{links,passages,preferredByReference={},matchesByReference={},scopeByReference={},truncated=false,contentTruncated=false}={}){
  const calls=[],comparisons=[];
  const sandbox={console};
  sandbox.window=sandbox;sandbox.globalThis=sandbox;
@@ -33,9 +33,9 @@ function load(pluginPath,{links,passages,preferredByReference={},matchesByRefere
  sandbox.SefariaEvidence.compareTranslation=async(word,entries,linkedSelection)=>{
   const reference=linkedSelection?.sourceRange?.ref||'';
   comparisons.push({word,reference,book:linkedSelection?.currentBook,entries,sourceRange:linkedSelection?.sourceRange});
-  if(matchesByReference[reference])return {matches:matchesByReference[reference],scope:'paragraph'};
+  if(matchesByReference[reference])return {matches:matchesByReference[reference],scope:scopeByReference[reference]||'paragraph'};
   const preferred=preferredByReference[reference];
-  return {matches:preferred===undefined?[]:[{id:preferred,matchType:'exact'}],scope:'paragraph'};
+  return {matches:preferred===undefined?[]:[{id:preferred,matchType:'exact'}],scope:scopeByReference[reference]||'paragraph'};
  };
  sandbox.Otzaria={
   call:async(method,args)=>{
@@ -105,10 +105,11 @@ const text='סוגיה אחרת כי אמר דאמר לימא הכי ועוד';
   const wholeDaf=load(pluginPath,{
    links:[link(refs[0],81)],
    passages:[text],
-   preferredByReference:{[refs[0]]:'1'}
+   preferredByReference:{[refs[0]]:'1'},
+   scopeByReference:{[refs[0]]:'daf'}
   });
-  wholeDaf.api.bestContextualMatch;
-  wholeDaf.comparisons.length=0;
+  assert.equal(await wholeDaf.api.propagatedPreference(selection,'דאמר',entries),null,
+   'whole-daf evidence must not promote a Mesores recommendation');
 
   const repeated=load(pluginPath,{
    links:[link(refs[0],81)],
