@@ -1,3 +1,7 @@
+# 1.11.40 — bilingual Store name
+
+The Otzaria Store listing is now **Aramaic → English | ארמית → אנגלית**. The in-app tab and right-click submenu continue to use the concise Hebrew title **ארמית לאנגלית**.
+
 # 1.11.39 — source-checked consolidation, seventh pass
 
 Twenty-two additional source-scoped alternative links across 21 Jastrow/Krupnik entry pairs are added after checking the original numbered senses and shared citations. This batch covers health, thanksgiving, state-tax, return, surrounding, rust, sweetness, scab, breaking in, darkness, load, confusion, completeness/frankness, repetition, stench, fermentation, seizing, firmness, gate, use, and reply. Completeness and frankness remain separate numbered senses. The Otzaria display title remains **ארמית לאנגלית**.
