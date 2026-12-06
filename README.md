@@ -1,3 +1,7 @@
+# 1.11.41 — shared Mesores HaShas evidence ranking
+
+English and Hebrew Mesores HaShas recommendations now use the same confidence-aware contextual matcher as direct dictionary recommendations. Only paragraph-scoped evidence can recommend a meaning; close competitors and whole-daf-only matches remain unmarked.
+
 # 1.11.40 — bilingual Store name
 
 The Otzaria Store listing is now **Aramaic → English | ארמית → אנגלית**. The in-app tab and right-click submenu continue to use the concise Hebrew title **ארמית לאנגלית**.
