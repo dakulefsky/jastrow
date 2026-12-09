@@ -1,3 +1,7 @@
+# 1.11.41 — source-checked consolidation, eighth pass
+
+Seven additional Jastrow/Krupnik gloss pairs now share meanings where both entries cite the same passage. The new links cover prayer leadership, market price in two entries, the nether world, sexual connection, lying down, and traditional law. The gate and market-price senses of תְּרַע remain separate.
+
 # 1.11.40 — bilingual Store name
 
 The Otzaria Store listing is now **Aramaic → English | ארמית → אנגלית**. The in-app tab and right-click submenu continue to use the concise Hebrew title **ארמית לאנגלית**.

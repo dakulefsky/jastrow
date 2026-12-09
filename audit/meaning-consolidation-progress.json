@@ -17103,5 +17103,60 @@
       }
     ],
     "note": "Twenty-two source-reviewed alternative links across 20 entry pairs. Completeness and frankness remain distinct numbered senses."
+  },
+  "englishPhase8": {
+    "addedUniqueSourceAlternativePairs": 7,
+    "affectedSourceEntryPairs": 7,
+    "reviewedMappings": [
+      {
+        "krupnik": "KRU17670",
+        "jastrow": "S01927",
+        "krupnikGloss": "leader in prayer",
+        "jastrowGloss": "leader in prayer",
+        "evidence": "Canticles Rabbah 5:11 names R. Alexandri as קרובא. Krupnik explicitly identifies the role as שליח צבור."
+      },
+      {
+        "krupnik": "KRU18526",
+        "jastrow": "U00181",
+        "krupnikGloss": "market price",
+        "jastrowGloss": "market price",
+        "evidence": "Genesis Rabbah 8 uses the same question, מה שברון נעשה היום, about the day's market price."
+      },
+      {
+        "krupnik": "KRU18897",
+        "jastrow": "U00838",
+        "krupnikGloss": "nether world",
+        "jastrowGloss": "nether world",
+        "evidence": "Moed Katan 28b uses שיול in the funeral saying about the burial garment. Krupnik identifies it as שאול תחתית."
+      },
+      {
+        "krupnik": "KRU19045",
+        "jastrow": "U01124",
+        "krupnikGloss": "sexual connection",
+        "jastrowGloss": "sexual connection",
+        "evidence": "Both cite the Targum to Leviticus 20:15 for the sexual sense of שכובתא."
+      },
+      {
+        "krupnik": "KRU19057",
+        "jastrow": "U01145",
+        "krupnikGloss": "lying (down)",
+        "jastrowGloss": "lying down",
+        "evidence": "Berakhot 4b contrasts שכיבה with קימה in the discussion of the evening and morning Shema."
+      },
+      {
+        "krupnik": "KRU19248",
+        "jastrow": "U01520",
+        "krupnikGloss": "traditional law",
+        "jastrowGloss": "traditional law",
+        "evidence": "Both cite Sotah 21a (סלקא ליה שמעתא) and Berakhot 6b (אגרא דשמעתתא סברא) for the legal tradition sense."
+      },
+      {
+        "krupnik": "KRU20121",
+        "jastrow": "V01031",
+        "krupnikGloss": "market price",
+        "jastrowGloss": "market price",
+        "evidence": "Bava Metzia 74b discusses market prices. Both dictionaries place this sense under 2, separate from the gate sense."
+      }
+    ]
   }
 }

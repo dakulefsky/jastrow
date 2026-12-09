@@ -3767,6 +3767,14 @@
   ["KRU20121","V01031","gate","gate"],
   ["KRU20159","V01097","use","use"],
   ["KRU20172","V01117","reply","reply"],
+  // Phase 8: individual glosses verified against shared source passages.
+  ["KRU17670","S01927","leader in prayer","leader in prayer"],
+  ["KRU18526","U00181","market price","market price"],
+  ["KRU18897","U00838","nether world","nether world"],
+  ["KRU19045","U01124","sexual connection","sexual connection"],
+  ["KRU19057","U01145","lying (down)","lying down"],
+  ["KRU19248","U01520","traditional law","traditional law"],
+  ["KRU20121","V01031","market price","market price"],
 ];
  const alternativePairsByRef=new Map();
  for(const [kr,jr,kg,jg,kMeaning=kg,jMeaning=jg] of reviewedSourceAlternativePairRecords){
