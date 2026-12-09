@@ -415,7 +415,28 @@ const phaseSevenCompletenessFrankness=U.merge([
 assert.equal(phaseSevenCompletenessFrankness.length,2,'completeness and frankness must remain distinct numbered meanings');
 assert(phaseSevenCompletenessFrankness.every(group=>group.sources.length===2),'both completeness/frankness senses must retain both dictionary sources');
 
-assert.equal(U.reviewedSourceAlternativePairs.size,845,'every source-scoped alternative match must be loaded');
+const phaseEightSourceReviewedAlternatives=[
+  ["KRU17670","S01927","leader in prayer","leader in prayer"],
+  ["KRU18526","U00181","market price","market price"],
+  ["KRU18897","U00838","nether world","nether world"],
+  ["KRU19045","U01124","sexual connection","sexual connection"],
+  ["KRU19057","U01145","lying (down)","lying down"],
+  ["KRU19248","U01520","traditional law","traditional law"],
+  ["KRU20121","V01031","market price","market price"],
+];
+for(const [kr,jr,kg,jg] of phaseEightSourceReviewedAlternatives){
+ const key=[kr,jr].sort().join('|')+'::'+[normalizeReviewedAlternative(kg),normalizeReviewedAlternative(jg)].sort().join(' | ');
+ assert(U.reviewedSourceAlternativePairs.has(key),'phase-eight source-reviewed alternative must be loaded: '+key);
+}
+
+const phaseEightGateAndPrice=U.merge([
+ {id:98101,entry:sourceByRef.get('V01031'),meanings:[{text:'gate',label:'1)'},{text:'market, market price',label:'—2)'}]},
+ {id:98102,entry:sourceByRef.get('KRU20121'),meanings:[{text:'gate',label:'1'},{text:'market price',label:'2'}]}
+],'תרע');
+assert.equal(phaseEightGateAndPrice.length,2,'gate and market price must remain distinct numbered meanings');
+assert(phaseEightGateAndPrice.every(group=>group.sources.length===2),'each numbered meaning must retain both sources');
+
+assert.equal(U.reviewedSourceAlternativePairs.size,852,'every source-scoped alternative match must be loaded');
 assert.equal(U.reviewedWholeGlossPairCount,2,'the wall-overhang and suspended-judgment whole-gloss mappings must remain separately source-scoped');
 
 // Both entries cite Yevamot III:9 for the same levirate brother-in-law.
