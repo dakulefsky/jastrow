@@ -50,6 +50,58 @@ const homonymNumber=value=>{
  return arabic?Number(arabic[1]):null;
 };
 const sameHomonym=(a,b)=>{const x=homonymNumber(a),y=homonymNumber(b);return x===null||y===null||x===y;};
+
+// Recognize explicit Bavli folios in both editions. Unrecognized reference
+// formats provide no ranking signal. A folio may contain unrelated passages.
+const tractates=[
+ ['Bava Metzia','B. Mets.','ב״מ'],['Bava Kamma','B. Kam.','ב״ק'],
+ ['Bava Batra','B. Bath.','ב״ב'],['Berakhot','Ber.','בר׳'],
+ ['Sotah','Sot.','סוטה'],['Yevamot','Yeb.','יב׳'],
+ ['Moed Katan','M. Kat.','מו״ק'],['Sanhedrin','Snh.','סנה׳'],
+ ['Kiddushin','Kidd.','קד׳'],['Ketubot','Keth.','כת׳'],
+ ['Shabbat','Sabb.','שבת'],['Chullin','Ḥull.','חול׳']
+];
+const escapeRegex=value=>value.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const folioLetters='אבגדהוזחטיכלמנסעפצקרשת';
+const folioValues=[1,2,3,4,5,6,7,8,9,10,20,30,40,50,60,70,80,90,100,200,300,400];
+function sharedFolios(jastrowCitations,krupnikContext){
+ const matches=[];
+ const hebrew=krupnikContext.replace(/[״“”]/g,'"').replace(/[׳‘’]/g,"'");
+ for(const [name,englishAlias,hebrewAlias] of tractates){
+  const englishPattern=new RegExp('^'+escapeRegex(englishAlias)+'\\s+(\\d+)([ᵃᵇab])$','i');
+  const alias=hebrewAlias.replace(/״/g,'"').replace(/׳/g,"'");
+  const hebrewPattern=new RegExp('(?:^|[^א-ת])'+escapeRegex(alias)+
+   '\\s+([א-ת"\']+)\\s+ע["\']([אב])(?=$|[^א-ת])','g');
+  const right=[...hebrew.matchAll(hebrewPattern)].map(match=>({
+   source:match[0].trim().replace(/^[^א-ת]+/,''),
+   folio:[...match[1].replace(/["']/g,'')].reduce((sum,letter)=>sum+folioValues[folioLetters.indexOf(letter)],0),
+   side:match[2]==='א'?'a':'b'
+  }));
+  for(const citation of jastrowCitations){
+   const left=citation.match(englishPattern);
+   if(!left)continue;
+   const side=/[ᵃa]/i.test(left[2])?'a':'b';
+   for(const match of right)if(match.folio===Number(left[1])&&match.side===side){
+    matches.push({folio:name+' '+match.folio+side,jastrow:citation,krupnik:match.source});
+   }
+  }
+ }
+ return matches;
+}
+function krupnikEvidence(lines,gloss){
+ // The import writes one source sense per line. Use citations only from an
+ // unambiguous source line and only after the complete candidate gloss.
+ const matching=lines.filter(line=>line.includes(gloss));
+ if(matching.length!==1)return '';
+ const line=matching[0],offset=line.indexOf(gloss)+gloss.length;
+ if(line.indexOf(gloss,offset)!==-1)return '';
+ return line.slice(offset).split(/(?:\s|^)\d+[).]?\s+(?=[א-ת])/u)[0];
+}
+assert.equal(sharedFolios(['Ber. 4ᵇ'],'  בר׳ ד׳ ע״ב: מקיש שכיבה לקימה')[0]?.folio,'Berakhot 4b');
+assert.deepEqual(sharedFolios(['Y. Ber. 4ᵇ'],'  בר׳ ד׳ ע״ב: מקיש שכיבה לקימה'),[]);
+assert.deepEqual(sharedFolios(['Ber. 4ᵃ'],'  בר׳ ד׳ ע״ב: מקיש שכיבה לקימה'),[]);
+assert.equal(krupnikEvidence(['first 1) אחר second בר׳ ד׳ ע״ב'],'first').trim(),'');
+
 const sharedForms=(a,b)=>{const left=[a.h,...(a.alt||[])],right=[b.h,...(b.alt||[])],forms=[];for(const x of left)for(const y of right)if(S.normalize(x)===S.normalize(y)&&sameHomonym(x,y)&&S.vowelRank({h:x},y)!==2)forms.push(S.normalize(x));return [...new Set(forms)];};
 if(sharedForms({h:'בּוּר I'},{h:'בּוּר²'}).length)throw new Error('Candidate inventory must not pair explicitly different homonyms');
 if(!sharedForms({h:'בּוּר I'},{h:'בּוּר'}).length)throw new Error('An unnumbered counterpart remains eligible for review');
@@ -259,7 +311,7 @@ const passive=U.alternativeMatchKey('to be crushed','to be crushed');
 if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Active and passive alternatives must remain distinct');
 (async()=>{
  const browser=await chromium.launch({executablePath,args:['--no-sandbox']});
- let phrasesByRef=new Map();
+ const phrasesByRef=new Map(), citationsByRef=new Map();
  try{
   const page=await browser.newPage();
   await page.addScriptTag({path:path.join(__dirname,'../plugin/reading-view.js')});
@@ -278,9 +330,11 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
    const batch=jastrow.slice(start,start+250).map(e=>({r:e.r,html:e.html}));
    const extracted=await page.evaluate(batch=>batch.map(entry=>{
     const body=document.createElement('div');body.innerHTML=entry.html;
-    return {r:entry.r,phrases:JastrowReadingView.phrases(body,{preserveSourceSenses:true}).map(p=>({text:p.text,label:p.label||'',section:p.section||'',senseIndex:p.senseIndex}))};
+    const citations=[...body.querySelectorAll('.sense')].map(sense=>
+     [...sense.querySelectorAll('.citation')].filter(node=>node.closest('.sense')===sense).map(node=>node.textContent.trim()));
+    return {r:entry.r,citations,phrases:JastrowReadingView.phrases(body,{preserveSourceSenses:true}).map(p=>({text:p.text,label:p.label||'',section:p.section||'',senseIndex:p.senseIndex}))};
    }),batch);
-   for(const item of extracted){if(item.phrases.some(p=>!Number.isInteger(p.senseIndex)))throw new Error('Jastrow reader phrases must retain their original source-sense index');phrasesByRef.set(item.r,item.phrases);}
+   for(const item of extracted){if(item.phrases.some(p=>!Number.isInteger(p.senseIndex)))throw new Error('Jastrow reader phrases must retain their original source-sense index');phrasesByRef.set(item.r,item.phrases);citationsByRef.set(item.r,item.citations);}
   }
  }finally{await browser.close();}
  const byForm=new Map();
@@ -358,18 +412,25 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
  const list=[...candidates.values()];
  // Exact alternative matches with colliding source senses are explicitly flagged.
  annotateExactPairRisks(list);
- // Accelerated-review eligibility requires an exact multi-content-word match
- // and no detected source-sense ambiguity. Single-word exact matches stay in
- // human review because identical English words can encode different senses.
- // This is a queue-priority rule only: it does not approve or merge meanings.
+ // Prioritize candidates with a shared explicit folio after the existing
+ // exact-match and ambiguity checks. Folios alone cannot establish equivalence.
+ for(const candidate of list){
+  const jastrowCitations=citationsByRef.get(candidate.jastrow.ref)?.[candidate.jastrow.senseIndex]||[];
+  const krupnikContext=krupnikEvidence(candidate.sourceHtml.krupnik.replace(/^<p>|<\/p>$/g,'').split('\n'),candidate.krupnik.text);
+  const folios=sharedFolios(jastrowCitations,krupnikContext);
+  const jNumber=sourceSenseNumber(candidate.jastrow.section), kNumber=sourceSenseNumber(candidate.krupnik.label);
+  const numberedSenseConflict=jNumber!==null&&kNumber!==null&&jNumber!==kNumber;
+  candidate.sourceEvidence={folios,numberedSenseConflict};
+  candidate.reviewFirst=candidate.reviewStatus==='fast-track-eligible'&&!numberedSenseConflict&&folios.length>0;
+ }
  const automaticFastTrack=list.filter(candidate=>candidate.reviewStatus==='fast-track-eligible');
  const manualReview=list.filter(candidate=>candidate.reviewStatus==='pending-human-review');
  assert(automaticFastTrack.every(candidate=>(candidate.exactAlternativeMatches||[]).length>0&&candidate.reviewFlags.length===0&&
-  candidate.exactAlternativeMatches.every(match=>contentTokens(match.jastrow).length>=2&&contentTokens(match.krupnik).length>=2)||sameNumberedSourceSense(candidate)),
-  'fast-track eligible candidates must have exact multi-content-word alternatives without ambiguity flags');
+  (sameNumberedSourceSense(candidate)||candidate.exactAlternativeMatches.every(match=>contentTokens(match.jastrow).length>=2&&contentTokens(match.krupnik).length>=2))),
+  'fast-track candidates must be unflagged exact matches with multiple content words or aligned numbered senses');
  assert(manualReview.every(candidate=>candidate.reviewFlags.length>0||!(candidate.exactAlternativeMatches||[]).length),
   'ambiguous exact matches and all non-exact semantic candidates must remain in human review');
- list.sort((a,b)=>b.jaccard-a.jaccard||b.overlap-a.overlap||b.sharedTerms.length-a.sharedTerms.length||a.headword.localeCompare(b.headword));
+ list.sort((a,b)=>Number(b.reviewFirst)-Number(a.reviewFirst)||b.jaccard-a.jaccard||b.overlap-a.overlap||b.sharedTerms.length-a.sharedTerms.length||a.headword.localeCompare(b.headword));
  const report={
   generatedBy:'audit/build-meaning-candidates.cjs',
   purpose:'Discovery queue only; no candidate is approved for consolidation by this report.',
@@ -378,10 +439,11 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
    jastrowMeanings:'JastrowReadingView.phrases, the actual reader extractor',
    krupnikMeanings:'Original Krupnik gloss records',
    candidateRule:'Compare comma/semicolon-separated alternatives independently (respecting parenthetical commas); retain a candidate when any individual Jastrow/Krupnik alternative pair shares content terms with overlap coefficient >= 0.5; rank exact alternative matches first, then by best alternative-level Jaccard rather than whole-gloss overlap; exact complete gloss lists and individually reviewed source-alternative pairs are excluded; pointed-headword conflicts, explicit label conflicts, verb/noun mismatches, and active/passive infinitive mismatches are excluded; no fuzzy automatic merging',
-   limitations:'Lexical overlap is only a review hint. Shared terms can represent distinct senses; grammatical labels and source context require manual review. Exact one-content-word gloss matches remain in source-semantic review because English polysemy can make identical words misleading.',
-   ambiguityFlags:'Exact alternative matches are flagged when the same source pair and exact alternative recur across multiple source senses or explicit grammatical labels. One-content-word exact matches are also held for source-semantic review. Fast-track eligibility is a review priority only, never an approval or merge.'
+   citationPriority:'Unflagged exact alternatives with an explicit shared Bavli folio and no numbered-sense conflict are queued first for passage-level review.',
+   limitations:'Lexical overlap is only a review hint. Shared terms can represent distinct senses; grammatical labels and source context require manual review. Exact one-content-word gloss matches require source-semantic review unless the numbered senses align. Citation recognition covers explicit folios from a subset of Bavli tractates.',
+   ambiguityFlags:'Exact alternative matches are flagged when the same source pair and exact alternative recur across multiple source senses or explicit grammatical labels. One-content-word exact matches without aligned numbered senses are also held for source-semantic review. Fast-track eligibility is a review priority only, never an approval or merge.'
   },
-  totals:{sourceEntries:entries.length,jastrowEntries:jastrow.length,krupnikEntries:krupnik.length,jastrowEntriesWithReaderPhrases:[...phrasesByRef.values()].filter(x=>x.length).length,sharedHeadwordRecordPairs:matchedRecordPairs.size,jastrowHeadwordIndexAssociations:[...byForm.values()].reduce((n,a)=>n+a.length,0),candidates:list.length,exactAlternativeCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length).length,fastTrackEligibleCandidates:automaticFastTrack.length,manualReviewCandidates:manualReview.length,sourceReviewRequiredExactCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length&&x.reviewFlags.length).length,nonExactSemanticCandidates:list.filter(x=>!(x.exactAlternativeMatches||[]).length).length,rejectedKnownCandidates:rejectedCandidates.size,deferredKnownCandidates:deferredCandidates.size},
+  totals:{citationPriorityCandidates:list.filter(x=>x.reviewFirst).length,sourceEntries:entries.length,jastrowEntries:jastrow.length,krupnikEntries:krupnik.length,jastrowEntriesWithReaderPhrases:[...phrasesByRef.values()].filter(x=>x.length).length,sharedHeadwordRecordPairs:matchedRecordPairs.size,jastrowHeadwordIndexAssociations:[...byForm.values()].reduce((n,a)=>n+a.length,0),candidates:list.length,exactAlternativeCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length).length,fastTrackEligibleCandidates:automaticFastTrack.length,manualReviewCandidates:manualReview.length,sourceReviewRequiredExactCandidates:list.filter(x=>(x.exactAlternativeMatches||[]).length&&x.reviewFlags.length).length,nonExactSemanticCandidates:list.filter(x=>!(x.exactAlternativeMatches||[]).length).length,rejectedKnownCandidates:rejectedCandidates.size,deferredKnownCandidates:deferredCandidates.size},
   decisions:{rejected:[...rejectedCandidates.values()],deferred:[...deferredCandidates.values()]},
   candidates:list
  };
@@ -393,7 +455,8 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
   '- Jastrow entries with reader-extracted meanings: '+report.totals.jastrowEntriesWithReaderPhrases,
   '- Krupnik entries: '+report.totals.krupnikEntries,
   '- Candidate gloss pairs requiring human review: '+manualReview.length,
-  '- Exact multi-word matches eligible for accelerated source review: '+automaticFastTrack.length,
+  '- Review first (unflagged exact alternative and shared folio): '+report.totals.citationPriorityCandidates,
+  '- Exact alternatives eligible for accelerated source review: '+automaticFastTrack.length,
   '- Human review queue (single-word exact, ambiguous exact, and non-exact matches): '+manualReview.length,
   '- Exact matches requiring source-semantic/ambiguity review: '+report.totals.sourceReviewRequiredExactCandidates,
   '- Non-exact semantic candidates still requiring human review: '+report.totals.nonExactSemanticCandidates,
@@ -401,7 +464,7 @@ if(active.key===passive.key&&active.voice===passive.voice)throw new Error('Activ
   'This is a discovery queue only. Fast-track eligibility is not approval: no candidate is automatically merged or approved.',
   '',
   'Top candidate examples:',
-  ...list.slice(0,15).map(x=>'- '+x.headword+' ('+x.jastrow.ref+' / '+x.krupnik.ref+'): “'+x.jastrow.text+'” ↔ “'+x.krupnik.text+'” ['+x.sharedTerms.join(', ')+']')
+  ...list.slice(0,15).map(x=>'- '+x.headword+' ('+x.jastrow.ref+' / '+x.krupnik.ref+'): “'+x.jastrow.text+'” ↔ “'+x.krupnik.text+'” ['+(x.sourceEvidence.folios.map(match=>match.folio).join(', ')||x.sharedTerms.join(', '))+']')
  ].join('\n');
  if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,summary+'\n');
  console.log(JSON.stringify(report.totals));
